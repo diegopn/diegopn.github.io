@@ -1,6 +1,14 @@
 # Diego Pereira — Portfolio and Blog
 
-Personal portfolio and research blog of Diego Pereira do Nascimento.
+Personal portfolio and research blog bringing together software engineering projects, research, and writing.
+
+## At a glance
+
+- Explore software and digital projects.
+- Read research summaries and publications.
+- Browse posts in Portuguese and English.
+- Open the curriculum in Portuguese or the résumé in English.
+- Switch theme and language; preferences persist in the browser.
 
 ## Visit
 
