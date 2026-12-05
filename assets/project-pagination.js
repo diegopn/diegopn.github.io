@@ -13,6 +13,14 @@
   const previous = controls.querySelector("[data-project-pagination-previous]");
   const next = controls.querySelector("[data-project-pagination-next]");
   if (!status || !pages || !previous || !next) return;
+  const language = document.documentElement.lang.toLowerCase();
+  const spanish = language.startsWith("es");
+  const english = language.startsWith("en");
+  const labels = spanish
+    ? { page: "Página", showing: "Mostrando", of: "de", projects: "proyectos" }
+    : english
+      ? { page: "Page", showing: "Showing", of: "of", projects: "projects" }
+      : { page: "Página", showing: "Mostrando", of: "de", projects: "projetos" };
 
   let currentPage = 1;
   const pageButtons = Array.from({ length: pageCount }, (_, index) => {
@@ -20,7 +28,7 @@
     const button = document.createElement("button");
     button.type = "button";
     button.textContent = String(page);
-    button.setAttribute("aria-label", `Página ${page}`);
+    button.setAttribute("aria-label", `${labels.page} ${page}`);
     button.addEventListener("click", () => renderPage(page));
     pages.append(button);
     return button;
@@ -42,7 +50,7 @@
 
     previous.disabled = currentPage === 1;
     next.disabled = currentPage === pageCount;
-    status.textContent = `Mostrando ${first + 1}–${last} de ${items.length} projetos`;
+    status.textContent = `${labels.showing} ${first + 1}–${last} ${labels.of} ${items.length} ${labels.projects}`;
   }
 
   previous.addEventListener("click", () => renderPage(currentPage - 1));

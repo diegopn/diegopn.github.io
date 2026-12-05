@@ -1,0 +1,31 @@
+---
+layout: localized-v2
+---
+{% assign word_count = content | strip_html | number_of_words %}{% assign reading_minutes = word_count | plus: 199 | divided_by: 200 %}
+<main id="conteudo" class="blog-main">
+  <header class="blog-article-intro blog-article-intro--lilac">
+    <div class="container blog-article-intro-inner">
+      <p class="section-index">{% if page.lang == 'es-ES' %}ARTÍCULO · {{ page.categories | first | replace: '-', ' ' | upcase }}{% else %}ARTICLE · {{ page.categories | first | replace: '-', ' ' | upcase }}{% endif %}</p>
+      <h1>{{ page.title | escape }}</h1>
+      {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
+      <div class="blog-post-meta">
+        <time datetime="{{ page.date | date_to_xmlschema }}">{% if page.lang == 'es-ES' %}{{ page.date | date: "%d/%m/%Y" }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}</time>
+        <span>{% if page.lang == 'es-ES' %}{{ reading_minutes }} min de lectura{% else %}{{ reading_minutes }} min read{% endif %}</span>
+      </div>
+    </div>
+  </header>
+  <section class="container blog-reading-section">
+    <div class="blog-reading-layout">
+      {% if page.toc and page.toc.size > 0 %}
+        <nav class="blog-toc" aria-label="{% if page.lang == 'es-ES' %}Navegación en este artículo{% else %}Navigate this article{% endif %}">
+          <p class="meta-label">{% if page.lang == 'es-ES' %}En este artículo{% else %}In this article{% endif %}</p>
+          <ol>{% for section in page.toc %}<li><a href="#{{ section.id }}">{{ section.label | escape }}</a></li>{% endfor %}</ol>
+          <a class="blog-toc-back" href="{% if page.lang == 'es-ES' %}/es/blog/{% else %}/en/blog/{% endif %}">{% if page.lang == 'es-ES' %}← Todos los artículos{% else %}← All articles{% endif %}</a>
+        </nav>
+      {% endif %}
+      <article class="blog-article">
+        {{ content }}
+      </article>
+    </div>
+  </section>
+</main>

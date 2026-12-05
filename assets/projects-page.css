@@ -169,6 +169,13 @@
   display: none !important;
 }
 
+.projects-page .localized-case-note {
+  margin: 18px 0 0;
+  color: var(--riso-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
 .projects-page .work-pagination {
   display: flex;
   align-items: center;

@@ -6,6 +6,10 @@
     <meta name="theme-color" content="#ffffff">
     {% include meta-tags.html %}
     {% include structured-data.html %}
+    {% if page.translations.pt %}<link rel="alternate" hreflang="pt-BR" href="{{ page.translations.pt | absolute_url }}">{% endif %}
+    {% if page.translations.en %}<link rel="alternate" hreflang="en" href="{{ page.translations.en | absolute_url }}">{% endif %}
+    {% if page.translations.es %}<link rel="alternate" hreflang="es" href="{{ page.translations.es | absolute_url }}">{% endif %}
+    {% if page.translations.pt %}<link rel="alternate" hreflang="x-default" href="{{ page.translations.pt | absolute_url }}">{% endif %}
     <link rel="icon" href="{{ '/src/assets/images/diego-illustration.jpg' | relative_url }}" type="image/jpeg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

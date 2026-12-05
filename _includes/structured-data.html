@@ -9,6 +9,9 @@
 {%- if schema_language == "en-US" -%}
   {%- assign schema_author_title = site.author.titles.en -%}
   {%- assign schema_author_bio = site.author.bios.en -%}
+{%- elsif schema_language == "es-ES" -%}
+  {%- assign schema_author_title = site.author.titles.es -%}
+  {%- assign schema_author_bio = site.author.bios.es -%}
 {%- else -%}
   {%- assign schema_author_title = site.author.titles.pt -%}
   {%- assign schema_author_bio = site.author.bios.pt -%}
@@ -29,7 +32,7 @@
   {%- endif -%}
 {%- endif -%}
 {%- assign schema_is_article = false -%}
-{%- if page.layout == "post" -%}
+{%- if page.layout == "post" or page.layout == "localized-post" -%}
   {%- assign schema_is_article = true -%}
 {%- endif -%}
 {%- assign schema_is_blog = false -%}
