@@ -12,15 +12,17 @@ Personal site presenting software engineering work across digital products, desk
 
 ## Site structure
 
-- `index.html`: portfolio overview and contact section.
-- `curriculo/`: professional experience, education, capabilities, and selected work.
-- `projetos/`: application cases and web project records.
-- `pesquisa/`: research overview and individual study pages.
-- `blog/`: five long-form articles.
-- `trajetoria/`: professional timeline.
-- `assets/`: styles, scripts, illustrations, project icons, and preview image.
-- `_includes/`: analytics and shared search/social metadata.
-- `sitemap.xml` and `robots.txt`: search indexing.
+- `index.html`: Portuguese homepage and contact section.
+- `curriculo/`, `projetos/`, and `pesquisa/`: Portuguese curriculum, project cases, and research pages.
+- `blog/`: Portuguese blog index and five canonical articles.
+- `en/` and `es/`: English and Spanish versions of the homepage, curriculum, projects, research, and blog.
+- `_posts/en/` and `_posts/es/`: localized versions of the three translated articles.
+- `_layouts/site.html`: shared layout for localized pages; `_layouts/localized-post.html` renders translated articles.
+- `_layouts/redirect.html`: shared layout for old URLs retained as redirects.
+- `_includes/`: shared analytics, metadata, structured data, and localized header and footer.
+- `assets/`: stylesheets, scripts, current illustrations, project images, icons, and social preview.
+- `contato/`, `trajetoria/`, and selected older blog slugs: compatibility redirects excluded from the sitemap.
+- `sitemap.xml` and `robots.txt`: search indexing endpoints.
 - `google61e14b48ea7499e3.html`: Search Console verification file; keep it at the repository root.
 
 ## Build and preview
@@ -42,4 +44,4 @@ Then open `http://127.0.0.1:4000/`.
 
 ## Search and analytics
 
-The existing Google Analytics measurement remains in `_includes/analytics.html`. The site metadata uses `assets/images/social-preview.png` for link previews, and GitHub's repository social preview uses the same image. Keep the Search Console verification file and sitemap at the root.
+Google Analytics is included in `_includes/analytics.html`. The site metadata and GitHub repository social preview use `assets/images/social-preview.png`. Keep the Search Console verification file and sitemap at the root.
