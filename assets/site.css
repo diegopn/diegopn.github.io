@@ -2420,9 +2420,9 @@ body.home-page.home-story-v2 .site-footer .footer-brand img {
   .blog-article-intro { padding-block: 34px 29px; }
   .blog-article-intro h1 { font-size: clamp(2.25rem, 9vw, 3rem); }
   .blog-reading-section { padding-top: 21px; }
-  .blog-reading-layout { gap: 20px; }
-  .blog-toc { position: static; max-height: none; margin-bottom: 1px; }
-  .blog-toc ol { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 13px; }
+  .blog-reading-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .blog-toc { grid-row: 1; position: static; max-height: none; margin-bottom: 0; }
+  .blog-toc ol { grid-template-columns: minmax(0, 1fr); column-gap: 0; }
   .blog-toc li a { font-size: 11px; }
   .blog-article p, .blog-article li { font-size: 15px; }
   .blog-article h2 { margin-top: 35px; scroll-margin-top: 20px; }
