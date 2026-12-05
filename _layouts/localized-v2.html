@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en-US' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff" data-theme-color>
+  {% include meta-tags.html %}
+  {% include structured-data.html %}
+  {% if page.translations.pt %}<link rel="alternate" hreflang="pt-BR" href="{{ page.translations.pt | absolute_url }}">{% endif %}
+  {% if page.translations.en %}<link rel="alternate" hreflang="en" href="{{ page.translations.en | absolute_url }}">{% endif %}
+  {% if page.translations.es %}<link rel="alternate" hreflang="es" href="{{ page.translations.es | absolute_url }}">{% endif %}
+  <link rel="alternate" hreflang="x-default" href="{{ page.translations.pt | default: '/' | absolute_url }}">
+  <link rel="icon" data-site-icon data-icon-light="{{ '/assets/icons/favicon-boina-risograph.png' | relative_url }}" data-icon-dark="{{ '/assets/icons/favicon-boina-risograph.png' | relative_url }}" href="{{ '/assets/icons/favicon-boina-risograph.png' | relative_url }}" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/site.css?v=20261205-locales-menu-spacing' | relative_url }}">
+  {% if page.extra_css %}<link rel="stylesheet" href="{{ page.extra_css | relative_url }}">{% endif %}
+  <script src="{{ '/assets/site.js?v=20261205-locales' | relative_url }}" defer></script>
+  {% if page.extra_js %}<script src="{{ page.extra_js | relative_url }}" defer></script>{% endif %}
+  {% include analytics.html %}
+</head>
+<body class="interior-page {{ page.body_class }}">
+  <a class="skip-link" href="#conteudo">{% if page.lang == 'es-ES' %}Saltar al contenido{% elsif page.lang == 'en-US' %}Skip to content{% else %}Pular para o conteúdo{% endif %}</a>
+  {% include localized-header.html %}
+  {% if page.section_nav %}
+    <div class="page-context-row">
+      <div class="container page-context-inner">
+        <span class="context-label">{% if page.lang == 'es-ES' %}En esta página{% elsif page.lang == 'en-US' %}On this page{% else %}Nesta página{% endif %}</span>
+        <nav class="context-nav" aria-label="{% if page.lang == 'es-ES' %}Secciones de esta página{% elsif page.lang == 'en-US' %}Sections on this page{% else %}Seções desta página{% endif %}">
+          {% for section in page.section_nav %}<a href="#{{ section.id }}"><span>{{ section.number }}</span> {{ section.label }}</a>{% endfor %}
+        </nav>
+      </div>
+    </div>
+  {% endif %}
+  {{ content }}
+  {% include localized-footer.html %}
+</body>
+</html>

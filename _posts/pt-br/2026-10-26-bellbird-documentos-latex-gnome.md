@@ -10,6 +10,10 @@ tags: [bellbird, gnome, latex, conversao-de-documentos, abnt, software-livre]
 image: /src/assets/images/bellbird-blog-cover.jpg
 image_alt: "Ilustração de um pássaro azul conduzindo páginas de diferentes documentos para uma página acadêmica estruturada."
 translation_url: /en/blog/bellbird-document-to-latex-converter/
+translations:
+  pt: /blog/bellbird-documentos-latex-gnome/
+  en: /en/blog/bellbird-document-to-latex-converter/
+  es: /es/blog/bellbird-documentos-latex/
 ---
 
 O Bellbird transforma documentos existentes em uma base LaTeX estruturada. Ele é um aplicativo integrado ao GNOME que faz a conversão localmente, sem exigir uma conta ou conexão com a internet para processar os arquivos.
