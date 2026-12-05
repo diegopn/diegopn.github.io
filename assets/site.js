@@ -224,3 +224,25 @@ if (siteHeader) {
     siteHeader.classList.remove("is-nav-hidden");
   });
 }
+
+const blogReadingLayout = document.querySelector(".blog-reading-layout");
+const blogToc = blogReadingLayout?.querySelector(":scope > .blog-toc");
+const blogArticle = blogReadingLayout?.querySelector(":scope > .blog-article");
+const firstBlogHeading = blogArticle?.querySelector("h2");
+
+if (blogToc && blogArticle && firstBlogHeading) {
+  const desktopTocPosition = document.createComment("desktop article navigation position");
+  blogToc.after(desktopTocPosition);
+
+  const mobileTocBreakpoint = window.matchMedia("(max-width: 759px)");
+  const positionBlogToc = () => {
+    if (mobileTocBreakpoint.matches) {
+      firstBlogHeading.before(blogToc);
+    } else {
+      desktopTocPosition.before(blogToc);
+    }
+  };
+
+  positionBlogToc();
+  mobileTocBreakpoint.addEventListener("change", positionBlogToc);
+}
