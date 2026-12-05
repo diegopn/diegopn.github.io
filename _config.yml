@@ -1,27 +1,28 @@
-title: Diego Pereira
-name: Diego Pereira
-description: Portfólio pessoal e blog de pesquisa, tecnologia e engenharia de software.
+title: Diego Pereira do Nascimento
+name: Diego Pereira do Nascimento
+description: Engenharia de Software aplicada a produtos digitais, aplicações desktop e pesquisa.
 url: "https://diegopn.github.io"
 permalink: pretty
 markdown: kramdown
 author:
   name: Diego Pereira do Nascimento
   url: "https://diegopn.github.io/"
-  image: "/src/assets/images/eu.jpg"
+  image: "/assets/images/diego-risograph-home.png"
   lattes_url: "https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344"
   titles:
-    pt: "Pesquisador em Engenharia de Software"
-    en: "Software Engineering researcher"
+    pt: "Engenheiro de Software"
+    en: "Software Engineer"
   bios:
-    pt: "Pesquisador em Engenharia de Software e profissional de tecnologia com atuação em projetos digitais, produtos e iniciativas independentes."
-    en: "Software Engineering researcher and technology professional working across digital projects, products, and independent initiatives."
+    pt: "Engenheiro de Software com experiência em produtos digitais, liderança técnica e aplicações próprias."
+    en: "Software Engineer working across digital products, technical leadership, and independent applications."
   sameAs:
     - "https://www.linkedin.com/in/diegopn/"
+    - "https://instagram.com/pr.diegopn"
     - "https://orcid.org/0009-0008-6487-9890"
     - "https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344"
     - "https://github.com/diegopn"
+social_preview: "/assets/images/social-preview.png"
 kramdown:
   input: GFM
   syntax_highlighter: rouge
-
 plugins: []

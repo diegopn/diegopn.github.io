@@ -1,0 +1,21 @@
+{%- assign seo_title = page.title | default: site.title -%}
+{%- assign seo_description = page.description | default: site.description | strip_html | normalize_whitespace -%}
+{%- assign seo_image = page.image | default: site.social_preview -%}
+{%- assign seo_image_url = seo_image | absolute_url -%}
+<link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+<meta name="author" content="{{ site.author.name | escape }}">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="{{ page.social_type | default: 'website' }}">
+<meta property="og:title" content="{{ seo_title | escape }}">
+<meta property="og:description" content="{{ seo_description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url | escape }}">
+<meta property="og:site_name" content="{{ site.name | escape }}">
+<meta property="og:image" content="{{ seo_image_url | escape }}">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Diego Pereira do Nascimento · Engenharia de Software">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ seo_title | escape }}">
+<meta name="twitter:description" content="{{ seo_description | escape }}">
+<meta name="twitter:image" content="{{ seo_image_url | escape }}">

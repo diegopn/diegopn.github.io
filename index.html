@@ -1,267 +1,324 @@
 ---
-layout: default
-title: "Diego Pereira | Engenharia de Software, pesquisa e projetos digitais"
-description: "Diego Pereira do Nascimento é pesquisador em Engenharia de Software e líder de projetos digitais, com atuação em pesquisa, inteligência artificial e tecnologia."
-lang: pt-BR
-schema_type: ProfilePage
-section_nav:
-  - id: sobre
-    number: "01"
-    label: Sobre
-  - id: pesquisa
-    number: "02"
-    label: Pesquisa
-  - id: aplicativos
-    number: "03"
-    label: Aplicativos
-  - id: teologico
-    number: "04"
-    label: Teológico
-  - id: contato
-    number: "05"
-    label: Contato
+layout: null
+title: "Diego Pereira do Nascimento — Engenharia de Software"
+description: "Diego Pereira do Nascimento apresenta sua trajetória em Engenharia de Software, aplicações abertas, decisões técnicas e pesquisa aplicada."
+sitemap: true
 ---
-
-<main class="site-main">
-  <section class="hero" id="inicio" aria-labelledby="hero-title">
-    <div class="hero-inner content-width">
-      <div class="hero-copy" data-reveal>
-        <p class="eyebrow">Pesquisa · tecnologia · liderança</p>
-        <h1 id="hero-title">Diego Pereira<br>do Nascimento</h1>
-        <p class="hero-positioning">Pesquisador em Engenharia de Software e líder de projetos digitais</p>
-        <p class="hero-lead">Atuo na interseção entre engenharia de software, inteligência artificial, produtos digitais e gestão de times.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="{{ '/curriculo/' | relative_url }}">Conheça meu currículo <ion-icon name="arrow-forward-outline"></ion-icon></a>
-        </div>
-      </div>
-
-      <div class="hero-visual" data-reveal>
-        <div class="hero-photo"><img src="{{ '/src/assets/images/eu.jpg' | relative_url }}" alt="Diego Pereira do Nascimento"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section about-section" id="sobre" aria-labelledby="about-title">
-    <div class="content-width about-layout">
-      <div class="section-heading" data-reveal>
-        <p class="section-kicker">01 · Sobre</p>
-        <h2 id="about-title">Entre pesquisa, tecnologia e liderança</h2>
-      </div>
-      <div class="about-copy" data-reveal>
-        <p>Sou Diego Pereira do Nascimento, pesquisador em Engenharia de Software e profissional de tecnologia com atuação em projetos digitais, produtos e iniciativas independentes.</p>
-        <p>Minha pesquisa se concentra em testes, automação e inteligência artificial aplicada. No trabalho, conecto tecnologia, negócio e pessoas para organizar entregas e construir soluções que agregam valor real.</p>
-        <div class="hero-actions">
-          <a class="quiet-link" href="https://lattes.cnpq.br/7591623955074344" target="_blank" rel="noreferrer">Currículo Lattes <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a>
-          <a class="quiet-link" href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section research-section" id="pesquisa" aria-labelledby="research-title">
-    <div class="content-width">
-      <div class="research-heading" data-reveal>
-        <div class="section-heading">
-          <p class="section-kicker">02 · Pesquisa</p>
-          <h2 id="research-title">Pesquisa, tecnologia e prática</h2>
-        </div>
-        <div class="research-intro-copy">
-          <p>Investigo como testes, automação e inteligência artificial podem apoiar o desenvolvimento de sistemas mais confiáveis, responsáveis e úteis para as pessoas.</p>
-          <p>Busco produzir conhecimento aplicável, aproximando a pesquisa acadêmica dos desafios cotidianos da indústria.</p>
-        </div>
-      </div>
-
-      <div class="research-body" data-reveal>
-        <div class="research-projects">
-          <p class="mini-title">Projetos de pesquisa</p>
-          <a class="research-project-row" href="https://diegopn.github.io/github-ai-ml-privacy-documentation-gdpr/" target="_blank" rel="noreferrer">
-            <span class="project-number">01</span>
-            <span class="research-project-copy"><strong>AI/ML Privacy Documentation — GDPR</strong><small>Documentação de privacidade para projetos de inteligência artificial e aprendizagem de máquina.</small></span>
-            <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
-          </a>
-          <a class="research-project-row" href="https://diegopn.github.io/msr-oss-privacy-legislation-ai-ml-gh-hf/" target="_blank" rel="noreferrer">
-            <span class="project-number">02</span>
-            <span class="research-project-copy"><strong>Legislação de privacidade em projetos Open Source de IA/ML</strong><small>Estudo de menções à legislação de privacidade em projetos de IA/ML no GitHub.</small></span>
-            <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
-          </a>
-        </div>
-
-        <div class="research-topics">
-          <p class="mini-title">Temas de interesse</p>
-          <ul>
-            <li><span>01</span>Testes e automação</li>
-            <li><span>02</span>Inteligência artificial aplicada</li>
-            <li><span>03</span>Engenharia de Software Empírica</li>
-            <li><span>04</span>Privacidade e responsabilidade em IA</li>
-            <li><span>05</span>Processos e métodos ágeis</li>
-            <li><span>06</span>Gestão de projetos de software</li>
-          </ul>
-        </div>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff" data-theme-color>
+  <script>try{const savedTheme=localStorage.getItem("personal-site-theme");const darkTheme=savedTheme==="dark";document.documentElement.dataset.theme=darkTheme?"dark":"light";document.documentElement.style.colorScheme=darkTheme?"dark":"light";const themeColor=document.querySelector("[data-theme-color]");if(themeColor&&darkTheme)themeColor.content="#171827";}catch{}</script>
+  <meta name="description" content="Diego Pereira do Nascimento apresenta sua trajetória em Engenharia de Software, aplicações abertas, decisões técnicas e pesquisa aplicada.">
+  <title>Diego Pereira do Nascimento — Engenharia de Software</title>
+  <link rel="icon" data-site-icon data-icon-light="/assets/icons/favicon-boina-risograph.png" data-icon-dark="/assets/icons/favicon-boina-risograph.png" href="/assets/icons/favicon-boina-risograph.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css?v=20261205-portfolio-refresh">
+  <script src="/assets/site.js?v=20261203-theme-toggle" defer></script>
+  {% include analytics.html %}
+  {% include social-meta.html %}
+</head>
+<body class="home-page home-story-v2">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header" data-site-header>
+  <div class="header-top">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Diego Pereira do Nascimento, início">
+        <img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt="">
+        <span class="brand-copy"><span class="brand-name">Diego Pereira do Nascimento</span><span class="brand-role">Engenharia de Software</span></span>
+      </a>
+      <div class="header-controls">
+        <nav class="primary-nav" id="primary-navigation" data-primary-navigation aria-label="Navegação principal"><a data-site-link href="/curriculo/">Currículo</a><a data-site-link href="/projetos/">Projetos</a><a data-site-link href="/pesquisa/">Pesquisa</a><a data-site-link href="/blog/">Blog</a><a class="nav-contact" data-site-link href="#contato">Contato</a></nav>
+        <nav class="language-switch" aria-label="Idioma do site">
+        <span class="language-option is-current" aria-current="page" lang="pt-BR">PT</span>
+        <button class="language-option" type="button" disabled lang="es" aria-label="Español, tradução em preparação" title="Versão em espanhol em preparação">ES</button>
+        <button class="language-option" type="button" disabled lang="en" aria-label="English, tradução em preparação" title="Versão em inglês em preparação">EN</button>
+      </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema claro e escuro" aria-pressed="false" title="Ativar modo escuro">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 15.4A8.6 8.6 0 0 1 8.6 3.8a8.7 8.7 0 1 0 11.6 11.6Z"/></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2.2M12 19.8V22M4.93 4.93l1.56 1.56m11.02 11.02 1.56 1.56M2 12h2.2m15.6 0H22M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56"/></svg>
+        </button>
+        <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu de navegação" data-menu-toggle><span class="mobile-menu-icon" aria-hidden="true"></span><span class="mobile-menu-label" data-menu-label>Menu</span></button>
       </div>
     </div>
-  </section>
+  </div>
+  <div class="page-context-row" data-context-row>
+    <div class="container page-context-inner">
+      <span class="context-label">Nesta página</span>
+      <nav class="context-nav" aria-label="Atalhos nesta página"><a href="#atuacao">Atuação</a><a href="#trajetoria">Currículo</a><a href="#projetos-em-destaque">Projetos</a><a href="#pesquisa-aplicada">Pesquisa</a></nav>
+    </div>
+  </div>
+</header>
 
-  <section class="section apps-section" id="aplicativos" aria-labelledby="apps-title">
-    <div class="content-width">
-      <div class="apps-heading" data-reveal>
-        <div class="section-heading">
-          <p class="section-kicker">03 · Aplicativos</p>
-          <h2 id="apps-title">Aplicativos para escrever e aprender</h2>
-        </div>
-        <div class="apps-intro-copy">
-          <p>Desenvolvo ferramentas para escrita acadêmica, conversão de documentos e aprendizagem de lógica de programação.</p>
-        </div>
-      </div>
-
-      <div class="app-card-grid" data-reveal>
-        <a class="app-card" href="https://diegopn.github.io/ovenbird-site/" target="_blank" rel="noreferrer">
-          <span class="app-card-category">01 · Escrita acadêmica e LaTeX</span>
-          <div class="app-card-title">
-            <img class="app-card-icon" src="{{ '/src/assets/images/ovenbird-icon.svg' | relative_url }}" alt="" loading="lazy" decoding="async">
-            <h3>Ovenbird</h3>
-            <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+  <main id="conteudo">
+    <section class="home-hero">
+      <div class="home-hero-grid">
+        <figure class="home-portrait">
+          <img src="/assets/images/diego-risograph-home-transparent.png" alt="Retrato de Diego em estilo risográfico, com boina, óculos e camiseta azul, diante de formas circulares em coral, azul e lilás." fetchpriority="high">
+        </figure>
+        <div class="home-hero-copy">
+          <p class="eyebrow">Engenharia de Software · Pesquisa aplicada</p>
+          <h1><span>Software para tarefas</span> <span>reais de ensino,</span> <span>escrita e pesquisa</span></h1>
+          <p class="lead">Construo aplicações pensando em quem usa, no trabalho que elas precisam sustentar e em como continuarão sendo mantidas.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="/projetos/">
+              <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg>
+              <span>Conheça os projetos</span>
+            </a>
+            <a class="button button-outline" href="/curriculo/">
+              <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 5v14M11 5h8M11 12h6M11 19h8"/><circle cx="6" cy="5" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="6" cy="19" r="2"/></svg>
+              <span>Ver currículo</span>
+            </a>
           </div>
-          <p>Espaço de escrita LaTeX para projetos acadêmicos, com biblioteca local de referências BibTeX.</p>
-          <span class="app-card-link">Conheça o Ovenbird <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></span>
-        </a>
-        <a class="app-card" href="https://diegopn.github.io/bellbird-site/" target="_blank" rel="noreferrer">
-          <span class="app-card-category">02 · Conversão para LaTeX acadêmico</span>
-          <div class="app-card-title">
-            <img class="app-card-icon" src="{{ '/src/assets/images/bellbird-icon.svg' | relative_url }}" alt="" loading="lazy" decoding="async">
-            <h3>Bellbird</h3>
-            <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-signal" id="atuacao" aria-labelledby="home-signal-title">
+      <div class="container home-signal-inner">
+        <header class="home-signal-heading">
+          <p class="section-index">Atuação</p>
+          <h2 id="home-signal-title">Onde a engenharia aparece</h2>
+        </header>
+        <div class="home-signal-grid">
+          <a class="home-signal-link" href="/projetos/#aplicacoes">
+            <span class="home-signal-number">01</span>
+            <strong>Aplicações desktop</strong>
+            <small>Ferramentas para aprender e escrever</small>
+            <span class="home-signal-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="home-signal-link" href="/projetos/#web">
+            <span class="home-signal-number">02</span>
+            <strong>Sistemas web</strong>
+            <small>Plataformas feitas para tarefas específicas</small>
+            <span class="home-signal-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="home-signal-link" href="/pesquisa/">
+            <span class="home-signal-number">03</span>
+            <strong>Pesquisa em software</strong>
+            <small>Métodos para estudar sistemas públicos</small>
+            <span class="home-signal-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-v2-journey" id="trajetoria" aria-labelledby="home-v2-journey-title">
+      <div class="container home-v2-journey-grid">
+        <div class="home-v2-journey-copy">
+          <p class="section-index">O fio que atravessa meu trabalho</p>
+          <h2 id="home-v2-journey-title">Da web à liderança técnica e à pesquisa aplicada</h2>
+          <p>Comecei desenvolvendo sites e plataformas. A experiência com equipes, evolução e manutenção mudou a pergunta que faço ao construir: como a ferramenta continua compreensível e útil durante o uso?</p>
+          <p>Levo essa preocupação às aplicações desktop abertas que desenvolvo e à pesquisa aplicada em Engenharia de Software.</p>
+          <div class="home-v2-journey-actions">
+            <a class="button button-outline" href="/curriculo/">
+              <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 5v14M11 5h8M11 12h6M11 19h8"/><circle cx="6" cy="5" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="6" cy="19" r="2"/></svg>
+              <span>Ver currículo</span>
+            </a>
           </div>
-          <p>Conversor de documentos para LaTeX acadêmico, com modelos acadêmicos e processamento local.</p>
-          <span class="app-card-link">Conheça o Bellbird <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></span>
-        </a>
-        <a class="app-card app-card-featured" href="https://diegopn.github.io/potoo-site/" target="_blank" rel="noreferrer">
+        </div>
+        <ol class="home-v2-timeline" aria-label="Marcos da trajetória profissional">
+          <li>
+            <span class="home-v2-time">2014</span>
+            <div><strong>Primeiro sistema em produção</strong><p>Desenvolvi a primeira versão do site Faminto.com e rotinas em PostgreSQL.</p></div>
+          </li>
+          <li>
+            <span class="home-v2-time">2015–24</span>
+            <div><strong>Mais de 50 sites desenvolvidos</strong><p>Trabalhei em projetos web para diferentes organizações, desenvolvendo sites e evoluindo plataformas em produção.</p></div>
+          </li>
+          <li>
+            <span class="home-v2-time">2025–26</span>
+            <div><strong>Liderança de equipes técnicas</strong><p>Na Stefanini Brasil e na Studio Visual, liderei equipes e organizei a execução de projetos de desenvolvimento, suporte e manutenção.</p></div>
+          </li>
+          <li>
+            <span class="home-v2-time">Hoje</span>
+            <div><strong>Aplicações abertas e pesquisa</strong><p>Desenvolvo ferramentas desktop e investigo questões de Engenharia de Software em pesquisa aplicada.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="home-v2-highlights" id="projetos-em-destaque" aria-labelledby="home-v2-highlights-title">
+      <div class="container">
+        <header class="home-v2-highlights-head">
+          <p class="section-index">Projetos e pesquisa · em destaque</p>
+          <h2 id="home-v2-highlights-title">Meu trabalho aparece em três frentes</h2>
+          <p>Aplicações desktop, plataformas web e pesquisa empírica em Engenharia de Software.</p>
+        </header>
+        <div class="home-v2-highlights-grid">
+          <article class="home-v2-highlight-card home-v2-highlight-card--potoo">
+            <div class="home-v2-highlight-meta"><span>01</span><span>Aplicação desktop · Educação</span></div>
+            <div class="home-v2-highlight-brand"><img src="/assets/icons/potoo.svg" alt=""><h3>Potoo IDE</h3></div>
+            <p>Uma IDE para explorar linguagens de programação e pseudolinguagens educacionais, cada uma com suas próprias regras.</p>
+            <a href="https://diegopn.github.io/potoo-site/" target="_blank" rel="noreferrer">Visitar o site <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="home-v2-highlight-card home-v2-highlight-card--research">
+            <div class="home-v2-highlight-meta"><span>02</span><span>Pesquisa aplicada · Em andamento</span></div>
+            <div class="home-v2-highlight-brand"><svg class="home-v2-highlight-icon" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path d="M13 12h38l13 13v57H13z" fill="none" stroke="var(--riso-icon-cobalt)" stroke-width="4" stroke-linejoin="miter"/><path d="M51 12v13h13" fill="none" stroke="var(--riso-icon-cobalt)" stroke-width="4" stroke-linejoin="miter"/><path d="M23 38h25M23 48h19M23 58h24" fill="none" stroke="var(--riso-icon-cobalt-deep)" stroke-width="4" stroke-linecap="square"/><path d="M47 48h9c9 0 9-14 18-14M47 52h9c9 0 9 14 18 14" fill="none" stroke="var(--riso-icon-cobalt)" stroke-width="3" stroke-linecap="square"/><circle cx="78" cy="34" r="5" fill="var(--riso-coral)"/><circle cx="78" cy="66" r="5" fill="var(--riso-lilac)"/></svg><h3>Privacidade em projetos abertos de IA/ML</h3></div>
+            <p>Investigo como leis, direitos e preocupações sobre privacidade aparecem em conversas públicas no GitHub e no Hugging Face.</p>
+            <a href="https://diegopn.github.io/msr-oss-privacy-legislation-ai-ml-gh-hf/" target="_blank" rel="noreferrer">Acessar o site da pesquisa <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="home-v2-highlight-card home-v2-highlight-card--inteli">
+            <div class="home-v2-highlight-meta"><span>03</span><span>Site institucional · Educação</span></div>
+            <div class="home-v2-highlight-brand home-v2-highlight-brand--inteli"><img class="home-v2-highlight-logo-inteli" src="/assets/logos/clients/inteli.svg" alt="Inteli"><h3>Instituto de Tecnologia e Liderança</h3></div>
+            <p>Coordenei atividades técnicas em projetos WordPress, com foco em performance e escalabilidade.</p>
+            <a href="https://www.inteli.edu.br/" target="_blank" rel="noreferrer">Visitar o site <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-v2-impact" id="experiencia" aria-labelledby="home-v2-impact-title">
+      <div class="container home-v2-impact-grid">
+        <header class="home-v2-impact-head">
+          <p class="section-index">Experiência em números</p>
+          <h2 id="home-v2-impact-title">Uma trajetória que atravessa web, aplicações e pesquisa</h2>
+          <p>Desde 2014, trabalho em sites e plataformas, aplicações desktop e estudos de Engenharia de Software.</p>
+        </header>
+        <dl class="home-v2-impact-stats">
+          <div><dt>Trabalho com software</dt><dd>12+ <span>anos · desde 2014</span></dd></div>
+          <div><dt>Clientes em carteira web</dt><dd>~80 <span>na experiência de agência</span></dd></div>
+          <div><dt>Aplicações desktop próprias</dt><dd>3 <span>Potoo, Ovenbird e Bellbird</span></dd></div>
+          <div><dt>Estudos em software</dt><dd>2 <span>um em andamento · um publicado</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="home-v2-organizations" id="empresas" aria-labelledby="home-v2-organizations-title">
+      <div class="container">
+        <header class="home-v2-organizations-head">
+          <p class="section-index">Clientes e projetos</p>
+          <h2 id="home-v2-organizations-title">Minha experiência passou por diferentes setores</h2>
+          <p>Contribuí para projetos de tecnologia, saúde, energia, serviços financeiros, educação e setor público.</p>
+        </header>
+        <ul class="home-v2-organizations-list" aria-label="Organizações para as quais contribuí em projetos">
+          <li><img class="client-logo client-logo--abbott" src="assets/logos/clients/abbott.svg" alt="Abbott" loading="lazy" decoding="async"></li>
+          <li><img class="client-logo client-logo--ctg" src="assets/logos/clients/ctg-brasil.png" alt="CTG Brasil" loading="lazy" decoding="async"></li>
+          <li><img class="client-logo client-logo--neon" src="assets/logos/clients/neon.svg" alt="Banco Neon" loading="lazy" decoding="async"></li>
+          <li><img class="client-logo client-logo--dpmg" src="assets/logos/clients/defensoria-mg.png" alt="Defensoria Pública de Minas Gerais" loading="lazy" decoding="async"></li>
+          <li><img class="client-logo client-logo--minha-biblioteca" src="assets/logos/clients/minha-biblioteca.webp" alt="Minha Biblioteca" loading="lazy" decoding="async"></li>
+          <li><img class="client-logo client-logo--iugu" src="assets/logos/clients/iugu.svg" alt="iugu" loading="lazy" decoding="async"></li>
+          <li><img class="client-logo client-logo--dootax" src="assets/logos/clients/dootax.svg" alt="Dootax" loading="lazy" decoding="async"></li>
+          <li><img class="client-logo client-logo--tracbel" src="assets/logos/clients/tracbel.svg" alt="Grupo Tracbel" loading="lazy" decoding="async"></li>
+        </ul>
+        <p class="home-v2-organizations-note">Marcas de organizações com as quais trabalhei em projetos ao longo da minha trajetória.</p>
+      </div>
+    </section>
+
+    <section class="home-v2-research" id="pesquisa-aplicada" aria-labelledby="home-v2-research-title">
+      <div class="container home-v2-research-grid">
+        <div class="home-v2-research-copy">
+          <p class="section-index">Pesquisa aplicada · diferentes estágios</p>
+          <h2 id="home-v2-research-title">Pesquisa em software, do método aos resultados</h2>
+          <p>Reúno estudos em andamento e trabalhos com materiais públicos. Cada frente mostra o que investiga, em que estágio está e o que a evidência permite concluir.</p>
+          <a class="button button-primary" href="/pesquisa/">Ver as pesquisas</a>
+        </div>
+        <ol class="home-v2-research-list" aria-label="Pesquisas em destaque">
+          <li class="home-v2-research-item">
+            <span class="home-v2-research-number" aria-hidden="true">01</span>
+            <div class="home-v2-research-entry">
+              <p class="home-v2-research-status">Em andamento · protocolo público</p>
+              <h3>Privacidade nas conversas de projetos de IA/ML</h3>
+              <p>Investigo como leis, direitos e preocupações aparecem em issues do GitHub e discussões do Hugging Face.</p>
+              <a class="home-v2-research-link" href="/pesquisa/#legislacao">Ver pergunta e método <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="home-v2-research-item">
+            <span class="home-v2-research-number" aria-hidden="true">02</span>
+            <div class="home-v2-research-entry">
+              <p class="home-v2-research-status">Estudo e resultados públicos</p>
+              <h3>Documentação de privacidade em repositórios de IA/ML</h3>
+              <p>Uma comparação experimental da documentação registrada em repositórios do GitHub antes e depois da GDPR.</p>
+              <a class="home-v2-research-link" href="https://diegopn.github.io/github-ai-ml-privacy-documentation-gdpr/" target="_blank" rel="noreferrer">Abrir a pesquisa publicada <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="home-v2-writing" id="caderno" aria-labelledby="home-v2-writing-title">
+      <div class="container">
+        <header class="home-v2-writing-head home-v2-writing-head--topics">
           <div>
-            <span class="app-card-category">03 · Aprendizagem de programação</span>
-            <div class="app-card-title">
-              <img class="app-card-icon" src="{{ '/src/assets/images/potoo-icon.svg' | relative_url }}" alt="" loading="lazy" decoding="async">
-              <h3>Potoo IDE</h3>
-              <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
-            </div>
+            <p class="section-index">Blog · artigos publicados</p>
+            <h2 id="home-v2-writing-title">Ideias que nascem da prática de software</h2>
+            <p class="home-v2-writing-deck">Ferramentas, escrita científica e sistemas em uso.</p>
           </div>
-          <div class="app-card-featured-copy">
-            <p>IDE desktop em desenvolvimento para estudantes e professores aprenderem lógica de programação com pseudolinguagens em português.</p>
-            <span class="app-card-link">Conheça o Potoo IDE <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></span>
-          </div>
-        </a>
-      </div>
-
-      <div class="interpreter-showcase" data-reveal aria-labelledby="interpreters-title">
-        <div class="interpreter-overview">
-          <div class="interpreter-project-mark">
-            <img src="{{ '/src/assets/images/potoo-icon.svg' | relative_url }}" alt="" loading="lazy" decoding="async">
-            <span>Parte do projeto Potoo IDE</span>
-          </div>
-          <h3 id="interpreters-title">Uma IDE, muitas<br class="interpreter-title-break"> linguagens para explorar.</h3>
-          <p>Os interpretadores fazem parte do projeto Potoo IDE e ficam em repositórios próprios. Eles leem e executam programas conforme as regras de cada linguagem ou pseudolinguagem.</p>
-        </div>
-
-        <div class="interpreter-catalog">
-          <section class="interpreter-group" aria-labelledby="pseudolanguages-title">
-            <div class="interpreter-catalog-heading">
-              <h4 id="pseudolanguages-title">Pseudolinguagens</h4>
-            </div>
-
-            <div class="interpreter-subgroup interpreter-subgroup-portugol">
-              <div class="interpreter-subgroup-heading">
-                <h5>Dialetos do Portugol</h5>
-              </div>
-              <ul class="interpreter-links">
-                <li><a href="https://github.com/diegopn/potoo-gportugol-interpreter" target="_blank" rel="noreferrer"><span>01</span><strong>G-Portugol</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-                <li><a href="https://github.com/diegopn/potoo-portugol-mapler-interpreter" target="_blank" rel="noreferrer"><span>02</span><strong>Portugol Mapler</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-                <li><a href="https://github.com/diegopn/potoo-portugol-studio-2-interpreter" target="_blank" rel="noreferrer"><span>03</span><strong>Portugol Studio 2.0</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-                <li><a href="https://github.com/diegopn/potoo-portugol-visualg-interpreter" target="_blank" rel="noreferrer"><span>04</span><strong>VisuAlg</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              </ul>
-            </div>
-
-            <div class="interpreter-subgroup interpreter-subgroup-other">
-              <div class="interpreter-subgroup-heading">
-                <h5>Outras pseudolinguagens</h5>
-              </div>
-              <ul class="interpreter-links">
-                <li><a href="https://github.com/diegopn/potoo-calango-interpreter" target="_blank" rel="noreferrer"><span>05</span><strong>Calango</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-                <li><a href="https://github.com/diegopn/potoo-pseint-interpreter" target="_blank" rel="noreferrer"><span>06</span><strong>PSeInt</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-                <li><a href="https://github.com/diegopn/potoo-sl-interpreter" target="_blank" rel="noreferrer"><span>07</span><strong>SL</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-                <li><a href="https://github.com/diegopn/potoo-algobox-interpreter" target="_blank" rel="noreferrer"><span>08</span><strong>AlgoBox</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-                <li><a href="https://github.com/diegopn/potoo-lse-interpreter" target="_blank" rel="noreferrer"><span>09</span><strong>LSE</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-                <li><a href="https://github.com/diegopn/potoo-glossa-interpreter" target="_blank" rel="noreferrer"><span>10</span><strong>Glossa</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-                <li><a href="https://github.com/diegopn/potoo-ap-csp-pseudocode-interpreter" target="_blank" rel="noreferrer"><span>11</span><strong>AP CSP Pseudocode</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-                <li><a href="https://github.com/diegopn/potoo-cambridge-pseudocode-interpreter" target="_blank" rel="noreferrer"><span>12</span><strong>Cambridge Pseudocode</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              </ul>
-            </div>
-          </section>
-
-          <section class="interpreter-group interpreter-group-languages" aria-labelledby="programming-languages-title">
-            <div class="interpreter-catalog-heading">
-              <h4 id="programming-languages-title">Linguagens de programação</h4>
-            </div>
-            <ul class="interpreter-links">
-              <li><a href="https://github.com/diegopn/potoo-potigol-interpreter" target="_blank" rel="noreferrer"><span>01</span><strong>Potigol</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              <li><a href="https://github.com/diegopn/potoo-linotte-interpreter" target="_blank" rel="noreferrer"><span>02</span><strong>Linotte</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              <li><a href="https://github.com/diegopn/potoo-egua-interpreter" target="_blank" rel="noreferrer"><span>03</span><strong>Égua</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              <li><a href="https://github.com/diegopn/potoo-c0-interpreter" target="_blank" rel="noreferrer"><span>04</span><strong>C0</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              <li><a href="https://github.com/diegopn/potoo-logic-basic-interpreter" target="_blank" rel="noreferrer"><span>05</span><strong>Logic Basic</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              <li><a href="https://github.com/diegopn/potoo-karel-interpreter" target="_blank" rel="noreferrer"><span>06</span><strong>Karel the Robot</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              <li><a href="https://github.com/diegopn/potoo-kalimat-interpreter" target="_blank" rel="noreferrer"><span>07</span><strong>Kalimat</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              <li><a href="https://github.com/diegopn/potoo-jeem-interpreter" target="_blank" rel="noreferrer"><span>08</span><strong>Jeem</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              <li><a href="https://github.com/diegopn/potoo-kumir-interpreter" target="_blank" rel="noreferrer"><span>09</span><strong>Kumir</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              <li><a href="https://github.com/diegopn/potoo-robot-karol-interpreter" target="_blank" rel="noreferrer"><span>10</span><strong>Robot Karol</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-              <li><a href="https://github.com/diegopn/potoo-hedy-interpreter" target="_blank" rel="noreferrer"><span>11</span><strong>Hedy</strong><ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a></li>
-            </ul>
-          </section>
+          <a class="home-v2-all-writing" href="/blog/">Ver o blog <span aria-hidden="true">↗</span></a>
+        </header>
+        <div class="home-v2-topic-cards">
+          <article class="home-v2-topic-card home-v2-topic-card--coral">
+            <p class="home-v2-topic-name">Conversão de documentos</p>
+            <h3><a href="/blog/bellbird-documentos-latex/">Transformar documentos em LaTeX no GNOME</a></h3>
+            <p class="home-v2-topic-excerpt">Conversão local, modelos acadêmicos e revisão do resultado.</p>
+            <footer><time datetime="2026-10-26">26 out 2026</time><a href="/blog/bellbird-documentos-latex/">6 min · Ler <span aria-hidden="true">↗</span></a></footer>
+          </article>
+          <article class="home-v2-topic-card home-v2-topic-card--cobalt">
+            <p class="home-v2-topic-name">Escrita científica</p>
+            <h3><a href="/blog/ovenbird-editor-latex/">Um espaço de trabalho LaTeX integrado ao GNOME</a></h3>
+            <p class="home-v2-topic-excerpt">Edição, referências e compilação no mesmo aplicativo.</p>
+            <footer><time datetime="2026-10-26">26 out 2026</time><a href="/blog/ovenbird-editor-latex/">7 min · Ler <span aria-hidden="true">↗</span></a></footer>
+          </article>
+          <article class="home-v2-topic-card home-v2-topic-card--lilac">
+            <p class="home-v2-topic-name">Ambientes reproduzíveis</p>
+            <h3><a href="/blog/nixos-reprodutibilidade/">NixOS, reprodutibilidade e gestão declarativa</a></h3>
+            <p class="home-v2-topic-excerpt">Configuração como código para reconstruir ambientes.</p>
+            <footer><time datetime="2026-08-16">16 ago 2026</time><a href="/blog/nixos-reprodutibilidade/">9 min · Ler <span aria-hidden="true">↗</span></a></footer>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-
-
-
-  <section class="section teologico-section" id="teologico" aria-labelledby="teologico-title">
-    <div class="content-width teologico-layout">
-      <div class="teologico-copy" data-reveal>
-        <p class="section-kicker">04 · Projeto independente</p>
-        <h2 id="teologico-title">Teológico</h2>
-        <p>Um projeto independente criado por Diego Pereira do Nascimento em 2023 para compartilhar conteúdos sobre Bíblia e Teologia. Reúne artigos, blog e podcast com a proposta de transformar estudo em reflexão prática.</p>
-        <a class="button button-primary" href="https://teologico.club/" target="_blank" rel="noreferrer">Visite o Teológico <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a>
+    <section class="home-v2-contact" id="contato" aria-labelledby="home-v2-contact-title">
+      <div class="container home-v2-contact-grid">
+        <div class="home-v2-contact-main">
+          <p class="section-index">Contato direto</p>
+          <h2 id="home-v2-contact-title">Vamos falar do que você está construindo</h2>
+          <p>Estou aberto a oportunidades em Engenharia de Software, colaboração técnica e pesquisa aplicada.</p>
+          <a class="button button-primary" href="mailto:diego@teologico.club">Escrever para Diego <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="home-v2-contact-email">
+          <span>E-mail direto</span>
+          <a href="mailto:diego@teologico.club">diego@teologico.club <span aria-hidden="true">↗</span></a>
+        </div>
+        <nav class="home-v2-contact-links" aria-label="Perfis profissionais">
+          <a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a>
+          <a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a>
+        </nav>
       </div>
-      <div class="teologico-offerings" data-reveal>
-        <p class="mini-title">Explore o projeto</p>
-        <a href="https://teologico.club/ultimos-artigos/" target="_blank" rel="noreferrer">
-          <span class="teologico-offering-index">01</span>
-          <span><strong>Artigos sobre Bíblia e Teologia</strong><small>Estudos, personagens bíblicos e conceitos teológicos.</small></span>
-          <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-note">
+        <a class="footer-brand" href="/" aria-label="Início">
+          <img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt="">
+          <span><strong>Diego Pereira do Nascimento</strong><small>Engenharia de Software</small></span>
         </a>
-        <a href="https://teologico.club/blog/" target="_blank" rel="noreferrer">
-          <span class="teologico-offering-index">02</span>
-          <span><strong>Blog</strong><small>Reflexões sobre a vida cristã na prática.</small></span>
-          <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
-        </a>
-        <a href="https://open.spotify.com/show/1Oc6JH7FG5L72hUuk2RD9d" target="_blank" rel="noreferrer">
-          <span class="teologico-offering-index">03</span>
-          <span><strong>Teocast</strong><small>Podcast dedicado ao estudo da Bíblia e da teologia cristã.</small></span>
-          <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
-        </a>
+        <p>Aplicações, sistemas e pesquisa em Engenharia de Software.</p>
       </div>
+      <nav class="footer-links" aria-label="Links do rodapé">
+        <a href="/projetos/">Projetos</a>
+        <a href="/pesquisa/">Pesquisa</a>
+        <a href="/blog/">Blog</a>
+        <a href="/curriculo/">Currículo</a>
+        <a href="#contato">Contato</a>
+        <a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a>
+        <a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a>
+        <a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </nav>
     </div>
-  </section>
-
-  <section class="contact-section" id="contato" aria-labelledby="contact-title">
-    <div class="content-width contact-layout">
-      <div class="contact-copy" data-reveal>
-        <p class="section-kicker">05 · Contato</p>
-        <h2 id="contact-title">Vamos conversar?</h2>
-        <p>Estou aberto a colaborações, projetos de pesquisa e oportunidades para construir soluções melhores por meio da tecnologia.</p>
-      </div>
-      <div class="contact-details" data-reveal>
-        <a href="mailto:diego@teologico.club">diego@teologico.club <ion-icon name="arrow-forward-outline"></ion-icon></a>
-        <a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">linkedin.com/in/diegopn <ion-icon name="arrow-forward-outline"></ion-icon></a>
-        <span>Assis, São Paulo, Brasil</span>
-      </div>
-    </div>
-  </section>
-</main>
+    <div class="footer-bottom"><p>© <span data-year>2026</span> Diego Pereira do Nascimento</p><p>Engenharia de Software</p></div>
+  </div>
+</footer>
+</body>
+</html>

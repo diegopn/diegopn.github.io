@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 330" role="img" aria-labelledby="title desc">
+  <title id="title">Do arquivo de configuração à geração ativa</title>
+  <desc id="desc">Quatro etapas: declarar o estado do sistema, avaliar e construir dependências, guardar componentes em caminhos isolados e ativar uma geração que pode ser revertida.</desc>
+  <rect width="1120" height="330" fill="#f3f5fb"/>
+  <path d="M280 166h48m214 0h48m214 0h48" stroke="#bdc9df" stroke-width="3"/>
+  <path d="m319 157 10 9-10 9m214-18 10 9-10 9m214-18 10 9-10 9" fill="none" stroke="#c53d4c" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+  <g font-family="IBM Plex Sans, Arial, sans-serif">
+    <g transform="translate(48 52)">
+      <rect width="232" height="228" fill="#fff" stroke="#243f9f" stroke-width="2"/>
+      <rect width="232" height="7" fill="#243f9f"/>
+      <text x="20" y="37" fill="#243f9f" font-size="11" font-weight="700" letter-spacing="1.1">01 · DECLARAÇÃO</text>
+      <text x="20" y="80" fill="#171923" font-size="22" font-family="Literata, Georgia, serif">configuration.nix</text>
+      <path d="M20 104h151M20 126h126M20 148h169M20 170h113" stroke="#a9b8d7" stroke-width="6"/>
+      <path d="M20 104h72M20 148h92" stroke="#9b6bd6" stroke-width="6"/>
+      <text x="20" y="207" fill="#555a69" font-size="12">Estado desejado do sistema</text>
+    </g>
+    <g transform="translate(328 52)">
+      <rect width="214" height="228" fill="#fff" stroke="#d5ddec" stroke-width="2"/>
+      <rect width="214" height="7" fill="#c53d4c"/>
+      <text x="20" y="37" fill="#c53d4c" font-size="11" font-weight="700" letter-spacing="1.1">02 · AVALIAÇÃO</text>
+      <circle cx="107" cy="111" r="42" fill="#f5e9ed" stroke="#c53d4c" stroke-width="2"/>
+      <path d="M107 83v28l20 14" fill="none" stroke="#243f9f" stroke-width="5" stroke-linecap="square"/>
+      <text x="107" y="180" fill="#171923" font-size="18" text-anchor="middle" font-family="Literata, Georgia, serif">avaliar e construir</text>
+      <text x="107" y="204" fill="#555a69" font-size="12" text-anchor="middle">dependências explícitas</text>
+    </g>
+    <g transform="translate(590 52)">
+      <rect width="214" height="228" fill="#f2edf9" stroke="#9b6bd6" stroke-width="2"/>
+      <rect width="214" height="7" fill="#9b6bd6"/>
+      <text x="20" y="37" fill="#6842a3" font-size="11" font-weight="700" letter-spacing="1.1">03 · NIX STORE</text>
+      <rect x="20" y="67" width="174" height="33" fill="#fff" stroke="#d5ddec"/>
+      <rect x="20" y="110" width="174" height="33" fill="#fff" stroke="#d5ddec"/>
+      <rect x="20" y="153" width="174" height="33" fill="#fff" stroke="#d5ddec"/>
+      <circle cx="38" cy="83" r="5" fill="#243f9f"/><circle cx="38" cy="126" r="5" fill="#c53d4c"/><circle cx="38" cy="169" r="5" fill="#9b6bd6"/>
+      <text x="53" y="87" fill="#171923" font-size="12">componente A</text><text x="53" y="130" fill="#171923" font-size="12">componente B</text><text x="53" y="173" fill="#171923" font-size="12">dependências</text>
+      <text x="20" y="211" fill="#555a69" font-size="12">Caminhos isolados e versionados</text>
+    </g>
+    <g transform="translate(852 52)">
+      <rect width="220" height="228" fill="#fff" stroke="#d5ddec" stroke-width="2"/>
+      <rect width="220" height="7" fill="#243f9f"/>
+      <text x="20" y="37" fill="#243f9f" font-size="11" font-weight="700" letter-spacing="1.1">04 · ATIVAÇÃO</text>
+      <rect x="20" y="67" width="180" height="68" fill="#243f9f"/>
+      <text x="110" y="94" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" letter-spacing=".7">GERAÇÃO ATIVA</text>
+      <text x="110" y="119" fill="#fff" font-size="17" text-anchor="middle" font-family="Literata, Georgia, serif">sistema em uso</text>
+      <path d="M61 166h99" stroke="#9b6bd6" stroke-width="2"/>
+      <path d="M74 157l-10 9 10 9m72-18 10 9-10 9" fill="none" stroke="#9b6bd6" stroke-width="2"/>
+      <text x="110" y="202" fill="#555a69" font-size="12" text-anchor="middle">ativar · voltar à anterior</text>
+    </g>
+  </g>
+</svg>
