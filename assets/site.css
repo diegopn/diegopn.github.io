@@ -967,17 +967,18 @@ html[data-theme="dark"] {
   .site-header .brand { max-width: none; gap: 0; }
   .site-header .brand-copy { display: none; }
   .site-header .brand img { width: 48px; height: 48px; box-shadow: 2px 2px 0 var(--riso-coral); }
-  .header-controls { gap: 7px; }
+  .header-controls { gap: 11px; }
   .language-switch { padding-left: 5px; }
-  .language-option { min-width: 25px; min-height: 28px; padding-inline: 3px; font-size: 10px; }
-  .theme-toggle { width: 32px; height: 32px; }
+  .language-option { min-width: 28px; min-height: 31px; padding-inline: 4px; font-size: 11px; }
+  .theme-toggle { width: 35px; height: 35px; }
+  .theme-toggle svg { width: 16px; height: 16px; }
   .mobile-menu-toggle {
-    min-width: 54px;
-    min-height: 38px;
-    gap: 7px;
+    min-width: 58px;
+    min-height: 40px;
+    gap: 8px;
     padding-inline: 2px;
     color: var(--riso-ink);
-    font: 400 14px/1 var(--display);
+    font: 400 15px/1 var(--display);
   }
   .mobile-menu-icon, .mobile-menu-icon::before, .mobile-menu-icon::after { background: var(--riso-cobalt); }
   .site-header.is-menu-open .mobile-menu-icon { background: transparent; }
@@ -1011,12 +1012,12 @@ html[data-theme="dark"] {
 }
 @media (max-width: 420px) {
   .site-header .brand img { width: 44px; height: 44px; }
-  .header-controls { gap: 4px; }
-  .language-switch { padding-left: 4px; }
-  .language-option { min-width: 22px; min-height: 25px; font-size: 9px; }
-  .theme-toggle { width: 29px; height: 29px; }
-  .theme-toggle svg { width: 14px; height: 14px; }
-  .mobile-menu-toggle { min-width: 45px; gap: 5px; font-size: 11px; }
+  .header-controls { gap: 7px; }
+  .language-switch { padding-left: 5px; }
+  .language-option { min-width: 24px; min-height: 27px; padding-inline: 3px; font-size: 10px; }
+  .theme-toggle { width: 32px; height: 32px; }
+  .theme-toggle svg { width: 15px; height: 15px; }
+  .mobile-menu-toggle { min-width: 49px; gap: 6px; font-size: 12px; }
 }
 
 /* The home keeps its dedicated risograph compositions. */
