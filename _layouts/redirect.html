@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta http-equiv="refresh" content="0; url={{ page.redirect_to | relative_url | escape }}">
+  <link rel="canonical" href="{{ page.redirect_to | absolute_url | escape }}">
+  <title>{{ page.title | escape }}</title>
+  <script>window.location.replace({{ page.redirect_to | relative_url | jsonify }});</script>
+</head>
+<body>
+  <main>
+    <p>{{ page.redirect_message | escape }} <a href="{{ page.redirect_to | relative_url | escape }}">{{ page.redirect_link_label | escape }}</a>.</p>
+  </main>
+</body>
+</html>

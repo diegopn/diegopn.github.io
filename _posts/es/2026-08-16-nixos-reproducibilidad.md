@@ -10,7 +10,7 @@ tags: [nixos, reproducibilidad, declarativo, linux, infraestructura]
 image: "https://diegopndev.wordpress.com/wp-content/uploads/2026/08/capa-artigo-nix-os.png"
 image_alt: "Imagen de portada del artículo sobre NixOS."
 translations:
-  pt: /blog/nixos-a-revolucao-da-reprodutibilidade-e-gestao-declarativa-no-mundo-linux/
+  pt: /blog/nixos-reprodutibilidade/
   en: /en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/
   es: /es/blog/nixos-reproducibilidad/
 toc:
