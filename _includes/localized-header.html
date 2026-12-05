@@ -1,0 +1,39 @@
+{% assign lang = page.lang | default: 'en-US' %}
+{% assign home_url = '/en/' %}{% assign resume_url = '/en/resume/' %}{% assign projects_url = '/en/projects/' %}{% assign research_url = '/en/research/' %}{% assign blog_url = '/en/blog/' %}{% assign contact_url = '/en/#contact' %}
+{% assign resume_label = 'Resume' %}{% assign projects_label = 'Projects' %}{% assign research_label = 'Research' %}{% assign contact_label = 'Contact' %}
+{% assign home_label = 'Home' %}{% assign menu_label = 'Menu' %}{% assign language_label = 'Language' %}
+{% if lang == 'es-ES' %}
+  {% assign home_url = '/es/' %}{% assign resume_url = '/es/curriculum/' %}{% assign projects_url = '/es/proyectos/' %}{% assign research_url = '/es/investigacion/' %}{% assign blog_url = '/es/blog/' %}{% assign contact_url = '/es/#contacto' %}
+  {% assign resume_label = 'Currículum' %}{% assign projects_label = 'Proyectos' %}{% assign research_label = 'Investigación' %}{% assign contact_label = 'Contacto' %}
+  {% assign home_label = 'Inicio' %}{% assign menu_label = 'Menú' %}{% assign language_label = 'Idioma' %}
+{% endif %}
+{% assign pt_url = page.translations.pt | default: '/' %}{% assign en_url = page.translations.en | default: '/en/' %}{% assign es_url = page.translations.es | default: '/es/' %}
+<header class="site-header" data-site-header>
+  <div class="header-top">
+    <div class="container header-inner">
+      <a class="brand" href="{{ home_url | relative_url }}" aria-label="Diego Pereira do Nascimento — {{ home_label }}">
+        <img data-brand-mark data-logo-light="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" data-logo-dark="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" src="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" alt="">
+        <span class="brand-copy"><span class="brand-name">Diego Pereira do Nascimento</span><span class="brand-role">{% if lang == 'es-ES' %}Ingeniería de Software{% else %}Software Engineering{% endif %}</span></span>
+      </a>
+      <div class="header-controls">
+        <nav class="primary-nav" id="primary-navigation" data-primary-navigation aria-label="{% if lang == 'es-ES' %}Navegación principal{% else %}Main navigation{% endif %}">
+          <a data-site-link href="{{ resume_url | relative_url }}">{{ resume_label }}</a>
+          <a data-site-link href="{{ projects_url | relative_url }}">{{ projects_label }}</a>
+          <a data-site-link href="{{ research_url | relative_url }}">{{ research_label }}</a>
+          <a data-site-link href="{{ blog_url | relative_url }}">Blog</a>
+          <a class="nav-contact" data-site-link href="{{ contact_url | relative_url }}">{{ contact_label }}</a>
+        </nav>
+        <nav class="language-switch" aria-label="{{ language_label }}">
+          <a class="language-option{% if lang == 'pt-BR' %} is-current{% endif %}" href="{{ pt_url | relative_url }}" data-language-choice="pt" lang="pt-BR"{% if lang == 'pt-BR' %} aria-current="page"{% endif %}>PT</a>
+          <a class="language-option{% if lang == 'es-ES' %} is-current{% endif %}" href="{{ es_url | relative_url }}" data-language-choice="es" lang="es"{% if lang == 'es-ES' %} aria-current="page"{% endif %}>ES</a>
+          <a class="language-option{% if lang == 'en-US' %} is-current{% endif %}" href="{{ en_url | relative_url }}" data-language-choice="en" lang="en"{% if lang == 'en-US' %} aria-current="page"{% endif %}>EN</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="{% if lang == 'es-ES' %}Activar el tema oscuro{% else %}Enable dark theme{% endif %}" aria-pressed="false" title="{% if lang == 'es-ES' %}Activar el tema oscuro{% else %}Enable dark theme{% endif %}">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.6 8.6 0 0 1 8.6 3.8a8.7 8.7 0 1 0 11.6 11.6Z"/></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2m17.6 0H22"/></svg>
+        </button>
+        <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="{% if lang == 'es-ES' %}Abrir menú de navegación{% else %}Open navigation menu{% endif %}" data-menu-toggle><span class="mobile-menu-icon" aria-hidden="true"></span><span class="mobile-menu-label" data-menu-label>{{ menu_label }}</span></button>
+      </div>
+    </div>
+  </div>
+</header>

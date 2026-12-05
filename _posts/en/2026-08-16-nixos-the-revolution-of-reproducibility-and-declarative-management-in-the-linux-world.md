@@ -1,6 +1,7 @@
 ---
-layout: post
+layout: localized-post
 title: "NixOS: the revolution of reproducibility and declarative management in the Linux world"
+description: "How NixOS grew from research on software deployment into a Linux distribution with declarative, reviewable system configuration."
 date: 2026-08-16
 lang: en-US
 permalink: /en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/
@@ -8,6 +9,25 @@ categories: [linux, nixos, devops]
 tags: [nixos, reproducibility, declarative, linux, devops]
 image: "https://diegopndev.wordpress.com/wp-content/uploads/2026/08/capa-artigo-nix-os.png"
 image_alt: "Cover image for the article about NixOS"
+translations:
+  pt: /blog/nixos-a-revolucao-da-reprodutibilidade-e-gestao-declarativa-no-mundo-linux/
+  en: /en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/
+  es: /es/blog/nixos-reproducibilidad/
+toc:
+  - id: traditional-linux
+    label: The deployment problem
+  - id: nix-history
+    label: How Nix and NixOS began
+  - id: what-is-nixos
+    label: What NixOS does
+  - id: system-generations
+    label: Building a system generation
+  - id: development-workflow
+    label: Development workflow
+  - id: learning-curve
+    label: Costs and trade-offs
+  - id: sources
+    label: Sources
 translation_url: /blog/nixos-a-revolucao-da-reproducibilidade-e-gestao-declarativa-no-mundo-linux/
 ---
 
@@ -15,7 +35,7 @@ NixOS emerges as a compelling proposal for anyone who is tired of relying on imp
 
 What makes NixOS so relevant is the idea that the system infrastructure can be described as code in a predictable and repeatable manner. Instead of installing packages and adjusting configuration files incrementally, you define the desired state of the system and the environment is assembled from that definition.
 
-## The problem with traditional Linux
+## The problem with traditional Linux {#traditional-linux}
 
 Many Linux users and teams face a recurring issue: the development environment is not stable across machines. The same project works on one machine and fails on another due to differences in versions, dependencies, operating system configuration, or native libraries.
 
@@ -28,7 +48,29 @@ This problem becomes even more critical when we talk about:
 
 The traditional approach of “install everything on the machine and fix what is missing” eventually creates environment drift: the real configuration moves away from what was documented.
 
-## What is NixOS?
+## From deployment research to a Linux distribution {#nix-history}
+
+NixOS did not begin as a list of system options. Its history starts with a question about software deployment: how can dependencies and updates remain predictable when machines accumulate state? The Nix package manager grew from research at Utrecht University, and NixOS later applied the approach to the full operating system.
+
+<figure class="blog-figure blog-figure--wide"><img src="/assets/images/nixos-system-flow-en.svg" alt="A declarative configuration is evaluated and built into isolated Nix store paths, forming an active system generation that can be rolled back." loading="lazy"><figcaption>The configuration describes a desired state; Nix builds a generation that can be activated and rolled back.</figcaption></figure>
+
+### Milestones in the history of Nix and NixOS
+
+The project moved from research on software deployment to a Linux distribution whose configuration describes the system as a whole, then to a community organization supporting its infrastructure.
+
+<figure class="blog-figure"><img src="/assets/images/nixos-history-en.svg" alt="Timeline of milestones in 2003, 2004, 2008, 2013, and 2015 in the evolution of Nix and NixOS." loading="lazy"><figcaption>These milestones trace the path from deployment research to a distribution and its wider ecosystem.</figcaption></figure>
+
+| Year | Milestone | Why it matters |
+| --- | --- | --- |
+| 2003 | Research on Nix begins at Utrecht University | Establishes the project’s focus on software construction and deployment. |
+| 2004 | A paper describes the Nix deployment model | Explains how component inputs determine distinct build paths. |
+| 2008 | NixOS is presented as a purely functional Linux distribution | Extends the model from individual packages to the whole operating system. |
+| 2013 | Release 13.10 is announced as the first stable branch | Marks a stable release line and integration of NixOS into Nixpkgs. |
+| 2015 | The NixOS Foundation is established | Adds organizational support for maintaining and expanding project infrastructure. |
+
+The date 2003 refers to the beginning of the Nix project, not the first release of the NixOS distribution. The original research papers and project announcements are linked in the sources at the end of this article.
+
+## What is NixOS? {#what-is-nixos}
 
 NixOS is a Linux distribution based on the Nix package manager. Its main difference is that it does not operate like a typical imperative system, where commands change state sequentially. Instead, it adopts a declarative approach.
 
@@ -51,6 +93,16 @@ With Nix, each package is built in an isolated environment and identified by a h
 - avoid version conflicts between packages
 
 In other words, what you installed on one machine can be reproduced on another with the same essence and behavior. That is a major shift for anyone working in software development, data science, automation, and infrastructure.
+
+## How a configuration becomes a system {#system-generations}
+
+A configuration declares desired services, options, and packages. Nix evaluates that description and builds components in isolated paths inside `/nix/store`. Those outputs form a system generation. Activating the generation switches the machine to that state; if a change behaves unexpectedly, an earlier generation can be selected again.
+
+| Element | What it represents | Why it matters |
+| --- | --- | --- |
+| Configuration | A reviewable description of system options and services | Makes intent visible instead of relying only on manual changes. |
+| Nix store | Build artifacts kept at distinct paths | Lets versions and dependencies coexist without replacing one another at a shared path. |
+| Generation | A built and activated set of system components | Makes it easier to return to an earlier state when a change needs to be undone. |
 
 ## Declarative management
 
@@ -81,7 +133,7 @@ Among its most important features are:
 
 This allows you to work in a controlled environment with a much more predictable dependency structure than in a traditional system.
 
-## NixOS and the development workflow
+## NixOS and the development workflow {#development-workflow}
 
 One of the strongest use cases for NixOS is software development. Nix allows you to create project environments that are easily reproducible, with specific dependencies for each application.
 
@@ -111,7 +163,7 @@ NixOS offers tangible gains for anyone looking for consistency and control. Some
 
 Additionally, for anyone who enjoys automation and infrastructure as code, NixOS aligns very well with a more modern view of systems operations.
 
-## Challenges and learning curve
+## Challenges and learning curve {#learning-curve}
 
 Of course, NixOS is not “plug and play” for everyone. It requires a shift in mindset.
 
@@ -139,3 +191,13 @@ NixOS represents a major paradigm shift for anyone seeking more reliability, pre
 For development teams, infrastructure professionals, and researchers, NixOS offers a highly interesting proposal: turning the environment into something versioned, testable, and reproducible.
 
 If the future of software involves increasingly complex and distributed environments, then solutions like NixOS seem not only relevant, but inevitable.
+
+## Sources for further reading {#sources}
+
+- [Research publications about Nix and NixOS](https://nixos.org/research/)
+- [Nix: A Safe and Policy-Free System for Software Deployment (2004)](https://nixos.org/~eelco/pubs/nspfssd-lisa2004-final.pdf)
+- [NixOS: A Purely Functional Linux Distribution (2008)](https://nixos.org/~eelco/pubs/nixos-icfp2008-final.pdf)
+- [NixOS announcement archive for 2013](https://nixos.org/blog/announcements/2013/)
+- [NixOS Foundation announcement (2015)](https://nixos.org/blog/announcements/2015/nixos-foundation/)
+
+<aside class="blog-related"><p class="meta-label">Explore the system</p><p><a href="https://nixos.org/" target="_blank" rel="noreferrer">NixOS official website <span aria-hidden="true">↗</span></a></p></aside>

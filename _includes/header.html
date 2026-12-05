@@ -10,28 +10,31 @@
     <a href="{% if page.lang == 'en-US' %}{{ '/en/resume/' | relative_url }}{% else %}{{ '/curriculo/' | relative_url }}{% endif %}" data-nav-link{% if page.url contains '/resume/' or page.url contains '/curriculo/' %} class="is-active" aria-current="page"{% endif %}>{% if page.lang == 'en-US' %}Resume{% else %}Currículo{% endif %}</a>
   </nav>
 
-  {% assign english_url = '/en/' %}
-  {% assign portuguese_url = '/' %}
-{% if page.translation_url %}
-  {% if page.lang == 'en-US' %}
-    {% assign english_url = page.url %}
-    {% assign portuguese_url = page.translation_url %}
-  {% else %}
-    {% assign portuguese_url = page.url %}
-    {% assign english_url = page.translation_url %}
-  {% endif %}
-{% elsif page.url contains '/blog/' %}
-    {% assign english_url = '/en/blog/' %}
+  {% assign portuguese_url = page.translations.pt | default: '/' %}
+  {% assign english_url = page.translations.en | default: '/en/' %}
+  {% assign spanish_url = page.translations.es | default: '/es/' %}
+  {% if page.url contains '/projetos/' %}
+    {% assign english_url = '/en/projects/' %}{% assign spanish_url = '/es/proyectos/' %}
+    {% assign portuguese_url = '/projetos/' %}
+  {% elsif page.url contains '/pesquisa/' %}
+    {% assign english_url = '/en/research/' %}{% assign spanish_url = '/es/investigacion/' %}
+    {% assign portuguese_url = '/pesquisa/' %}
+  {% elsif page.url contains '/blog/' %}
+    {% assign english_url = '/en/blog/' %}{% assign spanish_url = '/es/blog/' %}
     {% assign portuguese_url = '/blog/' %}
-  {% elsif page.url contains '/resume/' or page.url contains '/curriculo/' %}
-    {% assign english_url = '/en/resume/' %}
+  {% elsif page.url contains '/curriculo/' %}
+    {% assign english_url = '/en/resume/' %}{% assign spanish_url = '/es/curriculum/' %}
     {% assign portuguese_url = '/curriculo/' %}
   {% endif %}
+  {% if page.translations.pt %}{% assign portuguese_url = page.translations.pt %}{% endif %}
+  {% if page.translations.en %}{% assign english_url = page.translations.en %}{% endif %}
+  {% if page.translations.es %}{% assign spanish_url = page.translations.es %}{% endif %}
 
   <div class="header-actions">
     <div class="language-switcher" role="group" aria-label="{% if page.lang == 'en-US' %}Language{% else %}Idioma{% endif %}">
+      <a class="language-option{% if page.lang == 'pt-BR' or page.lang == nil %} is-active{% endif %}" href="{{ portuguese_url | relative_url }}" data-language-choice="pt" lang="pt-BR"{% if page.lang == 'pt-BR' or page.lang == nil %} aria-current="page"{% endif %}>PT</a>
+      <a class="language-option{% if page.lang == 'es-ES' %} is-active{% endif %}" href="{{ spanish_url | relative_url }}" data-language-choice="es" lang="es"{% if page.lang == 'es-ES' %} aria-current="page"{% endif %}>ES</a>
       <a class="language-option{% if page.lang == 'en-US' %} is-active{% endif %}" href="{{ english_url | relative_url }}" data-language-choice="en" lang="en-US"{% if page.lang == 'en-US' %} aria-current="page"{% endif %}>EN</a>
-      <a class="language-option{% unless page.lang == 'en-US' %} is-active{% endunless %}" href="{{ portuguese_url | relative_url }}" data-language-choice="pt" lang="pt-BR"{% unless page.lang == 'en-US' %} aria-current="page"{% endunless %}>PT</a>
     </div>
     <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Ativar tema escuro" title="Ativar tema escuro">
       <ion-icon class="icon-moon" name="moon-outline" aria-hidden="true"></ion-icon>

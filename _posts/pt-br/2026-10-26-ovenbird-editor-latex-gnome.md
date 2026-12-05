@@ -10,6 +10,10 @@ tags: [ovenbird, gnome, latex, bibtex, escrita-academica, software-livre]
 image: /src/assets/images/ovenbird-blog-cover.jpg
 image_alt: "Ilustração de um pássaro de papel sobre páginas acadêmicas, representando a escrita em LaTeX no Ovenbird."
 translation_url: /en/blog/ovenbird-native-latex-workspace-gnome/
+translations:
+  pt: /blog/ovenbird-editor-latex-gnome/
+  en: /en/blog/ovenbird-native-latex-workspace-gnome/
+  es: /es/blog/ovenbird-editor-latex-gnome/
 ---
 
 Escrever em LaTeX envolve mais do que editar um arquivo `.tex`: é preciso organizar o projeto, cuidar das referências, compilar e conferir o PDF. O Ovenbird reúne essas tarefas em um aplicativo nativo para GNOME, mantendo os documentos como arquivos comuns e a biblioteca BibTeX no computador.

@@ -1,6 +1,99 @@
 const pathname = window.location.pathname.replace(/\/$/, "") || "/";
 const siteHeader = document.querySelector("[data-site-header]");
 const themeToggle = document.querySelector("[data-theme-toggle]");
+const language = document.documentElement.lang.toLowerCase();
+const isSpanish = language.startsWith("es");
+const isEnglish = language.startsWith("en");
+const localizedRoutes = {
+  "/": { pt: "/", en: "/en/", es: "/es/" },
+  "/curriculo/": { pt: "/curriculo/", en: "/en/resume/", es: "/es/curriculum/" },
+  "/projetos/": { pt: "/projetos/", en: "/en/projects/", es: "/es/proyectos/" },
+  "/pesquisa/": { pt: "/pesquisa/", en: "/en/research/", es: "/es/investigacion/" },
+  "/blog/": { pt: "/blog/", en: "/en/blog/", es: "/es/blog/" },
+  "/blog/nixos-a-revolucao-da-reproducibilidade-e-gestao-declarativa-no-mundo-linux/": {
+    pt: "/blog/nixos-a-revolucao-da-reproducibilidade-e-gestao-declarativa-no-mundo-linux/",
+    en: "/en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/",
+    es: "/es/blog/nixos-reproducibilidad/"
+  },
+  "/blog/bellbird-documentos-latex-gnome/": {
+    pt: "/blog/bellbird-documentos-latex-gnome/",
+    en: "/en/blog/bellbird-document-to-latex-converter/",
+    es: "/es/blog/bellbird-documentos-latex/"
+  },
+  "/blog/ovenbird-editor-latex-gnome/": {
+    pt: "/blog/ovenbird-editor-latex-gnome/",
+    en: "/en/blog/ovenbird-native-latex-workspace-gnome/",
+    es: "/es/blog/ovenbird-editor-latex-gnome/"
+  },
+  "/en/": { pt: "/", en: "/en/", es: "/es/" },
+  "/es/": { pt: "/", en: "/en/", es: "/es/" },
+  "/en/resume/": { pt: "/curriculo/", en: "/en/resume/", es: "/es/curriculum/" },
+  "/es/curriculum/": { pt: "/curriculo/", en: "/en/resume/", es: "/es/curriculum/" },
+  "/en/projects/": { pt: "/projetos/", en: "/en/projects/", es: "/es/proyectos/" },
+  "/es/proyectos/": { pt: "/projetos/", en: "/en/projects/", es: "/es/proyectos/" },
+  "/en/research/": { pt: "/pesquisa/", en: "/en/research/", es: "/es/investigacion/" },
+  "/es/investigacion/": { pt: "/pesquisa/", en: "/en/research/", es: "/es/investigacion/" },
+  "/en/blog/": { pt: "/blog/", en: "/en/blog/", es: "/es/blog/" },
+  "/es/blog/": { pt: "/blog/", en: "/en/blog/", es: "/es/blog/" },
+  "/en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/": {
+    pt: "/blog/nixos-a-revolucao-da-reproducibilidade-e-gestao-declarativa-no-mundo-linux/",
+    en: "/en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/",
+    es: "/es/blog/nixos-reproducibilidad/"
+  },
+  "/es/blog/nixos-reproducibilidad/": {
+    pt: "/blog/nixos-a-revolucao-da-reproducibilidade-e-gestao-declarativa-no-mundo-linux/",
+    en: "/en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/",
+    es: "/es/blog/nixos-reproducibilidad/"
+  },
+  "/en/blog/bellbird-document-to-latex-converter/": {
+    pt: "/blog/bellbird-documentos-latex-gnome/",
+    en: "/en/blog/bellbird-document-to-latex-converter/",
+    es: "/es/blog/bellbird-documentos-latex/"
+  },
+  "/es/blog/bellbird-documentos-latex/": {
+    pt: "/blog/bellbird-documentos-latex-gnome/",
+    en: "/en/blog/bellbird-document-to-latex-converter/",
+    es: "/es/blog/bellbird-documentos-latex/"
+  },
+  "/en/blog/ovenbird-native-latex-workspace-gnome/": {
+    pt: "/blog/ovenbird-editor-latex-gnome/",
+    en: "/en/blog/ovenbird-native-latex-workspace-gnome/",
+    es: "/es/blog/ovenbird-editor-latex-gnome/"
+  },
+  "/es/blog/ovenbird-editor-latex-gnome/": {
+    pt: "/blog/ovenbird-editor-latex-gnome/",
+    en: "/en/blog/ovenbird-native-latex-workspace-gnome/",
+    es: "/es/blog/ovenbird-editor-latex-gnome/"
+  }
+};
+const normalizedPath = `${pathname.replace(/\/$/, "") || ""}/`;
+const localizedFallbacks = {
+  pt: { home: "/", projects: "/projetos/", research: "/pesquisa/", blog: "/blog/", resume: "/curriculo/" },
+  en: { home: "/en/", projects: "/en/projects/", research: "/en/research/", blog: "/en/blog/", resume: "/en/resume/" },
+  es: { home: "/es/", projects: "/es/proyectos/", research: "/es/investigacion/", blog: "/es/blog/", resume: "/es/curriculum/" }
+};
+const routeForLanguage = (targetLanguage) => {
+  const explicit = localizedRoutes[normalizedPath]?.[targetLanguage];
+  if (explicit) return explicit;
+  if (normalizedPath.startsWith("/projetos/") || normalizedPath.startsWith("/en/projects/") || normalizedPath.startsWith("/es/proyectos/")) return localizedFallbacks[targetLanguage].projects;
+  if (normalizedPath.startsWith("/pesquisa/") || normalizedPath.startsWith("/en/research/") || normalizedPath.startsWith("/es/investigacion/")) return localizedFallbacks[targetLanguage].research;
+  if (normalizedPath.startsWith("/blog/") || normalizedPath.startsWith("/en/blog/") || normalizedPath.startsWith("/es/blog/")) return localizedFallbacks[targetLanguage].blog;
+  if (normalizedPath.startsWith("/curriculo/") || normalizedPath.startsWith("/en/resume/") || normalizedPath.startsWith("/es/curriculum/")) return localizedFallbacks[targetLanguage].resume;
+  return localizedFallbacks[targetLanguage].home;
+};
+
+document.querySelectorAll("[data-language-choice]").forEach((link) => {
+  const targetLanguage = link.dataset.languageChoice;
+  if (targetLanguage && targetLanguage !== (isSpanish ? "es" : isEnglish ? "en" : "pt")) {
+    link.href = routeForLanguage(targetLanguage);
+  }
+});
+
+const interfaceText = isSpanish
+  ? { dark: "Activar el tema oscuro", light: "Activar el tema claro", menu: "Menú", close: "Cerrar", openMenu: "Abrir menú de navegación", closeMenu: "Cerrar menú de navegación" }
+  : isEnglish
+    ? { dark: "Enable dark theme", light: "Enable light theme", menu: "Menu", close: "Close", openMenu: "Open navigation menu", closeMenu: "Close navigation menu" }
+    : { dark: "Ativar modo escuro", light: "Ativar modo claro", menu: "Menu", close: "Fechar", openMenu: "Abrir menu de navegação", closeMenu: "Fechar menu de navegação" };
 
 const applyTheme = (theme, persist = false) => {
   const isDark = theme === "dark";
@@ -19,8 +112,8 @@ const applyTheme = (theme, persist = false) => {
   if (themeColor) themeColor.content = isDark ? "#202a2b" : "#ffffff";
 
   if (themeToggle) {
-    const actionLabel = isDark ? "Ativar modo claro" : "Ativar modo escuro";
-    themeToggle.setAttribute("aria-label", "Alternar tema claro e escuro");
+    const actionLabel = isDark ? interfaceText.light : interfaceText.dark;
+    themeToggle.setAttribute("aria-label", actionLabel);
     themeToggle.setAttribute("aria-pressed", String(isDark));
     themeToggle.title = actionLabel;
   }
@@ -58,9 +151,9 @@ if (siteHeader) {
     siteHeader.classList.remove("is-menu-open");
     if (menuToggle) {
       menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", "Abrir menu de navegação");
+      menuToggle.setAttribute("aria-label", interfaceText.openMenu);
     }
-    if (menuLabel) menuLabel.textContent = "Menu";
+    if (menuLabel) menuLabel.textContent = interfaceText.menu;
   };
 
   if (menuToggle && primaryNavigation) {
@@ -69,8 +162,8 @@ if (siteHeader) {
       siteHeader.classList.toggle("is-menu-open", isOpening);
       siteHeader.classList.remove("is-nav-hidden");
       menuToggle.setAttribute("aria-expanded", String(isOpening));
-      menuToggle.setAttribute("aria-label", isOpening ? "Fechar menu de navegação" : "Abrir menu de navegação");
-      if (menuLabel) menuLabel.textContent = isOpening ? "Fechar" : "Menu";
+      menuToggle.setAttribute("aria-label", isOpening ? interfaceText.closeMenu : interfaceText.openMenu);
+      if (menuLabel) menuLabel.textContent = isOpening ? interfaceText.close : interfaceText.menu;
     });
 
     primaryNavigation.querySelectorAll("a").forEach((link) => {
