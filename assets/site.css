@@ -2315,9 +2315,6 @@ body.home-page.home-story-v2 .site-footer .footer-brand img {
   background: var(--riso-wash);
 }
 .blog-card + .blog-card { border-left: 1px solid var(--riso-line); }
-.blog-card--coral { border-top-color: var(--riso-coral); background: var(--riso-paper); }
-.blog-card--cobalt { border-top-color: var(--riso-cobalt); background: var(--riso-wash); }
-.blog-card--lilac { border-top-color: var(--riso-lilac); background: var(--riso-lilac-wash); }
 .blog-card-meta { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 7px 14px; margin-bottom: 28px; color: var(--riso-muted); font-size: 10px; font-weight: 700; letter-spacing: .07em; line-height: 1.45; text-transform: uppercase; }
 .blog-card-meta span { color: var(--riso-cobalt-deep); }
 .blog-card h3 { max-width: 20ch; margin: 0 0 11px; font-size: clamp(1.35rem, 2vw, 1.7rem); line-height: 1.15; }
