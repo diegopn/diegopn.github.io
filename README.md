@@ -16,7 +16,7 @@ Personal site presenting software engineering work across digital products, desk
 - `curriculo/`: professional experience, education, capabilities, and selected work.
 - `projetos/`: application cases and web project records.
 - `pesquisa/`: research overview and individual study pages.
-- `blog/`: three long-form articles.
+- `blog/`: five long-form articles.
 - `trajetoria/`: professional timeline.
 - `assets/`: styles, scripts, illustrations, project icons, and preview image.
 - `_includes/`: analytics and shared search/social metadata.
