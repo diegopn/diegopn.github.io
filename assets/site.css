@@ -2426,6 +2426,10 @@ body.home-page.home-story-v2 .site-footer .footer-brand img {
   .blog-toc li a { font-size: 11px; }
   .blog-article p, .blog-article li { font-size: 15px; }
   .blog-article h2 { margin-top: 35px; scroll-margin-top: 20px; }
+  .blog-article .blog-sources { margin-top: 24px; padding: 16px; }
+  .blog-article .blog-sources h2 { margin: 0 0 10px; font-size: 1.3rem; line-height: 1.2; }
+  .blog-article .blog-sources ul { gap: 6px; padding-left: 17px; }
+  .blog-article .blog-sources li { font-size: 14px; line-height: 1.45; }
   .blog-history > li { grid-template-columns: 48px minmax(0, 1fr); gap: 9px; padding-left: 12px; }
   .blog-history > li > div::before { left: -20px; }
   .blog-table { min-width: 500px; font-size: 12px; }
