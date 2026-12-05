@@ -1,0 +1,184 @@
+---
+layout: null
+title: "Documentação de privacidade em IA/ML — Diego Pereira do Nascimento"
+description: "Estudo publicado que compara documentação pública de privacidade em 473 repositórios de IA/ML em dois snapshots históricos."
+sitemap: true
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff" data-theme-color>
+  <script>try{const savedTheme=localStorage.getItem("personal-site-theme");const darkTheme=savedTheme==="dark";document.documentElement.dataset.theme=darkTheme?"dark":"light";document.documentElement.style.colorScheme=darkTheme?"dark":"light";const themeColor=document.querySelector("[data-theme-color]");if(themeColor&&darkTheme)themeColor.content="#171827";}catch{}</script>
+  <meta name="description" content="Estudo publicado que compara documentação pública de privacidade em 473 repositórios de IA/ML em dois snapshots históricos.">
+  <title>Documentação de privacidade em IA/ML — Diego Pereira do Nascimento</title>
+  <link rel="icon" data-site-icon data-icon-light="/assets/icons/favicon-boina-risograph.png" data-icon-dark="/assets/icons/favicon-boina-risograph.png" href="/assets/icons/favicon-boina-risograph.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css?v=20261205-portfolio-refresh">
+  <script src="/assets/site.js?v=20261203-theme-toggle" defer></script>
+  {% include analytics.html %}
+  {% include social-meta.html %}
+</head>
+<body class="interior-page research-page">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header" data-site-header>
+    <div class="header-top">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Diego Pereira do Nascimento, início">
+          <img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt="">
+          <span class="brand-copy"><span class="brand-name">Diego Pereira do Nascimento</span><span class="brand-role">Engenharia de Software</span></span>
+        </a>
+        <div class="header-controls">
+          <nav class="primary-nav" id="primary-navigation" data-primary-navigation aria-label="Navegação principal">
+            <a data-site-link href="/curriculo/">Currículo</a>
+            <a data-site-link href="/projetos/">Projetos</a>
+            <a data-site-link href="/pesquisa/" aria-current="page">Pesquisa</a>
+            <a data-site-link href="/blog/">Blog</a>
+            <a class="nav-contact" data-site-link href="/#contato">Contato</a>
+          </nav>
+          <nav class="language-switch" aria-label="Idioma do site">
+            <span class="language-option is-current" aria-current="page" lang="pt-BR">PT</span>
+            <button class="language-option" type="button" disabled lang="es" aria-label="Español, tradução em preparação" title="Versão em espanhol em preparação">ES</button>
+            <button class="language-option" type="button" disabled lang="en" aria-label="English, tradução em preparação" title="Versão em inglês em preparação">EN</button>
+          </nav>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema claro e escuro" aria-pressed="false" title="Ativar modo escuro">
+            <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 15.4A8.6 8.6 0 0 1 8.6 3.8a8.7 8.7 0 1 0 11.6 11.6Z"/></svg>
+            <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2.2M12 19.8V22M4.93 4.93l1.56 1.56m11.02 11.02 1.56 1.56M2 12h2.2m15.6 0H22M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56"/></svg>
+          </button>
+          <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu de navegação" data-menu-toggle><span class="mobile-menu-icon" aria-hidden="true"></span><span class="mobile-menu-label" data-menu-label>Menu</span></button>
+        </div>
+      </div>
+    </div>
+    <div class="page-context-row" data-context-row>
+      <div class="container page-context-inner">
+        <span class="context-label">Nesta página</span>
+        <nav class="context-nav" aria-label="Atalhos nesta página"><a href="#pergunta">Pergunta</a><a href="#metodo">Método</a><a href="#resultados">Resultados</a><a href="#limites">Limites</a></nav>
+      </div>
+    </div>
+  </header>
+  <main id="conteudo">
+<header class="page-intro research-study-hero">
+  <div class="container">
+    <p class="section-index"><a href="/pesquisa/">Pesquisa</a> · Estudo publicado</p>
+    <h1>O que os repositórios de IA/ML documentam sobre privacidade?</h1>
+    <p class="lead">Comparei a documentação pública versionada nos mesmos projetos em dois períodos históricos para entender se a presença e a abrangência dessas informações diferem antes e depois da aplicação do GDPR.</p>
+    <div class="research-facts">
+      <div><span>Amostra analisada</span><strong>473 pares de snapshots completos</strong></div>
+      <div><span>Descoberta</span><strong>24 tópicos de IA/ML</strong></div>
+      <div><span>Fonte</span><strong>Documentos versionados no GitHub</strong></div>
+    </div>
+  </div>
+</header>
+<section class="catalog-section research-detail-section" id="pergunta">
+  <div class="container">
+    <header class="research-section-heading">
+      <p class="section-index">Problema e desenho</p>
+      <h2>Uma comparação dos mesmos repositórios em dois momentos</h2>
+      <p>O estudo verifica o que os projetos registraram em seus documentos públicos. Ele mede evidência documental, não a forma como o software funciona nem a conformidade jurídica do projeto.</p>
+    </header>
+    <div class="research-question-grid research-question-grid--two">
+      <article class="research-question"><p class="research-question-index">RQ1 <span>Presença documental</span></p><h3>A proporção de projetos com documentação de privacidade mudou entre os períodos?</h3><p>A presença contextualizada é medida pelo indicador D1 e comparada nos mesmos repositórios.</p></article>
+      <article class="research-question"><p class="research-question-index">RQ2 <span>Abrangência documental</span></p><h3>A documentação passou a cobrir mais critérios de privacidade?</h3><p>O PDE Score reúne sete critérios documentais aplicados a cada snapshot histórico.</p></article>
+    </div>
+  </div>
+</section>
+<section class="catalog-section catalog-section--soft research-detail-section" id="metodo">
+  <div class="container">
+    <header class="research-section-heading">
+      <p class="section-index">Como a comparação foi feita</p>
+      <h2>Uma amostra; duas versões históricas por projeto</h2>
+      <p>Os critérios de seleção foram aplicados antes da comparação. Uma unidade só entrou na análise estatística quando os dois snapshots e as árvores de arquivos estavam completos.</p>
+    </header>
+    <ol class="research-flow research-flow--five">
+      <li><span>01</span><strong>Descoberta</strong><p>Buscar repositórios por 24 tópicos configurados de IA/ML.</p></li>
+      <li><span>02</span><strong>Seleção</strong><p>Aplicar filtros do protocolo e congelar a amostra do estudo.</p></li>
+      <li><span>03</span><strong>Dois snapshots</strong><p>Recuperar a última versão até 24 mai. 2018 e até 30 jun. 2026.</p></li>
+      <li><span>04</span><strong>Classificação</strong><p>Identificar D1 e evidências para sete critérios documentais.</p></li>
+      <li><span>05</span><strong>Comparação pareada</strong><p>Comparar cada projeto consigo mesmo e registrar os artefatos.</p></li>
+    </ol>
+    <div class="research-sample-note"><strong>Da seleção à amostra final</strong><span>474 repositórios selecionados</span><span>1 par incompleto excluído</span><span>473 pares na análise</span></div>
+  </div>
+</section>
+<section class="catalog-section research-detail-section research-results-section" id="resultados">
+  <div class="container">
+    <header class="research-section-heading">
+      <p class="section-index">Resultados observados</p>
+      <h2>Mais evidência documental no snapshot posterior; a maioria continuou sem registrar critérios</h2>
+      <p>Os resultados abaixo vêm da execução publicada no repositório, gerada em 27 de setembro de 2026, sobre 473 pares completos.</p>
+    </header>
+    <div class="research-results-grid">
+      <figure class="research-chart research-chart--presence">
+        <figcaption><span class="meta-label">RQ1 · Indicador D1</span><strong>Presença de documentação de privacidade</strong><small>Escala do gráfico: 0–6% dos 473 repositórios</small></figcaption>
+        <div class="research-bar-chart" role="img" aria-label="A documentação apareceu em 3 de 473 repositórios, 0,6 por cento, no snapshot pré-GDPR, e em 27 de 473, 5,7 por cento, no snapshot pós-GDPR.">
+          <div class="research-bar-row"><span>Pré-GDPR</span><div class="research-bar-track"><i class="research-bar research-bar--pre" style="--bar-width:10.5%"></i></div><strong>3 / 473 · 0,6%</strong></div>
+          <div class="research-bar-row"><span>Pós-GDPR</span><div class="research-bar-track"><i class="research-bar research-bar--post" style="--bar-width:95%"></i></div><strong>27 / 473 · 5,7%</strong></div>
+        </div>
+        <div class="research-chart-note"><strong>Transições pareadas</strong><span>25 passaram a apresentar evidência</span><span>1 deixou de apresentar</span><span>2 apresentaram nos dois snapshots</span></div>
+      </figure>
+      <figure class="research-chart research-chart--score">
+        <figcaption><span class="meta-label">RQ2 · PDE Score</span><strong>Quantos projetos mudaram de escore?</strong><small>Diferenças entre os dois snapshots, no mesmo conjunto de 473 pares</small></figcaption>
+        <div class="research-outcome-chart" role="img" aria-label="450 pares não mudaram o escore, 23 aumentaram e nenhum diminuiu.">
+          <div class="research-outcome-row"><span>Sem mudança</span><div class="research-bar-track"><i class="research-bar research-bar--post" style="--bar-width:95.1%"></i></div><strong>450 · 95,1%</strong></div>
+          <div class="research-outcome-row"><span>Aumento</span><div class="research-bar-track"><i class="research-bar research-bar--pre" style="--bar-width:4.9%"></i></div><strong>23 · 4,9%</strong></div>
+          <div class="research-outcome-row"><span>Redução</span><div class="research-bar-track"><i class="research-bar research-bar--decline" style="--bar-width:0%"></i></div><strong>0</strong></div>
+        </div>
+        <div class="research-score-summary"><div><span>Média pré</span><strong>0,011</strong></div><div><span>Média pós</span><strong>0,127</strong></div><div><span>Mediana nos dois</span><strong>0</strong></div></div>
+      </figure>
+    </div>
+    <p class="research-stat-note">Os testes pareados exatos indicaram diferenças nas medidas observadas (McNemar: p = 8,05 × 10⁻⁷; Wilcoxon: p = 2,38 × 10⁻⁷). O resultado do escore é concentrado: 450 de 473 pares não mudaram e as medianas dos dois períodos foram zero.</p>
+    <figure class="research-chart research-criteria-chart">
+      <figcaption><span class="meta-label">Critérios documentais · C1–C7</span><strong>Frequência de cada critério identificado</strong><small>Quantidade de repositórios em que cada critério apareceu; escala 0–14</small></figcaption>
+      <div class="research-criteria-rows" role="img" aria-label="Frequências pré e pós-GDPR: dados pessoais 2 e 14; finalidade 1 e 12; base legal 0 e 4; direitos 0 e 4; retenção ou exclusão 1 e 5; compartilhamento 1 e 8; proteção 0 e 13.">
+        <div class="research-criteria-row"><span class="research-criterion-label">C1 · Dados pessoais</span><div class="research-criterion-bars"><i class="research-bar research-bar--pre" style="--bar-width:14.3%"></i><i class="research-bar research-bar--post" style="--bar-width:100%"></i></div><span class="research-criterion-values">2 <b>/</b> 14</span></div>
+        <div class="research-criteria-row"><span class="research-criterion-label">C2 · Finalidade</span><div class="research-criterion-bars"><i class="research-bar research-bar--pre" style="--bar-width:7.1%"></i><i class="research-bar research-bar--post" style="--bar-width:85.7%"></i></div><span class="research-criterion-values">1 <b>/</b> 12</span></div>
+        <div class="research-criteria-row"><span class="research-criterion-label">C3 · Base legal</span><div class="research-criterion-bars"><i class="research-bar research-bar--pre" style="--bar-width:0%"></i><i class="research-bar research-bar--post" style="--bar-width:28.6%"></i></div><span class="research-criterion-values">0 <b>/</b> 4</span></div>
+        <div class="research-criteria-row"><span class="research-criterion-label">C4 · Direitos</span><div class="research-criterion-bars"><i class="research-bar research-bar--pre" style="--bar-width:0%"></i><i class="research-bar research-bar--post" style="--bar-width:28.6%"></i></div><span class="research-criterion-values">0 <b>/</b> 4</span></div>
+        <div class="research-criteria-row"><span class="research-criterion-label">C5 · Retenção ou exclusão</span><div class="research-criterion-bars"><i class="research-bar research-bar--pre" style="--bar-width:7.1%"></i><i class="research-bar research-bar--post" style="--bar-width:35.7%"></i></div><span class="research-criterion-values">1 <b>/</b> 5</span></div>
+        <div class="research-criteria-row"><span class="research-criterion-label">C6 · Compartilhamento</span><div class="research-criterion-bars"><i class="research-bar research-bar--pre" style="--bar-width:7.1%"></i><i class="research-bar research-bar--post" style="--bar-width:57.1%"></i></div><span class="research-criterion-values">1 <b>/</b> 8</span></div>
+        <div class="research-criteria-row"><span class="research-criterion-label">C7 · Proteção</span><div class="research-criterion-bars"><i class="research-bar research-bar--pre" style="--bar-width:0%"></i><i class="research-bar research-bar--post" style="--bar-width:92.9%"></i></div><span class="research-criterion-values">0 <b>/</b> 13</span></div>
+      </div>
+      <div class="research-chart-legend"><span><i class="research-bar research-bar--pre"></i> Pré-GDPR</span><span><i class="research-bar research-bar--post"></i> Pós-GDPR</span></div>
+    </figure>
+  </div>
+</section>
+<section class="catalog-section catalog-section--soft research-detail-section" id="limites">
+  <div class="container">
+    <header class="research-section-heading">
+      <p class="section-index">Como ler estes resultados</p>
+      <h2>Documentação pública não é auditoria de conformidade</h2>
+      <p>Os snapshots mostram o que foi registrado nos arquivos versionados que o protocolo analisou. Não informam se os projetos aplicam essas práticas em produção nem se cumprem uma lei.</p>
+    </header>
+    <aside class="research-caveat"><strong>Associação temporal, não causalidade</strong><p>A comparação descreve diferenças entre dois períodos e não demonstra que o GDPR, sozinho, causou as mudanças. A maioria dos pares não apresentou mudança no escore; a média subiu enquanto a mediana permaneceu zero.</p></aside>
+    <div class="research-definition-grid">
+      <div><strong>D1</strong><span>Evidência contextualizada de documentação de privacidade no repositório.</span></div>
+      <div><strong>C1–C7</strong><span>Dados pessoais, finalidade, base legal, direitos, retenção, compartilhamento e proteção contra vazamento ou acesso não autorizado.</span></div>
+      <div><strong>PDE Score</strong><span>Medida composta pelos sete critérios documentais usados no estudo.</span></div>
+    </div>
+    <div class="research-resource-links"><a class="text-link" href="https://github.com/diegopn/github-ai-ml-privacy-documentation-gdpr" target="_blank" rel="noreferrer">Consultar repositório, dados e método <span aria-hidden="true">↗</span></a><a class="text-link" href="https://diegopn.github.io/github-ai-ml-privacy-documentation-gdpr/" target="_blank" rel="noreferrer">Abrir a publicação do estudo <span aria-hidden="true">↗</span></a><a class="text-link" href="/pesquisa/conversas-privacidade-ia-ml/">Comparar com o estudo em andamento <span aria-hidden="true">↗</span></a></div>
+  </div>
+</section>
+<section class="contact-panel research-contact"><div class="container"><p class="section-index">Pesquisa em Engenharia de Software</p><h2>Interesse em conversar sobre o desenho ou os resultados?</h2><p>Estou aberto a trocas sobre métodos, evidências e desafios de pesquisa aplicada.</p><a class="button button-primary" href="/#contato">Entre em contato</a></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-note">
+          <a class="footer-brand" href="/" aria-label="Início">
+            <img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt="">
+            <span><strong>Diego Pereira do Nascimento</strong><small>Engenharia de Software</small></span>
+          </a>
+          <p>Aplicações, sistemas e pesquisa em Engenharia de Software.</p>
+        </div>
+        <nav class="footer-links" aria-label="Links do rodapé">
+          <a href="/projetos/">Projetos</a><a href="/pesquisa/">Pesquisa</a><a href="/blog/">Blog</a><a href="/curriculo/">Currículo</a><a href="/#contato">Contato</a>
+          <a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a><a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a><a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a><a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </nav>
+      </div>
+      <div class="footer-bottom"><p>© <span data-year>2026</span> Diego Pereira do Nascimento</p><p>Engenharia de Software</p></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Fluxo do Potoo IDE</title>
+  <desc id="desc">Um programa escrito em Portugol segue para o interpretador escolhido e produz uma execução passo a passo.</desc>
+  <rect width="900" height="560" fill="#f4f5f5"/>
+  <path d="M0 113.5h900M0 446.5h900" stroke="#d6d8d8"/>
+  <text x="48" y="66" fill="#0a5b5e" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">UMA LINGUAGEM POR VEZ</text>
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="48" y="173" width="220" height="205" fill="#111111"/>
+    <text x="70" y="210" fill="#9ca9a9" font-size="12" font-weight="700" letter-spacing="1.4">01 · FONTE</text>
+    <text x="70" y="256" fill="#ffffff" font-size="25" font-weight="600">Programa</text>
+    <text x="70" y="292" fill="#dbe2e2" font-family="monospace" font-size="17">algoritmo</text>
+    <text x="70" y="320" fill="#dbe2e2" font-family="monospace" font-size="17">escreva("oi")</text>
+    <text x="70" y="350" fill="#91cbbd" font-family="monospace" font-size="16">.por · .alg</text>
+
+    <rect x="340" y="173" width="220" height="205" fill="#0a5b5e"/>
+    <text x="362" y="210" fill="#bfe0df" font-size="12" font-weight="700" letter-spacing="1.4">02 · REGRAS</text>
+    <text x="362" y="256" fill="#ffffff" font-size="25" font-weight="600">Interpretador</text>
+    <text x="362" y="293" fill="#e0eded" font-size="15">dialeto escolhido</text>
+    <text x="362" y="324" fill="#e0eded" font-size="15">léxico · sintaxe</text>
+    <text x="362" y="351" fill="#e0eded" font-size="15">avaliação</text>
+
+    <rect x="632" y="173" width="220" height="205" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+    <text x="654" y="210" fill="#0a5b5e" font-size="12" font-weight="700" letter-spacing="1.4">03 · EXECUÇÃO</text>
+    <text x="654" y="256" fill="#111111" font-size="25" font-weight="600">Resultado</text>
+    <text x="654" y="294" fill="#444444" font-size="15">saída observável</text>
+    <text x="654" y="323" fill="#444444" font-size="15">e erros explicados</text>
+    <path d="M276 274h54m-13-13 13 13-13 13m238-1h54m-13-13 13 13-13 13" fill="none" stroke="#c4433a" stroke-width="4" stroke-linecap="square"/>
+  </g>
+  <circle cx="48" cy="482" r="7" fill="#c4433a"/>
+  <text x="68" y="488" fill="#444444" font-family="Inter,Arial,sans-serif" font-size="14">Integrações mantidas em repositórios independentes.</text>
+</svg>

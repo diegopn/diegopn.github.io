@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" fill="none">
+  <rect width="720" height="330" rx="12" fill="#E6ECEB"/>
+  <g opacity=".45" stroke="#B7C9C7">
+    <circle cx="660" cy="71" r="35"/><circle cx="660" cy="71" r="23"/>
+    <path d="M25 285h80m-80 9h49"/>
+  </g>
+  <text x="30" y="34" fill="#0A5B5E" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">PESQUISA EMPÍRICA EM SOFTWARE</text>
+  <path d="M30 47h660" stroke="#B7C9C7"/>
+
+  <text x="31" y="77" fill="#686D6D" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".8">FONTES PÚBLICAS</text>
+  <rect x="41" y="105" width="142" height="57" rx="4" fill="#B7C9C7"/>
+  <rect x="33" y="97" width="142" height="57" rx="4" fill="#FFFFFF" stroke="#D6D8D8"/>
+  <rect x="45" y="110" width="30" height="30" rx="3" fill="#111111"/>
+  <path d="m54 118-5 7 5 6m12-13 5 7-5 6" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  <text x="84" y="119" fill="#111111" font-family="Arial, sans-serif" font-size="10" font-weight="700">Conversas</text>
+  <text x="84" y="134" fill="#686D6D" font-family="Arial, sans-serif" font-size="8">em repositórios</text>
+
+  <rect x="41" y="187" width="142" height="57" rx="4" fill="#0A5B5E"/>
+  <rect x="33" y="179" width="142" height="57" rx="4" fill="#FFFFFF" stroke="#D6D8D8"/>
+  <circle cx="60" cy="207" r="14" fill="#0A5B5E"/>
+  <path d="M52 210c4-6 12-6 16 0m-13-7h.1m10 0h.1" stroke="#FFFFFF" stroke-linecap="round" stroke-width="1.8"/>
+  <text x="84" y="201" fill="#111111" font-family="Arial, sans-serif" font-size="10" font-weight="700">Projetos</text>
+  <text x="84" y="216" fill="#686D6D" font-family="Arial, sans-serif" font-size="8">de IA e aprendizado</text>
+
+  <path d="M175 125h33v41h22m-55 51h33v-41h22" stroke="#0A5B5E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <circle cx="208" cy="166" r="4" fill="#C4433A"/>
+  <circle cx="208" cy="217" r="4" fill="#C4433A"/>
+  <path d="M230 166h18m-7-6 7 6-7 6m-11 39h11m-7-6 7 6-7 6" stroke="#0A5B5E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+
+  <rect x="268" y="91" width="203" height="175" rx="5" fill="#AFC2C0"/>
+  <rect x="260" y="83" width="203" height="175" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+  <path d="M265 83h193a5 5 0 0 1 5 5v29H260V88a5 5 0 0 1 5-5Z" fill="#0A5B5E"/>
+  <path d="M278 95h20l-7 9v8l-6 3v-11l-7-9Z" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+  <text x="308" y="103" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing=".5">CRITÉRIOS DE ESCOPO</text>
+  <text x="279" y="139" fill="#686D6D" font-family="Arial, sans-serif" font-size="8">O que entra nesta análise?</text>
+  <rect x="279" y="150" width="165" height="23" rx="2" fill="#F4F5F5"/>
+  <circle cx="291" cy="161.5" r="5" fill="#DCE9E8"/>
+  <path d="m289 161 2 2 3-4" stroke="#0A5B5E" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"/>
+  <path d="M302 161h127" stroke="#8A9292" stroke-linecap="round" stroke-width="2"/>
+  <rect x="279" y="180" width="165" height="23" rx="2" fill="#F4F5F5"/>
+  <circle cx="291" cy="191.5" r="5" fill="#F3E2E1"/>
+  <path d="m289 191 2 2 3-4" stroke="#C4433A" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"/>
+  <path d="M302 191h109" stroke="#8A9292" stroke-linecap="round" stroke-width="2"/>
+  <rect x="279" y="210" width="165" height="23" rx="2" fill="#F4F5F5"/>
+  <circle cx="291" cy="221.5" r="5" fill="#DCE9E8"/>
+  <path d="m289 221 2 2 3-4" stroke="#0A5B5E" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"/>
+  <path d="M302 221h95" stroke="#8A9292" stroke-linecap="round" stroke-width="2"/>
+
+  <path d="M463 170h42" stroke="#C4433A" stroke-linecap="round" stroke-width="2.5"/>
+  <path d="m498 163 9 7-9 7" stroke="#C4433A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  <text x="516" y="77" fill="#686D6D" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".8">DADOS PREPARADOS</text>
+  <rect x="528" y="100" width="157" height="155" rx="4" fill="#0A5B5E"/>
+  <rect x="520" y="92" width="157" height="155" rx="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+  <path d="M520 96a4 4 0 0 1 4-4h149a4 4 0 0 1 4 4v26H520V96Z" fill="#111111"/>
+  <text x="534" y="108" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".5">BASE PARA ANÁLISE</text>
+  <path d="M534 138h129m-129 23h129m-129 23h129m-129 23h129" stroke="#D6D8D8" stroke-width="1.5"/>
+  <circle cx="541" cy="138" r="3" fill="#C4433A"/><circle cx="541" cy="161" r="3" fill="#0A5B5E"/><circle cx="541" cy="184" r="3" fill="#0A5B5E"/><circle cx="541" cy="207" r="3" fill="#0A5B5E"/>
+  <path d="M552 138h48m-48 23h67m-67 23h57m-57 23h42" stroke="#8A9292" stroke-linecap="round" stroke-width="2.5"/>
+  <path d="M534 226h129" stroke="#D6D8D8"/>
+  <text x="534" y="239" fill="#0A5B5E" font-family="Arial, sans-serif" font-size="7.5" font-weight="700" letter-spacing=".45">ESCOPO DOCUMENTADO</text>
+
+  <rect x="244" y="267" width="228" height="42" rx="4" fill="#C4433A"/>
+  <rect x="236" y="259" width="228" height="42" rx="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+  <circle cx="252" cy="280" r="5" fill="#0A5B5E"/>
+  <text x="265" y="278" fill="#111111" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".3">MÉTODO EXPLÍCITO</text>
+  <text x="265" y="291" fill="#686D6D" font-family="Arial, sans-serif" font-size="8">limites registrados junto aos dados</text>
+</svg>

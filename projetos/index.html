@@ -1,0 +1,382 @@
+---
+layout: null
+title: "Projetos — Diego Pereira do Nascimento"
+description: "Aplicações desktop, sites e plataformas desenvolvidos por Diego Pereira do Nascimento em Engenharia de Software."
+sitemap: true
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff" data-theme-color>
+  <script>try{const savedTheme=localStorage.getItem("personal-site-theme");const darkTheme=savedTheme==="dark";document.documentElement.dataset.theme=darkTheme?"dark":"light";document.documentElement.style.colorScheme=darkTheme?"dark":"light";const themeColor=document.querySelector("[data-theme-color]");if(themeColor&&darkTheme)themeColor.content="#171827";}catch{}</script>
+  <meta name="description" content="Aplicações desktop, sites e plataformas desenvolvidos por Diego Pereira do Nascimento em Engenharia de Software.">
+  <title>Projetos — Diego Pereira do Nascimento</title>
+  <link rel="icon" data-site-icon data-icon-light="/assets/icons/favicon-boina-risograph.png" data-icon-dark="/assets/icons/favicon-boina-risograph.png" href="/assets/icons/favicon-boina-risograph.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261205-portfolio-refresh">
+<link rel="stylesheet" href="/assets/projects-page.css?v=20261204-research-lilac">
+  <script src="/assets/site.js?v=20261203-theme-toggle" defer></script>
+  <script src="/assets/project-pagination.js?v=20261204" defer></script>
+  {% include analytics.html %}
+  {% include social-meta.html %}
+</head>
+<body class="interior-page projects-page">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header" data-site-header>
+  <div class="header-top">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Diego Pereira do Nascimento, início">
+        <img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt="">
+        <span class="brand-copy"><span class="brand-name">Diego Pereira do Nascimento</span><span class="brand-role">Engenharia de Software</span></span>
+      </a>
+      <div class="header-controls">
+        <nav class="primary-nav" id="primary-navigation" data-primary-navigation aria-label="Navegação principal"><a data-site-link href="/curriculo/">Currículo</a><a data-site-link href="/projetos/">Projetos</a><a data-site-link href="/pesquisa/">Pesquisa</a><a data-site-link href="/blog/">Blog</a><a class="nav-contact" data-site-link href="/#contato">Contato</a></nav>
+        <nav class="language-switch" aria-label="Idioma do site">
+        <span class="language-option is-current" aria-current="page" lang="pt-BR">PT</span>
+        <button class="language-option" type="button" disabled lang="es" aria-label="Español, tradução em preparação" title="Versão em espanhol em preparação">ES</button>
+        <button class="language-option" type="button" disabled lang="en" aria-label="English, tradução em preparação" title="Versão em inglês em preparação">EN</button>
+      </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema claro e escuro" aria-pressed="false" title="Ativar modo escuro">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 15.4A8.6 8.6 0 0 1 8.6 3.8a8.7 8.7 0 1 0 11.6 11.6Z"/></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2.2M12 19.8V22M4.93 4.93l1.56 1.56m11.02 11.02 1.56 1.56M2 12h2.2m15.6 0H22M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56"/></svg>
+        </button>
+        <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu de navegação" data-menu-toggle><span class="mobile-menu-icon" aria-hidden="true"></span><span class="mobile-menu-label" data-menu-label>Menu</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="page-context-row" data-context-row>
+    <div class="container page-context-inner">
+      <span class="context-label">Nesta página</span>
+      <nav class="context-nav" aria-label="Atalhos nesta página"><a href="#aplicacoes">Aplicações</a><a href="#web">Sites e plataformas</a><a href="#pesquisas">Pesquisas</a></nav>
+    </div>
+  </div>
+</header>
+
+  <main id="conteudo">
+  <header class="page-intro projects-intro projects-intro--portfolio">
+    <div class="container projects-hero-grid">
+      <div class="projects-hero-copy">
+        <p class="section-index">Projetos · Engenharia de Software</p>
+        <h1>O que construo, mantenho e investigo</h1>
+        <p class="lead">Aplicações desktop próprias, sistemas web desenvolvidos em equipe e pesquisas aplicadas em Engenharia de Software.</p>
+      </div>
+      <aside class="projects-hero-scope" aria-label="Escopo do portfólio">
+        <p class="projects-hero-scope-label">Três contextos de trabalho</p>
+        <ol class="projects-hero-scope-list">
+          <li><span>01</span><div><strong>Produtos próprios</strong><small>Aplicações desktop</small></div></li>
+          <li><span>02</span><div><strong>Trabalho em equipe</strong><small>Sites e plataformas</small></div></li>
+          <li><span>03</span><div><strong>Pesquisa aplicada</strong><small>Estudos e documentação</small></div></li>
+        </ol>
+      </aside>
+    </div>
+  </header>
+
+  <section class="catalog-section projects-applications" id="aplicacoes">
+    <div class="container">
+    <header class="catalog-heading">
+      <div><p class="section-index">Aplicações desktop</p><h2>Três ferramentas, três tarefas distintas</h2></div>
+      <p>Os estudos de caso mostram o problema, as decisões de engenharia, os limites e os materiais públicos. As capturas de tela ficam dentro dessas páginas.</p>
+    </header>
+    <div class="project-index-list" aria-label="Aplicações">
+      <a class="project-index-row" href="/projetos/potoo/">
+        <span class="project-index-name"><img src="/assets/icons/potoo.svg" alt=""><span><small>Aprender programação</small><strong>Potoo IDE</strong></span></span>
+        <span class="project-index-summary">IDE desktop e interpretadores para linguagens educacionais, com cada dialeto tratado pelas próprias regras.</span>
+      </a>
+      <a class="project-index-row" href="/projetos/ovenbird/">
+        <span class="project-index-name"><img src="/assets/icons/ovenbird.svg" alt=""><span><small>Escrita acadêmica</small><strong>Ovenbird</strong></span></span>
+        <span class="project-index-summary">Ambiente nativo para editar LaTeX, organizar referências, compilar documentos e conferir o PDF.</span>
+      </a>
+      <a class="project-index-row" href="/projetos/bellbird/">
+        <span class="project-index-name"><img src="/assets/icons/bellbird.svg" alt=""><span><small>Conversão de documentos</small><strong>Bellbird</strong></span></span>
+        <span class="project-index-summary">Aplicativo local que converte documentos em uma saída LaTeX editável e pronta para revisão.</span>
+      </a>
+    </div>
+    </div>
+  </section>
+
+  <section class="catalog-section catalog-section--soft projects-work" id="web">
+    <div class="container">
+      <header class="catalog-heading">
+        <div><p class="section-index">Sites e plataformas</p><h2>Estudos de caso de projetos web</h2></div>
+        <p>A lista reúne os projetos web do perfil, inclusive quando o site já não está disponível publicamente. O Inteli também aparece aqui como frente profissional atual; todos os links abrem o case interno.</p>
+      </header>
+      <div class="work-list" data-project-pagination-list data-page-size="6" aria-label="Estudos de caso de sites e plataformas">
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/inteli/">Instituto de Tecnologia e Liderança</a></h3><p>Coordenação de atividades técnicas em projetos WordPress, com foco em performance e escalabilidade.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">2025—atual · Educação</p><a class="work-listing-link" href="/projetos/inteli/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/defensoria-mg/">Portal da Defensoria Pública de Minas Gerais</a></h3><p>Liderei a equipe do novo portal, com requisitos próprios e dependências de APIs internas.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">jan—mai 2025 · Stefanini Brasil</p><a class="work-listing-link" href="/projetos/defensoria-mg/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/neon/">Neon Aprenda</a></h3><p>Portal de notícias, tutoriais e educação financeira; atuei em SEO, performance e otimizações de código.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">dez 2022—dez 2024</p><a class="work-listing-link" href="/projetos/neon/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/mei-facil/">Blog MEI Fácil</a></h3><p>SEO, manutenção técnica e redesign para um blog voltado a microempreendedores; o conteúdo foi integrado ao Neon Aprenda.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">dez 2022—out 2024</p><a class="work-listing-link" href="/projetos/mei-facil/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/dootax/">Dootax · site institucional</a></h3><p>Atualização do site para a nova identidade visual e revisão da captação de leads no site e nas landing pages.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">dez 2021—out 2022</p><a class="work-listing-link" href="/projetos/dootax/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/dootax-blog/">Blog Dootax</a></h3><p>Separação do blog em base própria, redesign e otimizações de SEO e performance.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">fev—out 2022 · Dootax</p><a class="work-listing-link" href="/projetos/dootax-blog/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/teologico/">Enciclopédia Teológica · Teológico</a></h3><p>Projeto pessoal em WordPress para compartilhar conteúdo teológico acessível.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">ago 2023—atual</p><a class="work-listing-link" href="/projetos/teologico/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/somos-leve/">Somos Leve</a></h3><p>Ajustes no site para adequá-lo aos padrões da Neon.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">jun—jul 2023</p><a class="work-listing-link" href="/projetos/somos-leve/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/peregrinos/">Peregrinos Moda Cristã</a></h3><p>Loja virtual concebida por Karina; o registro associa ao projeto competências de e-commerce, SEO e operações de vendas.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">mai 2023—jun 2024</p><a class="work-listing-link" href="/projetos/peregrinos/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/tictax/">TicTax</a></h3><p>Portal de notícias sobre tributos e tecnologia associado à Dootax; o LinkedIn não indica um endereço público atual.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">mar—abr 2022 · Dootax</p><a class="work-listing-link" href="/projetos/tictax/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/jogo-tempo-dootax/">Jogo do tempo desperdiçado · Dootax</a></h3><p>Experiência do Fórum SPED 2021 para estimar o tempo de emissão de notas em três esferas tributárias.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">out—nov 2021 · Dootax</p><a class="work-listing-link" href="/projetos/jogo-tempo-dootax/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/acquamedic/">Acquamedic</a></h3><p>Atualização de um site antigo para melhorar apresentação, estrutura e posicionamento em buscas.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Saúde · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/acquamedic/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/bioin/">BioIn Biotecnologia · Controle biológico de pragas</a></h3><p>Site para uma startup de biotecnologia organizar e apresentar seus trabalhos com mais clareza.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Biotecnologia · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/bioin/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/empreiteira-rsoares/">Empreiteira R&#x27;Soares</a></h3><p>Novo site com apresentação moderna, profissional e alinhada ao perfil da empresa.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Construção · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/empreiteira-rsoares/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/placas-autos-blog/">Placas Autos · Blog e loja</a></h3><p>Projeto híbrido para aproximar a loja da Placas Autos do conteúdo do blog.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Conteúdo e e-commerce · Automotivo · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/placas-autos-blog/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/innsite/">Innsite · Agência Web de Marketing Digital</a></h3><p>Redesenho do site da agência para explicar serviços, portfólio e forma de atuação.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Serviços digitais · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/innsite/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/instituto-dilly-troy/">Instituto Dilly Troy</a></h3><p>Site alinhado à identidade visual do instituto e à experiência sofisticada que queria transmitir.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Saúde e estética · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/instituto-dilly-troy/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/new-plastic/">New Plastic</a></h3><p>Loja online para ampliar a venda de produtos de limpeza a empresas fora da região atendida.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Loja virtual · Produtos de limpeza · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/new-plastic/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/recriar-pedagogico/">Recriar Pedagógico</a></h3><p>Site para organizar um volume amplo de conteúdo educacional e apresentar a instituição.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Educação · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/recriar-pedagogico/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/smash-center/">Smash Center Academia de Tênis</a></h3><p>Site da academia com apresentação atual e linguagem visual ligada ao universo do tênis.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Esporte · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/smash-center/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/smash-online/">Smash Online</a></h3><p>Loja online para reduzir a dependência de vendas feitas somente por um marketplace.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Loja virtual · Esporte · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/smash-online/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/agro-sampaio/">Agro Sampaio</a></h3><p>Site de uma página para apresentar o negócio com clareza e apoiar sua divulgação.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Agronegócio · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/agro-sampaio/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/bau-missionario/">Baú Missionário</a></h3><p>Site simples para apresentar a iniciativa, quem ela apoia e como contribuir.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site de iniciativa · Ação social · Projeto independente</p><a class="work-listing-link" href="/projetos/bau-missionario/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/ctg-brasil-colaboradores/">Colaboradores · CTG Brasil</a></h3><p>Site interno para apresentar equipes por setor e tornar visíveis os resultados de cada área.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Plataforma interna · Energia · Projeto em equipe</p><a class="work-listing-link" href="/projetos/ctg-brasil-colaboradores/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/militao-engenharia/">Militão Engenharia</a></h3><p>Site de página única que concentrou a apresentação da empresa e seu conteúdo principal.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Engenharia · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/militao-engenharia/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/aimes/">AIMES</a></h3><p>Site enxuto para dar visibilidade à instituição e publicar notícias.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Educação · Projeto institucional</p><a class="work-listing-link" href="/projetos/aimes/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/bazar-sao-judas-tadeu/">Bazar São Judas Tadeu</a></h3><p>Migração da loja para facilitar gestão e integração com o catálogo das redes sociais.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Loja virtual · Varejo · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/bazar-sao-judas-tadeu/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/simone-silva-personal-trainer/">Simone Silva · Personal Trainer</a></h3><p>Site e blog para divulgar os serviços de personal training e apoiar a descoberta local.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site e conteúdo · Atividade física · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/simone-silva-personal-trainer/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/casa-bella/">Casa Bella</a></h3><p>Loja online reconstruída para superar limitações da plataforma anterior.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Loja virtual · Decoração · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/casa-bella/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/imobiliaria-domingues/">Imobiliária Domingues</a></h3><p>Atualização de um site imobiliário antigo para melhorar uso em dispositivos móveis e descoberta local.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Imobiliário · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/imobiliaria-domingues/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/mb-transportes/">MB Transportes</a></h3><p>Site responsivo para apresentar os serviços e facilitar a descoberta da transportadora na região.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Logística · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/mb-transportes/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/placas-autos/">Placas.Autos · Loja virtual</a></h3><p>Nova loja com integrações de marketing e pagamento e uma apresentação mais simples.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Loja virtual · Automotivo · Innsite Agência Web</p><a class="work-listing-link" href="/projetos/placas-autos/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/sahao-sabiao-advogados/">Sahão Sabião Advogados</a></h3><p>Ajustes no site para aproximar a interface do que o escritório precisava e melhorar a presença em buscas.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Advocacia · Projeto independente</p><a class="work-listing-link" href="/projetos/sahao-sabiao-advogados/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/temperos-tentacoes/">Temperos &amp; Tentações</a></h3><p>Página única para apresentar os produtos da empresa e seus canais de contato.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Alimentação · NovaMCP</p><a class="work-listing-link" href="/projetos/temperos-tentacoes/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/blog-garen/">Blog da Garen</a></h3><p>Redesenho do blog com melhorias de SEO e leitura dos artigos.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Blog · Indústria · NovaMCP</p><a class="work-listing-link" href="/projetos/blog-garen/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/garen-institucional/">Garen · Site institucional</a></h3><p>Novo site institucional em WordPress para apresentar melhor os produtos da empresa.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Indústria · NovaMCP</p><a class="work-listing-link" href="/projetos/garen-institucional/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/loja-cafe-jaguari/">Loja Café Jaguari</a></h3><p>Integração entre site institucional e loja virtual, acompanhada de ações para ampliar as vendas online.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">E-commerce · Café · NovaMCP</p><a class="work-listing-link" href="/projetos/loja-cafe-jaguari/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/loja-crp/">Loja CRP</a></h3><p>Loja online do Circuito Rancho Primavera, com acompanhamento de vendas e integração a marketplaces.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">E-commerce · Eventos · NovaMCP</p><a class="work-listing-link" href="/projetos/loja-crp/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/novaxd/">NovaXD</a></h3><p>Site de lançamento para apresentar a empresa, seus trabalhos e seus casos em um prazo curto.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Tecnologia · NovaMCP</p><a class="work-listing-link" href="/projetos/novaxd/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/comunidade-restauracao/">Comunidade Restauração</a></h3><p>Redesenho do site da comunidade com conteúdo acessível em três idiomas.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site de iniciativa · Saúde · NovaMCP</p><a class="work-listing-link" href="/projetos/comunidade-restauracao/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/bebidas-conquistas/">Bebidas Conquistas</a></h3><p>Redesenho do site e migração para WordPress, com conteúdo em quatro idiomas.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Bebidas · NovaMCP</p><a class="work-listing-link" href="/projetos/bebidas-conquistas/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/codornas-vicami/">Codornas Vicami</a></h3><p>Site institucional alinhado ao layout aprovado pela empresa e adequado ao público da marca.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Agronegócio · NovaMCP</p><a class="work-listing-link" href="/projetos/codornas-vicami/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/clinica-botter/">Clínica Botter</a></h3><p>Site para apresentar os serviços e tratamentos da clínica de forma simples de consultar.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Saúde · NovaMCP</p><a class="work-listing-link" href="/projetos/clinica-botter/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/alpha-convites/">Alpha Convites</a></h3><p>Redesenho dos sites Alpha Convites e Alpha Ultrapress para apresentar produtos e serviços com mais clareza.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Sites institucionais · Eventos · NovaMCP</p><a class="work-listing-link" href="/projetos/alpha-convites/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/liloca-fotografia/">Liloca Fotografia</a></h3><p>Portfólio digital para apresentar o trabalho fotográfico da cliente.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site portfólio · Fotografia · Projeto com Agência de Campos</p><a class="work-listing-link" href="/projetos/liloca-fotografia/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/blog-da-qualidade/">Blog da Qualidade</a></h3><p>Evolução de um blog de referência em gestão da qualidade, com foco em leitura, aquisição de leads e integração de conteúdo.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Blog · Gestão da qualidade · Grupo Forlogic Software</p><a class="work-listing-link" href="/projetos/blog-da-qualidade/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/grupo-forlogic/">Portal Grupo Forlogic</a></h3><p>Reformulação do portal institucional, migrando de uma solução em .NET para WordPress.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Software · Grupo Forlogic Software</p><a class="work-listing-link" href="/projetos/grupo-forlogic/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/ferramentas-qualidade/">Ferramentas da Qualidade</a></h3><p>Glossário online que apresenta ferramentas usadas por profissionais de gestão da qualidade.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Glossário · Gestão da qualidade · Grupo Forlogic Software</p><a class="work-listing-link" href="/projetos/ferramentas-qualidade/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/qualicast/">Qualicast · Podcast sobre qualidade, excelência e gestão</a></h3><p>Site e infraestrutura de publicação para o podcast da Forlogic sobre gestão da qualidade.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site de podcast · Gestão da qualidade · Grupo Forlogic Software</p><a class="work-listing-link" href="/projetos/qualicast/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/software-calibracao/">Software de Calibração</a></h3><p>Reformulação do site do produto para apresentar informações com uma navegação mais atual.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Site institucional · Software · Grupo Forlogic Software</p><a class="work-listing-link" href="/projetos/software-calibracao/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/gente-forlogic/">Gente Forlogic</a></h3><p>Projeto para facilitar candidaturas e a gestão de currículos pela equipe de RH.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Plataforma de recrutamento · Software · Grupo Forlogic Software</p><a class="work-listing-link" href="/projetos/gente-forlogic/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/wiki-qualiex/">Wiki Qualiex</a></h3><p>Registro de um projeto chamado Wiki Qualiex associado à Forlogic Software.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Documentação · Software · Grupo Forlogic Software</p><a class="work-listing-link" href="/projetos/wiki-qualiex/">Estudo de caso</a></div>
+        </article>
+        <article class="work-listing" data-project-item>
+          <div class="work-listing-copy"><h3><a href="/projetos/famintoo/">Famintoo</a></h3><p>Plataforma de cardápios online para divulgar restaurantes da região de Cornélio Procópio.</p></div>
+          <div class="work-listing-aside"><p class="work-listing-meta">Plataforma de cardápios · Alimentação · Faminto</p><a class="work-listing-link" href="/projetos/famintoo/">Estudo de caso</a></div>
+        </article>
+      </div>
+      <nav class="work-pagination" data-project-pagination-controls aria-label="Paginação dos estudos de caso" hidden>
+        <p class="work-pagination-status" data-project-pagination-status aria-live="polite"></p>
+        <div class="work-pagination-buttons">
+          <button class="work-pagination-step" type="button" data-project-pagination-previous>Anterior</button>
+          <div class="work-pagination-pages" data-project-pagination-pages aria-label="Páginas"></div>
+          <button class="work-pagination-step" type="button" data-project-pagination-next>Próxima</button>
+        </div>
+      </nav>
+    </div>
+  </section>
+
+  <section class="catalog-section catalog-section--soft projects-research-summary" id="pesquisas">
+    <div class="container">
+      <header class="catalog-heading">
+        <div><p class="section-index">Pesquisa aplicada</p><h2>Duas pesquisas em estágios diferentes</h2></div>
+        <p>Uma investiga conversas públicas sobre privacidade; a outra analisa como esse tema é documentado em repositórios de IA/ML.</p>
+      </header>
+      <div class="project-research-list">
+        <article class="project-research-item">
+          <p class="project-research-status is-active">Em andamento</p>
+          <h3>Privacidade em conversas de projetos de IA/ML</h3>
+          <p>Analiso como leis, direitos e preocupações de privacidade aparecem em issues do GitHub e discussões do Hugging Face.</p>
+          <a class="text-link" href="/pesquisa/#legislacao">Ver pergunta e método <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-research-item">
+          <p class="project-research-status is-published">Publicado</p>
+          <h3>Documentação de privacidade em repositórios de IA/ML</h3>
+          <p>O estudo compara a documentação registrada em repositórios públicos antes e depois da GDPR.</p>
+          <a class="text-link" href="/pesquisa/#documentacao">Consultar estudo e materiais <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-note">
+        <a class="footer-brand" href="/" aria-label="Início">
+          <img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt="">
+          <span><strong>Diego Pereira do Nascimento</strong><small>Engenharia de Software</small></span>
+        </a>
+        <p>Aplicações, sistemas e pesquisa em Engenharia de Software.</p>
+      </div>
+      <nav class="footer-links" aria-label="Links do rodapé">
+        <a href="/projetos/">Projetos</a>
+        <a href="/pesquisa/">Pesquisa</a>
+        <a href="/blog/">Blog</a>
+        <a href="/curriculo/">Currículo</a>
+        <a href="/#contato">Contato</a>
+        <a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a>
+        <a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a>
+        <a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </nav>
+    </div>
+    <div class="footer-bottom"><p>© <span data-year>2026</span> Diego Pereira do Nascimento</p><p>Engenharia de Software</p></div>
+  </div>
+</footer>
+</body>
+</html>

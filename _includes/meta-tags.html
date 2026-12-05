@@ -6,7 +6,7 @@
 {%- assign meta_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 320 -%}
 {%- assign canonical_url = page.url | absolute_url -%}
 {%- assign social_locale = page.lang | default: "pt-BR" | replace: "-", "_" -%}
-{%- assign social_image = page.image | default: site.author.image -%}
+{%- assign social_image = page.image | default: site.social_preview | default: site.author.image -%}
 {%- if social_image contains "://" -%}
   {%- assign social_image_url = social_image -%}
 {%- else -%}
