@@ -10,18 +10,18 @@ const localizedRoutes = {
   "/projetos/": { pt: "/projetos/", en: "/en/projects/", es: "/es/proyectos/" },
   "/pesquisa/": { pt: "/pesquisa/", en: "/en/research/", es: "/es/investigacion/" },
   "/blog/": { pt: "/blog/", en: "/en/blog/", es: "/es/blog/" },
-  "/blog/nixos-a-revolucao-da-reproducibilidade-e-gestao-declarativa-no-mundo-linux/": {
-    pt: "/blog/nixos-a-revolucao-da-reproducibilidade-e-gestao-declarativa-no-mundo-linux/",
+  "/blog/nixos-reprodutibilidade/": {
+    pt: "/blog/nixos-reprodutibilidade/",
     en: "/en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/",
     es: "/es/blog/nixos-reproducibilidad/"
   },
-  "/blog/bellbird-documentos-latex-gnome/": {
-    pt: "/blog/bellbird-documentos-latex-gnome/",
+  "/blog/bellbird-documentos-latex/": {
+    pt: "/blog/bellbird-documentos-latex/",
     en: "/en/blog/bellbird-document-to-latex-converter/",
     es: "/es/blog/bellbird-documentos-latex/"
   },
-  "/blog/ovenbird-editor-latex-gnome/": {
-    pt: "/blog/ovenbird-editor-latex-gnome/",
+  "/blog/ovenbird-editor-latex/": {
+    pt: "/blog/ovenbird-editor-latex/",
     en: "/en/blog/ovenbird-native-latex-workspace-gnome/",
     es: "/es/blog/ovenbird-editor-latex-gnome/"
   },
@@ -36,32 +36,32 @@ const localizedRoutes = {
   "/en/blog/": { pt: "/blog/", en: "/en/blog/", es: "/es/blog/" },
   "/es/blog/": { pt: "/blog/", en: "/en/blog/", es: "/es/blog/" },
   "/en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/": {
-    pt: "/blog/nixos-a-revolucao-da-reproducibilidade-e-gestao-declarativa-no-mundo-linux/",
+    pt: "/blog/nixos-reprodutibilidade/",
     en: "/en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/",
     es: "/es/blog/nixos-reproducibilidad/"
   },
   "/es/blog/nixos-reproducibilidad/": {
-    pt: "/blog/nixos-a-revolucao-da-reproducibilidade-e-gestao-declarativa-no-mundo-linux/",
+    pt: "/blog/nixos-reprodutibilidade/",
     en: "/en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/",
     es: "/es/blog/nixos-reproducibilidad/"
   },
   "/en/blog/bellbird-document-to-latex-converter/": {
-    pt: "/blog/bellbird-documentos-latex-gnome/",
+    pt: "/blog/bellbird-documentos-latex/",
     en: "/en/blog/bellbird-document-to-latex-converter/",
     es: "/es/blog/bellbird-documentos-latex/"
   },
   "/es/blog/bellbird-documentos-latex/": {
-    pt: "/blog/bellbird-documentos-latex-gnome/",
+    pt: "/blog/bellbird-documentos-latex/",
     en: "/en/blog/bellbird-document-to-latex-converter/",
     es: "/es/blog/bellbird-documentos-latex/"
   },
   "/en/blog/ovenbird-native-latex-workspace-gnome/": {
-    pt: "/blog/ovenbird-editor-latex-gnome/",
+    pt: "/blog/ovenbird-editor-latex/",
     en: "/en/blog/ovenbird-native-latex-workspace-gnome/",
     es: "/es/blog/ovenbird-editor-latex-gnome/"
   },
   "/es/blog/ovenbird-editor-latex-gnome/": {
-    pt: "/blog/ovenbird-editor-latex-gnome/",
+    pt: "/blog/ovenbird-editor-latex/",
     en: "/en/blog/ovenbird-native-latex-workspace-gnome/",
     es: "/es/blog/ovenbird-editor-latex-gnome/"
   }

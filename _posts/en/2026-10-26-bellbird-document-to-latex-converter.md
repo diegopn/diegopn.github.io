@@ -7,11 +7,11 @@ lang: en-US
 permalink: /en/blog/bellbird-document-to-latex-converter/
 categories: [gnome, latex]
 tags: [bellbird, gnome, latex, document-conversion, academic-writing, open-source]
-image: /src/assets/images/bellbird-blog-cover.jpg
+image: /assets/images/blog-bellbird-cover.jpg
 image_alt: "An editorial illustration of a blue bird guiding different document pages into a structured academic page."
-translation_url: /blog/bellbird-documentos-latex-gnome/
+translation_url: /blog/bellbird-documentos-latex/
 translations:
-  pt: /blog/bellbird-documentos-latex-gnome/
+  pt: /blog/bellbird-documentos-latex/
   en: /en/blog/bellbird-document-to-latex-converter/
   es: /es/blog/bellbird-documentos-latex/
 toc:

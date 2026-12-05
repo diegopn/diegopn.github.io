@@ -7,11 +7,11 @@ lang: en-US
 permalink: /en/blog/ovenbird-native-latex-workspace-gnome/
 categories: [gnome, latex]
 tags: [ovenbird, gnome, latex, bibtex, academic-writing, open-source]
-image: /src/assets/images/ovenbird-blog-cover.jpg
+image: /assets/images/blog-ovenbird-cover.jpg
 image_alt: "An editorial illustration of a paper bird above academic pages, representing LaTeX writing in Ovenbird."
-translation_url: /blog/ovenbird-editor-latex-gnome/
+translation_url: /blog/ovenbird-editor-latex/
 translations:
-  pt: /blog/ovenbird-editor-latex-gnome/
+  pt: /blog/ovenbird-editor-latex/
   en: /en/blog/ovenbird-native-latex-workspace-gnome/
   es: /es/blog/ovenbird-editor-latex-gnome/
 toc:

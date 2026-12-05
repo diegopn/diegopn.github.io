@@ -10,7 +10,7 @@ tags: [nixos, reproducibility, declarative, linux, devops]
 image: "https://diegopndev.wordpress.com/wp-content/uploads/2026/08/capa-artigo-nix-os.png"
 image_alt: "Cover image for the article about NixOS"
 translations:
-  pt: /blog/nixos-a-revolucao-da-reprodutibilidade-e-gestao-declarativa-no-mundo-linux/
+  pt: /blog/nixos-reprodutibilidade/
   en: /en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/
   es: /es/blog/nixos-reproducibilidad/
 toc:
@@ -28,7 +28,7 @@ toc:
     label: Costs and trade-offs
   - id: sources
     label: Sources
-translation_url: /blog/nixos-a-revolucao-da-reproducibilidade-e-gestao-declarativa-no-mundo-linux/
+translation_url: /blog/nixos-reprodutibilidade/
 ---
 
 NixOS emerges as a compelling proposal for anyone who is tired of relying on imperative configurations, fragile environments, and machines that “work on my computer.” In an ecosystem where productivity is often shaped by scripts, apt-get commands, conflicting packages, and manual adjustments, NixOS offers a different vision: systems configured in a declarative and reproducible way.
