@@ -2359,9 +2359,9 @@ body.home-page.home-story-v2 .site-footer .footer-brand img {
 .blog-article-intro--coral { border-top-color: var(--riso-coral); background: var(--riso-paper); }
 .blog-article-intro--cobalt { border-top-color: var(--riso-cobalt); background: var(--riso-wash); }
 .blog-article-intro--lilac { border-top-color: var(--riso-lilac); background: var(--riso-lilac-wash); }
-.blog-article-intro-inner { display: grid; max-width: 1180px; grid-template-columns: minmax(0, 1.1fr) minmax(300px, .9fr); align-items: center; gap: clamp(28px, 5vw, 68px); }
+.blog-article-intro-inner { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(300px, .9fr); align-items: center; gap: clamp(28px, 5vw, 68px); }
 .blog-article-copy { min-width: 0; }
-.blog-article-intro h1 { max-width: 23ch; margin: 12px 0 15px; font-size: clamp(2.45rem, 5vw, 4.1rem); line-height: 1.07; }
+.blog-article-intro h1 { margin: 12px 0 15px; font-size: clamp(2.2rem, 4vw, 3.35rem); line-height: 1.07; }
 .blog-article-intro .lead { max-width: 68ch; margin-bottom: 17px; font-size: clamp(1.05rem, 1.6vw, 1.18rem); }
 .blog-post-meta { display: flex; flex-wrap: wrap; gap: 7px 20px; color: var(--riso-muted); font-size: 11px; }
 .blog-article-intro .blog-article-featured { width: 100%; max-width: none; margin: 0; }
@@ -2432,10 +2432,13 @@ body.home-page.home-story-v2 .site-footer .footer-brand img {
 .blog-history > li:last-child > div { border-bottom: 0; }
 .blog-history > li > div::before { position: absolute; top: 5px; left: -24px; width: 9px; height: 9px; border: 2px solid var(--riso-paper); background: var(--riso-cobalt); content: ""; }
 .blog-history p { margin-bottom: 0; font-size: 14px; }
-.blog-sources { margin-top: 36px; padding: 20px 22px; border-left: 3px solid var(--riso-lilac); background: var(--riso-lilac-wash); }
+.blog-sources { display: grid; gap: 0; margin: 28px 0 34px; padding: 0; border-block: 1px solid var(--riso-line); counter-reset: blog-source; list-style: none; }
 .blog-sources h2 { margin: 0 0 13px; font-size: 1.45rem; }
-.blog-sources ul { display: grid; gap: 8px; margin: 0; padding-left: 18px; }
-.blog-sources li { font-size: 13px; line-height: 1.5; }
+.blog-sources li { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 0 12px; min-width: 0; padding: 12px 0; border-bottom: 1px solid var(--riso-line); counter-increment: blog-source; font-size: 14px; line-height: 1.5; }
+.blog-sources li:last-child { border-bottom: 0; }
+.blog-sources li::before { color: var(--riso-coral-action); content: counter(blog-source, decimal-leading-zero); font-size: 11px; font-weight: 700; line-height: 1.8; }
+.blog-article .blog-sources a { color: var(--riso-cobalt-deep); font-size: inherit; font-weight: 500; text-decoration-color: var(--riso-line); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.blog-article .blog-sources a:hover { text-decoration-color: var(--riso-coral); }
 .blog-related { margin-top: 29px; padding: 17px 20px; border-left: 3px solid var(--riso-coral); background: var(--riso-wash); }
 .blog-related p:last-child { margin-bottom: 0; }
 .blog-related a { font-size: 14px; }
@@ -2473,7 +2476,7 @@ body.home-page.home-story-v2 .site-footer .footer-brand img {
   .blog-card > p { margin-bottom: 21px; }
   .blog-article-intro { padding-block: 34px 29px; }
   .blog-article-intro-inner { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .blog-article-intro h1 { font-size: clamp(2.25rem, 9vw, 3rem); }
+  .blog-article-intro h1 { font-size: clamp(2rem, 7.5vw, 2.5rem); }
   .blog-article-intro .blog-article-featured { max-width: 620px; margin: 0; }
   .blog-reading-section { padding-top: 21px; }
   .blog-reading-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
@@ -2484,10 +2487,9 @@ body.home-page.home-story-v2 .site-footer .footer-brand img {
   .blog-toc li a { font-size: 11px; }
   .blog-article p, .blog-article li { font-size: 15px; }
   .blog-article h2 { margin-top: 35px; scroll-margin-top: 20px; }
-  .blog-article .blog-sources { margin-top: 24px; padding: 16px; }
+  .blog-article .blog-sources { margin-top: 22px; }
   .blog-article .blog-sources h2 { margin: 0 0 10px; font-size: 1.3rem; line-height: 1.2; }
-  .blog-article .blog-sources ul { gap: 6px; padding-left: 17px; }
-  .blog-article .blog-sources li { font-size: 14px; line-height: 1.45; }
+  .blog-article .blog-sources li { grid-template-columns: 24px minmax(0, 1fr); gap: 0 8px; padding: 11px 0; line-height: 1.45; }
   .blog-history > li { grid-template-columns: 48px minmax(0, 1fr); gap: 9px; padding-left: 12px; }
   .blog-history > li > div::before { left: -20px; }
   .blog-table { min-width: 500px; font-size: 12px; }
