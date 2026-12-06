@@ -35,10 +35,11 @@ translations:
           <p>Site institucional alinhado ao layout aprovado pela empresa e adequado ao público da marca.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -53,7 +54,7 @@ translations:
         <h2>Contexto</h2><p>O projeto era direto: colocar no ar um site que apresentasse a empresa de maneira coerente com seu público.</p>
         <h2>Minha contribuição</h2><p>Implementei o layout produzido pelo designer e cuidei de ajustes de SEO e configuração de contas de e-mail.</p>
         <h2>Resultado registrado</h2><p>O registro descreve um site alinhado à audiência da empresa.</p>
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/clinica-botter/">Clínica Botter</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/clinica-botter/">Clínica Botter</a></p></div>
       </article>
     </div>
   </section>

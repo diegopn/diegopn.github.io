@@ -35,10 +35,11 @@ translations:
           <p>Site responsivo para apresentar os serviços e facilitar a descoberta da transportadora na região.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>A empresa precisava de um site mais atual, adaptado a telas móveis e com melhor presença nas buscas locais.</p>
-        <h2>Minha contribuição</h2><p>Desenvolvi o site em WordPress e trabalhei a estrutura das páginas para apoiar o SEO regional.</p>
+        <h2>Minha contribuição</h2><p>Desenvolvi o site em WordPress e trabalhei a estrutura das páginas para apoiar o SEO regional.</p><p>Além da versão responsiva, a estrutura foi pensada para buscas locais e para campanhas digitais na região atendida. O registro fala em maior facilidade de encontrar a empresa no Google, mas não especifica posições ou métricas de tráfego.</p>
         <h2>Resultado registrado</h2><p>O registro informa maior facilidade de descoberta da empresa no Google na área atendida.</p>
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/placas-autos/">Placas.Autos · Loja virtual</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/placas-autos/">Placas.Autos · Loja virtual</a></p></div>
       </article>
     </div>
   </section>

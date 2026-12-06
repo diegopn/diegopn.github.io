@@ -35,10 +35,11 @@ translations:
           <p>Portfólio digital para apresentar o trabalho fotográfico da cliente.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site portfólio</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -53,7 +54,7 @@ translations:
         <h2>Contexto</h2><p>O projeto foi desenvolvido em parceria com a Agência de Campos, que criou o layout para apresentar o trabalho da fotógrafa.</p>
         <h2>Minha contribuição</h2><p>Implementei o layout na plataforma WordPress, mantendo o foco na apresentação das fotografias.</p>
 
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/blog-da-qualidade/">Blog da Qualidade</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/blog-da-qualidade/">Blog da Qualidade</a></p></div>
       </article>
     </div>
   </section>

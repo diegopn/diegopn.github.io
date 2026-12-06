@@ -30,6 +30,7 @@ layout: site
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html case_id=page.case_id %}
   <section class="case-body container">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -46,6 +47,7 @@ layout: site
             {% if section.code_sample %}<div class="code-sample"><div class="code-title"><span>{{ section.code_label | escape }}</span><span>{{ section.code_type | escape }}</span></div><div class="code-lines"><pre><code>{{ section.code_sample | escape }}</code></pre></div></div>{% endif %}
           </section>
         {% endfor %}
+        {% include project-case-technologies.html case_id=page.case_id %}
         <div class="case-callout">
           <p class="meta-label">{{ project.closing_label | escape }}</p>
           <p>{{ project.closing_text | escape }}</p>

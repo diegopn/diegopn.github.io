@@ -1,0 +1,25 @@
+{% assign case_id = include.case_id %}
+{% if case_id == nil or case_id == empty %}
+  {% assign case_path = page.path | split: "/" %}
+  {% assign case_id = case_path[1] %}
+{% endif %}
+{% assign evidence = site.data.project_case_evidence[case_id] %}
+{% assign lang = page.lang | default: "pt-BR" %}
+{% assign locale = "pt" %}
+{% case lang %}
+  {% when "en-US" %}
+    {% assign locale = "en" %}
+    {% assign technology_title = "Technologies and platforms" %}
+  {% when "es-ES" %}
+    {% assign locale = "es" %}
+    {% assign technology_title = "Tecnologías y plataformas" %}
+  {% else %}
+    {% assign technology_title = "Tecnologias e plataformas" %}
+{% endcase %}
+{% if evidence.technologies and evidence.technologies.size > 0 %}
+  <section class="case-technology-context" aria-labelledby="case-technology-title">
+    <h2 id="case-technology-title">{{ technology_title | escape }}</h2>
+    {% if evidence.technology_context[locale] %}<p>{{ evidence.technology_context[locale] | escape }}</p>{% endif %}
+    <ul aria-label="{{ technology_title | escape }}">{% for technology in evidence.technologies %}<li>{{ technology | escape }}</li>{% endfor %}</ul>
+  </section>
+{% endif %}

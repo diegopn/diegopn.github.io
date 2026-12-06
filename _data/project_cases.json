@@ -5,8 +5,8 @@
       "kicker": "Desktop application · programming education",
       "lead": "A desktop IDE for students and teachers to explore programming logic through Portugol, VisuAlg, and other educational languages.",
       "image": "/assets/images/potoo-flow.svg",
-      "image_alt": "Potoo IDE project image",
-      "caption": "The image shows the project or organization connected to this work.",
+      "image_alt": "Conceptual diagram of the Potoo execution flow: source code, dialect interpreter, and program output.",
+      "caption": "Conceptual diagram of the IDE execution flow, not a screenshot of the application interface.",
       "visual_label": "Desktop application · programming education",
       "visual_title": "Potoo IDE",
       "visual_note": "A desktop IDE for students and teachers to explore programming logic through Portugol, VisuAlg, and other educational languages.",
@@ -78,8 +78,8 @@
       "kicker": "Aplicación de escritorio · educación en programación",
       "lead": "Un IDE de escritorio para que estudiantes y docentes exploren lógica de programación con Portugol, VisuAlg y otros lenguajes educativos.",
       "image": "/assets/images/potoo-flow.svg",
-      "image_alt": "Potoo IDE project image",
-      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "image_alt": "Diagrama conceptual del flujo de ejecución de Potoo: código fuente, intérprete del dialecto y resultado del programa.",
+      "caption": "Diagrama conceptual del flujo de ejecución del IDE; no es una captura de la interfaz.",
       "visual_label": "Aplicación de escritorio · educación en programación",
       "visual_title": "Potoo IDE",
       "visual_note": "Un IDE de escritorio para que estudiantes y docentes exploren lógica de programación con Portugol, VisuAlg y otros lenguajes educativos.",
@@ -153,8 +153,8 @@
       "kicker": "Desktop application · scientific writing",
       "lead": "A native GNOME workspace for writing LaTeX, organizing references, compiling documents, and reviewing the resulting PDF.",
       "image": "/assets/images/ovenbird-editor.png",
-      "image_alt": "Ovenbird project image",
-      "caption": "The image shows the project or organization connected to this work.",
+      "image_alt": "Ovenbird interface showing a project tree, LaTeX editor, and PDF preview.",
+      "caption": "Actual screenshot of the application interface with a project, editor, and PDF pane.",
       "visual_label": "Desktop application · scientific writing",
       "visual_title": "Ovenbird",
       "visual_note": "A native GNOME workspace for writing LaTeX, organizing references, compiling documents, and reviewing the resulting PDF.",
@@ -223,8 +223,8 @@
       "kicker": "Aplicación de escritorio · escritura científica",
       "lead": "Un entorno nativo para GNOME para escribir en LaTeX, organizar referencias, compilar documentos y revisar el PDF resultante.",
       "image": "/assets/images/ovenbird-editor.png",
-      "image_alt": "Ovenbird project image",
-      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "image_alt": "Interfaz de Ovenbird con árbol del proyecto, editor LaTeX y vista previa en PDF.",
+      "caption": "Captura real de la interfaz con un proyecto, el editor y el panel PDF.",
       "visual_label": "Aplicación de escritorio · escritura científica",
       "visual_title": "Ovenbird",
       "visual_note": "Un entorno nativo para GNOME para escribir en LaTeX, organizar referencias, compilar documentos y revisar el PDF resultante.",
@@ -295,8 +295,8 @@
       "kicker": "Desktop application · document conversion",
       "lead": "A local GNOME application that converts existing documents into structured, editable LaTeX for review and continued work.",
       "image": "/assets/images/bellbird-editor.png",
-      "image_alt": "Bellbird project image",
-      "caption": "The image shows the project or organization connected to this work.",
+      "image_alt": "Bellbird interface showing LaTeX content structured from a source document.",
+      "caption": "Actual screenshot of the application interface during a document conversion.",
       "visual_label": "Desktop application · document conversion",
       "visual_title": "Bellbird",
       "visual_note": "A local GNOME application that converts existing documents into structured, editable LaTeX for review and continued work.",
@@ -367,8 +367,8 @@
       "kicker": "Aplicación de escritorio · conversión de documentos",
       "lead": "Una aplicación local para GNOME que convierte documentos existentes en LaTeX estructurado y editable para revisar y continuar el trabajo.",
       "image": "/assets/images/bellbird-editor.png",
-      "image_alt": "Bellbird project image",
-      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "image_alt": "Interfaz de Bellbird con contenido LaTeX estructurado a partir de un documento de origen.",
+      "caption": "Captura real de la interfaz durante la conversión de un documento.",
       "visual_label": "Aplicación de escritorio · conversión de documentos",
       "visual_title": "Bellbird",
       "visual_note": "Una aplicación local para GNOME que convierte documentos existentes en LaTeX estructurado y editable para revisar y continuar el trabajo.",
@@ -441,8 +441,8 @@
       "kicker": "Web platform · education",
       "lead": "Technical coordination for WordPress initiatives at an education institution, with attention to performance, maintainability, and team needs.",
       "image": "/assets/logos/clients/inteli.svg",
-      "image_alt": "Institute of Technology and Leadership (Inteli) project image",
-      "caption": "The image shows the project or organization connected to this work.",
+      "image_alt": "Client logo: Institute of Technology and Leadership (Inteli)",
+      "caption": "Client brand mark associated with this case; not a screenshot of the page.",
       "visual_label": "Web platform · education",
       "visual_title": "Institute of Technology and Leadership (Inteli)",
       "visual_note": "Technical coordination for WordPress initiatives at an education institution, with attention to performance, maintainability, and team needs.",
@@ -476,7 +476,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I coordinate technical activities, help teams evaluate implementation choices, and support platform evolution. Performance and scalability matter alongside editorial and institutional needs."
+            "I coordinate technical activities, help teams evaluate implementation choices, and support platform evolution. Performance and scalability matter alongside editorial and institutional needs.",
+            "In practice, the work involves following requests from different areas, coordinating priorities with teams, and keeping the sites ready to grow. The scope described here is technical coordination and maintenance; each initiative is a collective effort."
           ]
         },
         {
@@ -504,8 +505,8 @@
       "kicker": "Plataforma web · educación",
       "lead": "Coordinación técnica de iniciativas WordPress en una institución educativa, con atención al rendimiento, mantenimiento y necesidades de los equipos.",
       "image": "/assets/logos/clients/inteli.svg",
-      "image_alt": "Instituto de Tecnología y Liderazgo (Inteli) project image",
-      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "image_alt": "Logotipo del cliente: Instituto de Tecnología y Liderazgo (Inteli)",
+      "caption": "Marca del cliente asociada al caso; no es una captura de la página.",
       "visual_label": "Plataforma web · educación",
       "visual_title": "Instituto de Tecnología y Liderazgo (Inteli)",
       "visual_note": "Coordinación técnica de iniciativas WordPress en una institución educativa, con atención al rendimiento, mantenimiento y necesidades de los equipos.",
@@ -539,7 +540,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Coordino actividades técnicas, ayudo a evaluar decisiones de implementación y apoyo la evolución de la plataforma. El rendimiento y la escalabilidad se equilibran con necesidades editoriales e institucionales."
+            "Coordino actividades técnicas, ayudo a evaluar decisiones de implementación y apoyo la evolución de la plataforma. El rendimiento y la escalabilidad se equilibran con necesidades editoriales e institucionales.",
+            "En la práctica, el trabajo implica acompañar solicitudes de distintas áreas, coordinar prioridades con los equipos y mantener los sitios preparados para crecer. El alcance descrito aquí es de coordinación y mantenimiento técnico; cada iniciativa es un trabajo colectivo."
           ]
         },
         {
@@ -569,8 +571,8 @@
       "kicker": "Public service · institutional portal",
       "lead": "A team-led delivery for a new public-service portal, with specific requirements and dependencies on internal APIs.",
       "image": "/assets/logos/clients/defensoria-mg.png",
-      "image_alt": "Public Defender’s Office of Minas Gerais portal project image",
-      "caption": "The image shows the project or organization connected to this work.",
+      "image_alt": "Client logo: Public Defender’s Office of Minas Gerais portal",
+      "caption": "Client brand mark associated with this case; not a screenshot of the page.",
       "visual_label": "Public service · institutional portal",
       "visual_title": "Public Defender’s Office of Minas Gerais portal",
       "visual_note": "A team-led delivery for a new public-service portal, with specific requirements and dependencies on internal APIs.",
@@ -604,7 +606,8 @@
           "id": "section-2",
           "title": "Leadership and delivery",
           "paragraphs": [
-            "I led the development team during delivery, coordinating implementation work and alignment with requirements. The project included dependencies on internal APIs."
+            "I led the development team during delivery, coordinating implementation work and alignment with requirements. The project included dependencies on internal APIs.",
+            "Dependencies on internal APIs made it important to clarify contracts between the portal and existing services before implementation. Team coordination connected those dependencies with delivery decisions without exposing the client’s operational details."
           ]
         },
         {
@@ -632,8 +635,8 @@
       "kicker": "Servicio público · portal institucional",
       "lead": "Entrega liderada por un equipo para un nuevo portal de servicio público, con requisitos específicos y dependencias de API internas.",
       "image": "/assets/logos/clients/defensoria-mg.png",
-      "image_alt": "Portal de la Defensoría Pública de Minas Gerais project image",
-      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "image_alt": "Logotipo del cliente: Portal de la Defensoría Pública de Minas Gerais",
+      "caption": "Marca del cliente asociada al caso; no es una captura de la página.",
       "visual_label": "Servicio público · portal institucional",
       "visual_title": "Portal de la Defensoría Pública de Minas Gerais",
       "visual_note": "Entrega liderada por un equipo para un nuevo portal de servicio público, con requisitos específicos y dependencias de API internas.",
@@ -667,7 +670,8 @@
           "id": "section-2",
           "title": "Liderazgo y entrega",
           "paragraphs": [
-            "Lideré al equipo de desarrollo, coordinando la implementación y su alineación con los requisitos. El proyecto dependía también de API internas."
+            "Lideré al equipo de desarrollo, coordinando la implementación y su alineación con los requisitos. El proyecto dependía también de API internas.",
+            "La dependencia de API internas hizo importante aclarar los contratos entre el portal y los servicios existentes antes de avanzar. La coordinación del equipo conectó esas dependencias con las decisiones de implementación sin exponer información operativa del cliente."
           ]
         },
         {
@@ -697,8 +701,8 @@
       "kicker": "Digital product · financial education",
       "lead": "A financial education portal for news and guidance, where content operations and platform quality meet audience needs.",
       "image": "/assets/logos/clients/neon.svg",
-      "image_alt": "Neon Aprenda project image",
-      "caption": "The image shows the project or organization connected to this work.",
+      "image_alt": "Client logo: Neon Aprenda",
+      "caption": "Client brand mark associated with this case; not a screenshot of the page.",
       "visual_label": "Digital product · financial education",
       "visual_title": "Neon Aprenda",
       "visual_note": "A financial education portal for news and guidance, where content operations and platform quality meet audience needs.",
@@ -732,7 +736,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I worked on SEO, performance, and code optimization as part of the portal’s continued evolution, connecting technical changes with search visibility and reader experience."
+            "I worked on SEO, performance, and code optimization as part of the portal’s continued evolution, connecting technical changes with search visibility and reader experience.",
+            "Because the portal publishes financial news and educational material, the work is not limited to a single delivery: it includes maintaining live pages, identifying improvements, and adjusting code and performance without interrupting publishing. The profile provides no comparative metrics to quantify the effects."
           ]
         },
         {
@@ -760,8 +765,8 @@
       "kicker": "Producto digital · educación financiera",
       "lead": "Un portal de noticias y orientación financiera donde la operación de contenidos y la calidad de la plataforma responden a las necesidades de sus lectores.",
       "image": "/assets/logos/clients/neon.svg",
-      "image_alt": "Neon Aprenda project image",
-      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "image_alt": "Logotipo del cliente: Neon Aprenda",
+      "caption": "Marca del cliente asociada al caso; no es una captura de la página.",
       "visual_label": "Producto digital · educación financiera",
       "visual_title": "Neon Aprenda",
       "visual_note": "Un portal de noticias y orientación financiera donde la operación de contenidos y la calidad de la plataforma responden a las necesidades de sus lectores.",
@@ -795,7 +800,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Trabajé en SEO, rendimiento y optimización del código como parte de la evolución del portal, conectando cambios técnicos con visibilidad en buscadores y experiencia de lectura."
+            "Trabajé en SEO, rendimiento y optimización del código como parte de la evolución del portal, conectando cambios técnicos con visibilidad en buscadores y experiencia de lectura.",
+            "Como el portal publica noticias y materiales de educación financiera, el trabajo no se limita a una entrega puntual: incluye acompañar páginas en producción, identificar mejoras y ajustar código y rendimiento sin interrumpir la publicación. El perfil no ofrece métricas comparativas para cuantificar los efectos."
           ]
         },
         {
@@ -826,7 +832,7 @@
       "lead": "A blog for Brazilian individual micro-entrepreneurs, supported by ongoing SEO, technical maintenance, and editorial-platform work.",
       "image": null,
       "image_alt": "MEI Fácil blog project image",
-      "caption": "",
+      "caption": "Editorial case illustration; not a screenshot of the site or application.",
       "visual_label": "Editorial platform · small-business guidance",
       "visual_title": "MEI Fácil blog",
       "visual_note": "A blog for Brazilian individual micro-entrepreneurs, supported by ongoing SEO, technical maintenance, and editorial-platform work.",
@@ -860,7 +866,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I supported search optimization, technical maintenance, and layout evolution, keeping the publishing experience organized as content and business priorities changed."
+            "I supported search optimization, technical maintenance, and layout evolution, keeping the publishing experience organized as content and business priorities changed.",
+            "The work combined ongoing maintenance with a review of presentation and the elements that help articles appear in search. The professional record notes increased visibility on Google but gives no period, ranking, or traffic volume, so this case does not turn that observation into a metric."
           ]
         },
         {
@@ -889,7 +896,7 @@
       "lead": "Un blog para microemprendedores individuales de Brasil, con trabajo continuo de SEO, mantenimiento técnico y evolución editorial.",
       "image": null,
       "image_alt": "Blog MEI Fácil project image",
-      "caption": "",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación.",
       "visual_label": "Plataforma editorial · apoyo a pequeños negocios",
       "visual_title": "Blog MEI Fácil",
       "visual_note": "Un blog para microemprendedores individuales de Brasil, con trabajo continuo de SEO, mantenimiento técnico y evolución editorial.",
@@ -923,7 +930,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Apoyé el posicionamiento en buscadores, el mantenimiento técnico y la evolución del diseño, manteniendo organizada la experiencia editorial mientras cambiaban las prioridades."
+            "Apoyé el posicionamiento en buscadores, el mantenimiento técnico y la evolución del diseño, manteniendo organizada la experiencia editorial mientras cambiaban las prioridades.",
+            "El trabajo combinó mantenimiento continuo con una revisión de la presentación y de los elementos que ayudan a que los artículos aparezcan en búsquedas. El perfil registra mayor visibilidad en Google, pero no informa período, posición ni volumen de tráfico; por eso, el caso no convierte esa observación en una métrica."
           ]
         },
         {
@@ -953,8 +961,8 @@
       "kicker": "Institutional website · business services",
       "lead": "A website update connected to a new visual identity and a review of how institutional and landing pages supported lead capture.",
       "image": "/assets/logos/clients/dootax.svg",
-      "image_alt": "Dootax institutional website project image",
-      "caption": "The image shows the project or organization connected to this work.",
+      "image_alt": "Client logo: Dootax institutional website",
+      "caption": "Client brand mark associated with this case; not a screenshot of the page.",
       "visual_label": "Institutional website · business services",
       "visual_title": "Dootax institutional website",
       "visual_note": "A website update connected to a new visual identity and a review of how institutional and landing pages supported lead capture.",
@@ -988,7 +996,8 @@
           "id": "section-2",
           "title": "Contribution",
           "paragraphs": [
-            "I developed and evolved the site and landing pages alongside the design team’s visual direction, connecting service information with forms and lead-capture needs."
+            "I developed and evolved the site and landing pages alongside the design team’s visual direction, connecting service information with forms and lead-capture needs.",
+            "Lead capture was treated as part of the site experience, connecting institutional pages and landing pages through a clearer journey. Designers shaped the visual identity; my contribution focused on implementation and the technical organization of that journey."
           ]
         },
         {
@@ -1016,8 +1025,8 @@
       "kicker": "Sitio institucional · servicios empresariales",
       "lead": "Actualización del sitio ligada a una nueva identidad visual y a la revisión de cómo las páginas institucionales y de campaña captaban contactos.",
       "image": "/assets/logos/clients/dootax.svg",
-      "image_alt": "Sitio institucional de Dootax project image",
-      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "image_alt": "Logotipo del cliente: Sitio institucional de Dootax",
+      "caption": "Marca del cliente asociada al caso; no es una captura de la página.",
       "visual_label": "Sitio institucional · servicios empresariales",
       "visual_title": "Sitio institucional de Dootax",
       "visual_note": "Actualización del sitio ligada a una nueva identidad visual y a la revisión de cómo las páginas institucionales y de campaña captaban contactos.",
@@ -1051,7 +1060,8 @@
           "id": "section-2",
           "title": "Contribución",
           "paragraphs": [
-            "Desarrollé y evolucioné el sitio y sus landing pages junto con la dirección visual del equipo de diseño, conectando información de servicios con formularios y captación."
+            "Desarrollé y evolucioné el sitio y sus landing pages junto con la dirección visual del equipo de diseño, conectando información de servicios con formularios y captación.",
+            "La captación de contactos se trató como parte de la experiencia del sitio, conectando páginas institucionales y landing pages en un recorrido más claro. El diseño visual fue definido por los diseñadores; mi contribución se centró en la implementación y en la organización técnica de ese recorrido."
           ]
         },
         {
@@ -1082,7 +1092,7 @@
       "lead": "The first version of an online menu platform created to help restaurants in the Cornélio Procópio region present their offerings.",
       "image": null,
       "image_alt": "Faminto.com project image",
-      "caption": "",
+      "caption": "Editorial case illustration; not a screenshot of the site or application.",
       "visual_label": "Web product · restaurant menus",
       "visual_title": "Faminto.com",
       "visual_note": "The first version of an online menu platform created to help restaurants in the Cornélio Procópio region present their offerings.",
@@ -1136,7 +1146,7 @@
       "lead": "Primera versión de una plataforma de menús en línea para restaurantes de la región de Cornélio Procópio.",
       "image": null,
       "image_alt": "Faminto.com project image",
-      "caption": "",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación.",
       "visual_label": "Producto web · menús de restaurantes",
       "visual_title": "Faminto.com",
       "visual_note": "Primera versión de una plataforma de menús en línea para restaurantes de la región de Cornélio Procópio.",
@@ -1191,8 +1201,8 @@
       "kicker": "Digital publishing · platform evolution",
       "lead": "A blog move to its own publishing base, followed by redesign and improvements to performance and search visibility.",
       "image": "/assets/logos/clients/dootax.svg",
-      "image_alt": "Dootax blog project image",
-      "caption": "The image shows the project or organization connected to this work.",
+      "image_alt": "Client logo: Dootax blog",
+      "caption": "Client brand mark associated with this case; not a screenshot of the page.",
       "visual_label": "Digital publishing · platform evolution",
       "visual_title": "Dootax blog",
       "visual_note": "A blog move to its own publishing base, followed by redesign and improvements to performance and search visibility.",
@@ -1226,7 +1236,8 @@
           "id": "section-2",
           "title": "Contribution",
           "paragraphs": [
-            "I worked on redesign, technical maintenance, and SEO. The work simplified the blog homepage and optimized code, scripts, images, and external libraries."
+            "I worked on redesign, technical maintenance, and SEO. The work simplified the blog homepage and optimized code, scripts, images, and external libraries.",
+            "The separation also created a clearer boundary between institutional communication and editorial publishing. For performance, code, scripts, images, and external libraries were reviewed together; the project record notes an improvement but includes no metric series for comparison."
           ]
         },
         {
@@ -1254,8 +1265,8 @@
       "kicker": "Publicación digital · evolución de plataforma",
       "lead": "Traslado del blog a una base editorial propia, seguido de un rediseño y mejoras de rendimiento y visibilidad en buscadores.",
       "image": "/assets/logos/clients/dootax.svg",
-      "image_alt": "Blog Dootax project image",
-      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "image_alt": "Logotipo del cliente: Blog Dootax",
+      "caption": "Marca del cliente asociada al caso; no es una captura de la página.",
       "visual_label": "Publicación digital · evolución de plataforma",
       "visual_title": "Blog Dootax",
       "visual_note": "Traslado del blog a una base editorial propia, seguido de un rediseño y mejoras de rendimiento y visibilidad en buscadores.",
@@ -1289,7 +1300,8 @@
           "id": "section-2",
           "title": "Contribución",
           "paragraphs": [
-            "Trabajé en rediseño, mantenimiento técnico y SEO. El trabajo simplificó la portada y optimizó código, scripts, imágenes y bibliotecas externas."
+            "Trabajé en rediseño, mantenimiento técnico y SEO. El trabajo simplificó la portada y optimizó código, scripts, imágenes y bibliotecas externas.",
+            "La separación también creó una frontera más clara entre la comunicación institucional y la publicación editorial. Para mejorar el rendimiento, se revisaron en conjunto código, scripts, imágenes y bibliotecas externas; el registro menciona una mejora, pero no incluye una serie de métricas comparables."
           ]
         },
         {
@@ -1320,7 +1332,7 @@
       "lead": "A WordPress project created to make theological material easier to find and read for seminary students and other interested readers.",
       "image": null,
       "image_alt": "Teológico online encyclopedia project image",
-      "caption": "",
+      "caption": "Editorial case illustration; not a screenshot of the site or application.",
       "visual_label": "Independent project · accessible theology",
       "visual_title": "Teológico online encyclopedia",
       "visual_note": "A WordPress project created to make theological material easier to find and read for seminary students and other interested readers.",
@@ -1383,7 +1395,7 @@
       "lead": "Un proyecto WordPress para facilitar la búsqueda y lectura de material teológico a estudiantes de seminario y otras personas interesadas.",
       "image": null,
       "image_alt": "Enciclopedia Teológico project image",
-      "caption": "",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación.",
       "visual_label": "Proyecto independiente · teología accesible",
       "visual_title": "Enciclopedia Teológico",
       "visual_note": "Un proyecto WordPress para facilitar la búsqueda y lectura de material teológico a estudiantes de seminario y otras personas interesadas.",
@@ -1448,7 +1460,7 @@
       "lead": "A rebuild of an automotive-plate storefront, connecting product presentation with payment, marketing, and customer-contact services.",
       "image": null,
       "image_alt": "Placas.Autos online store project image",
-      "caption": "",
+      "caption": "Editorial case illustration; not a screenshot of the site or application.",
       "visual_label": "E-commerce · automotive services",
       "visual_title": "Placas.Autos online store",
       "visual_note": "A rebuild of an automotive-plate storefront, connecting product presentation with payment, marketing, and customer-contact services.",
@@ -1479,7 +1491,8 @@
           "title": "Contribution",
           "paragraphs": [
             "I contributed to moving the store from OpenCart to Tray and connecting services for payments, email, marketing automation, and SEO.",
-            "This was agency work. The case describes the website and integrations without implying sole ownership of the client’s business or all product decisions."
+            "This was agency work. The case describes the website and integrations without implying sole ownership of the client’s business or all product decisions.",
+            "The problem was not only visual: the previous structure made it difficult to connect payments, email marketing, and campaign tracking. The rebuild prioritized those operational needs and made the store better prepared to follow the purchase journey."
           ],
           "points": []
         }
@@ -1502,7 +1515,7 @@
       "lead": "Renovación de una tienda de placas automotrices, conectando productos con servicios de pago, marketing y contacto.",
       "image": null,
       "image_alt": "Tienda en línea Placas.Autos project image",
-      "caption": "",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación.",
       "visual_label": "Comercio electrónico · sector automotriz",
       "visual_title": "Tienda en línea Placas.Autos",
       "visual_note": "Renovación de una tienda de placas automotrices, conectando productos con servicios de pago, marketing y contacto.",
@@ -1533,7 +1546,8 @@
           "title": "Contribución",
           "paragraphs": [
             "Participé en la migración de OpenCart a Tray y en la conexión con servicios de pagos, correo, automatización de marketing y SEO.",
-            "Fue un trabajo de agencia. El caso describe la web y sus integraciones sin atribuirme la propiedad del negocio ni todas las decisiones de producto."
+            "Fue un trabajo de agencia. El caso describe la web y sus integraciones sin atribuirme la propiedad del negocio ni todas las decisiones de producto.",
+            "El problema no era solo visual: la estructura anterior dificultaba conectar pagos, email marketing y seguimiento de campañas. La reconstrucción priorizó esas necesidades operativas y dejó la tienda mejor preparada para acompañar el recorrido de compra."
           ],
           "points": []
         }
@@ -1558,7 +1572,7 @@
       "lead": "Ongoing evolution of a quality-management publication, connecting the reading experience with lead acquisition and related learning content.",
       "image": null,
       "image_alt": "Blog da Qualidade project image",
-      "caption": "",
+      "caption": "Editorial case illustration; not a screenshot of the site or application.",
       "visual_label": "Editorial platform · quality management",
       "visual_title": "Blog da Qualidade",
       "visual_note": "Ongoing evolution of a quality-management publication, connecting the reading experience with lead acquisition and related learning content.",
@@ -1589,7 +1603,8 @@
           "title": "Contribution",
           "paragraphs": [
             "I worked on the blog layout and evolution, including landing pages connected to RD Station, integration with Qualicast, hosting, and technical support for marketing activity.",
-            "The project context reported audience and newsletter activity at the time, but this page does not present those historical figures as current metrics."
+            "The project context reported audience and newsletter activity at the time, but this page does not present those historical figures as current metrics.",
+            "The recorded scale at the time—more than 100,000 monthly visits and a newsletter approaching 40,000 contacts—helps explain the need for continuity. The work combined editorial improvements, campaign pages, podcast integration, and technical maintenance without attributing those figures to one intervention."
           ],
           "points": []
         }
@@ -1612,7 +1627,7 @@
       "lead": "Evolución continua de una publicación sobre gestión de calidad, conectando lectura, captación de contactos y contenidos relacionados.",
       "image": null,
       "image_alt": "Blog da Qualidade project image",
-      "caption": "",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación.",
       "visual_label": "Plataforma editorial · gestión de calidad",
       "visual_title": "Blog da Qualidade",
       "visual_note": "Evolución continua de una publicación sobre gestión de calidad, conectando lectura, captación de contactos y contenidos relacionados.",
@@ -1643,7 +1658,8 @@
           "title": "Contribución",
           "paragraphs": [
             "Trabajé en el diseño y evolución del blog, páginas conectadas con RD Station, integración con Qualicast, alojamiento y soporte técnico a iniciativas de marketing.",
-            "El contexto registró actividad de audiencia y boletín en aquel momento, pero esta página no presenta esas cifras históricas como métricas actuales."
+            "El contexto registró actividad de audiencia y boletín en aquel momento, pero esta página no presenta esas cifras históricas como métricas actuales.",
+            "La escala registrada en ese período —más de 100.000 visitas mensuales y una newsletter cercana a 40.000 contactos— ayuda a entender la necesidad de continuidad. El trabajo combinó mejoras editoriales, páginas de campaña, integración con el podcast y mantenimiento técnico, sin atribuir esas cifras a una intervención aislada."
           ],
           "points": []
         }
@@ -1667,8 +1683,8 @@
       "kicker": "Internal platform · energy",
       "lead": "A team project that helped employees explore groups by business unit and see the outcomes associated with each area.",
       "image": "/assets/logos/clients/ctg-brasil.png",
-      "image_alt": "CTG Brasil employee portal project image",
-      "caption": "The image shows the project or organization connected to this work.",
+      "image_alt": "Client logo: CTG Brasil employee portal",
+      "caption": "Client brand mark associated with this case; not a screenshot of the page.",
       "visual_label": "Internal platform · energy",
       "visual_title": "CTG Brasil employee portal",
       "visual_note": "A team project that helped employees explore groups by business unit and see the outcomes associated with each area.",
@@ -1698,7 +1714,8 @@
           "id": "section-2",
           "title": "Contribution",
           "paragraphs": [
-            "I contributed to the portal as part of a team, helping present employee and team information so each area’s work was easier to discover internally."
+            "I contributed to the portal as part of a team, helping present employee and team information so each area’s work was easier to discover internally.",
+            "Organizing information by office and department gave context to the indicators: employees could find their area and understand its related results. The portal was internal, so its value lay in structuring information for staff rather than promoting a public campaign."
           ]
         },
         {
@@ -1726,8 +1743,8 @@
       "kicker": "Plataforma interna · energía",
       "lead": "Un proyecto en equipo que facilitó explorar grupos por unidad y conocer los resultados asociados a cada área.",
       "image": "/assets/logos/clients/ctg-brasil.png",
-      "image_alt": "Portal de colaboradores de CTG Brasil project image",
-      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "image_alt": "Logotipo del cliente: Portal de colaboradores de CTG Brasil",
+      "caption": "Marca del cliente asociada al caso; no es una captura de la página.",
       "visual_label": "Plataforma interna · energía",
       "visual_title": "Portal de colaboradores de CTG Brasil",
       "visual_note": "Un proyecto en equipo que facilitó explorar grupos por unidad y conocer los resultados asociados a cada área.",
@@ -1757,7 +1774,8 @@
           "id": "section-2",
           "title": "Contribución",
           "paragraphs": [
-            "Participé en la construcción del portal como parte de un equipo, ayudando a presentar información para que el trabajo de cada área fuera más fácil de consultar internamente."
+            "Participé en la construcción del portal como parte de un equipo, ayudando a presentar información para que el trabajo de cada área fuera más fácil de consultar internamente.",
+            "La organización por unidad y sector daba contexto a los indicadores: cada persona podía localizar su área y entender los resultados asociados. El portal era interno, por lo que su valor estaba en estructurar información para los colaboradores, no en divulgar una campaña pública."
           ]
         },
         {
@@ -1788,7 +1806,7 @@
       "lead": "A redesign of the agency website to explain its services, portfolio, and approach more clearly to prospective clients.",
       "image": null,
       "image_alt": "Innsite digital agency website project image",
-      "caption": "",
+      "caption": "Editorial case illustration; not a screenshot of the site or application.",
       "visual_label": "Institutional website · digital services",
       "visual_title": "Innsite digital agency website",
       "visual_note": "A redesign of the agency website to explain its services, portfolio, and approach more clearly to prospective clients.",
@@ -1818,7 +1836,8 @@
           "id": "section-2",
           "title": "Contribution",
           "paragraphs": [
-            "I contributed to the redesign and to organizing navigation so visitors could understand the agency’s offering and move through related projects."
+            "I contributed to the redesign and to organizing navigation so visitors could understand the agency’s offering and move through related projects.",
+            "Input from people across the agency helped clarify how its services connected with the team’s day-to-day work. That perspective informed the services and portfolio pages alongside the search-oriented site structure."
           ]
         },
         {
@@ -1847,7 +1866,7 @@
       "lead": "Rediseño del sitio para explicar con claridad sus servicios, portafolio y forma de trabajo a potenciales clientes.",
       "image": null,
       "image_alt": "Sitio de la agencia digital Innsite project image",
-      "caption": "",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación.",
       "visual_label": "Sitio institucional · servicios digitales",
       "visual_title": "Sitio de la agencia digital Innsite",
       "visual_note": "Rediseño del sitio para explicar con claridad sus servicios, portafolio y forma de trabajo a potenciales clientes.",
@@ -1877,7 +1896,8 @@
           "id": "section-2",
           "title": "Contribución",
           "paragraphs": [
-            "Participé en el rediseño y en organizar la navegación para que las personas entendieran la oferta y recorrieran proyectos relacionados."
+            "Participé en el rediseño y en organizar la navegación para que las personas entendieran la oferta y recorrieran proyectos relacionados.",
+            "La participación de personas de distintas áreas ayudó a aclarar cómo los servicios de la agencia se relacionaban con el trabajo real del equipo. Esa perspectiva orientó la organización de las páginas de servicios y portafolio, junto a la estructura pensada para búsquedas."
           ]
         },
         {
@@ -1936,7 +1956,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I updated the layout and structure to make the site more functional and easier to understand."
+            "I updated the layout and structure to make the site more functional and easier to understand.",
+            "The clinic’s specialty made it important to explain its services clearly without relying on generic copy. The redesign organized information and updated the structure to create a functional experience for people trying to understand the clinic’s offering."
           ]
         },
         {
@@ -1951,7 +1972,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Acquamedic",
@@ -1987,7 +2009,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Actualicé el diseño y la estructura para que el sitio fuera más funcional y fácil de entender."
+            "Actualicé el diseño y la estructura para que el sitio fuera más funcional y fácil de entender.",
+            "La especialización de la clínica hacía importante explicar sus servicios con claridad y evitar textos genéricos. El rediseño organizó la información y actualizó la estructura para crear una experiencia funcional para quien necesitaba comprender la oferta de la clínica."
           ]
         },
         {
@@ -2002,7 +2025,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "agro-sampaio": {
@@ -2040,7 +2064,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I built a single page with the information needed to present the company and worked on search optimization."
+            "I built a single page with the information needed to present the company and worked on search optimization.",
+            "With little source material available, spreading the content across many pages would have created empty sections. A single page gathered the essentials and provided a more coherent base for search and campaigns, matching the material the company could supply at the time."
           ]
         },
         {
@@ -2055,7 +2080,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Agro Sampaio",
@@ -2091,7 +2117,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé una página única con la información necesaria para presentar la empresa y trabajé en el SEO."
+            "Desarrollé una página única con la información necesaria para presentar la empresa y trabajé en el SEO.",
+            "Con poco material disponible, distribuir el contenido en muchas páginas habría creado secciones vacías. Una página única reunió lo esencial y ofreció una base más coherente para búsquedas y campañas, respetando la información que la empresa podía aportar en ese momento."
           ]
         },
         {
@@ -2106,7 +2133,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "aimes": {
@@ -2144,7 +2172,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed a simple website with a small number of pages and a section for institutional news."
+            "I developed a simple website with a small number of pages and a section for institutional news.",
+            "Choosing a small number of pages avoided a structure larger than the available content and left room for institutional news. The site therefore addressed both recorded needs: being discoverable and keeping current information accessible."
           ]
         }
       ],
@@ -2152,7 +2181,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "AIMES",
@@ -2188,7 +2218,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé un sitio sencillo, con pocas páginas y un espacio para las noticias de la institución."
+            "Desarrollé un sitio sencillo, con pocas páginas y un espacio para las noticias de la institución.",
+            "La elección de pocas páginas evitó una estructura mayor que el contenido disponible y abrió espacio para divulgar noticias institucionales. Así, el sitio atendía las dos necesidades registradas: ser localizable y mantener información reciente accesible."
           ]
         }
       ],
@@ -2196,7 +2227,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "alpha-convites": {
@@ -2234,7 +2266,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed the layouts with the designer and added a simple blog for Alpha content."
+            "I developed the layouts with the designer and added a simple blog for Alpha content.",
+            "The work brought together the institutional site and an editorial area: the company needed to present invitations and products while publishing news. The layout was developed with a designer, and a simple blog supported that ongoing communication."
           ]
         }
       ],
@@ -2242,7 +2275,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Alpha Convites",
@@ -2278,7 +2312,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé los diseños junto con el diseñador e incorporé un blog sencillo para publicar contenido de Alpha."
+            "Desarrollé los diseños junto con el diseñador e incorporé un blog sencillo para publicar contenido de Alpha.",
+            "El trabajo reunió el sitio institucional y un espacio editorial: la empresa necesitaba presentar invitaciones y productos, además de publicar noticias. El diseño se desarrolló junto a un diseñador y un blog sencillo permitió dar continuidad a esa comunicación."
           ]
         }
       ],
@@ -2286,7 +2321,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "bau-missionario": {
@@ -2324,7 +2360,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I created a concise presentation of the initiative, including information about the project and ways to contribute."
+            "I created a concise presentation of the initiative, including information about the project and ways to contribute.",
+            "The page organizes its message around three questions for visitors: what the initiative is, who receives support, and how others can help. This keeps communication direct, as the project called for, while making its purpose clear without a long institutional description."
           ]
         }
       ],
@@ -2332,7 +2369,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Baú Missionário",
@@ -2368,7 +2406,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé una presentación sencilla del proyecto, con información sobre la iniciativa y formas de colaborar."
+            "Desarrollé una presentación sencilla del proyecto, con información sobre la iniciativa y formas de colaborar.",
+            "La página organiza el mensaje en torno a tres preguntas: cuál es la iniciativa, quién recibe apoyo y cómo pueden ayudar otras personas. Este enfoque mantiene una comunicación directa, como pedía el proyecto, y deja claro el propósito sin una descripción institucional extensa."
           ]
         }
       ],
@@ -2376,7 +2415,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "bazar-sao-judas-tadeu": {
@@ -2422,7 +2462,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Bazar São Judas Tadeu",
@@ -2466,7 +2507,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "bebidas-conquistas": {
@@ -2504,7 +2546,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I moved the site from Wix to WordPress, worked on search optimization, and integrated Mautic for email automation."
+            "I moved the site from Wix to WordPress, worked on search optimization, and integrated Mautic for email automation.",
+            "The update brought together three fronts: a renewed publishing base, automated email communication, and content prepared for audiences in four languages. This case describes the structure created without claiming sales or reach results that are not recorded."
           ]
         },
         {
@@ -2519,7 +2562,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Bebidas Conquistas",
@@ -2555,7 +2599,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Migré el sitio de Wix a WordPress, trabajé el SEO e integré Mautic para automatizar correos electrónicos."
+            "Migré el sitio de Wix a WordPress, trabajé el SEO e integré Mautic para automatizar correos electrónicos.",
+            "La actualización reunió tres frentes: una base de publicación renovada, comunicación automatizada por correo y contenido preparado para públicos en cuatro idiomas. El caso describe la estructura creada, sin afirmar resultados de ventas o alcance que no estén registrados."
           ]
         },
         {
@@ -2570,7 +2615,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "bioin": {
@@ -2608,7 +2654,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed a website to organize the company’s projects and present them more clearly."
+            "I developed a website to organize the company’s projects and present them more clearly.",
+            "For a biotechnology startup, the site needed to turn different projects into an understandable presentation for people unfamiliar with the company. Organizing the work helped show the breadth of its activity without oversimplifying its technical nature."
           ]
         },
         {
@@ -2623,7 +2670,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "BioIn Biotecnología · Control biológico de plagas",
@@ -2659,7 +2707,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé un sitio para organizar los proyectos de la empresa y presentarlos con mayor claridad."
+            "Desarrollé un sitio para organizar los proyectos de la empresa y presentarlos con mayor claridad.",
+            "Para una startup de biotecnología, el sitio debía convertir proyectos distintos en una presentación comprensible para quienes aún no conocían la empresa. Organizar los trabajos ayudaba a mostrar el conjunto de su actividad sin simplificar su naturaleza técnica."
           ]
         },
         {
@@ -2674,7 +2723,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "blog-garen": {
@@ -2712,7 +2762,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I worked with the designer on the layout, reviewed titles and metadata, improved performance, and reorganized articles for easier reading."
+            "I worked with the designer on the layout, reviewed titles and metadata, improved performance, and reorganized articles for easier reading.",
+            "The review combined editorial hierarchy and technical details: titles, headings, and metadata helped describe each article, while performance and visual organization supported reading. The work was done with a designer and treated SEO as more than an isolated keyword change."
           ]
         }
       ],
@@ -2720,7 +2771,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Blog de Garen",
@@ -2756,7 +2808,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Trabajé con el diseñador en el diseño, revisé títulos y metadatos, optimicé el rendimiento y reorganizé los artículos para facilitar su lectura."
+            "Trabajé con el diseñador en el diseño, revisé títulos y metadatos, optimicé el rendimiento y reorganizé los artículos para facilitar su lectura.",
+            "La revisión combinó jerarquía editorial y aspectos técnicos: títulos, subtítulos y metadatos ayudaban a describir cada artículo, mientras el rendimiento y la organización visual favorecían la lectura. El trabajo se realizó junto al diseñador y trató el SEO como algo más amplio que un cambio aislado de palabras clave."
           ]
         }
       ],
@@ -2764,7 +2817,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "casa-bella": {
@@ -2817,7 +2871,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Casa Bella",
@@ -2868,7 +2923,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "clinica-botter": {
@@ -2914,7 +2970,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Clínica Botter",
@@ -2958,7 +3015,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "codornas-vicami": {
@@ -3011,7 +3069,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Codornas Vicami",
@@ -3062,7 +3121,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "comunidade-restauracao": {
@@ -3108,7 +3168,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Comunidad Restauração",
@@ -3152,7 +3213,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "empreiteira-rsoares": {
@@ -3190,7 +3252,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed the website with a restrained, corporate visual language."
+            "I developed the website with a restrained, corporate visual language.",
+            "The visual direction aimed to replace an older presence with a current, professional presentation. A darker corporate tone helped communicate the company’s profile without competing with information about its services."
           ]
         },
         {
@@ -3205,7 +3268,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Constructora R'Soares",
@@ -3241,7 +3305,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé el sitio con un lenguaje visual sobrio y corporativo."
+            "Desarrollé el sitio con un lenguaje visual sobrio y corporativo.",
+            "La propuesta visual buscó sustituir una presencia antigua por una presentación actual y profesional. El tono más oscuro y corporativo ayudaba a comunicar el perfil de la empresa sin competir con la información sobre sus servicios."
           ]
         },
         {
@@ -3256,7 +3321,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "ferramentas-qualidade": {
@@ -3294,7 +3360,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I contributed to the digital presentation of the glossary."
+            "I contributed to the digital presentation of the glossary.",
+            "The aim was to turn quality-management concepts and tools into a reference resource, organized so professionals could find material and understand the terminology. The recorded scope is the digital presentation of the glossary."
           ]
         }
       ],
@@ -3302,7 +3369,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Herramientas de Calidad",
@@ -3338,7 +3406,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Contribuí a la presentación digital del glosario."
+            "Contribuí a la presentación digital del glosario.",
+            "La propuesta era convertir conceptos y herramientas de gestión de calidad en un material de consulta, organizado para que profesionales pudieran encontrar referencias y comprender la terminología. El alcance registrado es la presentación digital del glosario."
           ]
         }
       ],
@@ -3346,7 +3415,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "garen-institucional": {
@@ -3384,7 +3454,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed the site with the designer, made SEO adjustments, and prepared content in Portuguese, Spanish, and English."
+            "I developed the site with the designer, made SEO adjustments, and prepared content in Portuguese, Spanish, and English.",
+            "The site needed to help visitors find products and institutional information. Preparing content in three languages also required a structure that kept Portuguese, Spanish, and English aligned in their informational purpose."
           ]
         }
       ],
@@ -3392,7 +3463,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Garen · Sitio institucional",
@@ -3428,7 +3500,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé el sitio junto con el diseñador, realicé ajustes de SEO y preparé el contenido en portugués, español e inglés."
+            "Desarrollé el sitio junto con el diseñador, realicé ajustes de SEO y preparé el contenido en portugués, español e inglés.",
+            "El sitio debía ayudar a los visitantes a encontrar productos e información institucional. La preparación de contenidos en tres idiomas también requirió una estructura que mantuviera el mismo propósito informativo en portugués, español e inglés."
           ]
         }
       ],
@@ -3436,7 +3509,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "gente-forlogic": {
@@ -3474,7 +3548,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed the project with the company’s HR and marketing teams."
+            "I developed the project with the company’s HR and marketing teams.",
+            "The workflow needed to receive applications and help HR organize recruitment. Development involved both HR and marketing, connecting the needs of people managing openings with the experience of candidates submitting a résumé."
           ]
         }
       ],
@@ -3482,7 +3557,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Gente Forlogic",
@@ -3518,7 +3594,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé el proyecto junto con los equipos de Recursos Humanos y marketing."
+            "Desarrollé el proyecto junto con los equipos de Recursos Humanos y marketing.",
+            "El flujo debía recibir candidaturas y ayudar a Recursos Humanos a organizar los procesos de selección. El desarrollo se realizó junto a Recursos Humanos y marketing, conectando las necesidades de quienes gestionan las vacantes con la experiencia de quienes envían su currículum."
           ]
         }
       ],
@@ -3526,7 +3603,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "grupo-forlogic": {
@@ -3579,7 +3657,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Portal del Grupo Forlogic",
@@ -3630,7 +3709,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "imobiliaria-domingues": {
@@ -3683,7 +3763,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Inmobiliaria Domingues",
@@ -3734,7 +3815,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "instituto-dilly-troy": {
@@ -3772,7 +3854,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed the site from the institute’s visual identity, aiming for a clear and refined presentation."
+            "I developed the site from the institute’s visual identity, aiming for a clear and refined presentation.",
+            "The site needed to explain dental and aesthetic services while preserving the brand’s sophisticated character. The work started from the institute’s visual identity and translated that direction into a clear digital presentation."
           ]
         }
       ],
@@ -3780,7 +3863,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Instituto Dilly Troy",
@@ -3816,7 +3900,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé el sitio a partir de la identidad visual del instituto, buscando una presentación clara y cuidada."
+            "Desarrollé el sitio a partir de la identidad visual del instituto, buscando una presentación clara y cuidada.",
+            "El sitio debía comunicar servicios odontológicos y estéticos sin perder el carácter sofisticado de la marca. El trabajo partió de la identidad visual del instituto y tradujo esa dirección en una presentación digital clara."
           ]
         }
       ],
@@ -3824,7 +3909,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "jogo-tempo-dootax": {
@@ -3866,7 +3952,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "The experience connected those estimates with time lost to invoice processing in Brazil. The project record says the campaign generated leads and helped explain the issue."
+            "The experience connected those estimates with time lost to invoice processing in Brazil. The project record says the campaign generated leads and helped explain the issue.",
+            "The game turned a tax topic into a concrete task: estimating the time required to issue batches of invoices across different government levels. The format let the campaign explain the issue while collecting interested contacts, combining education with lead generation."
           ]
         },
         {
@@ -3881,7 +3968,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "El juego del tiempo perdido · Dootax",
@@ -3921,7 +4009,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "La experiencia relacionaba esas estimaciones con el tiempo perdido en la emisión de notas en Brasil. El registro indica que la campaña generó contactos y ayudó a explicar el problema."
+            "La experiencia relacionaba esas estimaciones con el tiempo perdido en la emisión de notas en Brasil. El registro indica que la campaña generó contactos y ayudó a explicar el problema.",
+            "La dinámica convertía un tema tributario en una tarea concreta: estimar el tiempo necesario para emitir lotes de facturas de distintos niveles de gobierno. El formato permitía explicar el problema y recoger contactos interesados, combinando divulgación y generación de leads."
           ]
         },
         {
@@ -3936,7 +4025,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "liloca-fotografia": {
@@ -3982,7 +4072,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Liloca Fotografía",
@@ -4026,7 +4117,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "loja-cafe-jaguari": {
@@ -4064,7 +4156,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I connected its institutional site to the store, redesigned the presentation, worked on SEO and promotions, integrated a marketplace, and followed sales development."
+            "I connected its institutional site to the store, redesigned the presentation, worked on SEO and promotions, integrated a marketplace, and followed sales development.",
+            "The store was conceived as a commercial extension of the institutional site. Bundles, offers, and marketplace integration were part of the sales strategy; monitoring the channel helped the team observe how digital sales were developing without assuming a specific numerical result."
           ]
         }
       ],
@@ -4072,7 +4165,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Tienda Café Jaguari",
@@ -4108,7 +4202,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Conecté el sitio institucional con la tienda, rediseñé su presentación, trabajé el SEO y las promociones, integré un marketplace y acompañé la evolución de las ventas."
+            "Conecté el sitio institucional con la tienda, rediseñé su presentación, trabajé el SEO y las promociones, integré un marketplace y acompañé la evolución de las ventas.",
+            "La tienda se concibió como una extensión comercial del sitio institucional. Los combos, las ofertas y la integración con marketplaces formaban parte de la estrategia de ventas; acompañar su evolución ayudaba al equipo a observar el canal digital, sin suponer un resultado numérico específico."
           ]
         }
       ],
@@ -4116,7 +4211,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "loja-crp": {
@@ -4154,7 +4250,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I helped implement the store on Tray and connect it with the Bling ERP. I also followed sales and work involving email marketing, social media, Google Ads, and Mercado Livre."
+            "I helped implement the store on Tray and connect it with the Bling ERP. I also followed sales and work involving email marketing, social media, Google Ads, and Mercado Livre.",
+            "The operation involved more than publishing the store: invoice integration, order monitoring, and activity across several channels. This case shows a digital product routine connected to sales and marketing rather than only the construction of pages."
           ]
         }
       ],
@@ -4162,7 +4259,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Tienda CRP",
@@ -4198,7 +4296,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Participé en la implementación de la tienda en Tray y su integración con el ERP Bling. También acompañé las ventas y acciones de correo, redes sociales, Google Ads y Mercado Livre."
+            "Participé en la implementación de la tienda en Tray y su integración con el ERP Bling. También acompañé las ventas y acciones de correo, redes sociales, Google Ads y Mercado Livre.",
+            "La operación incluía más que publicar la tienda: integración para emitir facturas, seguimiento de pedidos y acciones en distintos canales. El caso muestra una rutina de producto digital conectada con ventas y marketing, no solo la construcción de páginas."
           ]
         }
       ],
@@ -4206,7 +4305,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "mb-transportes": {
@@ -4244,7 +4344,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed the site in WordPress and structured its pages to support regional search optimization."
+            "I developed the site in WordPress and structured its pages to support regional search optimization.",
+            "Alongside responsive behavior, the site structure was planned for local search and digital campaigns in the service area. The project record notes that the company became easier to find on Google but does not specify rankings or traffic metrics."
           ]
         },
         {
@@ -4259,7 +4360,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "MB Transportes",
@@ -4295,7 +4397,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé el sitio en WordPress y organicé las páginas para apoyar el SEO regional."
+            "Desarrollé el sitio en WordPress y organicé las páginas para apoyar el SEO regional.",
+            "Además de la adaptación a móviles, la estructura se pensó para búsquedas locales y campañas digitales en el área atendida. El registro indica que la empresa pasó a encontrarse con mayor facilidad en Google, pero no especifica posiciones ni métricas de tráfico."
           ]
         },
         {
@@ -4310,7 +4413,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "militao-engenharia": {
@@ -4363,7 +4467,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Militão Engenharia",
@@ -4414,7 +4519,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "new-plastic": {
@@ -4452,7 +4558,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed a simple online store to present the products and enable online purchases."
+            "I developed a simple online store to present the products and enable online purchases.",
+            "A simple catalog and purchase flow addressed a practical need: letting companies outside the local area discover products and place orders. The store was prepared to work alongside social media and search campaigns."
           ]
         }
       ],
@@ -4460,7 +4567,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "New Plastic",
@@ -4496,7 +4604,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé una tienda sencilla para presentar los productos y permitir compras en línea."
+            "Desarrollé una tienda sencilla para presentar los productos y permitir compras en línea.",
+            "Un catálogo y un flujo de compra sencillos respondían a una necesidad práctica: permitir que empresas de otras regiones conocieran los productos y realizaran pedidos. La tienda se preparó para acompañar campañas en redes sociales y buscadores."
           ]
         }
       ],
@@ -4504,7 +4613,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "novaxd": {
@@ -4557,7 +4667,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "NovaXD",
@@ -4608,7 +4719,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "peregrinos": {
@@ -4650,7 +4762,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "The record connects my experience to e-commerce, SEO, and sales operations, but does not specify individual tasks. It identifies Karina as the business’s creator."
+            "The record connects my experience to e-commerce, SEO, and sales operations, but does not specify individual tasks. It identifies Karina as the business’s creator.",
+            "The initiative was conceived by Karina; my recorded involvement relates to e-commerce, SEO, and sales operations. Since the profile does not describe specific tasks, this case avoids attributing product decisions or outcomes that are not documented."
           ]
         },
         {
@@ -4665,7 +4778,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Peregrinos Moda Cristã",
@@ -4705,7 +4819,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "El registro vincula mi experiencia con comercio electrónico, SEO y operaciones de venta, pero no detalla tareas individuales. Identifica a Karina como creadora del negocio."
+            "El registro vincula mi experiencia con comercio electrónico, SEO y operaciones de venta, pero no detalla tareas individuales. Identifica a Karina como creadora del negocio.",
+            "La iniciativa fue concebida por Karina; mi participación registrada se relaciona con e-commerce, SEO y operaciones de venta. Como el perfil no describe tareas específicas, este caso evita atribuir decisiones de producto o resultados que no estén documentados."
           ]
         },
         {
@@ -4720,7 +4835,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "placas-autos-blog": {
@@ -4758,7 +4874,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "The project brought the store and blog content together on one site and supported lead-generation campaigns."
+            "The project brought the store and blog content together on one site and supported lead-generation campaigns.",
+            "The hybrid approach treated the blog and store as parts of one presence: articles could attract search traffic and help people discover products, while the site also supported lead-generation campaigns. The profile reports organic traffic without publishing figures or attributing the result to one action."
           ]
         },
         {
@@ -4773,7 +4890,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Placas Autos · Blog y tienda",
@@ -4809,7 +4927,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "El proyecto reunió la tienda y el contenido del blog en un mismo sitio y apoyó campañas de captación de contactos."
+            "El proyecto reunió la tienda y el contenido del blog en un mismo sitio y apoyó campañas de captación de contactos.",
+            "La propuesta híbrida trató el blog y la tienda como partes de una misma presencia: los artículos podían atraer búsquedas y facilitar el descubrimiento de productos, mientras el sitio también apoyaba campañas de generación de contactos. El perfil menciona tráfico orgánico, sin publicar cifras ni atribuir el resultado a una sola acción."
           ]
         },
         {
@@ -4824,7 +4943,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "qualicast": {
@@ -4870,7 +4990,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Qualicast · Pódcast sobre gestión de calidad",
@@ -4914,7 +5035,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "recriar-pedagogico": {
@@ -4952,7 +5074,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I structured the site to accommodate the content and support page publishing and review."
+            "I structured the site to accommodate the content and support page publishing and review.",
+            "Because content production and review were bottlenecks for the client’s team, the structure had to make room for many rules and materials without becoming hard to navigate. The recorded result was approved by the client, received a good SEO assessment, and was prepared for indexing and campaigns."
           ]
         },
         {
@@ -4967,7 +5090,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Recriar Pedagógico",
@@ -5003,7 +5127,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Estructuré el sitio para organizar el contenido y facilitar la publicación y revisión de las páginas."
+            "Estructuré el sitio para organizar el contenido y facilitar la publicación y revisión de las páginas.",
+            "Como la producción y revisión de contenidos eran cuellos de botella para el equipo del cliente, la estructura debía reunir muchas reglas y materiales sin volverse difícil de navegar. El resultado registrado fue aprobado por el cliente, recibió una buena evaluación de SEO y quedó preparado para indexación y campañas."
           ]
         },
         {
@@ -5018,7 +5143,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "sahao-sabiao-advogados": {
@@ -5056,7 +5182,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I adjusted code and layout to support SEO and bring the site closer to the client’s expectations."
+            "I adjusted code and layout to support SEO and bring the site closer to the client’s expectations.",
+            "The changes covered code and visual presentation, with attention to Google visibility and the client’s expectations. The scope was an evolution of an existing site, not a complete rebuild."
           ]
         }
       ],
@@ -5064,7 +5191,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Estudio jurídico Sahão Sabião",
@@ -5100,7 +5228,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Ajusté el código y el diseño para apoyar el SEO y acercar el sitio a las expectativas del cliente."
+            "Ajusté el código y el diseño para apoyar el SEO y acercar el sitio a las expectativas del cliente.",
+            "Los ajustes abarcaron código y presentación visual, con atención a la visibilidad en Google y a las expectativas del cliente. El alcance fue la evolución de un sitio existente, no una reconstrucción completa."
           ]
         }
       ],
@@ -5108,7 +5237,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "simone-silva-personal-trainer": {
@@ -5146,7 +5276,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed the site and organized its content to support Google Ads campaigns and local visibility."
+            "I developed the site and organized its content to support Google Ads campaigns and local visibility.",
+            "The structure combined service information with publishing content so the trainer could be discovered by people in the Sorocaba area. The site was also planned to receive traffic from Google Ads campaigns."
           ]
         }
       ],
@@ -5154,7 +5285,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Simone Silva · Entrenadora personal",
@@ -5190,7 +5322,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé el sitio y organicé el contenido para apoyar campañas de Google Ads y la visibilidad local."
+            "Desarrollé el sitio y organicé el contenido para apoyar campañas de Google Ads y la visibilidad local.",
+            "La estructura combinó la presentación de servicios con la publicación de contenidos para que la profesional pudiera ser encontrada por personas de la región de Sorocaba. El sitio también se preparó para recibir tráfico de campañas de Google Ads."
           ]
         }
       ],
@@ -5198,7 +5331,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "smash-center": {
@@ -5236,7 +5370,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed the site from the academy’s layout, using a sports-oriented style and motion."
+            "I developed the site from the academy’s layout, using a sports-oriented style and motion.",
+            "The visual language connected the site with the academy’s sports context, using motion to convey energy while keeping information easy to navigate. The work implemented the layout created for the business and its audience."
           ]
         },
         {
@@ -5251,7 +5386,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Academia de Tenis Smash Center",
@@ -5287,7 +5423,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé el sitio a partir del diseño de la academia, con un estilo deportivo y elementos de movimiento."
+            "Desarrollé el sitio a partir del diseño de la academia, con un estilo deportivo y elementos de movimiento.",
+            "El lenguaje visual acercó el sitio al entorno deportivo de la academia, con movimiento para transmitir energía sin dificultar la navegación. El trabajo implementó el diseño creado para el negocio y su público."
           ]
         },
         {
@@ -5302,7 +5439,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "smash-online": {
@@ -5340,7 +5478,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I implemented the store on Tray, which supports catalog integration with Mercado Livre and other sales channels."
+            "I implemented the store on Tray, which supports catalog integration with Mercado Livre and other sales channels.",
+            "The standalone store complemented an operation previously concentrated on Mercado Livre and could remain connected to that channel and other marketplaces. The decision expanded control over sales and addressed commissions without requiring the business to abandon existing channels."
           ]
         }
       ],
@@ -5348,7 +5487,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Smash Online",
@@ -5384,7 +5524,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Implementé la tienda en Tray, que permite integrar el catálogo con Mercado Livre y otros canales de venta."
+            "Implementé la tienda en Tray, que permite integrar el catálogo con Mercado Livre y otros canales de venta.",
+            "La tienda propia complementó una operación antes concentrada en Mercado Livre y podía mantenerse conectada con ese canal y otros marketplaces. La decisión amplió el control de las ventas y respondió al peso de las comisiones sin exigir abandonar los canales existentes."
           ]
         }
       ],
@@ -5392,7 +5533,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "software-calibracao": {
@@ -5438,7 +5580,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Software de Calibración",
@@ -5482,7 +5625,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "somos-leve": {
@@ -5539,7 +5683,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Somos Leve",
@@ -5594,7 +5739,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "temperos-tentacoes": {
@@ -5640,7 +5786,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Temperos & Tentações",
@@ -5684,7 +5831,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "tictax": {
@@ -5726,7 +5874,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "The profile describes its editorial purpose and connection to Dootax but does not detail individual responsibilities or give a current address."
+            "The profile describes its editorial purpose and connection to Dootax but does not detail individual responsibilities or give a current address.",
+            "The portal was associated with Dootax and covered tax and technology topics. The project record does not detail its platform, task ownership, or editorial outcomes, so this case sticks to the known purpose instead of filling those gaps with assumptions."
           ]
         },
         {
@@ -5741,7 +5890,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "TicTax",
@@ -5781,7 +5931,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "El perfil describe su propósito editorial y vínculo con Dootax, pero no detalla responsabilidades individuales ni indica una dirección activa."
+            "El perfil describe su propósito editorial y vínculo con Dootax, pero no detalla responsabilidades individuales ni indica una dirección activa.",
+            "El portal estaba asociado a Dootax y trataba temas tributarios y de tecnología. El registro no detalla la plataforma, la división de tareas ni los resultados editoriales, por lo que el caso se centra en el propósito conocido y evita completar esas lagunas con suposiciones."
           ]
         },
         {
@@ -5796,7 +5947,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   },
   "wiki-qualiex": {
@@ -5834,7 +5986,8 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "The available record does not detail my individual scope or project decisions, so this case preserves only documented information."
+            "The available record does not detail my individual scope or project decisions, so this case preserves only documented information.",
+            "The professional profile records the project as associated with Forlogic but provides no public description of its features, technology, or individual responsibilities. This page preserves that limit rather than inventing an architecture or outcome to make the story seem complete."
           ]
         }
       ],
@@ -5842,7 +5995,8 @@
       "catalog_label": "All projects",
       "contents_label": "On this page",
       "closing_label": "Project record",
-      "closing_text": "This case stays within the scope described in the available project record."
+      "closing_text": "This case stays within the scope described in the available project record.",
+      "caption": "Editorial case illustration; not a screenshot of the site or application."
     },
     "es-ES": {
       "title": "Wiki Qualiex",
@@ -5878,7 +6032,8 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "El registro no detalla mi alcance individual ni las decisiones del proyecto; por eso, este caso conserva solo la información documentada."
+            "El registro no detalla mi alcance individual ni las decisiones del proyecto; por eso, este caso conserva solo la información documentada.",
+            "El perfil profesional registra el proyecto como vinculado a Forlogic, pero no ofrece una descripción pública de sus funciones, tecnología o responsabilidades individuales. Esta página mantiene ese límite y no inventa una arquitectura ni un resultado para completar el relato."
           ]
         }
       ],
@@ -5886,7 +6041,8 @@
       "catalog_label": "Todos los proyectos",
       "contents_label": "En esta página",
       "closing_label": "Registro del proyecto",
-      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
+      "caption": "Ilustración editorial del caso; no es una captura del sitio ni de la aplicación."
     }
   }
 }

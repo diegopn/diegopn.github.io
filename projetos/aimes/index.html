@@ -35,10 +35,11 @@ translations:
           <p>Site enxuto para dar visibilidade à instituição e publicar notícias.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>A AIMES precisava ser encontrada nas buscas e divulgar notícias institucionais sem uma estrutura extensa.</p>
-        <h2>Minha contribuição</h2><p>Desenvolvi um site simples, com poucas páginas e uma área voltada às notícias da instituição.</p>
+        <h2>Minha contribuição</h2><p>Desenvolvi um site simples, com poucas páginas e uma área voltada às notícias da instituição.</p><p>A escolha por poucas páginas evitou uma estrutura maior do que o conteúdo disponível e abriu espaço para divulgar notícias institucionais. Assim, o site atendia às duas necessidades descritas: ser encontrado e manter informações recentes acessíveis.</p>
 
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/bazar-sao-judas-tadeu/">Bazar São Judas Tadeu</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/bazar-sao-judas-tadeu/">Bazar São Judas Tadeu</a></p></div>
       </article>
     </div>
   </section>

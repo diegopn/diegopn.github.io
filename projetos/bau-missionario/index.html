@@ -35,10 +35,11 @@ translations:
           <p>Site simples para apresentar a iniciativa, quem ela apoia e como contribuir.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site de iniciativa</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>Um missionário buscava divulgar seu projeto e explicar de forma direta o público atendido e as maneiras de ajudar.</p>
-        <h2>Minha contribuição</h2><p>Desenvolvi uma apresentação objetiva da iniciativa, com informações sobre o projeto e formas de apoio.</p>
+        <h2>Minha contribuição</h2><p>Desenvolvi uma apresentação objetiva da iniciativa, com informações sobre o projeto e formas de apoio.</p><p>A página organiza a apresentação em torno de três perguntas para visitantes: qual é a iniciativa, quem recebe apoio e como outras pessoas podem ajudar. Esse recorte mantém a comunicação direta, como pedia o projeto, sem esconder o propósito por trás de uma descrição institucional longa.</p>
 
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/ctg-brasil-colaboradores/">Colaboradores · CTG Brasil</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/ctg-brasil-colaboradores/">Colaboradores · CTG Brasil</a></p></div>
       </article>
     </div>
   </section>

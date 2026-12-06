@@ -35,10 +35,11 @@ translations:
           <p>Glossário online que apresenta ferramentas usadas por profissionais de gestão da qualidade.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Glossário</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>O projeto organizava conceitos e ferramentas de gestão da qualidade em um material de consulta para profissionais da área.</p>
-        <h2>Minha contribuição</h2><p>Contribuí para a construção do projeto digital de apresentação do glossário.</p>
+        <h2>Minha contribuição</h2><p>Contribuí para a construção do projeto digital de apresentação do glossário.</p><p>A proposta era transformar conceitos e ferramentas de gestão da qualidade em um material de consulta, com uma organização que ajudasse profissionais a localizar referências e compreender a terminologia. O escopo registrado é a construção da apresentação digital do glossário.</p>
 
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/qualicast/">Qualicast · Podcast sobre qualidade, excelência e gestão</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/qualicast/">Qualicast · Podcast sobre qualidade, excelência e gestão</a></p></div>
       </article>
     </div>
   </section>

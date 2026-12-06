@@ -35,10 +35,11 @@ translations:
           <p>Registro de um projeto chamado Wiki Qualiex associado à Forlogic Software.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Documentação</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>O perfil profissional registra a Wiki Qualiex como projeto ligado à Forlogic, sem uma descrição pública complementar.</p>
-        <h2>Minha contribuição</h2><p>O registro disponível não detalha meu escopo individual nem as decisões do projeto. Por isso, este case preserva apenas o nome e o contexto informados.</p>
+        <h2>Minha contribuição</h2><p>O registro disponível não detalha meu escopo individual nem as decisões do projeto. Por isso, este case preserva apenas o nome e o contexto informados.</p><p>O perfil profissional registra o projeto ligado à Forlogic, mas não apresenta descrição pública de funcionalidades, tecnologia ou responsabilidades individuais. Por isso, a página preserva esse limite e não inventa uma arquitetura ou um resultado para completar o relato.</p>
 
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/famintoo/">Famintoo</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/famintoo/">Famintoo</a></p></div>
       </article>
     </div>
   </section>

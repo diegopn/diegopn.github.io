@@ -35,10 +35,11 @@ translations:
           <p>Atualização de um site antigo para melhorar apresentação, estrutura e posicionamento em buscas.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>O site anterior precisava de atualização visual e estrutural. A área de atuação da clínica era bastante específica, o que também tornava a produção de conteúdo um desafio.</p>
-        <h2>Minha contribuição</h2><p>Atualizei layout e estrutura para deixar o site mais agradável e funcional, considerando a dificuldade de comunicar uma especialidade muito específica.</p>
+        <h2>Minha contribuição</h2><p>Atualizei layout e estrutura para deixar o site mais agradável e funcional, considerando a dificuldade de comunicar uma especialidade muito específica.</p><p>A especialização da clínica tornava importante apresentar os serviços com clareza sem recorrer a textos genéricos. O redesenho organizou a informação e atualizou a estrutura, buscando uma experiência funcional para quem precisava entender a oferta da clínica.</p>
         <h2>Resultado registrado</h2><p>O registro descreve um resultado satisfatório, com um site funcional e melhor preparado para buscas.</p>
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/bioin/">BioIn Biotecnologia · Controle biológico de pragas</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/bioin/">BioIn Biotecnologia · Controle biológico de pragas</a></p></div>
       </article>
     </div>
   </section>

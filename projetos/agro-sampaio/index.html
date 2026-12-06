@@ -35,10 +35,11 @@ translations:
           <p>Site de uma página para apresentar o negócio com clareza e apoiar sua divulgação.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>O site anterior estava desatualizado e tinha dificuldade para aparecer nas buscas. Como havia pouco conteúdo disponível, uma estrutura extensa não era adequada.</p>
-        <h2>Minha contribuição</h2><p>Desenvolvi uma página única com as informações necessárias para apresentar a empresa, acompanhada de trabalho de SEO.</p>
+        <h2>Minha contribuição</h2><p>Desenvolvi uma página única com as informações necessárias para apresentar a empresa, acompanhada de trabalho de SEO.</p><p>Com poucas informações disponíveis para publicar, dividir o conteúdo em várias páginas criaria seções vazias. A página única reuniu o essencial e ofereceu uma base mais coerente para buscas e campanhas, respeitando o material que a empresa podia fornecer naquele momento.</p>
         <h2>Resultado registrado</h2><p>O registro informa que o site passou a se posicionar melhor no Google e ficou preparado para campanhas digitais.</p>
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/bau-missionario/">Baú Missionário</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/bau-missionario/">Baú Missionário</a></p></div>
       </article>
     </div>
   </section>
