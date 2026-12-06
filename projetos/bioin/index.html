@@ -35,10 +35,11 @@ translations:
           <p>Site para uma startup de biotecnologia organizar e apresentar seus trabalhos com mais clareza.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>A BioIn precisava reunir de forma atraente o conteúdo dos trabalhos já realizados e facilitar a compreensão do que a startup faz.</p>
-        <h2>Minha contribuição</h2><p>Desenvolvi o site para organizar e apresentar os projetos da empresa em uma experiência mais clara para quem visita.</p>
+        <h2>Minha contribuição</h2><p>Desenvolvi o site para organizar e apresentar os projetos da empresa em uma experiência mais clara para quem visita.</p><p>Para uma startup de biotecnologia, a página precisava transformar trabalhos distintos em uma apresentação compreensível para quem ainda não conhecia a empresa. A organização dos projetos ajudava a mostrar o conjunto da atuação, sem simplificar a natureza técnica dos trabalhos.</p>
         <h2>Resultado registrado</h2><p>O resultado foi um espaço que organiza o conteúdo dos trabalhos da BioIn.</p>
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/empreiteira-rsoares/">Empreiteira R&#x27;Soares</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/empreiteira-rsoares/">Empreiteira R&#x27;Soares</a></p></div>
       </article>
     </div>
   </section>

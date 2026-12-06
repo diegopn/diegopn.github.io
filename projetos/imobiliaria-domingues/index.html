@@ -35,10 +35,11 @@ translations:
           <p>Atualização de um site imobiliário antigo para melhorar uso em dispositivos móveis e descoberta local.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -53,7 +54,7 @@ translations:
         <h2>Contexto</h2><p>O site usava tecnologias sem suporte e tinha um layout pouco responsivo e difícil de usar.</p>
         <h2>Minha contribuição</h2><p>Implementei um tema WordPress adaptado pelo designer e organizei a apresentação do conteúdo.</p>
         <h2>Resultado registrado</h2><p>O projeto levou cerca de uma semana entre adaptações visuais e desenvolvimento.</p>
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/mb-transportes/">MB Transportes</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/mb-transportes/">MB Transportes</a></p></div>
       </article>
     </div>
   </section>

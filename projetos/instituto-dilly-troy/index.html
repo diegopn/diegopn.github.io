@@ -35,10 +35,11 @@ translations:
           <p>Site alinhado à identidade visual do instituto e à experiência sofisticada que queria transmitir.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>O Instituto Dilly Troy, de odontologia e estética, precisava de uma presença digital coerente com a marca e com os serviços oferecidos.</p>
-        <h2>Minha contribuição</h2><p>Desenvolvi o site a partir da identidade visual definida para o instituto, buscando uma apresentação clara e refinada.</p>
+        <h2>Minha contribuição</h2><p>Desenvolvi o site a partir da identidade visual definida para o instituto, buscando uma apresentação clara e refinada.</p><p>A página precisava comunicar serviços odontológicos e estéticos sem perder o caráter sofisticado da marca. O trabalho partiu da identidade visual do instituto e traduziu essa direção em uma apresentação digital clara.</p>
 
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/new-plastic/">New Plastic</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/new-plastic/">New Plastic</a></p></div>
       </article>
     </div>
   </section>

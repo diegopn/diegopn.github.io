@@ -1,0 +1,37 @@
+{% assign case_id = include.case_id %}
+{% if case_id == nil or case_id == empty %}
+  {% assign case_path = page.path | split: "/" %}
+  {% assign case_id = case_path[1] %}
+{% endif %}
+{% assign evidence = site.data.project_case_evidence[case_id] %}
+{% assign lang = page.lang | default: "pt-BR" %}
+{% assign locale = "pt" %}
+{% case lang %}
+  {% when "en-US" %}
+    {% assign locale = "en" %}
+    {% assign screenshot_kicker = "REAL INTERFACE CAPTURES" %}
+    {% assign screenshot_title = "Screens from the application" %}
+  {% when "es-ES" %}
+    {% assign locale = "es" %}
+    {% assign screenshot_kicker = "CAPTURAS REALES DE LA INTERFAZ" %}
+    {% assign screenshot_title = "Pantallas de la aplicación" %}
+  {% else %}
+    {% assign screenshot_kicker = "CAPTURAS REAIS DA INTERFACE" %}
+    {% assign screenshot_title = "Telas do aplicativo" %}
+{% endcase %}
+{% if evidence.screenshots and evidence.screenshots.size > 0 %}
+  <section class="case-screenshots container" aria-labelledby="case-screenshots-title">
+    <header class="case-screenshots-heading">
+      <p class="section-index">{{ screenshot_kicker | escape }}</p>
+      <h2 id="case-screenshots-title">{{ screenshot_title | escape }}</h2>
+    </header>
+    <div class="case-screenshot-grid">
+      {% for screenshot in evidence.screenshots %}
+        <figure class="case-screenshot">
+          <img src="{{ screenshot.src | relative_url }}" alt="{{ screenshot.alt[locale] | escape }}" loading="lazy">
+          <figcaption>{{ screenshot.caption[locale] | escape }}</figcaption>
+        </figure>
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}

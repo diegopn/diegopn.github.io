@@ -35,10 +35,11 @@ translations:
           <p>Site e infraestrutura de publicação para o podcast da Forlogic sobre gestão da qualidade.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site de podcast</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -53,7 +54,7 @@ translations:
         <h2>Contexto</h2><p>O Qualicast estava começando e precisava de uma presença online e de configurações para distribuir episódios e suportar seus downloads.</p>
         <h2>Minha contribuição</h2><p>Criei um site em WordPress, configurei a distribuição no iTunes Podcasts e Blubrry, trabalhei o SEO e preparei o servidor para os arquivos dos episódios.</p>
 
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/software-calibracao/">Software de Calibração</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/software-calibracao/">Software de Calibração</a></p></div>
       </article>
     </div>
   </section>

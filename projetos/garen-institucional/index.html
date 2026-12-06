@@ -35,10 +35,11 @@ translations:
           <p>Novo site institucional em WordPress para apresentar melhor os produtos da empresa.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>A Garen precisava de uma nova presença institucional que tornasse seus produtos e informações mais fáceis de encontrar.</p>
-        <h2>Minha contribuição</h2><p>Desenvolvi o site com o designer, fiz ajustes de SEO e preparei o conteúdo em português, espanhol e inglês.</p>
+        <h2>Minha contribuição</h2><p>Desenvolvi o site com o designer, fiz ajustes de SEO e preparei o conteúdo em português, espanhol e inglês.</p><p>A apresentação precisava ajudar visitantes a encontrar produtos e informações institucionais. A preparação dos conteúdos em três idiomas também exigiu organizar a estrutura para que português, espanhol e inglês mantivessem a mesma função informativa.</p>
 
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/loja-cafe-jaguari/">Loja Café Jaguari</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/loja-cafe-jaguari/">Loja Café Jaguari</a></p></div>
       </article>
     </div>
   </section>

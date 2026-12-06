@@ -35,10 +35,11 @@ translations:
           <p>Novo site com apresentação moderna, profissional e alinhada ao perfil da empresa.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>A empresa buscava substituir o site anterior por uma apresentação mais atual e profissional.</p>
-        <h2>Minha contribuição</h2><p>Desenvolvi o site com uma linguagem visual mais sóbria e corporativa.</p>
+        <h2>Minha contribuição</h2><p>Desenvolvi o site com uma linguagem visual mais sóbria e corporativa.</p><p>A proposta visual buscou substituir uma presença antiga por uma apresentação atual e profissional. O tom mais escuro e corporativo ajudava a comunicar o perfil da empresa sem competir com a leitura das informações sobre seus serviços.</p>
         <h2>Resultado registrado</h2><p>O registro destaca uma apresentação elegante, com tom mais escuro e corporativo.</p>
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/placas-autos-blog/">Placas Autos · Blog e loja</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/placas-autos-blog/">Placas Autos · Blog e loja</a></p></div>
       </article>
     </div>
   </section>

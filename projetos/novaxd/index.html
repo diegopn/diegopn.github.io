@@ -35,10 +35,11 @@ translations:
           <p>Site de lançamento para apresentar a empresa, seus trabalhos e seus casos em um prazo curto.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -53,7 +54,7 @@ translations:
         <h2>Contexto</h2><p>A NovaXD, antes Nova 3D, precisava de um site moderno que transmitisse dinamismo e desse espaço aos principais projetos.</p>
         <h2>Minha contribuição</h2><p>Desenvolvi o site em WordPress, trabalhei o SEO e configurei o servidor AWS EC2, incluindo SSL e banco de dados.</p>
         <h2>Resultado registrado</h2><p>O layout, o site e a infraestrutura foram colocados no ar em uma semana.</p>
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/comunidade-restauracao/">Comunidade Restauração</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/comunidade-restauracao/">Comunidade Restauração</a></p></div>
       </article>
     </div>
   </section>

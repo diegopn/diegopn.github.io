@@ -35,10 +35,11 @@ translations:
           <p>Reformulação do portal institucional, migrando de uma solução em .NET para WordPress.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -53,7 +54,7 @@ translations:
         <h2>Contexto</h2><p>O portal precisava de uma apresentação mais atual e de uma estrutura mais leve para ser encontrada em buscas.</p>
         <h2>Minha contribuição</h2><p>Reformulei o site em WordPress junto à equipe, com atenção à organização do conteúdo, indexação e carregamento.</p>
         <h2>Resultado registrado</h2><p>O registro aponta melhora na indexação pelo Google e no tempo de carregamento.</p>
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/ferramentas-qualidade/">Ferramentas da Qualidade</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/ferramentas-qualidade/">Ferramentas da Qualidade</a></p></div>
       </article>
     </div>
   </section>

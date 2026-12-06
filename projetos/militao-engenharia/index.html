@@ -35,10 +35,11 @@ translations:
           <p>Site de página única que concentrou a apresentação da empresa e seu conteúdo principal.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -53,7 +54,7 @@ translations:
         <h2>Contexto</h2><p>O desenvolvimento do site havia se estendido por anos, mas o conteúdo disponível não justificava a estrutura de várias páginas originalmente imaginada.</p>
         <h2>Minha contribuição</h2><p>Reorganizei a apresentação em uma página única, reunindo as informações essenciais da empresa.</p>
         <h2>Resultado registrado</h2><p>O registro aponta uma apresentação bem resolvida e melhor posicionada no Google.</p>
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/aimes/">AIMES</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/aimes/">AIMES</a></p></div>
       </article>
     </div>
   </section>

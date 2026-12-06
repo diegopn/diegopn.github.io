@@ -35,10 +35,11 @@ translations:
           <p>Ajustes no site para aproximar a interface do que o escritório precisava e melhorar a presença em buscas.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Site institucional</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>O projeto envolveu ajustes pontuais em um site existente, com atenção a posicionamento no Google e à apresentação da interface.</p>
-        <h2>Minha contribuição</h2><p>Ajustei código e layout para apoiar o SEO e aproximar a página das expectativas do cliente.</p>
+        <h2>Minha contribuição</h2><p>Ajustei código e layout para apoiar o SEO e aproximar a página das expectativas do cliente.</p><p>Os ajustes envolveram código e apresentação visual, com atenção ao posicionamento no Google e às expectativas do cliente. O escopo é de evolução de um site existente, não de reconstrução integral.</p>
 
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/temperos-tentacoes/">Temperos &amp; Tentações</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/temperos-tentacoes/">Temperos &amp; Tentações</a></p></div>
       </article>
     </div>
   </section>

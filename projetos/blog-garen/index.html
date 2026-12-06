@@ -35,10 +35,11 @@ translations:
           <p>Redesenho do blog com melhorias de SEO e leitura dos artigos.</p>
         </div>
         <div class="case-project-visual-facts"><div><span>Projeto</span><strong>Blog</strong></div><div><span>Atuação</span><strong>Construção e evolução</strong></div></div>
-        <figcaption>Recorte do trabalho descrito no meu perfil profissional.</figcaption>
+        <figcaption>Síntese visual do estudo de caso; não é uma captura da página publicada.</figcaption>
       </figure>
     </div>
   </header>
+  {% include project-case-evidence.html %}
   <section class="case-body container" id="case-detalhes">
     <div class="case-layout">
       <aside class="case-sidebar">
@@ -51,9 +52,9 @@ translations:
       </aside>
       <article class="case-content">
         <h2>Contexto</h2><p>O projeto buscava atualizar o layout do blog e melhorar a estrutura de conteúdo para visitantes e mecanismos de busca.</p>
-        <h2>Minha contribuição</h2><p>Desenvolvi o layout com o designer, revisei títulos, subtítulos e metadados, otimizei o desempenho e reorganizei os artigos para facilitar a leitura.</p>
+        <h2>Minha contribuição</h2><p>Desenvolvi o layout com o designer, revisei títulos, subtítulos e metadados, otimizei o desempenho e reorganizei os artigos para facilitar a leitura.</p><p>A revisão combinou hierarquia editorial e aspectos técnicos: títulos, subtítulos e metadados ajudavam a descrever cada artigo, enquanto o desempenho e a organização visual davam suporte à leitura. O trabalho foi feito em parceria com o designer, sem tratar SEO como uma mudança isolada de palavras-chave.</p>
 
-        <div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/garen-institucional/">Garen · Site institucional</a></p></div>
+        {% include project-case-technologies.html %}<div class="case-callout"><p class="meta-label">Próximo estudo de caso</p><p><a class="text-link" href="/projetos/garen-institucional/">Garen · Site institucional</a></p></div>
       </article>
     </div>
   </section>
