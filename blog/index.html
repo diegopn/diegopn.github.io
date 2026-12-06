@@ -7,7 +7,7 @@ sitemap: true
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffffff" data-theme-color>
   <script>try{const savedTheme=localStorage.getItem("personal-site-theme");const darkTheme=savedTheme==="dark";document.documentElement.dataset.theme=darkTheme?"dark":"light";document.documentElement.style.colorScheme=darkTheme?"dark":"light";const themeColor=document.querySelector("[data-theme-color]");if(themeColor&&darkTheme)themeColor.content="#171827";}catch{}</script><meta name="description" content="Artigos sobre ferramentas desktop, escrita científica, ambientes reproduzíveis e Engenharia de Software."><title>Blog — Diego Pereira do Nascimento</title><link rel="icon" data-site-icon data-icon-light="/assets/icons/favicon-boina-risograph.png" data-icon-dark="/assets/icons/favicon-boina-risograph.png" href="/assets/icons/favicon-boina-risograph.png" type="image/png">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css?v=20261205-mobile-header-spacing"><script src="/assets/site.js?v=20261205-locales" defer></script>  {% include analytics.html %}
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css?v=20261205-blog-hero-illustration"><script src="/assets/site.js?v=20261205-locales" defer></script>  {% include analytics.html %}
   {% include social-meta.html %}
   <link rel="alternate" hreflang="pt-BR" href="https://diegopn.github.io/blog/"><link rel="alternate" hreflang="en" href="https://diegopn.github.io/en/blog/"><link rel="alternate" hreflang="es" href="https://diegopn.github.io/es/blog/"><link rel="alternate" hreflang="x-default" href="https://diegopn.github.io/blog/">
 </head>
@@ -21,9 +21,12 @@ sitemap: true
 </div></div></header>
 <main id="conteudo">
   <header class="blog-intro"><div class="container blog-intro-inner">
-    <p class="section-index">Blog · artigos publicados</p>
-    <h1>Ideias que nascem da prática de software</h1>
-    <p class="lead">Ferramentas, escrita científica, sistemas em uso e engenharia de software no Brasil. Cinco artigos conectam a prática de construir produtos ao mercado, às decisões técnicas e ao trabalho que mantém sistemas úteis.</p>
+    <div class="blog-intro-copy">
+      <p class="section-index">Blog · artigos publicados</p>
+      <h1>Ideias que nascem da prática de software</h1>
+      <p class="lead">Ferramentas, escrita científica, sistemas em uso e engenharia de software no Brasil. Cinco artigos conectam a prática de construir produtos ao mercado, às decisões técnicas e ao trabalho que mantém sistemas úteis.</p>
+    </div>
+    <figure class="blog-intro-visual"><img src="/assets/images/blog-overview-editorial.svg" width="680" height="470" fetchpriority="high" alt="Ilustração editorial de um artigo aberto com trechos destacados, páginas de apoio e um pequeno gráfico."><figcaption>Artigos que conectam projetos, práticas de engenharia e evidências.</figcaption></figure>
   </div></header>
   <section class="container blog-catalog" aria-labelledby="blog-catalog-title">
     <header class="blog-catalog-heading"><div><p class="section-index">05 publicações</p><h2 id="blog-catalog-title">Leia por ferramenta e tema</h2></div><p>Os artigos partem de projetos concretos e de pesquisas sobre o trabalho para explicar contexto, evidências e escolhas de engenharia.</p></header>
