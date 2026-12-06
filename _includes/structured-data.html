@@ -127,7 +127,8 @@
       "name": {{ schema_page_name | jsonify }},
       "description": {{ schema_description | jsonify }},
       "url": {{ schema_entity_url | jsonify }},
-      "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} }
+      "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} }{% if schema_article_image != "" %},
+      "image": [{{ schema_article_image | jsonify }}]{% endif %}
     }{% endif %}{% if schema_is_blog_index %},
     {
       "@type": "Blog",
