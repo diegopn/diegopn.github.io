@@ -23,6 +23,12 @@ layout: site
         </nav>
       {% endif %}
       <article class="blog-article">
+        {% if page.featured_image %}
+          <figure class="blog-figure blog-article-featured{% if page.featured_image_style == 'cover' %} blog-article-featured--cover{% endif %}">
+            <img src="{{ page.featured_image | relative_url }}" alt="{{ page.featured_image_alt | default: page.image_alt | default: page.title | escape }}" fetchpriority="high">
+            {% if page.featured_image_caption %}<figcaption>{{ page.featured_image_caption | escape }}</figcaption>{% endif %}
+          </figure>
+        {% endif %}
         {{ content }}
       </article>
     </div>

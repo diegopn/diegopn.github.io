@@ -9,6 +9,10 @@ categories: [gnome, latex]
 tags: [bellbird, gnome, latex, conversion-de-documentos, escritura-academica, software-libre]
 image: /assets/images/blog-bellbird-cover.jpg
 image_alt: "Ilustración editorial de un pájaro azul que guía distintas páginas hacia un documento académico estructurado."
+featured_image: /assets/images/blog-bellbird-cover.jpg
+featured_image_alt: "Ilustración editorial de un pájaro azul que guía distintas páginas hacia un documento académico estructurado."
+featured_image_caption: "Bellbird transforma distintas estructuras de documentos en una base LaTeX editable."
+featured_image_style: cover
 translations:
   pt: /blog/bellbird-documentos-latex/
   en: /en/blog/bellbird-document-to-latex-converter/
