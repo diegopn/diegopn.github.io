@@ -1,67 +1,54 @@
 ---
-layout: null
-title: "Mercado de engenharia de software no Brasil: dados, salários e tendências"
-description: "Um panorama do mercado de engenharia de software no Brasil, com dados de investimento, empregos, salários, adoção digital, formação e tendências."
-sitemap: true
-social_type: "article"
-published_at: 2026-12-05
-lang: "pt-BR"
+layout: localized-post
+title: "Mercado de engenharia de software no Brasil: o que os dados mostram"
+description: "Investimento cresce, empresas ampliam o uso de serviços digitais e o trabalho se espalha por vários setores. Mas tamanho de mercado, vagas e demanda por profissionais são medidas diferentes — e precisam ser lidas com cuidado."
+date: 2026-12-05
+lang: pt-BR
+permalink: /blog/mercado-engenharia-software-brasil/
+body_class: "interior-page blog-article-page blog-article-page--cobalt"
 categories: ["Engenharia de Software"]
-tags: ["mercado de engenharia de software no Brasil", "mercado de tecnologia", "empregos em tecnologia", "software", "TIC"]
-image: "/assets/images/social-preview.png"
+image: /assets/images/mercado-engenharia-software-brasil-featured.svg
+featured_image: /assets/images/mercado-engenharia-software-brasil-featured.svg
+featured_image_alt: "Empregos formais em empresas do setor TIC no Brasil, de 2023 a 2025"
+featured_image_caption: "Totais das edições anuais do Relatório Setorial Brasscom. A pequena variação visual entre barras é coerente com crescimento percentual moderado; a base de comparação e a classificação setorial devem acompanhar qualquer citação. [6][7][8]"
+featured_image_style: contain
+date_label: "5 dez 2026"
+translations:
+  pt: /blog/mercado-engenharia-software-brasil/
+  en: /en/blog/software-engineering-market-brazil/
+  es: /es/blog/mercado-ingenieria-software-brasil/
+toc:
+  - id: resumo
+    label: "Resumo do panorama"
+  - id: como-ler
+    label: "Como ler os números"
+  - id: investimento
+    label: "Investimento e dimensão"
+  - id: demanda
+    label: "Demanda digital"
+  - id: emprego
+    label: "Emprego e ocupações"
+  - id: remuneracao
+    label: "Salários e vínculos"
+  - id: territorio
+    label: "Regiões e diversidade"
+  - id: formacao
+    label: "Formação e entrada"
+  - id: trabalho
+    label: "O trabalho de engenharia"
+  - id: tendencias
+    label: "Tendências"
+  - id: leitura-pratica
+    label: "Como interpretar o mercado"
+  - id: perguntas
+    label: "Perguntas frequentes"
+  - id: fontes
+    label: "Fontes e método"
 schema_kind: blog_post
 schema_headline: "Mercado de engenharia de software no Brasil: o que os dados mostram"
+sitemap: true
 ---
-<!doctype html>
-<html lang="pt-BR"><head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff" data-theme-color>
-  <script>try{const t=localStorage.getItem("personal-site-theme")==="dark";document.documentElement.dataset.theme=t?"dark":"light";document.documentElement.style.colorScheme=t?"dark":"light";}catch{}</script>
-  <meta name="description" content="{{ page.description | escape }}">
-  <title>{{ page.title | escape }} — Blog</title>
-  <link rel="icon" href="/assets/icons/favicon-boina-risograph.png" type="image/png">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/site.css?v=20261205-blog-featured-images"><script src="/assets/site.js?v=20261206-preference-persistence" defer></script>
-  {% include analytics.html %}
-  {% include social-meta.html %}
-</head>
-<body class="interior-page blog-article-page blog-article-page--cobalt"><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-<header class="site-header" data-site-header><div class="header-top"><div class="container header-inner">
-  <a class="brand" href="/" aria-label="Diego Pereira do Nascimento, início"><img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt=""><span class="brand-copy"><span class="brand-name">Diego Pereira do Nascimento</span><span class="brand-role">Engenharia de Software</span></span></a>
-  <div class="header-controls"><nav class="primary-nav" id="primary-navigation" data-primary-navigation aria-label="Navegação principal"><a data-site-link href="/curriculo/">Currículo</a><a data-site-link href="/projetos/">Projetos</a><a data-site-link href="/pesquisa/">Pesquisa</a><a data-site-link href="/blog/">Blog</a><a class="nav-contact" data-site-link href="/#contato">Contato</a></nav>
-  <nav class="language-switch" aria-label="Idioma do site"><span class="language-option is-current" aria-current="page" lang="pt-BR">PT</span><a class="language-option" href="/es/" data-language-choice="es" lang="es" aria-label="Español">ES</a><a class="language-option" href="/en/" data-language-choice="en" lang="en" aria-label="English">EN</a></nav>
-  <button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema claro e escuro" aria-pressed="false" title="Ativar modo escuro"><svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.6 8.6 0 0 1 8.6 3.8a8.7 8.7 0 1 0 11.6 11.6Z"/></svg><svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2.2M12 19.8V22M4.93 4.93l1.56 1.56m11.02 11.02 1.56 1.56M2 12h2.2m15.6 0H22M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56"/></svg></button>
-  <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu de navegação" data-menu-toggle><span class="mobile-menu-icon" aria-hidden="true"></span><span class="mobile-menu-label" data-menu-label>Menu</span></button></div>
-</div></div></header>
-<main id="conteudo">
-  <header class="blog-article-intro blog-article-intro--cobalt"><div class="container blog-article-intro-inner">
-    <p class="section-index">MERCADO DE TECNOLOGIA · BRASIL</p>
-    <h1>Mercado de engenharia de software no Brasil: o que os dados mostram</h1>
-    <p class="lead">Investimento cresce, empresas ampliam o uso de serviços digitais e o trabalho se espalha por vários setores. Mas tamanho de mercado, vagas e demanda por profissionais são medidas diferentes — e precisam ser lidas com cuidado.</p>
-    <div class="blog-post-meta"><time datetime="2026-12-05">5 dez 2026</time><span>Mercado de trabalho · Engenharia de Software</span><span>Leitura: 28 min</span></div>
-  </div></header>
-  <section class="container blog-reading-section"><div class="blog-reading-layout">
-    <nav class="blog-toc" aria-label="Navegação neste artigo"><p class="meta-label">Neste texto</p><ol>
-      <li><a href="#resumo">Resumo do panorama</a></li><li><a href="#como-ler">Como ler os números</a></li><li><a href="#investimento">Investimento e dimensão</a></li><li><a href="#demanda">Demanda digital</a></li><li><a href="#emprego">Emprego e ocupações</a></li><li><a href="#remuneracao">Salários e vínculos</a></li><li><a href="#territorio">Regiões e diversidade</a></li><li><a href="#formacao">Formação e entrada</a></li><li><a href="#trabalho">O trabalho de engenharia</a></li><li><a href="#tendencias">Tendências</a></li><li><a href="#leitura-pratica">Como interpretar o mercado</a></li><li><a href="#perguntas">Perguntas frequentes</a></li><li><a href="#fontes">Fontes e método</a></li>
-    </ol></nav>
-    <article class="blog-article">
-      <figure class="blog-figure blog-article-featured blog-figure--wide">
-        <svg viewBox="0 0 760 340" width="100%" height="340" role="img" aria-labelledby="employment-title employment-desc">
-          <title id="employment-title">Empregos formais em empresas do setor TIC no Brasil, de 2023 a 2025</title>
-          <desc id="employment-desc">O total informado foi de 1.184.140 vínculos em 2023, 1.217.068 em 2024 e 1.239.078 em 2025. A escala vertical começa em zero.</desc>
-          <rect x="0" y="0" width="760" height="340" fill="var(--riso-wash)"/>
-          <text x="24" y="32" fill="var(--riso-cobalt-deep)" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">VÍNCULOS FORMAIS EM EMPRESAS DO SETOR TIC</text>
-          <line x1="90" y1="270" x2="710" y2="270" stroke="var(--riso-line)"/><line x1="90" y1="210" x2="710" y2="210" stroke="var(--riso-line)"/><line x1="90" y1="150" x2="710" y2="150" stroke="var(--riso-line)"/><line x1="90" y1="90" x2="710" y2="90" stroke="var(--riso-line)"/>
-          <text x="25" y="274" fill="var(--riso-muted)" font-family="IBM Plex Sans, sans-serif" font-size="12">0</text><text x="14" y="214" fill="var(--riso-muted)" font-family="IBM Plex Sans, sans-serif" font-size="12">400 mil</text><text x="14" y="154" fill="var(--riso-muted)" font-family="IBM Plex Sans, sans-serif" font-size="12">800 mil</text><text x="8" y="94" fill="var(--riso-muted)" font-family="IBM Plex Sans, sans-serif" font-size="12">1,2 mi</text>
-          <rect x="170" y="92" width="100" height="178" fill="var(--riso-cobalt)"/><rect x="350" y="87" width="100" height="183" fill="var(--riso-coral-action)"/><rect x="530" y="84" width="100" height="186" fill="var(--riso-lilac)"/>
-          <text x="172" y="78" fill="var(--riso-ink)" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">1.184.140</text><text x="352" y="73" fill="var(--riso-ink)" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">1.217.068</text><text x="532" y="70" fill="var(--riso-ink)" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">1.239.078</text>
-          <text x="201" y="294" fill="var(--riso-muted)" font-family="IBM Plex Sans, sans-serif" font-size="13">2023</text><text x="381" y="294" fill="var(--riso-muted)" font-family="IBM Plex Sans, sans-serif" font-size="13">2024</text><text x="561" y="294" fill="var(--riso-muted)" font-family="IBM Plex Sans, sans-serif" font-size="13">2025</text>
-          <text x="90" y="324" fill="var(--riso-muted)" font-family="IBM Plex Sans, sans-serif" font-size="12">Escala começa em zero · contagem de vínculos, não de pessoas únicas ou vagas anunciadas</text>
-        </svg>
-        <figcaption>Totais das edições anuais do Relatório Setorial Brasscom. A pequena variação visual entre barras é coerente com crescimento percentual moderado; a base de comparação e a classificação setorial devem acompanhar qualquer citação. [6][7][8]</figcaption>
-      </figure>
-      <p class="blog-opening">A pergunta “como está o mercado de engenharia de software no Brasil?” parece pedir um número simples: quantos bilhões movimenta o setor, quantas vagas existem ou quanto ganha uma pessoa desenvolvedora. Não há, porém, um indicador único que responda tudo isso.</p>
+<p class="blog-opening">A pergunta “como está o mercado de engenharia de software no Brasil?” parece pedir um número simples: quantos bilhões movimenta o setor, quantas vagas existem ou quanto ganha uma pessoa desenvolvedora. Não há, porém, um indicador único que responda tudo isso.</p>
       <p>O mercado é formado por empresas de tecnologia, bancos, varejistas, indústrias, governos e organizações que desenvolvem software para operar o próprio negócio; inclui quem cria produto, quem integra sistemas, quem mantém plataformas e quem trabalha em funções digitais dentro de empresas de outros setores.</p>
       <p>Este panorama reúne relatórios setoriais, estatísticas de emprego formal, pesquisas sobre adoção digital, estudos acadêmicos e cobertura jornalística. A análise prioriza informações publicadas até dezembro de 2026 e separa observações de previsões.</p>
       <p>O objetivo não é contar vagas disponíveis em tempo real — as fontes não permitem isso —, mas explicar que sinais são sólidos, quais são limitados e como eles ajudam a compreender oportunidades e mudanças na profissão.</p>
@@ -419,9 +406,3 @@ schema_headline: "Mercado de engenharia de software no Brasil: o que os dados mo
         <li><a href="https://www.iso.org/standard/90219.html" target="_blank" rel="noreferrer">ISO/IEC/IEEE 12207:2026. Systems and software engineering — Software life cycle processes.</a> Definição de processos de ciclo de vida de software.</li>
         <li><a href="https://www.computer.org/education/bodies-of-knowledge/software-engineering" target="_blank" rel="noreferrer">IEEE Computer Society. Guide to the Software Engineering Body of Knowledge (SWEBOK), versão 4.0a.</a> Referência de áreas de conhecimento profissional.</li>
       </ol></section>
-
-    </article>
-  </div></section>
-</main>
-<footer class="site-footer"><div class="container"><div class="footer-main"><div class="footer-note"><a class="footer-brand" href="/" aria-label="Início"><img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt=""><span><strong>Diego Pereira do Nascimento</strong><small>Engenharia de Software</small></span></a><p>Aplicações, sistemas e pesquisa em Engenharia de Software.</p></div><nav class="footer-links" aria-label="Links do rodapé"><a href="/projetos/">Projetos</a><a href="/pesquisa/">Pesquisa</a><a href="/blog/">Blog</a><a href="/curriculo/">Currículo</a><a href="/#contato">Contato</a><a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a><a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a><a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a><a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a></nav></div><div class="footer-bottom"><p>© <span data-year>2026</span> Diego Pereira do Nascimento</p><p>Engenharia de Software</p></div></div></footer>
-</body></html>

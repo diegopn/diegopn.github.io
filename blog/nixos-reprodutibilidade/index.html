@@ -1,27 +1,38 @@
 ---
-layout: null
-title: "NixOS, reprodutibilidade e gestão declarativa — Blog"
-description: "A história do NixOS, da pesquisa sobre implantação de software à configuração declarativa de um sistema reconstruível."
-sitemap: true
-social_type: "article"
-published_at: 2026-08-16
+layout: localized-post
+title: "NixOS, reprodutibilidade e gestão declarativa"
+description: "Da pesquisa sobre implantação de software à distribuição que descreve e reconstrói o sistema a partir de uma configuração."
+date: 2026-08-16
+lang: pt-BR
+permalink: /blog/nixos-reprodutibilidade/
+body_class: "interior-page blog-article-page blog-article-page--nixos"
+categories: ["engenharia-de-software"]
+image: /assets/images/nixos-system-flow.svg
+featured_image: /assets/images/nixos-system-flow.svg
+featured_image_alt: "Diagrama do NixOS: uma configuração declarativa é avaliada e construída em caminhos do Nix store para formar uma geração ativa que pode ser revertida."
+featured_image_caption: "A configuração descreve o estado desejado; Nix constrói uma geração que pode ser ativada e, depois, revertida."
+featured_image_style: contain
+date_label: "16 ago 2026"
+translations:
+  pt: /blog/nixos-reprodutibilidade/
+  en: /en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/
+  es: /es/blog/nixos-reproducibilidad/
+toc:
+  - id: origem
+    label: "A pergunta original"
+  - id: historia
+    label: "Marcos históricos"
+  - id: funcionamento
+    label: "Como funciona"
+  - id: implicacoes
+    label: "Desenvolvimento"
+  - id: limites
+    label: "Limites e custos"
 schema_kind: blog_post
-lang: "pt-BR"
-featured_image: "/assets/images/nixos-system-flow.svg"
+schema_headline: "NixOS, reprodutibilidade e gestão declarativa"
+sitemap: true
 ---
-<!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffffff" data-theme-color><script>try{const t=localStorage.getItem("personal-site-theme")==="dark";document.documentElement.dataset.theme=t?"dark":"light";document.documentElement.style.colorScheme=t?"dark":"light";}catch{}</script><meta name="description" content="A história do NixOS, da pesquisa sobre implantação de software à configuração declarativa de um sistema reconstruível."><title>NixOS, reprodutibilidade e gestão declarativa — Blog</title><link rel="icon" href="/assets/icons/favicon-boina-risograph.png" type="image/png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css?v=20261205-blog-featured-images"><script src="/assets/site.js?v=20261206-preference-persistence" defer></script>  {% include analytics.html %}
-  {% include social-meta.html %}
-</head>
-<body class="interior-page blog-article-page blog-article-page--nixos"><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-<header class="site-header" data-site-header><div class="header-top"><div class="container header-inner"><a class="brand" href="/" aria-label="Diego Pereira do Nascimento, início"><img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt=""><span class="brand-copy"><span class="brand-name">Diego Pereira do Nascimento</span><span class="brand-role">Engenharia de Software</span></span></a><div class="header-controls"><nav class="primary-nav" id="primary-navigation" data-primary-navigation aria-label="Navegação principal"><a data-site-link href="/curriculo/">Currículo</a><a data-site-link href="/projetos/">Projetos</a><a data-site-link href="/pesquisa/">Pesquisa</a><a data-site-link href="/blog/">Blog</a><a class="nav-contact" data-site-link href="/#contato">Contato</a></nav><nav class="language-switch" aria-label="Idioma do site"><span class="language-option is-current" aria-current="page" lang="pt-BR">PT</span><a class="language-option" href="/es/" data-language-choice="es" lang="es" aria-label="Español">ES</a><a class="language-option" href="/en/" data-language-choice="en" lang="en" aria-label="English">EN</a></nav><button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema claro e escuro" aria-pressed="false" title="Ativar modo escuro"><svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.6 8.6 0 0 1 8.6 3.8a8.7 8.7 0 1 0 11.6 11.6Z"/></svg><svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2m17.6 0H22"/></svg></button><button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu de navegação" data-menu-toggle><span class="mobile-menu-icon" aria-hidden="true"></span><span class="mobile-menu-label" data-menu-label>Menu</span></button></div></div></div></header>
-<main id="conteudo">
-  <header class="blog-article-intro blog-article-intro--lilac"><div class="container blog-article-intro-inner"><p class="section-index">LINUX · AMBIENTES REPRODUZÍVEIS</p><h1>NixOS, reprodutibilidade e gestão declarativa</h1><p class="lead">Da pesquisa sobre implantação de software à distribuição que descreve e reconstrói o sistema a partir de uma configuração.</p><div class="blog-post-meta"><time datetime="2026-08-16">16 ago 2026</time><span>NixOS · ambientes reproduzíveis</span><span>Leitura: 9 min</span></div></div></header>
-  <section class="container blog-reading-section"><div class="blog-reading-layout">
-    <nav class="blog-toc" aria-label="Navegação neste artigo"><p class="meta-label">Neste texto</p><ol><li><a href="#origem">A pergunta original</a></li><li><a href="#historia">Marcos históricos</a></li><li><a href="#funcionamento">Como funciona</a></li><li><a href="#implicacoes">Desenvolvimento</a></li><li><a href="#limites">Limites e custos</a></li></ol></nav>
-    <article class="blog-article">
-      <figure class="blog-figure blog-article-featured"><img src="/assets/images/nixos-system-flow.svg" alt="Diagrama do NixOS: uma configuração declarativa é avaliada e construída em caminhos do Nix store para formar uma geração ativa que pode ser revertida." fetchpriority="high"><figcaption>A configuração descreve o estado desejado; Nix constrói uma geração que pode ser ativada e, depois, revertida.</figcaption></figure>
-      <p class="blog-opening">NixOS não começou como uma coleção de opções de sistema. Sua história começa numa pergunta sobre implantação de software: como tornar dependências e atualizações previsíveis quando máquinas acumulam estado? A resposta foi evoluindo do gerenciador Nix para uma distribuição Linux cuja configuração completa pode ser descrita e reconstruída.</p>
+<p class="blog-opening">NixOS não começou como uma coleção de opções de sistema. Sua história começa numa pergunta sobre implantação de software: como tornar dependências e atualizações previsíveis quando máquinas acumulam estado? A resposta foi evoluindo do gerenciador Nix para uma distribuição Linux cuja configuração completa pode ser descrita e reconstruída.</p>
       <h2 id="origem">A pergunta sobre implantação</h2>
       <p>Em sistemas tradicionais, a instalação e a atualização costumam alterar o estado existente por meio de operações sucessivas.</p>
       <p>Se uma dependência muda ou uma etapa falha, o resultado pode depender do histórico específico daquela máquina. O trabalho inicial do Nix investigou outra abordagem: tratar construção e implantação como partes de uma mesma descrição, em vez de uma sequência de mutações difíceis de repetir.</p>
@@ -47,8 +58,3 @@ featured_image: "/assets/images/nixos-system-flow.svg"
       <p>Por isso, NixOS é interessante não por prometer que toda máquina será idêntica, mas por tornar mais visível como um sistema foi composto. A pessoa consegue revisar a especificação, reconstruir gerações e entender melhor de onde vêm os componentes — com as ressalvas de entradas não fixadas e serviços que permanecem externos.</p>
       <section class="blog-sources" aria-labelledby="nixos-sources-title"><h2 id="nixos-sources-title">Fontes para continuar</h2><ul><li><a href="https://nixos.org/research/" target="_blank" rel="noreferrer">Publicações científicas sobre Nix e NixOS</a></li><li><a href="https://nixos.org/~eelco/pubs/nspfssd-lisa2004-final.pdf" target="_blank" rel="noreferrer">Artigo sobre implantação segura com Nix (2004)</a></li><li><a href="https://nixos.org/~eelco/pubs/nixos-icfp2008-final.pdf" target="_blank" rel="noreferrer">Artigo sobre NixOS como distribuição funcional (2008)</a></li><li><a href="https://nixos.org/blog/announcements/2013/" target="_blank" rel="noreferrer">Arquivo oficial de anúncios de 2013</a></li><li><a href="https://nixos.org/blog/announcements/2015/nixos-foundation/" target="_blank" rel="noreferrer">Anúncio da NixOS Foundation (2015)</a></li></ul></section>
       <aside class="blog-related"><p class="meta-label">Explore o sistema</p><p><a href="https://nixos.org/" target="_blank" rel="noreferrer">Site oficial do NixOS <span aria-hidden="true">↗</span></a></p></aside>
-    </article>
-  </div></section>
-</main>
-<footer class="site-footer"><div class="container"><div class="footer-main"><div class="footer-note"><a class="footer-brand" href="/" aria-label="Início"><img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt=""><span><strong>Diego Pereira do Nascimento</strong><small>Engenharia de Software</small></span></a><p>Aplicações, sistemas e pesquisa em Engenharia de Software.</p></div><nav class="footer-links" aria-label="Links do rodapé"><a href="/projetos/">Projetos</a><a href="/pesquisa/">Pesquisa</a><a href="/blog/">Blog</a><a href="/curriculo/">Currículo</a><a href="/#contato">Contato</a><a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a><a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a><a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a><a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a></nav></div><div class="footer-bottom"><p>© <span data-year>2026</span> Diego Pereira do Nascimento</p><p>Engenharia de Software</p></div></div></footer>
-</body></html>

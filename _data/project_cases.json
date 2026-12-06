@@ -1,0 +1,1802 @@
+{
+  "potoo": {
+    "en-US": {
+      "title": "Potoo IDE",
+      "kicker": "Desktop application · programming education",
+      "lead": "A desktop IDE for students and teachers to explore programming logic through Portugol, VisuAlg, and other educational languages.",
+      "image": "/assets/images/potoo-flow.svg",
+      "image_alt": "Potoo IDE project image",
+      "caption": "The image shows the project or organization connected to this work.",
+      "visual_label": "Desktop application · programming education",
+      "visual_title": "Potoo IDE",
+      "visual_note": "A desktop IDE for students and teachers to explore programming logic through Portugol, VisuAlg, and other educational languages.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Project and engineering"
+        },
+        {
+          "label": "Technology",
+          "value": "Rust · GTK · Relm4"
+        },
+        {
+          "label": "Status",
+          "value": "Public releases and documentation"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Problem and context",
+          "paragraphs": [
+            "Educational languages have different syntax and rules. Potoo brings them into one desktop workflow while keeping each dialect explicit, so learners can understand how a program behaves in its chosen language."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribution and decisions",
+          "paragraphs": [
+            "I built the IDE and its interpreter integrations. The interface connects editing, execution, and output; the interpreters remain in separate repositories with their own grammars and behavior."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Evidence and limits",
+          "paragraphs": [
+            "The project has public source code, documentation, a website, and releases. Its catalog distinguishes available integrations from languages still under evaluation; it does not promise identical support for every dialect."
+          ]
+        }
+      ],
+      "project_url": "https://diegopn.github.io/potoo-site/",
+      "repo_url": "https://github.com/diegopn/potoo-ide",
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Open project site",
+      "contents_label": "On this page",
+      "resource_url": "https://github.com/diegopn/potoo-ide",
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Potoo IDE",
+      "kicker": "Aplicación de escritorio · educación en programación",
+      "lead": "Un IDE de escritorio para que estudiantes y docentes exploren lógica de programación con Portugol, VisuAlg y otros lenguajes educativos.",
+      "image": "/assets/images/potoo-flow.svg",
+      "image_alt": "Potoo IDE project image",
+      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "visual_label": "Aplicación de escritorio · educación en programación",
+      "visual_title": "Potoo IDE",
+      "visual_note": "Un IDE de escritorio para que estudiantes y docentes exploren lógica de programación con Portugol, VisuAlg y otros lenguajes educativos.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Proyecto e ingeniería"
+        },
+        {
+          "label": "Tecnología",
+          "value": "Rust · GTK · Relm4"
+        },
+        {
+          "label": "Estado",
+          "value": "Versiones y documentación públicas"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Problema y contexto",
+          "paragraphs": [
+            "Los lenguajes educativos tienen sintaxis y reglas diferentes. Potoo los reúne en un flujo de escritorio y mantiene explícito cada dialecto para que se comprenda cómo se comporta un programa en el lenguaje elegido."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribución y decisiones",
+          "paragraphs": [
+            "Desarrollé el IDE y sus integraciones con intérpretes. La interfaz conecta edición, ejecución y resultado; los intérpretes siguen en repositorios separados con sus propias gramáticas y comportamientos."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Evidencias y límites",
+          "paragraphs": [
+            "El proyecto tiene código, documentación, sitio y versiones públicas. El catálogo distingue integraciones disponibles de lenguajes en evaluación; no promete el mismo soporte para todos los dialectos."
+          ]
+        }
+      ],
+      "project_url": "https://diegopn.github.io/potoo-site/",
+      "repo_url": "https://github.com/diegopn/potoo-ide",
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Abrir sitio del proyecto",
+      "contents_label": "En esta página",
+      "resource_url": "https://github.com/diegopn/potoo-ide",
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "ovenbird": {
+    "en-US": {
+      "title": "Ovenbird",
+      "kicker": "Desktop application · scientific writing",
+      "lead": "A native GNOME workspace for writing LaTeX, organizing references, compiling documents, and reviewing the resulting PDF.",
+      "image": "/assets/images/ovenbird-editor.png",
+      "image_alt": "Ovenbird project image",
+      "caption": "The image shows the project or organization connected to this work.",
+      "visual_label": "Desktop application · scientific writing",
+      "visual_title": "Ovenbird",
+      "visual_note": "A native GNOME workspace for writing LaTeX, organizing references, compiling documents, and reviewing the resulting PDF.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Project and development"
+        },
+        {
+          "label": "Platform",
+          "value": "Rust · GTK · Libadwaita"
+        },
+        {
+          "label": "Workflow",
+          "value": "Write · compile · review"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Problem and context",
+          "paragraphs": [
+            "A LaTeX workflow often spans an editor, terminal, bibliography manager, and PDF viewer. Ovenbird brings these tasks together while keeping project files portable and familiar."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Engineering decisions",
+          "paragraphs": [
+            "Documents remain ordinary `.tex` files. Code and visual editing work on the same document, references stay in a local BibTeX library, and the application uses TeX tools available on the computer."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Limits and result",
+          "paragraphs": [
+            "Compilation still depends on an installed TeX distribution and packages. The project coordinates writing and review; it does not hide setup requirements or remove the need to check the generated PDF."
+          ]
+        }
+      ],
+      "project_url": "https://diegopn.github.io/ovenbird-site/",
+      "repo_url": "https://github.com/diegopn/ovenbird",
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Open project site",
+      "contents_label": "On this page",
+      "resource_url": "https://github.com/diegopn/ovenbird",
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Ovenbird",
+      "kicker": "Aplicación de escritorio · escritura científica",
+      "lead": "Un entorno nativo para GNOME para escribir en LaTeX, organizar referencias, compilar documentos y revisar el PDF resultante.",
+      "image": "/assets/images/ovenbird-editor.png",
+      "image_alt": "Ovenbird project image",
+      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "visual_label": "Aplicación de escritorio · escritura científica",
+      "visual_title": "Ovenbird",
+      "visual_note": "Un entorno nativo para GNOME para escribir en LaTeX, organizar referencias, compilar documentos y revisar el PDF resultante.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Proyecto y desarrollo"
+        },
+        {
+          "label": "Plataforma",
+          "value": "Rust · GTK · Libadwaita"
+        },
+        {
+          "label": "Flujo",
+          "value": "Escribir · compilar · revisar"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Problema y contexto",
+          "paragraphs": [
+            "Un flujo de LaTeX suele combinar editor, terminal, gestor bibliográfico y visor de PDF. Ovenbird reúne estas tareas y mantiene los archivos del proyecto portátiles y familiares."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Decisiones de ingeniería",
+          "paragraphs": [
+            "Los documentos siguen siendo archivos `.tex`. La edición de código y visual actúa sobre el mismo documento, las referencias quedan en una biblioteca BibTeX local y la aplicación usa las herramientas TeX instaladas."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Límites y resultado",
+          "paragraphs": [
+            "La compilación depende de una distribución TeX y de los paquetes disponibles. El proyecto coordina escritura y revisión, pero no oculta los requisitos de instalación ni la necesidad de revisar el PDF generado."
+          ]
+        }
+      ],
+      "project_url": "https://diegopn.github.io/ovenbird-site/",
+      "repo_url": "https://github.com/diegopn/ovenbird",
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Abrir sitio del proyecto",
+      "contents_label": "En esta página",
+      "resource_url": "https://github.com/diegopn/ovenbird",
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "bellbird": {
+    "en-US": {
+      "title": "Bellbird",
+      "kicker": "Desktop application · document conversion",
+      "lead": "A local GNOME application that converts existing documents into structured, editable LaTeX for review and continued work.",
+      "image": "/assets/images/bellbird-editor.png",
+      "image_alt": "Bellbird project image",
+      "caption": "The image shows the project or organization connected to this work.",
+      "visual_label": "Desktop application · document conversion",
+      "visual_title": "Bellbird",
+      "visual_note": "A local GNOME application that converts existing documents into structured, editable LaTeX for review and continued work.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Project and development"
+        },
+        {
+          "label": "Platform",
+          "value": "Rust · GTK · Libadwaita"
+        },
+        {
+          "label": "Processing",
+          "value": "Local processing"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Problem and context",
+          "paragraphs": [
+            "Starting LaTeX from scratch can be a barrier when source material already exists in another format. Bellbird creates an editable LaTeX draft from supported local documents."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "How it works",
+          "paragraphs": [
+            "The user opens a file, chooses a conversion profile, and reviews the generated source. Supported inputs include common office, web, markup, and text formats; templates apply when the source contains enough structure."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Output limits",
+          "paragraphs": [
+            "Conversion cannot infer every layout choice or recover every embedded object. Tables, citations, and styles may need manual review. Bellbird generates LaTeX source; it does not compile a PDF or promise a perfect replica."
+          ]
+        }
+      ],
+      "project_url": "https://diegopn.github.io/bellbird-site/",
+      "repo_url": "https://github.com/diegopn/bellbird",
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Open project site",
+      "contents_label": "On this page",
+      "resource_url": "https://github.com/diegopn/bellbird",
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Bellbird",
+      "kicker": "Aplicación de escritorio · conversión de documentos",
+      "lead": "Una aplicación local para GNOME que convierte documentos existentes en LaTeX estructurado y editable para revisar y continuar el trabajo.",
+      "image": "/assets/images/bellbird-editor.png",
+      "image_alt": "Bellbird project image",
+      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "visual_label": "Aplicación de escritorio · conversión de documentos",
+      "visual_title": "Bellbird",
+      "visual_note": "Una aplicación local para GNOME que convierte documentos existentes en LaTeX estructurado y editable para revisar y continuar el trabajo.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Proyecto y desarrollo"
+        },
+        {
+          "label": "Plataforma",
+          "value": "Rust · GTK · Libadwaita"
+        },
+        {
+          "label": "Procesamiento",
+          "value": "Procesamiento local"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Problema y contexto",
+          "paragraphs": [
+            "Empezar en LaTeX puede ser una barrera cuando el material ya existe en otro formato. Bellbird crea un borrador editable a partir de documentos locales compatibles."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Cómo funciona",
+          "paragraphs": [
+            "La persona abre un archivo, elige un perfil de conversión y revisa el código generado. Se admiten formatos comunes de oficina, web, marcado y texto; las plantillas se aplican cuando el origen aporta estructura suficiente."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Límites de salida",
+          "paragraphs": [
+            "La conversión no infiere todas las decisiones de diseño ni recupera todos los objetos incrustados. Tablas, citas y estilos pueden requerir revisión. Bellbird genera LaTeX; no compila PDF ni garantiza una réplica perfecta."
+          ]
+        }
+      ],
+      "project_url": "https://diegopn.github.io/bellbird-site/",
+      "repo_url": "https://github.com/diegopn/bellbird",
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Abrir sitio del proyecto",
+      "contents_label": "En esta página",
+      "resource_url": "https://github.com/diegopn/bellbird",
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "inteli": {
+    "en-US": {
+      "title": "Institute of Technology and Leadership (Inteli)",
+      "kicker": "Web platform · education",
+      "lead": "Technical coordination for WordPress initiatives at an education institution, with attention to performance, maintainability, and team needs.",
+      "image": "/assets/logos/clients/inteli.svg",
+      "image_alt": "Institute of Technology and Leadership (Inteli) project image",
+      "caption": "The image shows the project or organization connected to this work.",
+      "visual_label": "Web platform · education",
+      "visual_title": "Institute of Technology and Leadership (Inteli)",
+      "visual_note": "Technical coordination for WordPress initiatives at an education institution, with attention to performance, maintainability, and team needs.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Senior WordPress developer"
+        },
+        {
+          "label": "Period",
+          "value": "2025–present"
+        },
+        {
+          "label": "Contribution",
+          "value": "Technical coordination"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context",
+          "paragraphs": [
+            "The institutional website supports programs, services, and information that evolve over time. The work takes place within a team and across existing WordPress projects."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I coordinate technical activities, help teams evaluate implementation choices, and support platform evolution. Performance and scalability matter alongside editorial and institutional needs."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Scope",
+          "paragraphs": [
+            "This case documents technical coordination and platform evolution. It does not attribute the entire website or institutional product decisions to one person; the live site may have changed since the work."
+          ]
+        }
+      ],
+      "project_url": "https://inteli.edu.br/",
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Visit current site",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Instituto de Tecnología y Liderazgo (Inteli)",
+      "kicker": "Plataforma web · educación",
+      "lead": "Coordinación técnica de iniciativas WordPress en una institución educativa, con atención al rendimiento, mantenimiento y necesidades de los equipos.",
+      "image": "/assets/logos/clients/inteli.svg",
+      "image_alt": "Instituto de Tecnología y Liderazgo (Inteli) project image",
+      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "visual_label": "Plataforma web · educación",
+      "visual_title": "Instituto de Tecnología y Liderazgo (Inteli)",
+      "visual_note": "Coordinación técnica de iniciativas WordPress en una institución educativa, con atención al rendimiento, mantenimiento y necesidades de los equipos.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Desarrollador WordPress sénior"
+        },
+        {
+          "label": "Periodo",
+          "value": "2025–actualidad"
+        },
+        {
+          "label": "Aporte",
+          "value": "Coordinación técnica"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto",
+          "paragraphs": [
+            "El sitio institucional reúne programas, servicios e información que evolucionan con la organización. El trabajo ocurre en equipo y abarca proyectos WordPress existentes."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Coordino actividades técnicas, ayudo a evaluar decisiones de implementación y apoyo la evolución de la plataforma. El rendimiento y la escalabilidad se equilibran con necesidades editoriales e institucionales."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Alcance",
+          "paragraphs": [
+            "Este caso describe coordinación técnica y evolución de la plataforma. No atribuye todo el sitio ni las decisiones de producto a una sola persona; el sitio actual puede haber cambiado."
+          ]
+        }
+      ],
+      "project_url": "https://inteli.edu.br/",
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Visitar el sitio actual",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "defensoria-mg": {
+    "en-US": {
+      "title": "Public Defender’s Office of Minas Gerais portal",
+      "kicker": "Public service · institutional portal",
+      "lead": "A team-led delivery for a new public-service portal, with specific requirements and dependencies on internal APIs.",
+      "image": "/assets/logos/clients/defensoria-mg.png",
+      "image_alt": "Public Defender’s Office of Minas Gerais portal project image",
+      "caption": "The image shows the project or organization connected to this work.",
+      "visual_label": "Public service · institutional portal",
+      "visual_title": "Public Defender’s Office of Minas Gerais portal",
+      "visual_note": "A team-led delivery for a new public-service portal, with specific requirements and dependencies on internal APIs.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Led the development team"
+        },
+        {
+          "label": "Engagement",
+          "value": "Jan–May 2025 · Stefanini Brasil"
+        },
+        {
+          "label": "Platform",
+          "value": "WordPress · internal APIs"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context",
+          "paragraphs": [
+            "The Public Defender’s Office of Minas Gerais needed a new portal for public services and institutional information, with requirements shaped by its service context."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Leadership and delivery",
+          "paragraphs": [
+            "I led the development team during delivery, coordinating implementation work and alignment with requirements. The project included dependencies on internal APIs."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Limits",
+          "paragraphs": [
+            "This account focuses on the public-facing work and my team leadership. Internal API details are not disclosed, and the current portal may differ from the version delivered during the project."
+          ]
+        }
+      ],
+      "project_url": "https://defensoria.mg.def.br/",
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Visit current site",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Portal de la Defensoría Pública de Minas Gerais",
+      "kicker": "Servicio público · portal institucional",
+      "lead": "Entrega liderada por un equipo para un nuevo portal de servicio público, con requisitos específicos y dependencias de API internas.",
+      "image": "/assets/logos/clients/defensoria-mg.png",
+      "image_alt": "Portal de la Defensoría Pública de Minas Gerais project image",
+      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "visual_label": "Servicio público · portal institucional",
+      "visual_title": "Portal de la Defensoría Pública de Minas Gerais",
+      "visual_note": "Entrega liderada por un equipo para un nuevo portal de servicio público, con requisitos específicos y dependencias de API internas.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Lideré el equipo de desarrollo"
+        },
+        {
+          "label": "Periodo y empresa",
+          "value": "ene–may 2025 · Stefanini Brasil"
+        },
+        {
+          "label": "Plataforma",
+          "value": "WordPress · API internas"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto",
+          "paragraphs": [
+            "La Defensoría Pública de Minas Gerais necesitaba un nuevo portal para servicios e información institucional, con requisitos propios de su contexto de atención pública."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Liderazgo y entrega",
+          "paragraphs": [
+            "Lideré al equipo de desarrollo, coordinando la implementación y su alineación con los requisitos. El proyecto dependía también de API internas."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Límites",
+          "paragraphs": [
+            "Este relato se concentra en el trabajo público y en mi liderazgo del equipo. No incluye detalles de API internas y el portal actual puede diferir de la versión entregada."
+          ]
+        }
+      ],
+      "project_url": "https://defensoria.mg.def.br/",
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Visitar el sitio actual",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "neon": {
+    "en-US": {
+      "title": "Neon Aprenda",
+      "kicker": "Digital product · financial education",
+      "lead": "A financial education portal for news and guidance, where content operations and platform quality meet audience needs.",
+      "image": "/assets/logos/clients/neon.svg",
+      "image_alt": "Neon Aprenda project image",
+      "caption": "The image shows the project or organization connected to this work.",
+      "visual_label": "Digital product · financial education",
+      "visual_title": "Neon Aprenda",
+      "visual_note": "A financial education portal for news and guidance, where content operations and platform quality meet audience needs.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "SEO · performance · code evolution"
+        },
+        {
+          "label": "Organization and period",
+          "value": "Dec 2022–Dec 2024 · Banco Neon"
+        },
+        {
+          "label": "Product",
+          "value": "Financial education portal"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Product",
+          "paragraphs": [
+            "Neon Aprenda publishes news, tutorials, and financial guidance for everyday decisions. The experience combines editorial content with a digital product used across topics and devices."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I worked on SEO, performance, and code optimization as part of the portal’s continued evolution, connecting technical changes with search visibility and reader experience."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Evidence and limits",
+          "paragraphs": [
+            "This case describes scope rather than a numerical performance claim. The live portal is a current reference and may include changes made after my involvement."
+          ]
+        }
+      ],
+      "project_url": "https://neon.com.br/aprenda/",
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Visit current site",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Neon Aprenda",
+      "kicker": "Producto digital · educación financiera",
+      "lead": "Un portal de noticias y orientación financiera donde la operación de contenidos y la calidad de la plataforma responden a las necesidades de sus lectores.",
+      "image": "/assets/logos/clients/neon.svg",
+      "image_alt": "Neon Aprenda project image",
+      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "visual_label": "Producto digital · educación financiera",
+      "visual_title": "Neon Aprenda",
+      "visual_note": "Un portal de noticias y orientación financiera donde la operación de contenidos y la calidad de la plataforma responden a las necesidades de sus lectores.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "SEO · rendimiento · evolución del código"
+        },
+        {
+          "label": "Organización y periodo",
+          "value": "dic 2022–dic 2024 · Banco Neon"
+        },
+        {
+          "label": "Producto",
+          "value": "Portal de educación financiera"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Producto",
+          "paragraphs": [
+            "Neon Aprenda publica noticias, tutoriales y orientación financiera para decisiones cotidianas. La experiencia combina contenido editorial con un producto digital usado en distintos temas y dispositivos."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Trabajé en SEO, rendimiento y optimización del código como parte de la evolución del portal, conectando cambios técnicos con visibilidad en buscadores y experiencia de lectura."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Evidencias y límites",
+          "paragraphs": [
+            "Este caso describe el alcance, no afirma resultados numéricos. El portal actual es una referencia vigente y puede incluir cambios posteriores a mi participación."
+          ]
+        }
+      ],
+      "project_url": "https://neon.com.br/aprenda/",
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Visitar el sitio actual",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "mei-facil": {
+    "en-US": {
+      "title": "MEI Fácil blog",
+      "kicker": "Editorial platform · small-business guidance",
+      "lead": "A blog for Brazilian individual micro-entrepreneurs, supported by ongoing SEO, technical maintenance, and editorial-platform work.",
+      "image": null,
+      "image_alt": "MEI Fácil blog project image",
+      "caption": "",
+      "visual_label": "Editorial platform · small-business guidance",
+      "visual_title": "MEI Fácil blog",
+      "visual_note": "A blog for Brazilian individual micro-entrepreneurs, supported by ongoing SEO, technical maintenance, and editorial-platform work.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "SEO and technical maintenance"
+        },
+        {
+          "label": "Period",
+          "value": "Dec 2022–Oct 2024"
+        },
+        {
+          "label": "Current status",
+          "value": "Content integrated into Neon Aprenda"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context",
+          "paragraphs": [
+            "MEI Fácil published practical guidance for individual micro-entrepreneurs. The blog needed to stay discoverable and technically reliable while serving readers running small businesses."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I supported search optimization, technical maintenance, and layout evolution, keeping the publishing experience organized as content and business priorities changed."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Continuity",
+          "paragraphs": [
+            "The content was later integrated into Neon Aprenda. The link points to the current destination, not to a claim that the historical blog interface remains online."
+          ]
+        }
+      ],
+      "project_url": "https://neon.com.br/aprenda/",
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Open project site",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Blog MEI Fácil",
+      "kicker": "Plataforma editorial · apoyo a pequeños negocios",
+      "lead": "Un blog para microemprendedores individuales de Brasil, con trabajo continuo de SEO, mantenimiento técnico y evolución editorial.",
+      "image": null,
+      "image_alt": "Blog MEI Fácil project image",
+      "caption": "",
+      "visual_label": "Plataforma editorial · apoyo a pequeños negocios",
+      "visual_title": "Blog MEI Fácil",
+      "visual_note": "Un blog para microemprendedores individuales de Brasil, con trabajo continuo de SEO, mantenimiento técnico y evolución editorial.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "SEO y mantenimiento técnico"
+        },
+        {
+          "label": "Periodo",
+          "value": "dic 2022–oct 2024"
+        },
+        {
+          "label": "Estado actual",
+          "value": "Contenido integrado en Neon Aprenda"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto",
+          "paragraphs": [
+            "MEI Fácil publicaba orientación práctica para microemprendedores. El blog debía seguir siendo fácil de encontrar y confiable desde el punto de vista técnico para quienes gestionan pequeños negocios."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Apoyé el posicionamiento en buscadores, el mantenimiento técnico y la evolución del diseño, manteniendo organizada la experiencia editorial mientras cambiaban las prioridades."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Continuidad",
+          "paragraphs": [
+            "El contenido se integró después en Neon Aprenda. El enlace lleva al destino actual y no afirma que la interfaz histórica del blog siga disponible."
+          ]
+        }
+      ],
+      "project_url": "https://neon.com.br/aprenda/",
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Abrir sitio del proyecto",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "dootax": {
+    "en-US": {
+      "title": "Dootax institutional website",
+      "kicker": "Institutional website · business services",
+      "lead": "A website update connected to a new visual identity and a review of how institutional and landing pages supported lead capture.",
+      "image": "/assets/logos/clients/dootax.svg",
+      "image_alt": "Dootax institutional website project image",
+      "caption": "The image shows the project or organization connected to this work.",
+      "visual_label": "Institutional website · business services",
+      "visual_title": "Dootax institutional website",
+      "visual_note": "A website update connected to a new visual identity and a review of how institutional and landing pages supported lead capture.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Website development and evolution"
+        },
+        {
+          "label": "Period",
+          "value": "Dec 2021–Oct 2022"
+        },
+        {
+          "label": "Scope",
+          "value": "Institutional and landing pages"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context",
+          "paragraphs": [
+            "Dootax needed its institutional site to reflect an updated visual identity and make its services easier to understand, while improving the path for interested visitors to get in touch."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribution",
+          "paragraphs": [
+            "I developed and evolved the site and landing pages alongside the design team’s visual direction, connecting service information with forms and lead-capture needs."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Continuity",
+          "paragraphs": [
+            "The live site may have changed since the engagement. This case describes the work period and scope instead of presenting the current version as an unchanged historic delivery."
+          ]
+        }
+      ],
+      "project_url": "https://dootax.com.br/",
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Visit current site",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Sitio institucional de Dootax",
+      "kicker": "Sitio institucional · servicios empresariales",
+      "lead": "Actualización del sitio ligada a una nueva identidad visual y a la revisión de cómo las páginas institucionales y de campaña captaban contactos.",
+      "image": "/assets/logos/clients/dootax.svg",
+      "image_alt": "Sitio institucional de Dootax project image",
+      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "visual_label": "Sitio institucional · servicios empresariales",
+      "visual_title": "Sitio institucional de Dootax",
+      "visual_note": "Actualización del sitio ligada a una nueva identidad visual y a la revisión de cómo las páginas institucionales y de campaña captaban contactos.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Desarrollo y evolución del sitio"
+        },
+        {
+          "label": "Periodo",
+          "value": "dic 2021–oct 2022"
+        },
+        {
+          "label": "Alcance",
+          "value": "Páginas institucionales y landing pages"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto",
+          "paragraphs": [
+            "Dootax necesitaba reflejar una identidad visual actualizada y explicar mejor sus servicios, además de mejorar el recorrido de contacto para las personas interesadas."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribución",
+          "paragraphs": [
+            "Desarrollé y evolucioné el sitio y sus landing pages junto con la dirección visual del equipo de diseño, conectando información de servicios con formularios y captación."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Continuidad",
+          "paragraphs": [
+            "El sitio actual puede haber cambiado. Este caso describe el periodo y el alcance, sin presentar la versión vigente como una entrega histórica sin modificaciones."
+          ]
+        }
+      ],
+      "project_url": "https://dootax.com.br/",
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Visitar el sitio actual",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "famintoo": {
+    "en-US": {
+      "title": "Faminto.com",
+      "kicker": "Web product · restaurant menus",
+      "lead": "The first version of an online menu platform created to help restaurants in the Cornélio Procópio region present their offerings.",
+      "image": null,
+      "image_alt": "Faminto.com project image",
+      "caption": "",
+      "visual_label": "Web product · restaurant menus",
+      "visual_title": "Faminto.com",
+      "visual_note": "The first version of an online menu platform created to help restaurants in the Cornélio Procópio region present their offerings.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Product development"
+        },
+        {
+          "label": "Period",
+          "value": "Nov 2014–Feb 2016"
+        },
+        {
+          "label": "Area",
+          "value": "Food and local services"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context",
+          "paragraphs": [
+            "Restaurants needed a straightforward way to publish menus online and help nearby customers discover available options. Faminto.com brought those listings into a shared product."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the first version of the site and database routines supporting the product, connecting a public-facing experience with information used to maintain restaurant and menu listings."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Scope",
+          "paragraphs": [
+            "This early project is part of my web-development background. The account focuses on the first product version and does not imply the original system remains in operation."
+          ]
+        }
+      ],
+      "project_url": null,
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Open current project",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Faminto.com",
+      "kicker": "Producto web · menús de restaurantes",
+      "lead": "Primera versión de una plataforma de menús en línea para restaurantes de la región de Cornélio Procópio.",
+      "image": null,
+      "image_alt": "Faminto.com project image",
+      "caption": "",
+      "visual_label": "Producto web · menús de restaurantes",
+      "visual_title": "Faminto.com",
+      "visual_note": "Primera versión de una plataforma de menús en línea para restaurantes de la región de Cornélio Procópio.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Desarrollo del producto"
+        },
+        {
+          "label": "Periodo",
+          "value": "nov 2014–feb 2016"
+        },
+        {
+          "label": "Área",
+          "value": "Alimentación y servicios locales"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto",
+          "paragraphs": [
+            "Los restaurantes necesitaban publicar menús en línea y ayudar a clientes cercanos a descubrir opciones. Faminto.com reunió esas ofertas en un producto compartido."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé la primera versión del sitio y rutinas de base de datos, conectando una experiencia pública con la información necesaria para mantener restaurantes y menús."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Alcance",
+          "paragraphs": [
+            "Este proyecto inicial forma parte de mi trayectoria web. El relato se limita a la primera versión y no afirma que el sistema original siga activo."
+          ]
+        }
+      ],
+      "project_url": null,
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Visitar el proyecto",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "dootax-blog": {
+    "en-US": {
+      "title": "Dootax blog",
+      "kicker": "Digital publishing · platform evolution",
+      "lead": "A blog move to its own publishing base, followed by redesign and improvements to performance and search visibility.",
+      "image": "/assets/logos/clients/dootax.svg",
+      "image_alt": "Dootax blog project image",
+      "caption": "The image shows the project or organization connected to this work.",
+      "visual_label": "Digital publishing · platform evolution",
+      "visual_title": "Dootax blog",
+      "visual_note": "A blog move to its own publishing base, followed by redesign and improvements to performance and search visibility.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "SEO · redesign · maintenance"
+        },
+        {
+          "label": "Period",
+          "value": "Feb–Oct 2022"
+        },
+        {
+          "label": "Scope",
+          "value": "Publishing platform"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context",
+          "paragraphs": [
+            "The blog had different publishing needs from the institutional website. Moving it to its own base made it possible to shape the reading experience around editorial content."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribution",
+          "paragraphs": [
+            "I worked on redesign, technical maintenance, and SEO. The work simplified the blog homepage and optimized code, scripts, images, and external libraries."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Evidence",
+          "paragraphs": [
+            "The project record describes performance improvements but gives no public before-and-after metric. The current blog may differ from the historic version documented here."
+          ]
+        }
+      ],
+      "project_url": "https://dootax.com.br/Blog/",
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Visit current site",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Blog Dootax",
+      "kicker": "Publicación digital · evolución de plataforma",
+      "lead": "Traslado del blog a una base editorial propia, seguido de un rediseño y mejoras de rendimiento y visibilidad en buscadores.",
+      "image": "/assets/logos/clients/dootax.svg",
+      "image_alt": "Blog Dootax project image",
+      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "visual_label": "Publicación digital · evolución de plataforma",
+      "visual_title": "Blog Dootax",
+      "visual_note": "Traslado del blog a una base editorial propia, seguido de un rediseño y mejoras de rendimiento y visibilidad en buscadores.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "SEO · rediseño · mantenimiento"
+        },
+        {
+          "label": "Periodo",
+          "value": "feb–oct 2022"
+        },
+        {
+          "label": "Alcance",
+          "value": "Plataforma editorial"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto",
+          "paragraphs": [
+            "El blog tenía necesidades editoriales distintas al sitio institucional. Llevarlo a una base propia permitió organizar la lectura alrededor de los contenidos."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribución",
+          "paragraphs": [
+            "Trabajé en rediseño, mantenimiento técnico y SEO. El trabajo simplificó la portada y optimizó código, scripts, imágenes y bibliotecas externas."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Evidencias",
+          "paragraphs": [
+            "El registro describe mejoras de rendimiento, pero no ofrece métricas públicas comparativas. El blog actual puede diferir de la versión histórica documentada aquí."
+          ]
+        }
+      ],
+      "project_url": "https://dootax.com.br/Blog/",
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Visitar el sitio actual",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "teologico": {
+    "en-US": {
+      "title": "Teológico online encyclopedia",
+      "kicker": "Independent project · accessible theology",
+      "lead": "A WordPress project created to make theological material easier to find and read for seminary students and other interested readers.",
+      "image": null,
+      "image_alt": "Teológico online encyclopedia project image",
+      "caption": "",
+      "visual_label": "Independent project · accessible theology",
+      "visual_title": "Teológico online encyclopedia",
+      "visual_note": "A WordPress project created to make theological material easier to find and read for seminary students and other interested readers.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Concept and development"
+        },
+        {
+          "label": "Period",
+          "value": "Aug 2023–present"
+        },
+        {
+          "label": "Format and platform",
+          "value": "Online encyclopedia · WordPress"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Purpose",
+          "paragraphs": [
+            "Teológico organizes references and articles related to theology in a public online library, with navigation designed to help readers find connected subjects."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Development",
+          "paragraphs": [
+            "I conceived and developed the WordPress project, including its information structure and publishing experience. The work brings together taxonomy, navigation, and editorial presentation."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Project status",
+          "paragraphs": [
+            "Teológico is an independent initiative, separate from client work. Its content and site continue to evolve; the public link shows the current version."
+          ]
+        }
+      ],
+      "project_url": "https://teologico.club/",
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Open project site",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Enciclopedia Teológico",
+      "kicker": "Proyecto independiente · teología accesible",
+      "lead": "Un proyecto WordPress para facilitar la búsqueda y lectura de material teológico a estudiantes de seminario y otras personas interesadas.",
+      "image": null,
+      "image_alt": "Enciclopedia Teológico project image",
+      "caption": "",
+      "visual_label": "Proyecto independiente · teología accesible",
+      "visual_title": "Enciclopedia Teológico",
+      "visual_note": "Un proyecto WordPress para facilitar la búsqueda y lectura de material teológico a estudiantes de seminario y otras personas interesadas.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Concepto y desarrollo"
+        },
+        {
+          "label": "Periodo",
+          "value": "ago 2023–actualidad"
+        },
+        {
+          "label": "Formato y plataforma",
+          "value": "Enciclopedia en línea · WordPress"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Propósito",
+          "paragraphs": [
+            "Teológico organiza referencias y artículos de teología en una biblioteca pública, con navegación que ayuda a encontrar temas relacionados."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Desarrollo",
+          "paragraphs": [
+            "Concebí y desarrollé el proyecto en WordPress, incluida su estructura de información y experiencia editorial. El trabajo reúne taxonomía, navegación y presentación de contenidos."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Estado del proyecto",
+          "paragraphs": [
+            "Teológico es una iniciativa independiente del trabajo para clientes. El contenido y el sitio siguen evolucionando; el enlace público muestra la versión actual."
+          ]
+        }
+      ],
+      "project_url": "https://teologico.club/",
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Abrir sitio del proyecto",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "placas-autos": {
+    "en-US": {
+      "title": "Placas.Autos online store",
+      "kicker": "E-commerce · automotive services",
+      "lead": "A rebuild of an automotive-plate storefront, connecting product presentation with payment, marketing, and customer-contact services.",
+      "image": null,
+      "image_alt": "Placas.Autos online store project image",
+      "caption": "",
+      "visual_label": "E-commerce · automotive services",
+      "visual_title": "Placas.Autos online store",
+      "visual_note": "A rebuild of an automotive-plate storefront, connecting product presentation with payment, marketing, and customer-contact services.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Web and integration work"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite agency project"
+        },
+        {
+          "label": "Area",
+          "value": "Automotive e-commerce"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context",
+          "paragraphs": [
+            "The store needed to present automotive products clearly and connect the purchase path to payment and marketing services used by the business."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribution",
+          "paragraphs": [
+            "I contributed to moving the store from OpenCart to Tray and connecting services for payments, email, marketing automation, and SEO."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Collaboration",
+          "paragraphs": [
+            "This was agency work. The case describes the website and integrations without implying sole ownership of the client’s business or all product decisions."
+          ]
+        }
+      ],
+      "project_url": null,
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Open current project",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Tienda en línea Placas.Autos",
+      "kicker": "Comercio electrónico · sector automotriz",
+      "lead": "Renovación de una tienda de placas automotrices, conectando productos con servicios de pago, marketing y contacto.",
+      "image": null,
+      "image_alt": "Tienda en línea Placas.Autos project image",
+      "caption": "",
+      "visual_label": "Comercio electrónico · sector automotriz",
+      "visual_title": "Tienda en línea Placas.Autos",
+      "visual_note": "Renovación de una tienda de placas automotrices, conectando productos con servicios de pago, marketing y contacto.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Trabajo web e integraciones"
+        },
+        {
+          "label": "Contexto",
+          "value": "Proyecto de agencia Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Comercio automotriz"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto",
+          "paragraphs": [
+            "La tienda debía presentar productos con claridad y conectar la compra con servicios de pago y marketing usados por el negocio."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribución",
+          "paragraphs": [
+            "Participé en la migración de OpenCart a Tray y en la conexión con servicios de pagos, correo, automatización de marketing y SEO."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Colaboración",
+          "paragraphs": [
+            "Fue un trabajo de agencia. El caso describe la web y sus integraciones sin atribuirme la propiedad del negocio ni todas las decisiones de producto."
+          ]
+        }
+      ],
+      "project_url": null,
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Visitar el proyecto",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "blog-da-qualidade": {
+    "en-US": {
+      "title": "Blog da Qualidade",
+      "kicker": "Editorial platform · quality management",
+      "lead": "Ongoing evolution of a quality-management publication, connecting the reading experience with lead acquisition and related learning content.",
+      "image": null,
+      "image_alt": "Blog da Qualidade project image",
+      "caption": "",
+      "visual_label": "Editorial platform · quality management",
+      "visual_title": "Blog da Qualidade",
+      "visual_note": "Ongoing evolution of a quality-management publication, connecting the reading experience with lead acquisition and related learning content.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Website evolution and integrations"
+        },
+        {
+          "label": "Organization",
+          "value": "Grupo Forlogic"
+        },
+        {
+          "label": "Work",
+          "value": "Editorial and digital campaigns"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context",
+          "paragraphs": [
+            "The publication covers quality-management practices and tools. Its readers need clear articles and paths to related content, while the organization also uses digital channels to build relationships."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribution",
+          "paragraphs": [
+            "I worked on the blog layout and evolution, including landing pages connected to RD Station, integration with Qualicast, hosting, and technical support for marketing activity."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Scope",
+          "paragraphs": [
+            "The project context reported audience and newsletter activity at the time, but this page does not present those historical figures as current metrics."
+          ]
+        }
+      ],
+      "project_url": null,
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Open current project",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Blog da Qualidade",
+      "kicker": "Plataforma editorial · gestión de calidad",
+      "lead": "Evolución continua de una publicación sobre gestión de calidad, conectando lectura, captación de contactos y contenidos relacionados.",
+      "image": null,
+      "image_alt": "Blog da Qualidade project image",
+      "caption": "",
+      "visual_label": "Plataforma editorial · gestión de calidad",
+      "visual_title": "Blog da Qualidade",
+      "visual_note": "Evolución continua de una publicación sobre gestión de calidad, conectando lectura, captación de contactos y contenidos relacionados.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Evolución web e integraciones"
+        },
+        {
+          "label": "Organización",
+          "value": "Grupo Forlogic"
+        },
+        {
+          "label": "Trabajo",
+          "value": "Experiencia editorial y campañas"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto",
+          "paragraphs": [
+            "La publicación trata prácticas y herramientas de gestión de calidad. Sus lectores necesitan artículos claros y recorridos a contenidos relacionados, y la organización usa canales digitales para relacionarse."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribución",
+          "paragraphs": [
+            "Trabajé en el diseño y evolución del blog, páginas conectadas con RD Station, integración con Qualicast, alojamiento y soporte técnico a iniciativas de marketing."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Alcance",
+          "paragraphs": [
+            "El contexto registró actividad de audiencia y boletín en aquel momento, pero esta página no presenta esas cifras históricas como métricas actuales."
+          ]
+        }
+      ],
+      "project_url": null,
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Visitar el proyecto",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "ctg-brasil-colaboradores": {
+    "en-US": {
+      "title": "CTG Brasil employee portal",
+      "kicker": "Internal platform · energy",
+      "lead": "A team project that helped employees explore groups by business unit and see the outcomes associated with each area.",
+      "image": "/assets/logos/clients/ctg-brasil.png",
+      "image_alt": "CTG Brasil employee portal project image",
+      "caption": "The image shows the project or organization connected to this work.",
+      "visual_label": "Internal platform · energy",
+      "visual_title": "CTG Brasil employee portal",
+      "visual_note": "A team project that helped employees explore groups by business unit and see the outcomes associated with each area.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Collaborative delivery"
+        },
+        {
+          "label": "Organization",
+          "value": "CTG Brasil"
+        },
+        {
+          "label": "Purpose",
+          "value": "Internal information portal"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context",
+          "paragraphs": [
+            "Employees needed a clearer way to understand which teams work across business areas and what those groups deliver. The portal organized information by unit and sector."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribution",
+          "paragraphs": [
+            "I contributed to the portal as part of a team, helping present employee and team information so each area’s work was easier to discover internally."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Result",
+          "paragraphs": [
+            "The case focuses on internal communication rather than a public service. It describes my contribution without attributing the full collaborative outcome to one person."
+          ]
+        }
+      ],
+      "project_url": null,
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Open current project",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Portal de colaboradores de CTG Brasil",
+      "kicker": "Plataforma interna · energía",
+      "lead": "Un proyecto en equipo que facilitó explorar grupos por unidad y conocer los resultados asociados a cada área.",
+      "image": "/assets/logos/clients/ctg-brasil.png",
+      "image_alt": "Portal de colaboradores de CTG Brasil project image",
+      "caption": "La imagen muestra el proyecto o la organización relacionados con este trabajo.",
+      "visual_label": "Plataforma interna · energía",
+      "visual_title": "Portal de colaboradores de CTG Brasil",
+      "visual_note": "Un proyecto en equipo que facilitó explorar grupos por unidad y conocer los resultados asociados a cada área.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Entrega colaborativa"
+        },
+        {
+          "label": "Organización",
+          "value": "CTG Brasil"
+        },
+        {
+          "label": "Propósito",
+          "value": "Portal de información interna"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto",
+          "paragraphs": [
+            "Los colaboradores necesitaban comprender mejor qué equipos trabajan en cada área y qué entregan. El portal organizó esa información por unidad y sector."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribución",
+          "paragraphs": [
+            "Participé en la construcción del portal como parte de un equipo, ayudando a presentar información para que el trabajo de cada área fuera más fácil de consultar internamente."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado",
+          "paragraphs": [
+            "El caso se centra en comunicación interna. Describe mi contribución sin atribuir todo el resultado colaborativo a una sola persona."
+          ]
+        }
+      ],
+      "project_url": null,
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Visitar el proyecto",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "innsite": {
+    "en-US": {
+      "title": "Innsite digital agency website",
+      "kicker": "Institutional website · digital services",
+      "lead": "A redesign of the agency website to explain its services, portfolio, and approach more clearly to prospective clients.",
+      "image": null,
+      "image_alt": "Innsite digital agency website project image",
+      "caption": "",
+      "visual_label": "Institutional website · digital services",
+      "visual_title": "Innsite digital agency website",
+      "visual_note": "A redesign of the agency website to explain its services, portfolio, and approach more clearly to prospective clients.",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Website redesign"
+        },
+        {
+          "label": "Organization",
+          "value": "Innsite agency"
+        },
+        {
+          "label": "Focus",
+          "value": "Services · portfolio · navigation"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context",
+          "paragraphs": [
+            "An agency website needs to explain what the team offers and help potential clients find relevant examples. This redesign addressed how Innsite presented its services and work."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribution",
+          "paragraphs": [
+            "I contributed to the redesign and to organizing navigation so visitors could understand the agency’s offering and move through related projects."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Result",
+          "paragraphs": [
+            "The site served as a communication and discovery tool. This was a collaborative delivery, and the current website may differ from the version produced during the project."
+          ]
+        }
+      ],
+      "project_url": null,
+      "repo_url": null,
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "project_link_label": "Open current project",
+      "contents_label": "On this page",
+      "resource_url": null,
+      "resource_label": "Resources",
+      "resource_link_label": "Source repository ↗",
+      "closing_label": "Project context",
+      "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products."
+    },
+    "es-ES": {
+      "title": "Sitio de la agencia digital Innsite",
+      "kicker": "Sitio institucional · servicios digitales",
+      "lead": "Rediseño del sitio para explicar con claridad sus servicios, portafolio y forma de trabajo a potenciales clientes.",
+      "image": null,
+      "image_alt": "Sitio de la agencia digital Innsite project image",
+      "caption": "",
+      "visual_label": "Sitio institucional · servicios digitales",
+      "visual_title": "Sitio de la agencia digital Innsite",
+      "visual_note": "Rediseño del sitio para explicar con claridad sus servicios, portafolio y forma de trabajo a potenciales clientes.",
+      "facts": [
+        {
+          "label": "Rol",
+          "value": "Rediseño del sitio"
+        },
+        {
+          "label": "Organización",
+          "value": "Agencia Innsite"
+        },
+        {
+          "label": "Enfoque",
+          "value": "Servicios · portafolio · navegación"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto",
+          "paragraphs": [
+            "El sitio de una agencia debe explicar su oferta y ayudar a encontrar ejemplos relevantes. El rediseño abordó cómo Innsite presentaba servicios y trabajos."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Contribución",
+          "paragraphs": [
+            "Participé en el rediseño y en organizar la navegación para que las personas entendieran la oferta y recorrieran proyectos relacionados."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado",
+          "paragraphs": [
+            "El sitio funcionó como herramienta de comunicación y descubrimiento. Fue una entrega colaborativa y la web actual puede diferir de la versión del proyecto."
+          ]
+        }
+      ],
+      "project_url": null,
+      "repo_url": null,
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "project_link_label": "Visitar el proyecto",
+      "contents_label": "En esta página",
+      "resource_url": null,
+      "resource_label": "Recursos",
+      "resource_link_label": "Repositorio de código ↗",
+      "closing_label": "Contexto del proyecto",
+      "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  }
+}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ page.lang | default: 'en-US' }}"{% if page.translations.pt %} data-translation-pt="{{ page.translations.pt | relative_url }}"{% endif %}{% if page.translations.en %} data-translation-en="{{ page.translations.en | relative_url }}"{% endif %}{% if page.translations.es %} data-translation-es="{{ page.translations.es | relative_url }}"{% endif %}>
+<html lang="{{ page.lang | default: 'pt-BR' }}"{% if page.translations.pt %} data-translation-pt="{{ page.translations.pt | relative_url }}"{% endif %}{% if page.translations.en %} data-translation-en="{{ page.translations.en | relative_url }}"{% endif %}{% if page.translations.es %} data-translation-es="{{ page.translations.es | relative_url }}"{% endif %}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/site.css?v=20261206-footer-language-groups' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=20261206-blog-project-localization">
   {% if page.extra_css %}<link rel="stylesheet" href="{{ page.extra_css | relative_url }}">{% endif %}
   <script src="{{ '/assets/site.js?v=20261206-page-language-routing' | relative_url }}" defer></script>
   {% if page.extra_js %}<script src="{{ page.extra_js | relative_url }}" defer></script>{% endif %}

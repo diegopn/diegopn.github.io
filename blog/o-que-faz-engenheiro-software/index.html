@@ -1,68 +1,56 @@
 ---
-layout: null
+layout: localized-post
 title: "O que faz um engenheiro de software? O trabalho além do código"
-description: "Entenda o que faz um engenheiro de software: da compreensão do problema à arquitetura, qualidade, operação e evolução de sistemas."
-sitemap: true
-social_type: "article"
-published_at: 2026-12-05
-lang: "pt-BR"
+description: "A resposta curta: transforma problemas em sistemas úteis e sustentáveis. Isso envolve entender necessidades, tomar decisões, construir, verificar, operar e evoluir software — em colaboração com outras pessoas."
+date: 2026-12-05
+lang: pt-BR
+permalink: /blog/o-que-faz-engenheiro-software/
+body_class: "interior-page blog-article-page blog-article-page--coral"
 categories: ["Engenharia de Software"]
-tags: ["o que faz um engenheiro de software", "engenharia de software", "desenvolvimento de sistemas", "carreira em tecnologia"]
-image: "/assets/images/social-preview.png"
+image: /assets/images/o-que-faz-engenheiro-software-featured.svg
+featured_image: /assets/images/o-que-faz-engenheiro-software-featured.svg
+featured_image_alt: "Ciclo de trabalho de uma equipe de engenharia de software"
+featured_image_caption: "O ciclo é uma forma simples de visualizar as responsabilidades; equipes podem percorrer as etapas em outra ordem, repetir algumas ou trabalhar nelas em paralelo."
+featured_image_style: contain
+date_label: "5 dez 2026"
+translations:
+  pt: /blog/o-que-faz-engenheiro-software/
+  en: /en/blog/what-software-engineers-do/
+  es: /es/blog/que-hace-ingeniero-software/
+toc:
+  - id: resposta
+    label: "A resposta direta"
+  - id: ciclo
+    label: "Um ciclo de trabalho"
+  - id: atividades
+    label: "Atividades e resultados"
+  - id: rotina
+    label: "O dia a dia"
+  - id: contextos
+    label: "Onde se trabalha"
+  - id: equipe
+    label: "Colaboração"
+  - id: qualidade
+    label: "Qualidade e manutenção"
+  - id: resultados
+    label: "Como avaliar resultados"
+  - id: cargos
+    label: "Cargos e especialidades"
+  - id: competencias
+    label: "Competências"
+  - id: aprendizagem
+    label: "Como desenvolver"
+  - id: exemplo
+    label: "Um exemplo prático"
+  - id: faq
+    label: "Perguntas comuns"
+  - id: fontes
+    label: "Fontes"
 schema_kind: blog_post
+schema_headline: "O que faz um engenheiro de software? O trabalho além do código"
+sitemap: true
 ---
-<!doctype html>
-<html lang="pt-BR"><head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff" data-theme-color>
-  <script>try{const t=localStorage.getItem("personal-site-theme")==="dark";document.documentElement.dataset.theme=t?"dark":"light";document.documentElement.style.colorScheme=t?"dark":"light";}catch{}</script>
-  <meta name="description" content="{{ page.description | escape }}">
-  <title>{{ page.title | escape }} — Blog</title>
-  <link rel="icon" href="/assets/icons/favicon-boina-risograph.png" type="image/png">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/site.css?v=20261205-blog-featured-images"><script src="/assets/site.js?v=20261206-preference-persistence" defer></script>
-  {% include analytics.html %}
-  {% include social-meta.html %}
-</head>
-<body class="interior-page blog-article-page blog-article-page--coral"><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-<header class="site-header" data-site-header><div class="header-top"><div class="container header-inner">
-  <a class="brand" href="/" aria-label="Diego Pereira do Nascimento, início"><img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt=""><span class="brand-copy"><span class="brand-name">Diego Pereira do Nascimento</span><span class="brand-role">Engenharia de Software</span></span></a>
-  <div class="header-controls"><nav class="primary-nav" id="primary-navigation" data-primary-navigation aria-label="Navegação principal"><a data-site-link href="/curriculo/">Currículo</a><a data-site-link href="/projetos/">Projetos</a><a data-site-link href="/pesquisa/">Pesquisa</a><a data-site-link href="/blog/">Blog</a><a class="nav-contact" data-site-link href="/#contato">Contato</a></nav>
-  <nav class="language-switch" aria-label="Idioma do site"><span class="language-option is-current" aria-current="page" lang="pt-BR">PT</span><a class="language-option" href="/es/" data-language-choice="es" lang="es" aria-label="Español">ES</a><a class="language-option" href="/en/" data-language-choice="en" lang="en" aria-label="English">EN</a></nav>
-  <button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema claro e escuro" aria-pressed="false" title="Ativar modo escuro"><svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.6 8.6 0 0 1 8.6 3.8a8.7 8.7 0 1 0 11.6 11.6Z"/></svg><svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2.2M12 19.8V22M4.93 4.93l1.56 1.56m11.02 11.02 1.56 1.56M2 12h2.2m15.6 0H22M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56"/></svg></button>
-  <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu de navegação" data-menu-toggle><span class="mobile-menu-icon" aria-hidden="true"></span><span class="mobile-menu-label" data-menu-label>Menu</span></button></div>
-</div></div></header>
-<main id="conteudo">
-  <header class="blog-article-intro blog-article-intro--coral"><div class="container blog-article-intro-inner">
-    <p class="section-index">FUNDAMENTOS · PROFISSÃO</p>
-    <h1>O que faz um engenheiro de software? O trabalho além do código</h1>
-    <p class="lead">A resposta curta: transforma problemas em sistemas úteis e sustentáveis. Isso envolve entender necessidades, tomar decisões, construir, verificar, operar e evoluir software — em colaboração com outras pessoas.</p>
-    <div class="blog-post-meta"><time datetime="2026-12-05">5 dez 2026</time><span>Engenharia de Software · Trabalho em equipe</span><span>Leitura: 20 min</span></div>
-  </div></header>
-  <section class="container blog-reading-section"><div class="blog-reading-layout">
-    <nav class="blog-toc" aria-label="Navegação neste artigo"><p class="meta-label">Neste texto</p><ol>
-      <li><a href="#resposta">A resposta direta</a></li><li><a href="#ciclo">Um ciclo de trabalho</a></li><li><a href="#atividades">Atividades e resultados</a></li><li><a href="#rotina">O dia a dia</a></li><li><a href="#contextos">Onde se trabalha</a></li><li><a href="#equipe">Colaboração</a></li><li><a href="#qualidade">Qualidade e manutenção</a></li><li><a href="#resultados">Como avaliar resultados</a></li><li><a href="#cargos">Cargos e especialidades</a></li><li><a href="#competencias">Competências</a></li><li><a href="#aprendizagem">Como desenvolver</a></li><li><a href="#exemplo">Um exemplo prático</a></li><li><a href="#faq">Perguntas comuns</a></li><li><a href="#fontes">Fontes</a></li>
-    </ol></nav>
-    <article class="blog-article">
-      <figure class="blog-figure blog-article-featured blog-figure--wide">
-        <svg viewBox="0 0 760 260" width="100%" height="260" role="img" aria-labelledby="cycle-title cycle-desc">
-          <title id="cycle-title">Ciclo de trabalho de uma equipe de engenharia de software</title>
-          <desc id="cycle-desc">A equipe compreende o problema, escolhe uma abordagem, constrói e verifica a solução, acompanha seu uso e usa o que aprendeu para iniciar um novo ciclo.</desc>
-          <rect x="0" y="0" width="760" height="260" fill="var(--riso-wash)"/>
-          <text x="24" y="31" fill="var(--riso-cobalt-deep)" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">DO PROBLEMA AO APRENDIZADO</text>
-          <rect x="28" y="85" width="145" height="96" fill="var(--riso-paper)" stroke="var(--riso-line)"/><rect x="214" y="85" width="145" height="96" fill="var(--riso-lilac-wash)" stroke="var(--riso-line)"/><rect x="400" y="85" width="145" height="96" fill="var(--riso-paper)" stroke="var(--riso-line)"/><rect x="586" y="85" width="145" height="96" fill="var(--riso-lilac-wash)" stroke="var(--riso-line)"/>
-          <text x="44" y="116" fill="var(--riso-coral-action)" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">01 · ENTENDER</text><text x="44" y="142" fill="var(--riso-ink)" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="700">Problema e</text><text x="44" y="162" fill="var(--riso-ink)" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="700">contexto</text>
-          <text x="230" y="116" fill="var(--riso-coral-action)" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">02 · DECIDIR</text><text x="230" y="142" fill="var(--riso-ink)" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="700">Alternativas e</text><text x="230" y="162" fill="var(--riso-ink)" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="700">trade-offs</text>
-          <text x="416" y="116" fill="var(--riso-coral-action)" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">03 · CONSTRUIR</text><text x="416" y="142" fill="var(--riso-ink)" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="700">Implementar e</text><text x="416" y="162" fill="var(--riso-ink)" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="700">verificar</text>
-          <text x="602" y="116" fill="var(--riso-coral-action)" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">04 · APRENDER</text><text x="602" y="142" fill="var(--riso-ink)" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="700">Operar e</text><text x="602" y="162" fill="var(--riso-ink)" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="700">evoluir</text>
-          <path d="M176 133h27m-8-8 8 8-8 8M362 133h27m-8-8 8 8-8 8M548 133h27m-8-8 8 8-8 8" fill="none" stroke="var(--riso-cobalt)" stroke-width="2"/>
-          <path d="M660 190v28H101v-28" fill="none" stroke="var(--riso-lilac)" stroke-width="2" stroke-dasharray="5 5"/><path d="m94 198 7-8 7 8" fill="none" stroke="var(--riso-lilac)" stroke-width="2"/>
-          <text x="260" y="241" fill="var(--riso-muted)" font-family="IBM Plex Sans, sans-serif" font-size="12">O uso real informa a próxima decisão</text>
-        </svg>
-        <figcaption>O ciclo é uma forma simples de visualizar as responsabilidades; equipes podem percorrer as etapas em outra ordem, repetir algumas ou trabalhar nelas em paralelo.</figcaption>
-      </figure>
-      <p class="blog-opening">Um engenheiro de software não é apenas alguém que escreve código. É uma pessoa que aplica conhecimento técnico para construir, operar e evoluir sistemas considerando o problema, as pessoas que os usam e as condições em que precisam funcionar.</p>
+<p class="blog-opening">Um engenheiro de software não é apenas alguém que escreve código. É uma pessoa que aplica conhecimento técnico para construir, operar e evoluir sistemas considerando o problema, as pessoas que os usam e as condições em que precisam funcionar.</p>
       <p>Programar é uma parte visível do trabalho; entender o que deve ser feito, como reduzir riscos e como manter o resultado útil também são partes centrais.</p>
       <p>Na prática, o conteúdo de uma função muda conforme o produto, o setor e a equipe. Uma pessoa pode passar a manhã discutindo uma regra de negócio, depois revisar uma proposta técnica, implementar uma mudança e acompanhar sua implantação. Em outro contexto, pode investigar uma falha, conversar com suporte, corrigir dados e planejar como evitar a repetição do problema.</p>
       <p>Não existe uma fronteira universal entre os títulos “engenheiro de software”, “desenvolvedor” e “programador” em todas as empresas. Os nomes variam e tarefas se sobrepõem. O que ajuda a compreender o trabalho é olhar para as responsabilidades e para o ciclo de vida do sistema, em vez de tentar inferir o escopo apenas pelo cargo.</p>
@@ -274,9 +262,3 @@ schema_kind: blog_post
         <li><a href="https://arxiv.org/abs/2403.00955" target="_blank" rel="noreferrer">Exploratory survey of software architecture practice in Brazil.</a> Pesquisa exploratória com profissionais em 24 estados; amostra não representa todos os empregadores.</li>
         <li><a href="https://www.scielo.br/j/ccrh/a/dth9nLjrx7mQ5X6xct95b3B/?lang=pt" target="_blank" rel="noreferrer">O trabalho na indústria de software: a flexibilidade como padrão das formas de contratação.</a> Cadernos CRH, 2015; estudo qualitativo localizado usado apenas como contexto histórico.</li>
       </ol></section>
-
-    </article>
-  </div></section>
-</main>
-<footer class="site-footer"><div class="container"><div class="footer-main"><div class="footer-note"><a class="footer-brand" href="/" aria-label="Início"><img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt=""><span><strong>Diego Pereira do Nascimento</strong><small>Engenharia de Software</small></span></a><p>Aplicações, sistemas e pesquisa em Engenharia de Software.</p></div><nav class="footer-links" aria-label="Links do rodapé"><a href="/projetos/">Projetos</a><a href="/pesquisa/">Pesquisa</a><a href="/blog/">Blog</a><a href="/curriculo/">Currículo</a><a href="/#contato">Contato</a><a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a><a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a><a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a><a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a></nav></div><div class="footer-bottom"><p>© <span data-year>2026</span> Diego Pereira do Nascimento</p><p>Engenharia de Software</p></div></div></footer>
-</body></html>

@@ -1,27 +1,42 @@
 ---
-layout: null
-title: "Ovenbird: escrita científica em LaTeX no GNOME — Blog"
-description: "Conheça o objetivo do Ovenbird: reunir edição LaTeX, arquivos de projeto, referências BibTeX e compilação em um espaço de trabalho GNOME."
-sitemap: true
-social_type: "article"
-published_at: 2026-10-26
+layout: localized-post
+title: "Ovenbird: escrita científica em LaTeX no GNOME"
+description: "O objetivo é aproximar edição, referências, arquivos e compilação em um ambiente de trabalho só, mantendo o projeto aberto e sob controle de quem escreve."
+date: 2026-10-26
+lang: pt-BR
+permalink: /blog/ovenbird-editor-latex/
+body_class: "interior-page blog-article-page"
+categories: ["engenharia-de-software"]
+image: /assets/images/blog-ovenbird-cover.jpg
+featured_image: /assets/images/blog-ovenbird-cover.jpg
+featured_image_alt: "Ilustração editorial de um pássaro de papel sobre páginas acadêmicas que representa a escrita em LaTeX com Ovenbird."
+featured_image_caption: "O ambiente reúne o documento, as referências e as tarefas de escrita."
+featured_image_style: cover
+date_label: "26 out 2026"
+translations:
+  pt: /blog/ovenbird-editor-latex/
+  en: /en/blog/ovenbird-native-latex-workspace-gnome/
+  es: /es/blog/ovenbird-editor-latex-gnome/
+toc:
+  - id: problema
+    label: "A tarefa de escrever"
+  - id: objetivo
+    label: "O objetivo"
+  - id: projeto
+    label: "Arquivos do projeto"
+  - id: edicao
+    label: "Edição"
+  - id: referencias
+    label: "Referências"
+  - id: compilacao
+    label: "Compilação"
+  - id: limites
+    label: "Limites e usos"
 schema_kind: blog_post
-lang: "pt-BR"
-featured_image: "/assets/images/blog-ovenbird-cover.jpg"
+schema_headline: "Ovenbird: escrita científica em LaTeX no GNOME"
+sitemap: true
 ---
-<!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffffff" data-theme-color><script>try{const t=localStorage.getItem("personal-site-theme")==="dark";document.documentElement.dataset.theme=t?"dark":"light";document.documentElement.style.colorScheme=t?"dark":"light";}catch{}</script><meta name="description" content="Como o Ovenbird reúne arquivos de projeto, edição, referências e compilação num fluxo para escrita científica."><title>Um espaço de trabalho LaTeX integrado ao GNOME — Blog</title><link rel="icon" href="/assets/icons/favicon-boina-risograph.png" type="image/png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css?v=20261205-blog-featured-images"><script src="/assets/site.js?v=20261206-preference-persistence" defer></script>  {% include analytics.html %}
-  {% include social-meta.html %}
-</head>
-<body class="interior-page blog-article-page"><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-<header class="site-header" data-site-header><div class="header-top"><div class="container header-inner"><a class="brand" href="/" aria-label="Diego Pereira do Nascimento, início"><img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt=""><span class="brand-copy"><span class="brand-name">Diego Pereira do Nascimento</span><span class="brand-role">Engenharia de Software</span></span></a><div class="header-controls"><nav class="primary-nav" id="primary-navigation" data-primary-navigation aria-label="Navegação principal"><a data-site-link href="/curriculo/">Currículo</a><a data-site-link href="/projetos/">Projetos</a><a data-site-link href="/pesquisa/">Pesquisa</a><a data-site-link href="/blog/">Blog</a><a class="nav-contact" data-site-link href="/#contato">Contato</a></nav><nav class="language-switch" aria-label="Idioma do site"><span class="language-option is-current" aria-current="page" lang="pt-BR">PT</span><a class="language-option" href="/es/" data-language-choice="es" lang="es" aria-label="Español">ES</a><a class="language-option" href="/en/" data-language-choice="en" lang="en" aria-label="English">EN</a></nav><button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema claro e escuro" aria-pressed="false" title="Ativar modo escuro"><svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.6 8.6 0 0 1 8.6 3.8a8.7 8.7 0 1 0 11.6 11.6Z"/></svg><svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2m17.6 0H22"/></svg></button><button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu de navegação" data-menu-toggle><span class="mobile-menu-icon" aria-hidden="true"></span><span class="mobile-menu-label" data-menu-label>Menu</span></button></div></div></div></header>
-<main id="conteudo">
-  <header class="blog-article-intro blog-article-intro--cobalt"><div class="container blog-article-intro-inner"><p class="section-index">ESCRITA CIENTÍFICA · APLICAÇÃO DESKTOP</p><h1>Ovenbird: escrita científica em LaTeX no GNOME</h1><p class="lead">O objetivo é aproximar edição, referências, arquivos e compilação em um ambiente de trabalho só, mantendo o projeto aberto e sob controle de quem escreve.</p><div class="blog-post-meta"><time datetime="2026-10-26">26 out 2026</time><span>Ovenbird · escrita científica</span><span>Leitura: 5 min</span></div></div></header>
-  <section class="container blog-reading-section"><div class="blog-reading-layout">
-    <nav class="blog-toc" aria-label="Navegação neste artigo"><p class="meta-label">Neste texto</p><ol><li><a href="#problema">A tarefa de escrever</a></li><li><a href="#objetivo">O objetivo</a></li><li><a href="#projeto">Arquivos do projeto</a></li><li><a href="#edicao">Edição</a></li><li><a href="#referencias">Referências</a></li><li><a href="#compilacao">Compilação</a></li><li><a href="#limites">Limites e usos</a></li></ol></nav>
-    <article class="blog-article">
-      <figure class="blog-figure blog-article-featured blog-article-featured--cover"><img src="/assets/images/blog-ovenbird-cover.jpg" alt="Ilustração editorial de um pássaro de papel sobre páginas acadêmicas que representa a escrita em LaTeX com Ovenbird." fetchpriority="high"><figcaption>O ambiente reúne o documento, as referências e as tarefas de escrita.</figcaption></figure>
-      <p class="blog-opening">Um trabalho em LaTeX raramente se resume a digitar comandos. Também é preciso localizar arquivos, cuidar das referências, compilar o documento e conferir se o PDF corresponde ao fonte. O Ovenbird nasceu para aproximar essas tarefas em uma aplicação desktop integrada ao GNOME.</p>
+<p class="blog-opening">Um trabalho em LaTeX raramente se resume a digitar comandos. Também é preciso localizar arquivos, cuidar das referências, compilar o documento e conferir se o PDF corresponde ao fonte. O Ovenbird nasceu para aproximar essas tarefas em uma aplicação desktop integrada ao GNOME.</p>
       <figure class="blog-figure"><img src="/assets/images/ovenbird-editor-compiled.png" alt="Ovenbird com a árvore de arquivos, o editor LaTeX e uma página PDF compilada na mesma janela." fetchpriority="high"><figcaption>Um documento de exemplo compilado aparece ao lado do fonte para conferência.</figcaption></figure>
       <h2 id="problema">A tarefa de escrever vai além do editor</h2>
       <p>Em um fluxo comum, a pessoa alterna entre editor, gerenciador de arquivos, terminal, visualizador de PDF e uma ferramenta separada para referências. Cada peça pode funcionar bem sozinha, mas a troca frequente interrompe a leitura e dificulta entender a relação entre fonte, recursos e resultado final.</p>
@@ -60,8 +75,3 @@ featured_image: "/assets/images/blog-ovenbird-cover.jpg"
       <p>O PDF também é apenas uma saída técnica. Um documento que compila ainda precisa de revisão de texto, fontes, referências, acessibilidade e conformidade com o destino. O aplicativo organiza o trabalho; não substitui a avaliação acadêmica nem editorial.</p>
       <p>Em resumo, o Ovenbird busca tornar o fluxo de escrita LaTeX menos fragmentado e mais visível, mantendo os arquivos abertos e a pessoa no controle. O <a class="text-link" href="/projetos/ovenbird/">case do Ovenbird</a> detalha outras decisões e limites; o <a class="text-link" href="https://diegopn.github.io/ovenbird-site/manual/" target="_blank" rel="noreferrer">manual do projeto</a> mostra como usar o aplicativo.</p>
       <aside class="blog-related"><p class="meta-label">Projeto relacionado</p><p><a href="/projetos/ovenbird/">Veja o case do Ovenbird e as decisões do editor <span aria-hidden="true">↗</span></a></p></aside>
-    </article>
-  </div></section>
-</main>
-<footer class="site-footer"><div class="container"><div class="footer-main"><div class="footer-note"><a class="footer-brand" href="/" aria-label="Início"><img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt=""><span><strong>Diego Pereira do Nascimento</strong><small>Engenharia de Software</small></span></a><p>Aplicações, sistemas e pesquisa em Engenharia de Software.</p></div><nav class="footer-links" aria-label="Links do rodapé"><a href="/projetos/">Projetos</a><a href="/pesquisa/">Pesquisa</a><a href="/blog/">Blog</a><a href="/curriculo/">Currículo</a><a href="/#contato">Contato</a><a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a><a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a><a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a><a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a></nav></div><div class="footer-bottom"><p>© <span data-year>2026</span> Diego Pereira do Nascimento</p><p>Engenharia de Software</p></div></div></footer>
-</body></html>
