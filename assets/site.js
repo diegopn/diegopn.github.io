@@ -4,6 +4,8 @@ const themeToggle = document.querySelector("[data-theme-toggle]");
 const language = document.documentElement.lang.toLowerCase();
 const isSpanish = language.startsWith("es");
 const isEnglish = language.startsWith("en");
+const pageLanguage = isSpanish ? "es" : isEnglish ? "en" : "pt";
+const languageStorageKey = "personal-site-language";
 const localizedRoutes = {
   "/": { pt: "/", en: "/en/", es: "/es/" },
   "/curriculo/": { pt: "/curriculo/", en: "/en/resume/", es: "/es/curriculum/" },
@@ -67,6 +69,24 @@ const localizedRoutes = {
   }
 };
 const normalizedPath = `${pathname.replace(/\/$/, "") || ""}/`;
+const storedLanguage = (() => {
+  try {
+    const saved = localStorage.getItem(languageStorageKey);
+    return ["pt", "en", "es"].includes(saved) ? saved : null;
+  } catch {
+    return null;
+  }
+})();
+const hasLocalizedPage = Object.prototype.hasOwnProperty.call(localizedRoutes, normalizedPath);
+const preferredLanguage = hasLocalizedPage ? pageLanguage : storedLanguage || pageLanguage;
+if (hasLocalizedPage) {
+  try {
+    localStorage.setItem(languageStorageKey, preferredLanguage);
+  } catch {
+    // Navigation still follows the current page when storage is unavailable.
+  }
+}
+const normalizeRoutePath = (path) => path === "/" ? "/" : path.endsWith("/") ? path : path + "/";
 const localizedFallbacks = {
   pt: { home: "/", projects: "/projetos/", research: "/pesquisa/", blog: "/blog/", resume: "/curriculo/" },
   en: { home: "/en/", projects: "/en/projects/", research: "/en/research/", blog: "/en/blog/", resume: "/en/resume/" },
@@ -84,8 +104,40 @@ const routeForLanguage = (targetLanguage) => {
 
 document.querySelectorAll("[data-language-choice]").forEach((link) => {
   const targetLanguage = link.dataset.languageChoice;
-  if (targetLanguage && targetLanguage !== (isSpanish ? "es" : isEnglish ? "en" : "pt")) {
+  if (targetLanguage) {
     link.href = routeForLanguage(targetLanguage);
+    link.addEventListener("click", () => {
+      try {
+        localStorage.setItem(languageStorageKey, targetLanguage);
+      } catch {
+        // The language still changes for this navigation when storage is unavailable.
+      }
+    });
+  }
+});
+
+const contactHashByLanguage = { pt: "#contato", en: "#contact", es: "#contacto" };
+const knownContactHashes = new Set(Object.values(contactHashByLanguage));
+document.querySelectorAll("a[href]").forEach((link) => {
+  if (link.hasAttribute("data-language-choice")) return;
+
+  const href = link.getAttribute("href");
+  if (!href || href.startsWith("#")) return;
+
+  let destination;
+  try {
+    destination = new URL(href, window.location.href);
+  } catch {
+    return;
+  }
+  if (destination.origin !== window.location.origin) return;
+  if (destination.hash && !knownContactHashes.has(destination.hash)) return;
+
+  const destinationPath = normalizeRoutePath(destination.pathname);
+  const translatedPath = localizedRoutes[destinationPath]?.[preferredLanguage];
+  if (translatedPath) {
+    const translatedHash = destination.hash ? contactHashByLanguage[preferredLanguage] : "";
+    link.href = translatedPath + destination.search + translatedHash;
   }
 });
 
@@ -127,14 +179,27 @@ const applyTheme = (theme, persist = false) => {
   }
 };
 
-applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
+const savedTheme = (() => {
+  try {
+    const saved = localStorage.getItem("personal-site-theme");
+    return saved === "dark" || saved === "light" ? saved : null;
+  } catch {
+    return null;
+  }
+})();
+applyTheme(savedTheme || (document.documentElement.dataset.theme === "dark" ? "dark" : "light"));
 themeToggle?.addEventListener("click", () => {
   applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark", true);
 });
 
+const currentNavigationPath = routeForLanguage(preferredLanguage);
 document.querySelectorAll("[data-site-link]").forEach((link) => {
-  const href = link.getAttribute("href").replace(/\/$/, "") || "/";
-  if (href === pathname || (href !== "/" && pathname.startsWith(`${href}/`))) {
+  const destination = new URL(link.href, window.location.href);
+  if (destination.origin !== window.location.origin || destination.hash) return;
+
+  const linkPath = normalizeRoutePath(destination.pathname);
+  const currentPath = normalizeRoutePath(currentNavigationPath);
+  if (linkPath === currentPath || (linkPath !== "/" && currentPath.startsWith(linkPath))) {
     link.setAttribute("aria-current", "page");
   }
 });
