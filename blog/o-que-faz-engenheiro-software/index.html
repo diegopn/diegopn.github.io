@@ -9,6 +9,7 @@ lang: "pt-BR"
 categories: ["Engenharia de Software"]
 tags: ["o que faz um engenheiro de software", "engenharia de software", "desenvolvimento de sistemas", "carreira em tecnologia"]
 image: "/assets/images/social-preview.png"
+schema_kind: blog_post
 ---
 <!doctype html>
 <html lang="pt-BR"><head>
@@ -23,23 +24,6 @@ image: "/assets/images/social-preview.png"
   <link rel="stylesheet" href="/assets/site.css?v=20261205-blog-featured-images"><script src="/assets/site.js?v=20261206-blog-toc-order" defer></script>
   {% include analytics.html %}
   {% include social-meta.html %}
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "mainEntityOfPage": {"@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }}},
-    "headline": {{ page.title | jsonify }},
-    "description": {{ page.description | jsonify }},
-    "image": [{{ page.image | absolute_url | jsonify }}],
-    "datePublished": {{ page.published_at | date_to_xmlschema | jsonify }},
-    "dateModified": {{ page.published_at | date_to_xmlschema | jsonify }},
-    "author": {"@type": "Person", "name": {{ site.author.name | jsonify }}, "url": {{ site.author.url | jsonify }}},
-    "publisher": {"@type": "Person", "name": {{ site.author.name | jsonify }}},
-    "inLanguage": "pt-BR",
-    "articleSection": "Engenharia de Software",
-    "keywords": {{ page.tags | jsonify }}
-  }
-  </script>
 </head>
 <body class="interior-page blog-article-page blog-article-page--coral"><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header" data-site-header><div class="header-top"><div class="container header-inner">

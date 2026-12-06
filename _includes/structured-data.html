@@ -4,40 +4,71 @@
 {%- assign schema_website_id = site.url | append: "/#website" -%}
 {%- assign schema_person_id = site.url | append: "/#person" -%}
 {%- assign schema_article_id = schema_page_url | append: "#article" -%}
-{%- assign schema_blog_id = schema_page_url | append: "#blog" -%}
+{%- assign schema_project_id = schema_page_url | append: "#project" -%}
+{%- assign schema_research_id = schema_page_url | append: "#research-project" -%}
 {%- assign schema_language = page.lang | default: "pt-BR" -%}
 {%- if schema_language == "en-US" -%}
   {%- assign schema_author_title = site.author.titles.en -%}
   {%- assign schema_author_bio = site.author.bios.en -%}
+  {%- assign schema_blog_path = "/en/blog/" -%}
 {%- elsif schema_language == "es-ES" -%}
   {%- assign schema_author_title = site.author.titles.es -%}
   {%- assign schema_author_bio = site.author.bios.es -%}
+  {%- assign schema_blog_path = "/es/blog/" -%}
 {%- else -%}
   {%- assign schema_author_title = site.author.titles.pt -%}
   {%- assign schema_author_bio = site.author.bios.pt -%}
+  {%- assign schema_blog_path = "/blog/" -%}
 {%- endif -%}
+{%- assign schema_blog_url = schema_blog_path | absolute_url -%}
+{%- assign schema_blog_id = schema_blog_url | append: "#blog" -%}
+{%- assign schema_page_type = page.schema_type | default: "WebPage" -%}
 {%- assign schema_page_name = page.schema_name | default: page.title | default: site.name -%}
 {%- assign schema_description = page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 320 -%}
 {%- if schema_description == "" -%}
   {%- assign schema_description = site.description -%}
 {%- endif -%}
-{%- assign schema_page_type = page.schema_type | default: "WebPage" -%}
 {%- assign schema_person_image = site.author.image | absolute_url -%}
-{%- assign schema_article_image = "" -%}
-{%- if page.image -%}
-  {%- if page.image contains "://" -%}
-    {%- assign schema_article_image = page.image -%}
-  {%- else -%}
-    {%- assign schema_article_image = page.image | absolute_url -%}
-  {%- endif -%}
-{%- endif -%}
 {%- assign schema_is_article = false -%}
-{%- if page.layout == "post" or page.layout == "localized-post" -%}
+{%- if page.schema_kind == "blog_post" or page.layout == "localized-post" -%}
   {%- assign schema_is_article = true -%}
+  {%- assign schema_page_name = page.schema_headline | default: page.title | replace: " — Blog", "" | strip -%}
 {%- endif -%}
-{%- assign schema_is_blog = false -%}
-{%- if schema_page_type == "CollectionPage" -%}
-  {%- assign schema_is_blog = true -%}
+{%- assign schema_is_project = false -%}
+{%- if page.schema_kind == "project_case" -%}
+  {%- assign schema_is_project = true -%}
+  {%- assign schema_page_name = page.title | replace: " — Projetos", "" | strip -%}
+{%- endif -%}
+{%- assign schema_is_research = false -%}
+{%- if page.schema_kind == "research_project" -%}
+  {%- assign schema_is_research = true -%}
+  {%- assign schema_page_name = page.title | replace: " — Diego Pereira do Nascimento", "" | strip -%}
+{%- endif -%}
+{%- assign schema_is_blog_index = false -%}
+{%- if page.schema_kind == "blog_index" -%}
+  {%- assign schema_is_blog_index = true -%}
+{%- endif -%}
+{%- assign schema_article_image = page.featured_image | default: page.image -%}
+{%- if schema_article_image == site.social_preview -%}
+  {%- assign schema_article_image = "" -%}
+{%- elsif schema_article_image != "" -%}
+  {%- unless schema_article_image contains "://" -%}
+    {%- assign schema_article_image = schema_article_image | absolute_url -%}
+  {%- endunless -%}
+{%- endif -%}
+{%- assign schema_entity_type = page.schema_entity_type | default: "Project" -%}
+{%- assign schema_entity_url = page.schema_entity_url | default: schema_page_url -%}
+{%- assign schema_main_entity_id = "" -%}
+{%- if schema_page_type == "ProfilePage" -%}
+  {%- assign schema_main_entity_id = schema_person_id -%}
+{%- elsif schema_is_article -%}
+  {%- assign schema_main_entity_id = schema_article_id -%}
+{%- elsif schema_is_project -%}
+  {%- assign schema_main_entity_id = schema_project_id -%}
+{%- elsif schema_is_research -%}
+  {%- assign schema_main_entity_id = schema_research_id -%}
+{%- elsif schema_is_blog_index -%}
+  {%- assign schema_main_entity_id = schema_blog_id -%}
 {%- endif -%}
 <script type="application/ld+json">
 {
@@ -48,6 +79,7 @@
       "@id": {{ schema_website_id | jsonify }},
       "url": {{ schema_website_url | jsonify }},
       "name": {{ site.name | jsonify }},
+      "inLanguage": ["pt-BR", "en-US", "es-ES"],
       "publisher": { "@id": {{ schema_person_id | jsonify }} }
     },
     {
@@ -68,17 +100,35 @@
       "@id": {{ schema_article_id | jsonify }},
       "url": {{ schema_page_url | jsonify }},
       "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} },
-      "headline": {{ page.title | jsonify }},
+      "headline": {{ schema_page_name | jsonify }},
       "description": {{ schema_description | jsonify }},
-      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "datePublished": {{ page.published_at | default: page.date | date_to_xmlschema | jsonify }},
       "author": { "@id": {{ schema_person_id | jsonify }} },
       "publisher": { "@id": {{ schema_person_id | jsonify }} },
-      "inLanguage": {{ schema_language | jsonify }}{% if page.categories and page.categories.size > 0 %},
+      "inLanguage": {{ schema_language | jsonify }},
+      "isPartOf": { "@id": {{ schema_blog_id | jsonify }} }{% if page.categories and page.categories.size > 0 %},
       "articleSection": {{ page.categories | first | jsonify }}{% endif %}{% if schema_article_image != "" %},
-      "image": [{{ schema_article_image | jsonify }}]{% endif %}{% if page.tags %},
+      "image": [{{ schema_article_image | jsonify }}]{% endif %}{% if page.tags and page.tags.size > 0 %},
       "keywords": {{ page.tags | jsonify }}{% endif %}{% if page.last_modified_at %},
       "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %}
-    }{% endif %}{% if schema_is_blog %},
+    }{% endif %}{% if schema_is_project %},
+    {
+      "@type": {{ schema_entity_type | jsonify }},
+      "@id": {{ schema_project_id | jsonify }},
+      "name": {{ schema_page_name | jsonify }},
+      "description": {{ schema_description | jsonify }},
+      "url": {{ schema_entity_url | jsonify }},
+      "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} }{% if page.schema_application_category %},
+      "applicationCategory": {{ page.schema_application_category | jsonify }}{% endif %}
+    }{% endif %}{% if schema_is_research %},
+    {
+      "@type": {{ schema_entity_type | jsonify }},
+      "@id": {{ schema_research_id | jsonify }},
+      "name": {{ schema_page_name | jsonify }},
+      "description": {{ schema_description | jsonify }},
+      "url": {{ schema_entity_url | jsonify }},
+      "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} }
+    }{% endif %}{% if schema_is_blog_index %},
     {
       "@type": "Blog",
       "@id": {{ schema_blog_id | jsonify }},
@@ -88,30 +138,39 @@
       "inLanguage": {{ schema_language | jsonify }},
       "author": { "@id": {{ schema_person_id | jsonify }} },
       "blogPost": [
-        {%- assign schema_blog_posts = site.posts | where: "lang", schema_language -%}
+        {%- if schema_language == "pt-BR" -%}
+          {%- assign schema_blog_posts = site.pages | where: "schema_kind", "blog_post" | where: "lang", schema_language | sort: "published_at" | reverse -%}
+        {%- else -%}
+          {%- assign schema_blog_posts = site.posts | where: "lang", schema_language -%}
+        {%- endif -%}
         {%- for schema_post in schema_blog_posts %}
           {%- assign schema_post_url = schema_post.url | absolute_url -%}
           {%- assign schema_post_id = schema_post_url | append: "#article" -%}
+          {%- assign schema_post_headline = schema_post.schema_headline | default: schema_post.title | replace: " — Blog", "" | strip -%}
           {%- assign schema_post_description = schema_post.description | default: schema_post.excerpt | strip_html | normalize_whitespace | truncate: 320 -%}
-          {%- assign schema_post_image = "" -%}
-          {%- if schema_post.image -%}
-            {%- if schema_post.image contains "://" -%}
-              {%- assign schema_post_image = schema_post.image -%}
-            {%- else -%}
-              {%- assign schema_post_image = schema_post.image | absolute_url -%}
-            {%- endif -%}
-          {%- endif -%}
+          {%- assign schema_post_date = schema_post.published_at | default: schema_post.date -%}
+          {%- assign schema_post_image = schema_post.featured_image | default: schema_post.image -%}
+          {%- if schema_post_image == site.social_preview -%}
+            {%- assign schema_post_image = "" -%}
+          {%- elsif schema_post_image != "" -%}
+            {%- unless schema_post_image contains "://" -%}
+              {%- assign schema_post_image = schema_post_image | absolute_url -%}
+            {%- endunless -%}
+          {%- endif %}
           {
             "@type": "BlogPosting",
             "@id": {{ schema_post_id | jsonify }},
-            "headline": {{ schema_post.title | jsonify }},
             "url": {{ schema_post_url | jsonify }},
+            "headline": {{ schema_post_headline | jsonify }},
             "description": {{ schema_post_description | jsonify }},
-            "datePublished": {{ schema_post.date | date_to_xmlschema | jsonify }},
+            "datePublished": {{ schema_post_date | date_to_xmlschema | jsonify }},
             "author": { "@id": {{ schema_person_id | jsonify }} },
-            "inLanguage": {{ schema_post.lang | jsonify }}{% if schema_post_image != "" %},
+            "publisher": { "@id": {{ schema_person_id | jsonify }} },
+            "inLanguage": {{ schema_language | jsonify }},
+            "isPartOf": { "@id": {{ schema_blog_id | jsonify }} }{% if schema_post_image != "" %},
             "image": [{{ schema_post_image | jsonify }}]{% endif %}{% if schema_post.categories and schema_post.categories.size > 0 %},
-            "articleSection": {{ schema_post.categories | first | jsonify }}{% endif %}
+            "articleSection": {{ schema_post.categories | first | jsonify }}{% endif %}{% if schema_post.tags and schema_post.tags.size > 0 %},
+            "keywords": {{ schema_post.tags | jsonify }}{% endif %}
           }{% unless forloop.last %},{% endunless %}
         {%- endfor %}
       ]
@@ -123,10 +182,8 @@
       "name": {{ schema_page_name | jsonify }},
       "description": {{ schema_description | jsonify }},
       "inLanguage": {{ schema_language | jsonify }},
-      "isPartOf": { "@id": {{ schema_website_id | jsonify }} }{% if schema_page_type == "ProfilePage" %},
-      "mainEntity": { "@id": {{ schema_person_id | jsonify }} }{% elsif schema_is_article %},
-      "mainEntity": { "@id": {{ schema_article_id | jsonify }} }{% elsif schema_is_blog %},
-      "mainEntity": { "@id": {{ schema_blog_id | jsonify }} }{% endif %}
+      "isPartOf": { "@id": {{ schema_website_id | jsonify }} }{% if schema_main_entity_id != "" %},
+      "mainEntity": { "@id": {{ schema_main_entity_id | jsonify }} }{% endif %}
     }
   ]
 }
