@@ -1,47 +1,76 @@
-# Diego Pereira do Nascimento — Portfolio
+<p align="center">
+  <a href="https://diegopn.github.io/">
+    <img src="assets/icons/favicon-boina-risograph.png" alt="Portfolio site favicon" width="112" />
+  </a>
+</p>
 
-Personal site presenting software engineering work across digital products, desktop applications, team projects, applied research, and writing.
+<h1 align="center">Diego Pereira do Nascimento</h1>
 
-## Visit
+<p align="center">Software engineering across digital products, team projects, desktop applications, and applied research.</p>
 
-- [Portfolio](https://diegopn.github.io/)
-- [Curriculum](https://diegopn.github.io/curriculo/)
-- [Projects](https://diegopn.github.io/projetos/)
-- [Research](https://diegopn.github.io/pesquisa/)
-- [Blog](https://diegopn.github.io/blog/)
+<p align="center">
+  <a href="https://diegopn.github.io/">Website</a> ·
+  <a href="https://diegopn.github.io/curriculo/">Resume</a> ·
+  <a href="https://diegopn.github.io/projetos/">Projects</a> ·
+  <a href="https://diegopn.github.io/pesquisa/">Research</a> ·
+  <a href="https://diegopn.github.io/blog/">Blog</a>
+</p>
 
-## Site structure
+<p align="center">
+  <a href="https://jekyllrb.com/"><img alt="Jekyll" src="https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white"></a>
+  <a href="https://pages.github.com/"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <img alt="Portuguese, English, and Spanish" src="https://img.shields.io/badge/PT%20%E2%80%A2%20EN%20%E2%80%A2%20ES-2948C7?style=for-the-badge">
+</p>
 
-- `index.html`: Portuguese homepage and contact section.
-- `curriculo/`, `projetos/`, and `pesquisa/`: Portuguese curriculum, project cases, and research pages.
-- `blog/`: Portuguese blog index and five canonical articles.
-- `en/` and `es/`: English and Spanish versions of the homepage, curriculum, projects, research, and blog.
-- `_posts/en/` and `_posts/es/`: localized versions of the three translated articles.
-- `_layouts/site.html`: shared layout for localized pages; `_layouts/localized-post.html` renders translated articles.
-- `_layouts/redirect.html`: shared layout for old URLs retained as redirects.
-- `_includes/`: shared analytics, metadata, structured data, and localized header and footer.
-- `assets/`: stylesheets, scripts, current illustrations, project images, icons, and social preview.
-- `contato/`, `trajetoria/`, and selected older blog slugs: compatibility redirects excluded from the sitemap.
-- `sitemap.xml` and `robots.txt`: search indexing endpoints.
-- `google61e14b48ea7499e3.html`: Search Console verification file; keep it at the repository root.
+- Presents professional experience in Software Engineering, product development, and technical leadership.
+- Documents desktop applications, web projects, and applied research through dedicated pages.
+- Publishes long-form articles with illustrations, diagrams, tables, sources, and in-article navigation.
+- Provides Portuguese, English, and Spanish versions, with shared theme and language preferences.
 
-## Build and preview
+## Site sections
 
-GitHub Pages builds the Jekyll site from the repository root. To preview locally, install Jekyll and run:
+| Section | Portuguese | English | Spanish |
+| --- | --- | --- | --- |
+| Home | [Portfolio](https://diegopn.github.io/) | [Home](https://diegopn.github.io/en/) | [Inicio](https://diegopn.github.io/es/) |
+| Resume | [Currículo](https://diegopn.github.io/curriculo/) | [Resume](https://diegopn.github.io/en/resume/) | [Currículum](https://diegopn.github.io/es/curriculum/) |
+| Projects | [Projetos](https://diegopn.github.io/projetos/) | [Projects](https://diegopn.github.io/en/projects/) | [Proyectos](https://diegopn.github.io/es/proyectos/) |
+| Research | [Pesquisa](https://diegopn.github.io/pesquisa/) | [Research](https://diegopn.github.io/en/research/) | [Investigación](https://diegopn.github.io/es/investigacion/) |
+| Blog | [Blog](https://diegopn.github.io/blog/) | [Blog](https://diegopn.github.io/en/blog/) | [Blog](https://diegopn.github.io/es/blog/) |
 
-```sh
-jekyll serve
-```
+## Repository structure
 
-Then open `http://127.0.0.1:4000/`.
+- `index.html`, `curriculo/`, `projetos/`, `pesquisa/`, and `blog/` contain the Portuguese home and main sections.
+- `projetos/<slug>/` contains individual cases for desktop applications, websites, and platforms.
+- `pesquisa/<slug>/` contains study pages describing the question, method, evidence, results, and limitations.
+- `en/` and `es/` contain the translated home and section pages.
+- `_posts/en/` and `_posts/es/` contain translated long-form articles; Portuguese article pages are in `blog/<slug>/`.
+- `_layouts/site.html` provides the shared Jekyll layout for pages that use it. `_includes/localized-header.html` and `_includes/localized-footer.html` hold the localized shared navigation and footer.
+- `_layouts/localized-post.html` provides the article layout, including its table of contents and featured media.
+- `_includes/` also contains shared metadata, structured data, social preview, and analytics components.
+- `assets/` contains site styles, scripts, the favicon, identity artwork, project images, and research and article illustrations.
+- `_config.yml` defines the site URL, author metadata, permalinks, schema defaults, and social preview image.
+- `contato/`, `trajetoria/`, and selected older article URLs remain as compatibility redirects.
+- `sitemap.xml` and `robots.txt` are served from the repository root.
+- `google61e14b48ea7499e3.html` is the Search Console verification file; keep it at the repository root.
+
+### Shared pages and localization
+
+Pages using `_layouts/site.html` reuse the same header and footer includes. Their `lang` and `translations` front matter determine the interface language and equivalent language-switcher destinations. Update the includes to change shared navigation or footer content in those pages.
+
+Some Portuguese landing and index pages currently contain their own complete HTML instead of using the shared layout. When editing those pages, keep their navigation, footer, metadata, theme, and language behavior aligned with the shared components. New pages should use the shared layout where their design allows it.
 
 ## Branch and publishing flow
 
 - `develop` is the working branch for site changes.
 - Open a pull request from `develop` to `main` for review and merge.
-- `main` is protected and requires pull requests; force pushes and branch deletion are disabled.
-- GitHub Pages publishes from `main` at `/` only. Changes on `develop` do not publish the site.
+- `main` is protected, requires pull requests, and rejects force pushes and branch deletion.
+- GitHub Pages builds the Jekyll site from the repository root on `main`; merging to `main` triggers a new published build.
+- Changes on `develop` are not published to the live site.
 
-## Search and analytics
+## Search, analytics, and sharing
 
-Google Analytics is included in `_includes/analytics.html`. The site metadata and GitHub repository social preview use `assets/images/social-preview.png`. Keep the Search Console verification file and sitemap at the root.
+- `_includes/analytics.html` loads Google Analytics.
+- `_includes/meta-tags.html` and `_includes/structured-data.html` provide page metadata and structured data.
+- `sitemap.xml` and `robots.txt` support search indexing; keep both at the repository root.
+- `_config.yml` points social cards to `assets/images/social-preview.png`.
+- Keep the Search Console verification file at the root when reorganizing files.
