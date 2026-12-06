@@ -69,6 +69,14 @@ const localizedRoutes = {
   }
 };
 const normalizedPath = `${pathname.replace(/\/$/, "") || ""}/`;
+const pageTranslations = {
+  pt: document.documentElement.dataset.translationPt,
+  en: document.documentElement.dataset.translationEn,
+  es: document.documentElement.dataset.translationEs
+};
+if (Object.values(pageTranslations).every(Boolean)) {
+  localizedRoutes[normalizedPath] = pageTranslations;
+}
 const storedLanguage = (() => {
   try {
     const saved = localStorage.getItem(languageStorageKey);

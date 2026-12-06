@@ -3,10 +3,16 @@
 {% assign resume_label = 'Resume' %}{% assign projects_label = 'Projects' %}{% assign research_label = 'Research' %}{% assign contact_label = 'Contact' %}{% assign tagline = 'Applications, systems, and research in Software Engineering.' %}{% assign degree = 'Software Engineering' %}{% assign footer_label = 'Footer links' %}
 {% if lang == 'es-ES' %}
   {% assign resume_url = '/es/curriculum/' %}{% assign projects_url = '/es/proyectos/' %}{% assign research_url = '/es/investigacion/' %}{% assign contact_url = '/es/#contacto' %}
-  {% assign resume_label = 'Currículum' %}{% assign projects_label = 'Proyectos' %}{% assign research_label = 'Investigación' %}{% assign contact_label = 'Contacto' %}{% assign tagline = 'Aplicaciones, sistemas e investigación en Ingeniería de Software.' %}{% assign degree = 'Ingeniería de Software' %}{% assign footer_label = 'Enlaces del pie de página' %}
+  {% assign resume_label = 'Currículum' %}{% assign projects_label = 'Proyectos' %}{% assign research_label = 'Investigación' %}{% assign contact_label = 'Contacto' %}{% assign tagline = 'Aplicaciones, sistemas e investigación en Ingeniería de Software.' %}{% assign degree = 'Ingeniería de Software' %}{% assign footer_label = 'Navegación del pie de página' %}{% assign social_label = 'Redes sociales' %}
+{% elsif lang == 'pt-BR' %}
+  {% assign resume_url = '/curriculo/' %}{% assign projects_url = '/projetos/' %}{% assign research_url = '/pesquisa/' %}{% assign contact_url = '/#contato' %}
+  {% assign resume_label = 'Currículo' %}{% assign projects_label = 'Projetos' %}{% assign research_label = 'Pesquisa' %}{% assign contact_label = 'Contato' %}{% assign tagline = 'Aplicações, sistemas e pesquisa em Engenharia de Software.' %}{% assign degree = 'Engenharia de Software' %}{% assign footer_label = 'Navegação do rodapé' %}{% assign social_label = 'Redes sociais' %}
+{% else %}
+  {% assign social_label = 'Social links' %}
 {% endif %}
 {% assign home_url = '/en/' %}{% assign blog_url = '/en/blog/' %}
 {% if lang == 'es-ES' %}{% assign home_url = '/es/' %}{% assign blog_url = '/es/blog/' %}{% endif %}
+{% if lang == 'pt-BR' %}{% assign home_url = '/' %}{% assign blog_url = '/blog/' %}{% endif %}
 <footer class="site-footer">
   <div class="container">
     <div class="footer-main">
@@ -17,10 +23,24 @@
         </a>
         <p>{{ tagline }}</p>
       </div>
-      <nav class="footer-links" aria-label="{{ footer_label }}">
-        <a href="{{ projects_url | relative_url }}">{{ projects_label }}</a><a href="{{ research_url | relative_url }}">{{ research_label }}</a><a href="{{ blog_url | relative_url }}">Blog</a><a href="{{ resume_url | relative_url }}">{{ resume_label }}</a><a href="{{ contact_url | relative_url }}">{{ contact_label }}</a>
-        <a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a><a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a><a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a><a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a>
-      </nav>
+      <div class="footer-navigation">
+        <nav class="footer-links" aria-label="{{ footer_label }}">
+          <a href="{{ projects_url | relative_url }}">{{ projects_label }}</a>
+          <a href="{{ research_url | relative_url }}">{{ research_label }}</a>
+          <a href="{{ blog_url | relative_url }}">Blog</a>
+          <a href="{{ resume_url | relative_url }}">{{ resume_label }}</a>
+          <a href="{{ contact_url | relative_url }}">{{ contact_label }}</a>
+        </nav>
+        <div class="footer-social-group">
+          <span class="footer-social-label">{{ social_label }}</span>
+          <nav class="footer-social" aria-label="{{ social_label }}">
+            <a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a>
+            <a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a>
+            <a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </nav>
+        </div>
+      </div>
     </div>
     <div class="footer-bottom"><p>© <span data-year>2026</span> Diego Pereira do Nascimento</p><p>{{ degree }}</p></div>
   </div>

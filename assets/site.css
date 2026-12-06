@@ -317,13 +317,16 @@ p { margin-bottom: 1rem; }
 /* Footer */
 .site-footer { padding-block: 25px 19px; border-top: 1px solid var(--line); background: var(--soft); }
 .footer-main { display: grid; gap: 20px; }
+.footer-navigation { display: grid; gap: 11px; }
 .footer-note p { max-width: 38ch; margin: 10px 0 0; color: var(--muted); font-size: 12px; }
 .footer-brand img { width: 40px; height: 40px; border-radius: 3px; background: #fff; }
 .footer-brand strong { display: block; font-size: 12px; font-weight: 750; }
 .footer-brand small { display: block; margin-top: 3px; color: var(--muted); font-size: 9px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; }
-.footer-links { display: flex; flex-wrap: wrap; gap: 9px 17px; }
-.footer-links a { color: var(--body); font-size: 12px; text-decoration: none; }
-.footer-links a:hover { color: var(--petrol); text-decoration: underline; text-underline-offset: 3px; }
+.footer-links, .footer-social { display: flex; flex-wrap: wrap; gap: 9px 17px; }
+.footer-links a, .footer-social a { display: inline-flex; align-items: center; min-height: 32px; color: var(--body); font-size: 12px; text-decoration: none; }
+.footer-links a:hover, .footer-social a:hover { color: var(--petrol); text-decoration: underline; text-underline-offset: 3px; }
+.footer-social-group { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; width: 100%; padding-top: 9px; border-top: 1px solid var(--line); }
+.footer-social-label { color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 5px 18px; margin-top: 20px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 10px; }
 .footer-bottom p { margin: 0; }
 
@@ -459,7 +462,8 @@ p { margin-bottom: 1rem; }
   .contact-grid { grid-template-columns: minmax(0, 1.2fr) minmax(250px, .8fr); gap: 58px; padding-block: 52px 74px; }
   .contact-method { grid-template-columns: 100px 1fr; min-height: 72px; }
   .footer-main { grid-template-columns: minmax(230px, .8fr) minmax(0, 1.2fr); align-items: start; gap: 40px; }
-  .footer-links { justify-content: end; }
+  .footer-navigation { justify-items: end; }
+  .footer-links, .footer-social-group { justify-content: end; }
   .footer-bottom { margin-top: 26px; }
 }
 @media (min-width: 1120px) {
@@ -2784,8 +2788,14 @@ html[data-theme="dark"] .research-page {
 .research-case-explainer--three > div:last-child { padding-right: 0; border-right: 0; }
 .research-case .research-question-grid { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 0; border-top: 1px solid var(--riso-line); }
 .research-case .research-question { min-height: 0; padding: 21px 0 23px; border: 0; border-bottom: 1px solid var(--riso-line); background: transparent; }
-.research-case .research-question-grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 30px; }
-.research-case .research-question-grid--two .research-question { padding-right: 16px; }
+.research-case .research-question-grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; border: 0; }
+.research-case .research-question-grid--two > .research-question {
+  padding: 22px 24px 24px;
+  border: 1px solid var(--riso-line);
+  border-top: 3px solid var(--riso-cobalt);
+  background: var(--riso-wash);
+}
+.research-case .research-question-grid--two > .research-question:nth-child(2) { border-top-color: var(--riso-coral); }
 .research-case .research-case-flow {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -2870,7 +2880,8 @@ html[data-theme="dark"] .research-page {
   .research-limit-grid > div { padding-inline: 0; border-right: 0; border-bottom: 1px solid var(--riso-line); }
   .research-case-explainer--three > div:last-child,
   .research-limit-grid > div:last-child { border-bottom: 0; }
-  .research-case .research-question-grid--two .research-question { padding-right: 0; }
+  .research-case .research-question-grid--two { gap: 12px; }
+  .research-case .research-question-grid--two > .research-question { padding: 18px 20px; }
   .research-case-flow { grid-template-columns: minmax(0, 1fr); }
   .research-case-note { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .research-case .research-progress-grid,
