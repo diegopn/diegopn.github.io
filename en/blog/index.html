@@ -11,6 +11,7 @@ translations:
   en: /en/blog/
   es: /es/blog/
 ---
+{% assign english_posts = site.posts | where: "lang", "en-US" %}
 <main id="conteudo">
   <header class="blog-intro"><div class="container blog-intro-inner"><div class="blog-intro-copy"><p class="section-index">Blog · published articles</p><h1>Ideas grounded in software practice</h1><p class="lead">Tools, scientific writing, systems in use, and the work of building software. These articles connect practical projects with engineering choices and research questions.</p></div><figure class="blog-intro-visual"><img src="/assets/images/blog-overview-editorial.svg" width="680" height="470" fetchpriority="high" alt="Editorial illustration of an open article with highlighted passages, supporting pages, and a small chart."><figcaption>Articles connecting projects, engineering practice, and evidence.</figcaption></figure></div></header>
   <section class="container blog-catalog" aria-labelledby="blog-catalog-title"><header class="blog-catalog-heading"><div><h2 id="blog-catalog-title">Browse by project and subject</h2></div><p>Each article provides context, explains what a project does, and clarifies the evidence and limits behind its claims.</p></header>
