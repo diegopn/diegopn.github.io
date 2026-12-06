@@ -9,32 +9,10 @@ sitemap: true
   <script>try{const savedTheme=localStorage.getItem("personal-site-theme");const darkTheme=savedTheme==="dark";document.documentElement.dataset.theme=darkTheme?"dark":"light";document.documentElement.style.colorScheme=darkTheme?"dark":"light";const themeColor=document.querySelector("[data-theme-color]");if(themeColor&&darkTheme)themeColor.content="#171827";}catch{}</script><meta name="description" content="Estudo de caso de BioIn Biotecnologia · Controle biológico de pragas: Site para uma startup de biotecnologia organizar e apresentar seus trabalhos com mais clareza."><title>BioIn Biotecnologia · Controle biológico de pragas — Projetos</title><link rel="icon" data-site-icon data-icon-light="/assets/icons/favicon-boina-risograph.png" data-icon-dark="/assets/icons/favicon-boina-risograph.png" href="/assets/icons/favicon-boina-risograph.png" type="image/png">  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261205-mobile-header-spacing"><script src="/assets/site.js?v=20261206-preference-persistence" defer></script>  {% include analytics.html %}
+<link rel="stylesheet" href="/assets/site.css?v=20261206-blog-project-localization"><script src="/assets/site.js?v=20261206-preference-persistence" defer></script>  {% include analytics.html %}
   {% include social-meta.html %}
 </head>
-<body class="interior-page"><a class="skip-link" href="#conteudo">Pular para o conteúdo</a><header class="site-header" data-site-header>
-  <div class="header-top">
-    <div class="container header-inner">
-      <a class="brand" href="/" aria-label="Diego Pereira do Nascimento, início">
-        <img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt="">
-        <span class="brand-copy"><span class="brand-name">Diego Pereira do Nascimento</span><span class="brand-role">Engenharia de Software</span></span>
-      </a>
-      <div class="header-controls">
-        <nav class="primary-nav" id="primary-navigation" data-primary-navigation aria-label="Navegação principal"><a data-site-link href="/curriculo/">Currículo</a><a data-site-link href="/projetos/">Projetos</a><a data-site-link href="/pesquisa/">Pesquisa</a><a data-site-link href="/blog/">Blog</a><a class="nav-contact" data-site-link href="/#contato">Contato</a></nav>
-        <nav class="language-switch" aria-label="Idioma do site">
-        <span class="language-option is-current" aria-current="page" lang="pt-BR">PT</span>
-        <a class="language-option" href="/es/" data-language-choice="es" lang="es" aria-label="Español">ES</a>
-        <a class="language-option" href="/en/" data-language-choice="en" lang="en" aria-label="English">EN</a>
-      </nav>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Alternar tema claro e escuro" aria-pressed="false" title="Ativar modo escuro">
-          <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 15.4A8.6 8.6 0 0 1 8.6 3.8a8.7 8.7 0 1 0 11.6 11.6Z"/></svg>
-          <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2.2M12 19.8V22M4.93 4.93l1.56 1.56m11.02 11.02 1.56 1.56M2 12h2.2m15.6 0H22M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56"/></svg>
-        </button>
-        <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu de navegação" data-menu-toggle><span class="mobile-menu-icon" aria-hidden="true"></span><span class="mobile-menu-label" data-menu-label>Menu</span></button>
-      </div>
-    </div>
-  </div>
-</header>
+<body class="interior-page"><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>{% include localized-header.html %}
 <main id="conteudo">
   <header class="case-hero container">
     <div class="case-hero-grid">
@@ -76,28 +54,4 @@ sitemap: true
     </div>
   </section>
 </main>
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-main">
-      <div class="footer-note">
-        <a class="footer-brand" href="/" aria-label="Início">
-          <img data-brand-mark data-logo-light="/assets/images/diego-risograph-home.png" data-logo-dark="/assets/images/diego-risograph-home.png" src="/assets/images/diego-risograph-home.png" alt="">
-          <span><strong>Diego Pereira do Nascimento</strong><small>Engenharia de Software</small></span>
-        </a>
-        <p>Aplicações, sistemas e pesquisa em Engenharia de Software.</p>
-      </div>
-      <nav class="footer-links" aria-label="Links do rodapé">
-        <a href="/projetos/">Projetos</a>
-        <a href="/pesquisa/">Pesquisa</a>
-        <a href="/blog/">Blog</a>
-        <a href="/curriculo/">Currículo</a>
-        <a href="/#contato">Contato</a>
-        <a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a>
-        <a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a>
-        <a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a>
-      </nav>
-    </div>
-    <div class="footer-bottom"><p>© <span data-year>2026</span> Diego Pereira do Nascimento</p><p>Engenharia de Software</p></div>
-  </div>
-</footer></body></html>
+{% include localized-footer.html %}</body></html>

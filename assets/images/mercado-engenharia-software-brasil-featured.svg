@@ -1,0 +1,12 @@
+<svg viewBox="0 0 760 340" width="760" height="340" role="img" aria-labelledby="employment-title employment-desc">
+          <title id="employment-title">Empregos formais em empresas do setor TIC no Brasil, de 2023 a 2025</title>
+          <desc id="employment-desc">O total informado foi de 1.184.140 vínculos em 2023, 1.217.068 em 2024 e 1.239.078 em 2025. A escala vertical começa em zero.</desc>
+          <rect x="0" y="0" width="760" height="340" fill="#eef2fa"/>
+          <text x="24" y="32" fill="#203e98" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">VÍNCULOS FORMAIS EM EMPRESAS DO SETOR TIC</text>
+          <line x1="90" y1="270" x2="710" y2="270" stroke="#d7dfed"/><line x1="90" y1="210" x2="710" y2="210" stroke="#d7dfed"/><line x1="90" y1="150" x2="710" y2="150" stroke="#d7dfed"/><line x1="90" y1="90" x2="710" y2="90" stroke="#d7dfed"/>
+          <text x="25" y="274" fill="#606777" font-family="IBM Plex Sans, sans-serif" font-size="12">0</text><text x="14" y="214" fill="#606777" font-family="IBM Plex Sans, sans-serif" font-size="12">400 mil</text><text x="14" y="154" fill="#606777" font-family="IBM Plex Sans, sans-serif" font-size="12">800 mil</text><text x="8" y="94" fill="#606777" font-family="IBM Plex Sans, sans-serif" font-size="12">1,2 mi</text>
+          <rect x="170" y="92" width="100" height="178" fill="#2f4ccc"/><rect x="350" y="87" width="100" height="183" fill="#c43d4a"/><rect x="530" y="84" width="100" height="186" fill="#9671d8"/>
+          <text x="172" y="78" fill="#111111" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">1.184.140</text><text x="352" y="73" fill="#111111" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">1.217.068</text><text x="532" y="70" fill="#111111" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">1.239.078</text>
+          <text x="201" y="294" fill="#606777" font-family="IBM Plex Sans, sans-serif" font-size="13">2023</text><text x="381" y="294" fill="#606777" font-family="IBM Plex Sans, sans-serif" font-size="13">2024</text><text x="561" y="294" fill="#606777" font-family="IBM Plex Sans, sans-serif" font-size="13">2025</text>
+          <text x="90" y="324" fill="#606777" font-family="IBM Plex Sans, sans-serif" font-size="12">Escala começa em zero · contagem de vínculos, não de pessoas únicas ou vagas anunciadas</text>
+        </svg>
