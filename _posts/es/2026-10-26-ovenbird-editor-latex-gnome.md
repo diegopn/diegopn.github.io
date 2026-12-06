@@ -9,6 +9,10 @@ categories: [gnome, latex]
 tags: [ovenbird, gnome, latex, bibtex, escritura-academica, software-libre]
 image: /assets/images/blog-ovenbird-cover.jpg
 image_alt: "Ilustración editorial de un pájaro de papel sobre páginas académicas que representa la escritura en LaTeX con Ovenbird."
+featured_image: /assets/images/blog-ovenbird-cover.jpg
+featured_image_alt: "Ilustración editorial de un pájaro de papel sobre páginas académicas que representa la escritura en LaTeX con Ovenbird."
+featured_image_caption: "El entorno reúne el documento, las referencias y las tareas de escritura."
+featured_image_style: cover
 translations:
   pt: /blog/ovenbird-editor-latex/
   en: /en/blog/ovenbird-native-latex-workspace-gnome/
