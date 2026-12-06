@@ -9,6 +9,9 @@ categories: [linux, nixos, devops]
 tags: [nixos, reproducibility, declarative, linux, devops]
 image: "https://diegopndev.wordpress.com/wp-content/uploads/2026/08/capa-artigo-nix-os.png"
 image_alt: "Cover image for the article about NixOS"
+featured_image: /assets/images/nixos-system-flow-en.svg
+featured_image_alt: "A declarative configuration is evaluated and built into isolated Nix store paths, forming an active system generation that can be rolled back."
+featured_image_caption: "A system configuration describes the desired state; Nix builds a generation that can be activated and rolled back."
 translations:
   pt: /blog/nixos-reprodutibilidade/
   en: /en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/
@@ -51,8 +54,6 @@ The traditional approach of “install everything on the machine and fix what is
 ## From deployment research to a Linux distribution {#nix-history}
 
 NixOS did not begin as a list of system options. Its history starts with a question about software deployment: how can dependencies and updates remain predictable when machines accumulate state? The Nix package manager grew from research at Utrecht University, and NixOS later applied the approach to the full operating system.
-
-<figure class="blog-figure blog-figure--wide"><img src="/assets/images/nixos-system-flow-en.svg" alt="A declarative configuration is evaluated and built into isolated Nix store paths, forming an active system generation that can be rolled back." loading="lazy"><figcaption>The configuration describes a desired state; Nix builds a generation that can be activated and rolled back.</figcaption></figure>
 
 ### Milestones in the history of Nix and NixOS
 
