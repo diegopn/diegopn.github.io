@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" fill="none">
+  <rect width="680" height="470" rx="8" fill="#EEF2FA"/>
+  <circle cx="574" cy="101" r="72" fill="#F5F1FC"/>
+  <circle cx="574" cy="101" r="48" stroke="#E1D8EF"/>
+  <path d="M34 71h612" stroke="#D9E1EB"/>
+  <path d="M38 49h132" stroke="#1C358E" stroke-linecap="round" stroke-width="5"/>
+  <path d="M178 49h47" stroke="#A27BE0" stroke-linecap="round" stroke-width="5"/>
+  <circle cx="639" cy="47" r="5" fill="#F05B65"/>
+
+  <!-- A small field note introduces the articles' practical point of view. -->
+  <rect x="38" y="157" width="153" height="116" rx="4" fill="#F05B65"/>
+  <rect x="30" y="149" width="153" height="116" rx="4" fill="#FFFFFF" stroke="#D9E1EB"/>
+  <path d="M30 153a4 4 0 0 1 4-4h145a4 4 0 0 1 4 4v18H30v-18Z" fill="#284BC7"/>
+  <circle cx="43" cy="160" r="2.5" fill="#F05B65"/>
+  <circle cx="52" cy="160" r="2.5" fill="#A27BE0"/>
+  <path d="M66 160h72" stroke="#FFFFFF" stroke-linecap="round" stroke-width="2"/>
+  <path d="M46 194h117m-117 12h91m-91 12h105" stroke="#D9E1EB" stroke-linecap="round" stroke-width="3"/>
+  <rect x="46" y="232" width="51" height="15" rx="2" fill="#F5F1FC"/>
+  <path d="M53 240h37" stroke="#A27BE0" stroke-linecap="round" stroke-width="3"/>
+
+  <!-- The main page joins clear writing with evidence and a compact chart. -->
+  <rect x="228" y="115" width="330" height="290" rx="5" fill="#A27BE0"/>
+  <rect x="220" y="107" width="330" height="290" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+  <path d="M220 112a5 5 0 0 1 5-5h320a5 5 0 0 1 5 5v31H220v-31Z" fill="#1C358E"/>
+  <circle cx="237" cy="125" r="3.5" fill="#F05B65"/>
+  <circle cx="249" cy="125" r="3.5" fill="#A27BE0"/>
+  <circle cx="261" cy="125" r="3.5" fill="#EEF2FA"/>
+  <path d="M279 126h164" stroke="#FFFFFF" stroke-linecap="round" stroke-width="2"/>
+  <path d="M248 175h129" stroke="#1C358E" stroke-linecap="round" stroke-width="2"/>
+  <path d="M248 190h267" stroke="#D9E1EB"/>
+  <path d="M252 211h239m-239 13h218m-218 13h185" stroke="#A27BE0" stroke-linecap="round" stroke-width="4"/>
+  <rect x="244" y="253" width="282" height="112" rx="3" fill="#EEF2FA"/>
+  <rect x="244" y="253" width="4" height="112" fill="#F05B65"/>
+  <path d="M262 274h102" stroke="#1C358E" stroke-linecap="round" stroke-width="2"/>
+  <path d="M262 283h245" stroke="#D9E1EB"/>
+  <path d="M272 344v-28h21v28m10 0v-43h21v43m10 0v-19h21v19m10 0v-36h21v36" stroke="#284BC7" stroke-width="9"/>
+  <path d="M269 346h118" stroke="#1C358E" stroke-width="1.5"/>
+  <path d="M414 315h82m-82 13h64m-64 13h74" stroke="#D9E1EB" stroke-linecap="round" stroke-width="3"/>
+
+  <!-- A side card hints at different subjects while keeping the editorial motif. -->
+  <rect x="492" y="205" width="151" height="130" rx="4" fill="#A27BE0"/>
+  <rect x="484" y="197" width="151" height="130" rx="4" fill="#FFFFFF" stroke="#D9E1EB"/>
+  <circle cx="506" cy="220" r="5" fill="#F05B65"/>
+  <path d="M519 221h81" stroke="#5D5B65" stroke-linecap="round" stroke-width="2"/>
+  <path d="M502 240h114" stroke="#D9E1EB"/>
+  <path d="M502 260h105m-105 12h91m-91 12h108" stroke="#284BC7" stroke-linecap="round" stroke-width="3"/>
+  <rect x="502" y="300" width="61" height="12" rx="2" fill="#F5F1FC"/>
+  <path d="M509 306h44" stroke="#A27BE0" stroke-linecap="round" stroke-width="3"/>
+
+  <circle cx="603" cy="388" r="5" fill="#F05B65"/>
+  <path d="M576 388h15" stroke="#284BC7" stroke-linecap="round" stroke-width="2"/>
+</svg>
