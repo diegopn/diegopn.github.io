@@ -12,7 +12,7 @@ translations:
   es: /es/blog/
 schema_kind: blog_index
 ---
-{% assign spanish_posts = site.posts | where: "lang", "es-ES" %}
+{% assign spanish_posts = site.posts | where: "lang", "es-ES" | sort: "date" | reverse %}
 <main id="conteudo">
   <header class="blog-intro"><div class="container blog-intro-inner"><div class="blog-intro-copy"><p class="section-index">Blog · artículos publicados</p><h1>Ideas que nacen de la práctica de software</h1><p class="lead">Herramientas, escritura científica, sistemas en uso y el trabajo de construir software. Estos artículos conectan proyectos reales con decisiones de ingeniería y preguntas de investigación.</p></div><figure class="blog-intro-visual"><img src="/assets/images/blog-overview-editorial.svg" width="680" height="470" fetchpriority="high" alt="Ilustración editorial de un artículo abierto con fragmentos destacados, páginas de apoyo y un pequeño gráfico."><figcaption>Artículos que conectan proyectos, prácticas de ingeniería y evidencias.</figcaption></figure></div></header>
   <section class="container blog-catalog" aria-labelledby="blog-catalog-title"><header class="blog-catalog-heading"><div><h2 id="blog-catalog-title">Explora por proyecto y tema</h2></div><p>Cada artículo aporta contexto, explica el propósito de un proyecto y aclara la evidencia y los límites de sus conclusiones.</p></header>
