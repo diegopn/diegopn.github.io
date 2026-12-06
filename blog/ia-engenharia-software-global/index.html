@@ -1,0 +1,480 @@
+---
+layout: localized-post
+title: "Inteligência artificial na Engenharia de Software: pesquisas, evidências e desafios globais"
+description: "Um guia acadêmico sobre IA aplicada à Engenharia de Software: linhas de pesquisa, métodos, bases bibliográficas, estudos de produtividade, qualidade, segurança, formação e perguntas para mestrado e doutorado."
+date: 2026-12-06
+date_label: "6 dez 2026"
+lang: pt-BR
+permalink: /blog/ia-engenharia-software-global/
+body_class: "interior-page blog-article-page blog-article-page--cobalt"
+categories: ["Inteligência artificial", "Engenharia de Software"]
+tags: ["IA na Engenharia de Software", "pesquisa em software", "mestrado", "doutorado", "revisão sistemática"]
+image: /assets/images/ia-engenharia-software-global.svg
+featured_image: /assets/images/ia-engenharia-software-global.svg
+featured_image_alt: "Diagrama conecta requisitos, implementação, verificação e uso por uma camada transversal de contexto, evidência e revisão humana."
+featured_image_caption: "A pesquisa não se limita a gerar código: investiga atividades, qualidade, pessoas, sistemas e consequências ao longo do ciclo de vida."
+featured_image_style: contain
+translations:
+  pt: /blog/ia-engenharia-software-global/
+toc:
+  - id: resumo
+    label: "Resumo e conclusão central"
+  - id: escopo
+    label: "O que significa IA na Engenharia de Software"
+  - id: panorama
+    label: "Como a literatura cresceu"
+  - id: linhas
+    label: "Linhas de pesquisa por etapa"
+  - id: metodos
+    label: "Métodos e bases acadêmicas"
+  - id: avaliar
+    label: "Como avaliar resultados"
+  - id: produtividade
+    label: "Produtividade e evidências divergentes"
+  - id: qualidade
+    label: "Qualidade, segurança e manutenção"
+  - id: pessoas
+    label: "Pessoas, equipes e organização"
+  - id: mestrado-doutorado
+    label: "Mestrado, doutorado e agenda de pesquisa"
+  - id: agenda
+    label: "Perguntas que podem orientar novos estudos"
+  - id: aplicacao
+    label: "Como levar evidência para a prática"
+  - id: validade
+    label: "Ameaças à validade"
+  - id: conclusao
+    label: "Síntese e perguntas frequentes"
+  - id: fontes
+    label: "Fontes e método"
+schema_kind: blog_post
+schema_headline: "Inteligência artificial na Engenharia de Software: pesquisas, evidências e desafios globais"
+sitemap: true
+---
+<p class="blog-opening">A inteligência artificial já participa de tarefas de Engenharia de Software, da busca por informação à geração de trechos de código. A pergunta acadêmica, porém, vai além de saber se uma saída parece correta: interessa compreender como sistemas, equipes e processos mudam quando essas capacidades entram no trabalho.</p>
+<p>Este artigo organiza pesquisas globais sobre essa relação, explica as principais linhas de investigação, discute bases bibliográficas e compara resultados empíricos. Também mostra como transformar um tema amplo em perguntas de mestrado ou doutorado que possam ser respondidas com evidências.</p>
+<p>O argumento central é simples: a inteligência artificial pode apoiar atividades específicas, mas Engenharia de Software envolve contexto, decisões, integração, qualidade, responsabilidade e manutenção. Ganhos observados em uma tarefa não provam automaticamente melhoria no produto nem substituição do julgamento profissional.</p>
+
+<h2 id="resumo">Resumo e conclusão central</h2>
+<p>A literatura recente cresceu em ritmo acelerado. Uma revisão sistemática que examinou trabalhos publicados entre 2017 e janeiro de 2024 selecionou 395 estudos sobre modelos de linguagem em Engenharia de Software. A amostra inclui artigos revisados por pares e preprints, pois a área avançava mais rápido do que os ciclos tradicionais de publicação. <a href="#fonte-1">[1]</a></p>
+<p>O recorte é importante: 395 é o tamanho daquela revisão, com seus termos, bases e critérios, não uma contagem universal de tudo que já foi pesquisado. Outros levantamentos podem identificar conjuntos diferentes porque usam anos, tarefas, idiomas, bases e requisitos de qualidade distintos.</p>
+<p>Apesar da diversidade, algumas perguntas se repetem. Em quais tarefas os sistemas ajudam? Como se mede a qualidade do resultado? O que acontece com tempo, revisão e aprendizagem? Quais riscos surgem quando uma sugestão incorreta entra em um produto real?</p>
+<p>As respostas atuais são condicionais. Há resultados positivos em tarefas delimitadas, mas também há experimentos em que o uso aumentou o tempo. Estudos diferem em experiência, familiaridade com o projeto, tipo de tarefa, ferramenta, contexto e métrica; portanto, não existe uma única taxa de produtividade aplicável a todos.</p>
+<p>Uma agenda internacional construída com revisão de literatura e grupos focais reuniu 78 questões abertas em 11 áreas da Engenharia de Software. Ela destaca concentração em implementação, qualidade e manutenção, e aponta lacunas em requisitos, projeto, educação, evidência industrial, confiabilidade, transparência e sustentabilidade. <a href="#fonte-2">[2]</a></p>
+<div class="blog-callout"><strong>Leitura principal:</strong> a contribuição científica mais valiosa não é repetir que a IA “acelera” ou “ameaça” a profissão. É especificar tarefa e contexto, medir consequências relevantes e mostrar onde o resultado deixa de valer.</div>
+
+<h2 id="escopo">O que significa inteligência artificial na Engenharia de Software</h2>
+<p>“IA na Engenharia de Software” reúne duas direções que se relacionam, mas não são iguais. Na primeira, técnicas de inteligência artificial apoiam a construção e a evolução de software. Na segunda, a Engenharia de Software ajuda a construir sistemas que usam inteligência artificial como parte do produto.</p>
+<p>Essa distinção evita misturar o estudo de um assistente para programar com o estudo de uma aplicação que contém um modelo de classificação, recomendação ou geração. O primeiro caso pergunta como apoiar o trabalho de engenharia; o segundo pergunta como projetar, testar e operar software cujo comportamento depende de componentes probabilísticos.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Direção</th><th>Objeto de estudo</th><th>Pergunta típica</th><th>Exemplos de evidência</th></tr></thead><tbody>
+<tr><th>IA para Engenharia de Software</th><td>Uso de métodos de IA em atividades de desenvolvimento e manutenção</td><td>Como apoiar revisão, testes, estimativa, compreensão ou implementação?</td><td>Experimentos, estudos de campo, conjuntos de tarefas e análises de repositórios</td></tr>
+<tr><th>Engenharia de Software para IA</th><td>Processos, arquitetura e qualidade de produtos que incorporam componentes de IA</td><td>Como especificar dados, comportamento, segurança e evolução de um sistema baseado em modelos?</td><td>Estudos industriais, métodos de requisitos, arquiteturas, auditorias e relatos de operação</td></tr>
+<tr><th>Interação entre as duas</th><td>Ferramentas generativas integradas ao ciclo de vida de sistemas com IA</td><td>Como apoiar a equipe sem esconder riscos do componente probabilístico?</td><td>Experimentos com equipes, análise de falhas, observabilidade e avaliação longitudinal</td></tr>
+</tbody></table></div>
+<h3>Por que o nome do campo é disputado</h3>
+<p>Artigos usam expressões como inteligência artificial para Engenharia de Software, aprendizado de máquina para Engenharia de Software, modelos de linguagem em Engenharia de Software e engenharia de sistemas de aprendizado de máquina. Os rótulos ajudam a encontrar estudos, mas não garantem que dois artigos estejam respondendo à mesma pergunta.</p>
+<p>Uma revisão precisa definir a unidade de análise. Pode investigar uma técnica, uma tarefa, uma interação entre pessoa e sistema, uma organização, uma classe de software ou uma etapa do ciclo de vida. Se tudo for agrupado sob “IA e software”, conclusões sobre tarefas simples podem acabar descritas como se fossem conclusões sobre processos completos.</p>
+<h3>O ciclo de vida como mapa, não como fronteira rígida</h3>
+<p>O desenvolvimento raramente acontece em uma sequência limpa. Requisitos mudam durante a implementação; testes revelam problemas de entendimento; operações alteram prioridades; e manutenção expõe decisões antigas. Por isso, classificar estudos por etapa ajuda a organizar a literatura, mas deve permitir relações e sobreposições entre fases.</p>
+<figure class="blog-figure"><img src="/assets/images/ia-engenharia-software-global.svg" alt="Fluxo de requisitos, implementação, verificação e uso atravessado por contexto, evidência e revisão humana"><figcaption>O ciclo de vida organiza perguntas; contexto e verificação atravessam as etapas. A imagem é um mapa conceitual, não um fluxo obrigatório.</figcaption></figure>
+<h4>O que muda quando o software inclui um modelo</h4>
+<p>Um componente tradicional costuma ser avaliado por regras explícitas e entradas previstas. Um modelo de aprendizado pode variar com dados, versão, distribuição e contexto. O produto final precisa coordenar esse componente com interfaces, bancos de dados, serviços, pessoas, regras de negócio e mecanismos de monitoramento.</p>
+<p>Assim, uma melhoria na métrica interna do modelo pode não melhorar a experiência do sistema. A análise pode precisar considerar erros raros, latência, custo, privacidade, explicabilidade, atualizações de dados, comportamento de fallback e efeitos sobre grupos diferentes de usuários.</p>
+<h5>Uma pergunta inicial melhor</h5>
+<p>Em vez de perguntar “a IA melhora o desenvolvimento?”, formule: “para qual tarefa, equipe, sistema, etapa e horizonte de tempo, qual intervenção altera qual resultado, em comparação com qual prática de referência?”. Essa frase já revela o desenho de pesquisa necessário.</p>
+
+<h2 id="panorama">Como a literatura cresceu — e o que uma revisão consegue mostrar</h2>
+<p>A revisão de 395 estudos é uma fotografia útil de uma fase de expansão. A busca cobriu janeiro de 2017 a janeiro de 2024, incluindo trabalhos em diferentes tipos de publicação. A amostra cresceu muito em 2023, quando a disponibilidade pública de sistemas generativos estimulou pesquisas, replicações, protótipos e debates metodológicos. <a href="#fonte-1">[1]</a></p>
+<p>Essa aceleração não deve ser lida como uma curva precisa de qualidade científica. O ano de 2023 reúne artigos revisados por pares e preprints; alguns trabalhos foram publicados em mais de um estágio; e a revisão encerra sua observação em janeiro de 2024. A contagem informa volume localizado, não maturidade acumulada.</p>
+<figure class="blog-figure">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 390" role="img" aria-labelledby="global-chart-title global-chart-desc">
+    <title id="global-chart-title">Publicações incluídas na revisão global por ano</title>
+    <desc id="global-chart-desc">A revisão selecionou 7 estudos em 2020, 13 em 2021, 56 em 2022, 273 em 2023 e 46 até janeiro de 2024.</desc>
+    <rect width="780" height="390" fill="var(--riso-wash)"/><text x="34" y="42" fill="var(--riso-muted)" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">ARTIGOS SELECIONADOS NA REVISÃO · CONTAGEM</text>
+    <g stroke="var(--riso-line)" stroke-width="1"><line x1="86" y1="95" x2="744" y2="95"/><line x1="86" y1="155" x2="744" y2="155"/><line x1="86" y1="215" x2="744" y2="215"/><line x1="86" y1="275" x2="744" y2="275"/></g>
+    <g fill="var(--riso-muted)" font-family="Arial,sans-serif" font-size="14" text-anchor="end"><text x="72" y="100">300</text><text x="72" y="160">200</text><text x="72" y="220">100</text><text x="72" y="280">0</text></g>
+    <g fill="var(--riso-cobalt)"><rect x="132" y="270" width="70" height="5"/><rect x="254" y="267" width="70" height="8"/><rect x="376" y="241" width="70" height="34"/><rect x="498" y="111" width="70" height="164"/><rect x="620" y="247" width="70" height="28" fill="var(--riso-violet)"/></g>
+    <g fill="var(--riso-ink)" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle"><text x="167" y="255">7</text><text x="289" y="252">13</text><text x="411" y="226">56</text><text x="533" y="96">273</text><text x="655" y="232">46</text></g>
+    <g fill="var(--riso-muted)" font-family="Arial,sans-serif" font-size="14" text-anchor="middle"><text x="167" y="310">2020</text><text x="289" y="310">2021</text><text x="411" y="310">2022</text><text x="533" y="310">2023</text><text x="655" y="310">até jan. 2024</text></g>
+    <text x="34" y="356" fill="var(--riso-muted)" font-family="Arial,sans-serif" font-size="13">Recorte da revisão de Hou et al. (2024); 2024 é parcial e os totais dependem dos critérios de seleção. [1]</text>
+  </svg>
+  <figcaption>O salto indica crescimento da produção localizada na revisão. Não representa uma série completa de todos os trabalhos publicados nem uma avaliação da qualidade de cada estudo.</figcaption>
+</figure>
+<h3>Preprints e artigos avaliados por pares cumprem papéis diferentes</h3>
+<p>Entre os 395 trabalhos selecionados, a revisão classificou 154 como fontes revisadas por pares e 241 como preprints. Essa composição traduz a velocidade do campo: resultados apareciam em servidores públicos antes de passarem por conferências ou periódicos. Um preprint pode ser informativo, mas sua condição editorial precisa ficar visível.</p>
+<p>Revisão por pares não elimina erro, viés ou fragilidade experimental. Ela registra que especialistas avaliaram uma submissão dentro de uma modalidade e de um prazo. O pesquisador ainda precisa ler métodos, amostras, baselines, artefatos, limitações e conflitos de interesse.</p>
+<p>O movimento inverso também é importante. Excluir todo preprint pode deixar de fora evidência emergente; aceitar todo preprint sem avaliação pode misturar resultados preliminares com conclusões mais consolidadas. Revisões responsáveis registram separadamente o status de publicação e fazem análise de sensibilidade quando isso altera a síntese.</p>
+<h3>Conferências, periódicos e simpósios especializados</h3>
+<p>Na Engenharia de Software, conferências seletivas são veículos centrais para publicação de pesquisa, ao lado de periódicos. Uma revisão pode localizar estudos em eventos gerais, simpósios de experiência industrial, periódicos empíricos, conferências de requisitos, segurança, testes, interação humano-computador e educação.</p>
+<p>A revisão de Hou e colaboradores apontou a conferência internacional de Engenharia de Software como o local com mais trabalhos revisados por pares em sua amostra, seguida por periódicos e conferências da área. Esse padrão reflete os critérios e o intervalo da revisão; não significa que outras comunidades sejam irrelevantes. <a href="#fonte-1">[1]</a></p>
+<p>Também há trabalho de Ciência da Computação, linguística computacional, interação humano-computador, segurança, educação e estudos organizacionais. Uma busca limitada às conferências de Engenharia de Software perderá contribuições em áreas vizinhas; uma busca ampla demais reunirá artigos sem foco real no ciclo de vida de software.</p>
+<h3>Uma classificação que ajuda sem simplificar demais</h3>
+<p>Uma forma prática de organizar a literatura cruza quatro dimensões: a etapa do ciclo de vida; a tarefa concreta; a pessoa ou grupo que interage com o sistema; e o tipo de evidência usado para avaliar o resultado. Essa classificação mostra tanto onde há concentração quanto quais perguntas permanecem abertas.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Dimensão</th><th>Exemplos de categorias</th><th>Questão que orienta a leitura</th></tr></thead><tbody>
+<tr><th>Etapa</th><td>Requisitos, projeto, implementação, testes, operação, manutenção</td><td>Em que momento do ciclo a intervenção aparece?</td></tr>
+<tr><th>Tarefa</th><td>Geração, revisão, busca, previsão, explicação, classificação</td><td>Que ação concreta é apoiada ou automatizada?</td></tr>
+<tr><th>Participantes</th><td>Estudantes, profissionais, equipes, avaliadores, usuários</td><td>Quem fornece contexto, validação e responsabilidade?</td></tr>
+<tr><th>Evidência</th><td>Benchmark, experimento, entrevista, repositório, implantação</td><td>O que o desenho permite concluir, e em que condições?</td></tr>
+</tbody></table></div>
+<p>Essa matriz evita usar uma única palavra — “automação” — para tarefas distintas. Gerar uma função isolada, explicar um módulo, sugerir casos de teste e completar um fluxo de trabalho não exigem o mesmo contexto, apresentam riscos diferentes e devem ser avaliados com critérios próprios.</p>
+
+<h2 id="linhas">Linhas de pesquisa por etapa da Engenharia de Software</h2>
+<p>A agenda global de pesquisa combina tarefas técnicas com perguntas humanas e organizacionais. O artigo da agenda de 2025 reuniu 78 questões abertas em 11 áreas a partir de revisão e grupos focais, indicando que o debate já ultrapassava a geração de código. <a href="#fonte-2">[2]</a></p>
+<p>As seções a seguir são um mapa para navegar pelo campo, não uma taxonomia oficial. Uma mesma contribuição pode atravessar várias etapas. Um sistema que sugere requisitos, por exemplo, também afeta design, validação, comunicação com usuários e gestão de mudanças.</p>
+<h3>1. Engenharia de requisitos: da linguagem natural a uma necessidade verificável</h3>
+<p>Requisitos aparecem em entrevistas, histórias de usuário, solicitações de suporte, documentos regulatórios, discussões e sistemas já existentes. A inteligência artificial pode apoiar sumarização, classificação, extração de entidades, detecção de duplicatas, análise de ambiguidades e ligação entre requisitos e artefatos técnicos.</p>
+<p>O desafio científico não é somente produzir uma frase bem escrita. Um requisito precisa representar uma necessidade, distinguir atores e condições, registrar restrições, manter rastreabilidade e permitir validação com as pessoas envolvidas. Uma paráfrase fluente pode ainda omitir exceções ou transformar uma hipótese em obrigação.</p>
+<p>As perguntas de pesquisa incluem: como detectar requisitos conflitantes? Como preservar incerteza e origem? Quais grupos de usuários deixam de aparecer nos dados? Como medir utilidade além de aceitação subjetiva? E como evitar que uma sugestão automática adquira autoridade por parecer formal?</p>
+<p>Uma revisão sistemática recente de pesquisas em requisitos identificou aplicações em elicitação, análise, priorização, especificação e validação, mas apontou lacunas de implementação prática e avaliação contextual. Isso recomenda estudos com casos e usuários reais, em vez de depender apenas de exemplos sintéticos ou tarefas curtas. <a href="#fonte-3">[3]</a></p>
+<h4>Possíveis desenhos empíricos</h4>
+<p>Um estudo pode comparar requisitos preparados por equipes com e sem apoio generativo, mas precisa definir “qualidade” antes da análise. Critérios possíveis incluem completude, consistência, verificabilidade, cobertura de exceções e esforço para resolver divergências com participantes.</p>
+<p>Outra abordagem acompanha mudanças ao longo do projeto. O pesquisador registra quais sugestões foram aceitas, rejeitadas ou reformuladas, e verifica se a ferramenta preservou a ligação com fontes originais. Entrevistas ajudam a explicar decisões; métricas de artefatos mostram o que mudou de fato.</p>
+<h3>2. Projeto, arquitetura e modelagem</h3>
+<p>Na fase de projeto, estudos exploram geração ou transformação de diagramas, descrição de arquiteturas, análise de estilos, modelagem de domínio, decomposição de serviços e tradução de texto em estruturas formais. A dificuldade é manter coerência entre diferentes visões do mesmo sistema.</p>
+<p>Uma arquitetura envolve restrições de qualidade, riscos, dependências, equipes, custo e compromissos de longo prazo. Uma descrição aparentemente plausível pode ignorar requisitos de disponibilidade, privacidade, compatibilidade ou operação. A avaliação precisa verificar consequências e não apenas similaridade textual com um exemplo esperado.</p>
+<p>Pesquisas em engenharia orientada a modelos ressaltam a concentração em geração de modelos, enquanto tarefas como migração, linguagens específicas de domínio e metamodelagem permanecem menos exploradas. Uma revisão de 86 estudos aponta também ausência de baseline em parte dos trabalhos e relato infrequente de custo. <a href="#fonte-4">[4]</a></p>
+<p>Questões abertas incluem como sincronizar texto, diagramas e código; como rastrear decisões de arquitetura; como detectar uma incompatibilidade em grandes modelos; e como incluir conhecimento tácito de quem mantém o sistema. Também é necessário avaliar se uma proposta é realmente mais útil do que os métodos já empregados pela equipe.</p>
+<h3>3. Implementação e compreensão de programas</h3>
+<p>Geração e complementação de código são as atividades mais visíveis. A pesquisa analisa desde funções curtas até alterações em repositórios, migração entre bibliotecas, refatoração, tradução de linguagens, documentação, explicação de código e reconstrução de intenção a partir de artefatos existentes.</p>
+<p>Há uma diferença grande entre produzir uma solução para uma especificação pequena e alterar um sistema mantido por anos. No primeiro cenário, a tarefa e os testes podem estar completos. No segundo, o desenvolvedor precisa descobrir convenções, dependências, comportamento implícito, compatibilidade, histórico de falhas e limites operacionais.</p>
+<p>Estudos de geração automática variam em tamanho de tarefa, linguagem, versão do sistema, acesso ao contexto, modo de interação e estratégia de execução. Uma revisão de 76 estudos sobre geração de código recomenda rigor metodológico maior e identifica oportunidades para avaliar técnicas com configurações reproduzíveis. <a href="#fonte-5">[5]</a></p>
+<h4>Compreensão é parte do resultado</h4>
+<p>Uma sugestão que compila pode não representar a necessidade correta. O engenheiro precisa entender o comportamento, prever efeitos colaterais, adaptar a solução e poder mantê-la depois. Por isso, pesquisas devem medir compreensão, capacidade de explicar mudanças, detecção de defeitos introduzidos e custo posterior de revisão.</p>
+<p>A avaliação de geração não pode depender somente de correspondência textual com uma resposta de referência. Duas soluções podem resolver o mesmo problema usando formas diferentes; uma solução idêntica em aparência pode ainda falhar em casos não testados. Execução, testes, inspeção e análise qualitativa se complementam.</p>
+<h3>4. Testes, verificação e depuração</h3>
+<p>Pesquisa em testes examina geração de casos, dados sintéticos, oráculos, testes unitários, regressão, interfaces, testes de aceitação, análise de falhas, localização de defeitos e reparo de programas. Também investiga a própria qualidade dos testes gerados, pois um teste fraco pode passar sem detectar comportamento incorreto.</p>
+<p>Um caso de teste útil precisa exercer comportamento relevante e distinguir uma implementação correta de uma defeituosa. Cobertura de linhas não equivale a cobertura de requisitos; quantidade de testes não mede capacidade de revelar falhas; e um oráculo incorreto pode aprovar uma regressão.</p>
+<p>A pesquisa precisa examinar cobertura de cenários, mutações detectadas, taxa de falso alarme, custo de execução, estabilidade entre versões e esforço de manutenção. Para interfaces, é necessário considerar estado, acessibilidade, localidade e ações que dependem de tempo ou rede.</p>
+<p>Depuração envolve formar hipóteses, relacionar sintomas a causas e distinguir falha localizada de consequência sistêmica. Uma explicação automática deve ser julgada pela capacidade de conduzir a uma correção que passa testes relevantes, e não pela persuasão do texto ou pela coincidência com a causa já conhecida.</p>
+
+<h3>5. Revisão de código, qualidade e manutenção</h3>
+<p>Ferramentas de revisão podem resumir alterações, apontar riscos, comparar decisões e sugerir comentários. Esses recursos são promissores em grandes mudanças, mas podem produzir observações redundantes, falsas alarmes ou silêncio diante de defeitos críticos. É fundamental estudar confiança calibrada e consequências no fluxo de revisão.</p>
+<p>Manutenção é mais do que editar linhas. Inclui preservar compatibilidade, entender dívida técnica, planejar migrações, acompanhar dependências, recuperar conhecimento e reduzir complexidade. Pesquisas podem comparar se uma sugestão resolve a solicitação imediata sem degradar a arquitetura ou elevar o custo de mudança futura.</p>
+<p>Uma revisão sobre programação automática discute geração de código junto de qualidade, segurança, testes e responsabilidade de quem aprova alterações. A síntese sublinha que tarefas de compreensão e manutenção não desaparecem quando a produção de código se torna mais rápida. <a href="#fonte-6">[6]</a></p>
+<h3>6. Segurança, privacidade e proteção da cadeia de software</h3>
+<p>Segurança exige pensar em entradas hostis, autenticação, autorização, tratamento de dados, dependências, segredos, falhas de configuração e abuso de funcionalidade. Uma saída que satisfaz o caminho feliz pode falhar diante de entradas maliciosas ou limites de permissão.</p>
+<p>Pesquisas sobre geração segura investigam a influência do contexto, de instruções, de exemplos, de análise estática, de ferramentas de execução e de revisão humana. Uma revisão sistemática de técnicas de instrução para código seguro conclui que a avaliação precisa considerar vulnerabilidades e condições de uso, não apenas sucesso funcional. <a href="#fonte-7">[7]</a></p>
+<p>Há ainda riscos da infraestrutura: conteúdo enviado para processamento pode conter dados pessoais, segredos comerciais, código proprietário ou informação regulada. Uma pesquisa aplicada deve descrever fluxos de dados, retenção, controle de acesso, fornecedores e política institucional sem presumir que “o modelo” é uma caixa isolada.</p>
+<p>A responsabilidade continua distribuída entre quem projeta o processo, aprova mudanças, integra componentes e opera o produto. Uma organização precisa decidir quais dados podem ser compartilhados, quem revisa a saída, como incidentes são detectados e como uma mudança pode ser revertida.</p>
+<h3>7. Estimativa, gestão e coordenação de projetos</h3>
+<p>Outros trabalhos usam modelos para apoiar planejamento, estimativa de esforço, análise de riscos, documentação de decisões, identificação de dependências e comunicação entre equipes. O interesse é maior quando as informações estão dispersas por tarefas, reuniões, repositórios e sistemas de entrega.</p>
+<p>Estimativas são especialmente sensíveis ao conjunto de dados e ao contexto organizacional. Um modelo treinado com projetos antigos pode refletir equipes, práticas e tecnologias diferentes das atuais. Erro médio pequeno pode esconder falhas muito grandes em projetos de alto risco ou em grupos sub-representados.</p>
+<p>Em gestão, uma sugestão automática pode alterar como as equipes distribuem atenção e negociam prioridades. Isso deve ser estudado como uma intervenção sociotécnica: a decisão não depende somente da precisão da previsão, mas de quem consegue contestá-la, que dados sustentam o resultado e quem responde pelo impacto.</p>
+<h3>8. Engenharia de software de sistemas baseados em IA</h3>
+<p>Quando modelos entram no produto, engenheiros precisam lidar com dados de treinamento, mudanças de distribuição, avaliação contínua, monitoramento, explicação, deriva, atualização e comportamento probabilístico. Requisitos funcionais tradicionais não descrevem sozinhos o que significa um sistema confiável ao longo do tempo.</p>
+<p>Uma revisão de Engenharia de Software para sistemas de aprendizado de máquina mapeia práticas para desenvolver aplicações que incorporam modelos, com desafios de dados, experimentação, reprodutibilidade e qualidade. O objeto é projetar software com componentes de aprendizado, não apenas usar uma ferramenta para produzir código. <a href="#fonte-8">[8]</a></p>
+<p>As linhas de pesquisa incluem arquitetura de dados, pipelines de treinamento, versionamento de modelos, testes baseados em propriedades, monitoramento, resposta a incidentes, rastreabilidade e colaboração entre cientistas de dados e equipes de software. O ponto comum é tratar modelos como partes de sistemas que precisam ser mantidos.</p>
+<p>É uma fronteira particularmente útil para projetos de pós-graduação porque conecta engenharia de requisitos, qualidade, operação, segurança, dados e interação humana. Uma contribuição pode estudar um método de documentação, uma forma de teste, um processo de aprovação ou uma estratégia de monitoramento em um domínio definido.</p>
+<h3>9. Interação, aprendizagem e inclusão</h3>
+<p>O uso de um sistema generativo depende de interface, repertório, tarefa, acessibilidade, linguagem, cultura da equipe e experiência profissional. Pesquisas de interação humano-computador examinam como as pessoas formulam pedidos, exploram alternativas, percebem limites, verificam respostas e se recuperam de erros.</p>
+<p>Um estudo de sala de aula pode observar aprendizagem imediata, mas não necessariamente transferência para novos problemas. A avaliação precisa distinguir conclusão rápida de compreensão duradoura, considerar conhecimentos prévios e acompanhar se o estudante consegue resolver tarefas sem assistência.</p>
+<p>Inclusão envolve a cobertura de idiomas, estilos de comunicação, tecnologia assistiva e diferentes condições de acesso. Um sistema pode melhorar produtividade de quem já domina o assunto e, simultaneamente, excluir quem precisa de explicações contextualizadas ou enfrenta barreiras de acessibilidade.</p>
+<h3>10. Sustentabilidade, custo e efeitos de escala</h3>
+<p>O custo de uma chamada pode parecer pequeno e aumentar com uso contínuo, volume de contexto, repetição e infraestrutura. A pesquisa deve observar custo por resultado útil, consumo computacional, latência, energia, capacidade de operação local, dependência de serviços e impacto de atualizações.</p>
+<p>Eficiência não pode ser reduzida a tokens ou tempo de resposta. Se uma ferramenta cria uma falha que exige investigação, a equipe pode gastar mais energia depois. Se ela automatiza uma tarefa repetitiva, pode liberar capacidade para outras atividades. Estudos de ciclo longo ajudam a revelar a conta completa.</p>
+<p>Um desenho comparativo deve registrar a versão do modelo, a configuração, o ambiente, o número de tentativas, a ferramenta de execução, a política de contexto e os custos de revisão. Sem esses detalhes, replicar ou comparar resultados torna-se difícil, mesmo que o artigo informe uma métrica de acurácia.</p>
+<h3>Sistemas compostos: pesquisar o fluxo, não apenas a resposta</h3>
+<p>Muitas aplicações juntam um modelo a busca de informação, execução de código, leitura de arquivos, integração com serviços e ciclos de revisão. Nesse caso, a resposta final é produto de uma cadeia de decisões, permissões, dados e chamadas que precisa ser estudada como sistema.</p>
+<p>Um erro pode nascer antes da geração: a busca recupera contexto incompleto, o plano escolhe uma ação inadequada ou uma permissão permite alteração ampla demais. Avaliar somente o texto final dificulta localizar o mecanismo da falha e escolher uma intervenção eficaz.</p>
+<p>O desenho deve registrar passos intermediários que sejam relevantes, sem coletar informação privada além do necessário. Pesquisadores podem definir eventos observáveis, limitar gravação de dados sensíveis e criar casos de teste que mostrem se cada etapa contribuiu para o resultado.</p>
+<p>Uma comparação útil separa componentes. Pode-se avaliar uma linha de base sem busca, uma com recuperação de contexto e outra com verificação independente, mantendo tarefa e critérios iguais. O objetivo é descobrir qual componente altera desempenho, custo e tipos de erro.</p>
+<p>Interações repetidas complicam a comparação. Um sistema pode tentar novamente, alterar o plano, ler testes ou receber correções de uma pessoa. O artigo precisa declarar número de tentativas e critério de parada, porque o resultado de uma execução não é comparável ao de um ciclo ilimitado.</p>
+<p>Também é preciso contar intervenções humanas. Uma pessoa pode corrigir a pergunta, selecionar arquivos, aprovar uma alteração ou interromper uma ação. Essas decisões fazem parte do processo e podem explicar mais do resultado do que a geração automática isolada.</p>
+<p>A autonomia de uma aplicação não é binária. Um fluxo pode apenas sugerir texto, preparar uma alteração para revisão, executar testes em ambiente limitado ou publicar mudanças sem aprovação. Cada nível expõe riscos e exige mecanismos de reversão diferentes.</p>
+<p>Estudos de Engenharia de Software podem comparar políticas de permissão e pontos de aprovação: que ações exigem confirmação, que informações ficam registradas e como uma equipe recupera um estado anterior. Esses resultados são tão relevantes quanto a taxa de sucesso de uma tarefa.</p>
+<p>As falhas precisam ser classificadas por etapa e severidade. Uma resposta incorreta que a pessoa detecta antes de integrar tem consequência diferente de uma mudança que passa por testes, chega à produção e afeta dados ou usuários.</p>
+<p>Um conjunto de avaliação deve incluir casos comuns, casos de borda e situações de interrupção. O sistema precisa ser testado quando um serviço está indisponível, os arquivos contêm instruções conflitantes ou o contexto recebido não autoriza a ação pretendida.</p>
+<p>Relatos de execução devem incluir a versão de cada componente, dados recuperados, limites de permissão, configuração de ferramentas, custo e comportamento após erro. Sem uma trilha mínima, autores não conseguem explicar por que a mesma tarefa produziu outro resultado.</p>
+<p>Ao estudar fluxos compostos, a pergunta deixa de ser apenas “a resposta está certa?”. Ela passa a incluir “que passos produziram essa saída, que controle impediu ou permitiu o erro e que parte do processo pode ser verificada?”.</p>
+<p>Esse enquadramento conecta geração, arquitetura, segurança, testes e interação. Também torna a contribuição mais durável: uma descoberta sobre autorização, recuperação de contexto ou verificação pode continuar útil mesmo quando um componente específico mudar.</p>
+
+<h2 id="metodos">Métodos de pesquisa e bases acadêmicas</h2>
+<p>O tipo de pergunta deve determinar a busca bibliográfica. Uma revisão de literatura mapeia trabalhos publicados; um experimento compara intervenções; um estudo de campo acompanha uso real; entrevistas investigam percepções e práticas; análise de repositório observa artefatos; e um estudo de caso explica um contexto organizacional específico.</p>
+<p>Combinar métodos costuma ajudar. Métricas podem indicar um padrão, enquanto entrevistas esclarecem por que ele ocorreu. Dados de repositório mostram alterações concretas, mas não explicam intenção sem outras fontes. Uma pesquisa rigorosa explicita o que cada fonte contribui e como divergências serão interpretadas.</p>
+<h3>Como selecionar bases para uma revisão</h3>
+<p>ACM Digital Library e IEEE Xplore cobrem grande parte dos eventos e periódicos de Computação e Engenharia de Software. Scopus e Web of Science ampliam a indexação multidisciplinar, mas usam critérios próprios. DBLP é útil para descobrir produção bibliográfica em Computação; não substitui índices de citação ou uma busca sistemática.</p>
+<p>OpenAlex permite consultar metadados, autores, instituições, conceitos e citações via interface e API. É valioso para exploração e análises reproduzíveis, desde que se registre consulta, filtros e data. Sua cobertura e desambiguação automática diferem de outras bases; o agrupamento por instituição pode atribuir um trabalho a várias afiliações. <a href="#fonte-9">[9]</a></p>
+<p>Servidores de preprints ajudam a acompanhar resultados recentes, porém precisam ser identificados como tais. Repositórios de dados, dissertações e teses podem revelar pesquisa que não aparece em revistas internacionais. Para formação, é útil verificar repositórios institucionais e catálogos acadêmicos, além de bases de artigos.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Fonte</th><th>Uso adequado</th><th>Cuidados</th></tr></thead><tbody>
+<tr><th>ACM Digital Library</th><td>Busca em publicações da comunidade de computação</td><td>Parte do acervo pode exigir acesso institucional; indexação não representa todo o campo</td></tr>
+<tr><th>IEEE Xplore</th><td>Conferências e periódicos técnicos</td><td>Termos e metadados variam; complementar com fontes externas</td></tr>
+<tr><th>Scopus / Web of Science</th><td>Busca transversal, citações e análise bibliométrica</td><td>Cobertura, período de assinatura e critérios de indexação diferem</td></tr>
+<tr><th>DBLP</th><td>Descoberta de referências em Computação</td><td>Não é substituto de uma busca de texto completo em múltiplas bases</td></tr>
+<tr><th>OpenAlex</th><td>Exploração aberta por trabalhos, autores e instituições</td><td>Requer validação de afiliação, duplicatas e termos de consulta</td></tr>
+<tr><th>arXiv e repositórios</th><td>Monitoramento rápido de preprints e artefatos</td><td>Registrar status editorial e evitar tratar toda publicação como validada</td></tr>
+</tbody></table></div>
+<h3>Construir uma estratégia de busca reproduzível</h3>
+<p>Uma pergunta ampla pode usar termos para a tecnologia, para as tarefas e para a disciplina. Por exemplo: modelos generativos ou de linguagem, combinados a termos de Engenharia de Software e a uma etapa como testes, requisitos, arquitetura ou manutenção. A consulta deve ser ajustada à sintaxe de cada base e testada com artigos conhecidos.</p>
+<p>Documente a expressão literal, a data, os campos pesquisados, os intervalos, os idiomas, os tipos de publicação e os critérios de inclusão e exclusão. Guarde as exportações originais, a lista de duplicatas e as decisões de triagem. Se duas pessoas selecionam artigos, informe como discordâncias foram tratadas.</p>
+<p>Para revisão sistemática, protocolos publicados ajudam a planejar busca, seleção, extração e síntese. Uma revisão de revisão também deve evitar usar diretrizes como fórmula automática: o protocolo precisa corresponder à pergunta, e cada decisão deve ser explicada no relatório.</p>
+<h4>Busca ampla, busca focada e snowballing</h4>
+<p>A busca ampla aumenta a chance de encontrar diferentes rótulos, mas também traz trabalhos de ciência de dados que não estudam engenharia. Uma busca focada reduz ruído e corre o risco de perder estudos que adotam outra terminologia. A busca por referências citadas e por trabalhos que citam estudos-chave complementa as bases.</p>
+<p>O snowballing exige declarar quais estudos foram sementes, quantas rodadas foram feitas e quando o processo terminou. Sem esses detalhes, “buscamos referências relacionadas” não é reproduzível. A descoberta de um estudo relevante pode revelar termos ausentes e orientar uma nova rodada documentada.</p>
+<h3>Tipos de estudo e o que eles respondem</h3>
+<p>Experimentos controlados ajudam a comparar intervenções em tarefas definidas, mas podem perder realismo. Estudos de campo mostram uso situado, porém enfrentam fatores de confusão e mudanças simultâneas. Entrevistas aprofundam significados; levantamentos descrevem grupos acessíveis; análises de repositório medem rastros disponíveis, não todo o trabalho.</p>
+<p>Estudos qualitativos podem comparar decisões, processos e percepções por codificação temática. A confiabilidade depende de protocolo claro, reflexividade, exemplos de dados, trilha de auditoria e interpretação cuidadosa. Contar menções em entrevistas não transforma automaticamente uma descoberta em estimativa populacional.</p>
+<p>Estudos quantitativos devem planejar o tamanho de amostra, verificar pressupostos, relatar medidas de efeito e incerteza, e considerar heterogeneidade. Um valor de significância isolado não indica magnitude prática, replicabilidade ou importância do resultado para quem usa o sistema.</p>
+<p>Estudos de método misto precisam explicar a integração entre as partes. Não basta apresentar uma tabela de números e algumas citações independentes. Uma estratégia coerente usa uma fonte para esclarecer, confirmar ou contradizer a outra, e discute divergências.</p>
+<h3>Como sintetizar evidências sem fabricar uma média universal</h3>
+<p>Uma revisão pode mapear o campo, comparar resultados ou estimar um efeito combinado. Essas tarefas são diferentes. Um mapa mostra quais perguntas foram estudadas; uma síntese compara métodos e achados; uma meta-análise calcula um efeito agregado quando medidas e desenhos são suficientemente compatíveis.</p>
+<p>Se um estudo mede tempo em uma função curta, outro conta tarefas concluídas num trimestre e outro avalia correção em um repositório, seus resultados não compartilham automaticamente uma unidade. Converter todos em uma porcentagem única daria uma aparência de precisão e apagaria diferenças de desenho.</p>
+<p>Uma síntese quantitativa precisa informar como converteu métricas, quais estudos foram combinados, como avaliou heterogeneidade e que modelos usou. Resultados devem incluir intervalo de incerteza e análise de sensibilidade, não somente um número central destacado no resumo.</p>
+<p>Quando os estudos não são comparáveis, a síntese narrativa pode ser mais honesta. Ela organiza as evidências por tarefa, população, ambiente, medida e risco metodológico. Essa escolha não reduz rigor; exige explicar por que o agrupamento numérico seria inadequado.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Tipo de síntese</th><th>Quando ajuda</th><th>Pergunta que responde</th></tr></thead><tbody>
+<tr><th>Mapa de escopo</th><td>O campo usa termos, tarefas e métodos variados</td><td>Onde existem estudos e quais áreas estão pouco examinadas?</td></tr>
+<tr><th>Síntese temática</th><td>Resultados incluem explicações, experiências e mecanismos</td><td>Como pessoas e equipes entendem ou usam a intervenção?</td></tr>
+<tr><th>Comparação estruturada</th><td>Há medidas diferentes, mas dimensões relacionadas</td><td>Em que condições os achados concordam ou divergem?</td></tr>
+<tr><th>Meta-análise</th><td>Desenhos, populações e medidas são comparáveis</td><td>Qual é a estimativa combinada e sua incerteza?</td></tr>
+</tbody></table></div>
+<p>Uma revisão precisa cuidar também da unidade de publicação. O mesmo experimento pode aparecer primeiro como resumo, depois como artigo de conferência e mais tarde como versão ampliada. Um corpus que conta cada versão como evidência independente superestima a quantidade de estudos.</p>
+<p>Preprints são importantes em um campo que publica depressa, mas não passaram necessariamente pelo mesmo processo editorial de artigos avaliados por pares. Uma síntese pode incluí-los e classificá-los separadamente, ou excluí-los por critérios definidos antes da busca.</p>
+<p>A janela temporal merece o mesmo cuidado. Uma busca feita em 2024 captura um estágio diferente da literatura que uma revisão feita dois anos depois. A atualização deve dizer quais anos, fontes e critérios foram acrescentados, em vez de apresentar o total novo como uma simples correção do antigo.</p>
+<p>Pesquisadores podem ainda consultar anais de conferências, repositórios e listas de referência, mas cada fonte acrescenta regras de cobertura. O protocolo deve registrar a função de cada busca complementar e a maneira como ela altera o conjunto de estudos elegíveis.</p>
+<p>O produto de uma boa síntese não é apenas uma tabela de artigos. É um mapa do que sabemos, do que foi medido, de onde há contradição e de quais decisões impedem uma conclusão mais forte. Essa forma de relatar ajuda a escolher o próximo experimento.</p>
+
+<h2 id="avaliar">Como avaliar resultados sem confundir sucesso com utilidade</h2>
+<p>Uma boa avaliação parte do objetivo da tarefa. Para geração de código, execução de testes pode verificar comportamento observado. Para sumarização, avaliadores podem conferir cobertura e fidelidade. Para revisão, especialistas podem classificar defeitos reais. Para aprendizagem, tarefas posteriores podem medir transferência. Nenhuma métrica serve igualmente para todos.</p>
+<p>Benchmark é uma amostra operacionalizada de problemas. Ele torna comparações possíveis, mas cada conjunto favorece habilidades específicas. Problemas curtos com descrição completa testam outra capacidade que alterar um repositório grande com histórico, instruções incompletas, dependências e testes instáveis.</p>
+<h3>Benchmarks de função e de repositório</h3>
+<p>Benchmarks de função isolada costumam incluir uma especificação e testes que avaliam a saída. Eles são úteis para estudar síntese e correção funcional em tarefas delimitadas. Não medem diretamente descoberta de requisitos, orientação em um sistema desconhecido, colaboração, revisão de arquitetura ou manutenção por vários anos.</p>
+<p>Benchmarks de repositório aproximam mais o problema de alterações reais. Um conjunto conhecido reúne 2.294 problemas baseados em questões e mudanças de projetos públicos em 12 repositórios Python. A tarefa exige compreender o contexto e produzir uma alteração que satisfaça testes. Ainda assim, a seleção de repositórios e a qualidade dos testes delimitam o que se aprende. <a href="#fonte-10">[10]</a></p>
+<p>Para projetos reais, o ambiente precisa ser reproduzível. Versões das dependências, comandos de teste, serviços externos, variáveis, dados de exemplo e alterações concorrentes influenciam o resultado. Se o ambiente falha antes de executar a solução, o artigo precisa separar falha do agente, falha da infraestrutura e falha de avaliação.</p>
+<h4>Validade do conjunto de tarefas</h4>
+<p>Uma tarefa publicada pode já ter circulado na internet ou sido incluída em dados de treinamento. Essa contaminação dificulta saber se o sistema generalizou ou reconheceu uma resposta. Pesquisadores usam tarefas recentes, conjuntos privados, reamostragem temporal e análise de similaridade, cada uma com limitações próprias.</p>
+<p>Um teste mantido em segredo reduz exposição, mas dificulta replicação pública. Um teste aberto permite auditoria, mas pode virar parte do material de desenvolvimento. A pesquisa deve declarar o conflito e renovar periodicamente as avaliações, em vez de prometer um conjunto permanente de “tarefas inéditas”.</p>
+<h3>Métricas que se complementam</h3>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Resultado</th><th>Exemplos de medida</th><th>Risco de leitura estreita</th></tr></thead><tbody>
+<tr><th>Correção</th><td>Testes aprovados, defeitos encontrados, concordância com requisitos</td><td>Passar testes não demonstra ausência de defeitos não testados</td></tr>
+<tr><th>Esforço</th><td>Tempo, edições, interações, esforço de revisão</td><td>Tempo de tarefa pode ignorar preparação, manutenção e retrabalho</td></tr>
+<tr><th>Qualidade</th><td>Segurança, legibilidade, desempenho, acoplamento, compatibilidade</td><td>Uma qualidade pode melhorar enquanto outra piora</td></tr>
+<tr><th>Uso humano</th><td>Aceitação, confiança calibrada, compreensão, autonomia</td><td>Preferência declarada não prova ganho ou resultado duradouro</td></tr>
+<tr><th>Impacto do produto</th><td>Incidentes, suporte, satisfação, confiabilidade e custo de operação</td><td>Exige tempo e pode refletir muitas mudanças simultâneas</td></tr>
+</tbody></table></div>
+<p>Uma métrica composta pode ajudar a resumir resultados, mas pode esconder compromissos. Se uma equipe termina mais tarefas e introduz mais defeitos, uma média ponderada depende de escolhas normativas sobre o custo de cada resultado. Relatar medidas separadas mantém visíveis essas decisões.</p>
+<p>É útil distinguir três níveis. A saída pode satisfazer um critério local; o fluxo de trabalho pode mudar; e o produto pode melhorar ou piorar em operação. Evidência no primeiro nível não prova os seguintes, embora possa justificar que eles sejam estudados.</p>
+<h3>Reprodutibilidade e relato</h3>
+<p>Um artigo que não informa versão, prompt, contexto, parâmetros, estratégia de repetição e ferramentas auxiliares torna difícil a comparação. Se os sistemas são atualizados sem aviso, resultados obtidos hoje podem divergir dos publicados. Registrar configuração e guardar artefatos ajuda a interpretar essa instabilidade.</p>
+<p>Nem todo artefato pode ser compartilhado: dados privados, código proprietário ou credenciais criam restrições legítimas. Ainda assim, pesquisadores podem publicar protocolo, código de análise, dados sintéticos, critérios, exemplos redigidos e explicação das partes indisponíveis. Transparência é compatível com proteção.</p>
+
+<h2 id="produtividade">Produtividade: por que estudos encontram resultados diferentes</h2>
+<p>“Produtividade” pode significar tempo menor, mais tarefas concluídas, melhor qualidade por hora, menor custo de coordenação ou maior capacidade de aprender. Um estudo que mede uma dessas coisas não responde automaticamente às demais. Antes de comparar números, é preciso definir a unidade e o que se manteve constante.</p>
+<p>Um experimento controlado com desenvolvedores e uma tarefa delimitada de implementar um servidor HTTP em JavaScript encontrou conclusão 55,8% mais rápida entre participantes com acesso ao assistente estudado. A tarefa e o experimento permitem uma comparação causal naquele cenário; não representam um trimestre de trabalho em um sistema de produção. <a href="#fonte-11">[11]</a></p>
+<p>Três experimentos de campo com 4.867 desenvolvedores em contextos empresariais relataram aumento combinado de 26,08% em tarefas concluídas, com erro padrão de 10,3%. O tamanho do efeito variou entre experimentos; tarefas contadas não equivalem diretamente a valor entregue, qualidade ou redução de defeitos. <a href="#fonte-12">[12]</a></p>
+<p>Um experimento em uma empresa grande, com 96 profissionais e tarefas empresariais específicas, estimou redução de aproximadamente 21% no tempo para completar tarefas. A amostra e o contexto ampliam a evidência para além de exercícios escolares, mas ainda descrevem uma empresa, um conjunto de recursos e uma seleção de tarefas. <a href="#fonte-13">[13]</a></p>
+<p>Em contraste, um experimento com 16 mantenedores experientes de código aberto e 246 questões em projetos que conheciam há anos encontrou aumento estimado de 19% no tempo com as ferramentas disponíveis no início de 2025. Os participantes acreditavam estar mais rápidos. O resultado não prova lentidão geral; mostra como contexto e percepção podem divergir. <a href="#fonte-14">[14]</a></p>
+<figure class="blog-figure">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" role="img" aria-labelledby="effects-title effects-desc">
+    <title id="effects-title">Resultados de quatro estudos de produtividade não diretamente comparáveis</title>
+    <desc id="effects-desc">Quatro estudos reportam 55,8 por cento de redução de tempo, 26,08 por cento mais tarefas concluídas, cerca de 21 por cento menos tempo e 19 por cento mais tempo em contextos distintos.</desc>
+    <rect width="820" height="430" fill="var(--riso-wash)"/><text x="34" y="42" fill="var(--riso-muted)" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">EFEITOS REPORTADOS · RESULTADOS DE DESFECHOS DIFERENTES</text>
+    <line x1="410" y1="82" x2="410" y2="342" stroke="var(--riso-line)" stroke-width="2"/>
+    <g font-family="Arial,sans-serif">
+      <text x="34" y="106" fill="var(--riso-ink)" font-size="17" font-weight="700">Tarefa controlada · tempo</text><rect x="34" y="120" width="338" height="28" rx="4" fill="var(--riso-cobalt)"/><text x="362" y="141" text-anchor="end" fill="#fff" font-size="15" font-weight="700">55,8% menor</text>
+      <text x="34" y="190" fill="var(--riso-ink)" font-size="17" font-weight="700">Experimentos de campo · tarefas</text><rect x="34" y="204" width="158" height="28" rx="4" fill="var(--riso-violet)"/><text x="182" y="225" text-anchor="end" fill="#fff" font-size="15" font-weight="700">+26,08%</text>
+      <text x="448" y="106" fill="var(--riso-ink)" font-size="17" font-weight="700">Empresa · tempo</text><rect x="448" y="120" width="210" height="28" rx="4" fill="var(--riso-cobalt)"/><text x="648" y="141" text-anchor="end" fill="#fff" font-size="15" font-weight="700">~21% menor</text>
+      <text x="448" y="190" fill="var(--riso-ink)" font-size="17" font-weight="700">Mantenedores OSS · tempo</text><rect x="448" y="204" width="144" height="28" rx="4" fill="var(--riso-coral-action)"/><text x="582" y="225" text-anchor="end" fill="#fff" font-size="15" font-weight="700">+19% maior</text>
+      <rect x="34" y="270" width="752" height="66" rx="8" fill="#fff" stroke="var(--riso-line)"/><text x="56" y="298" fill="var(--riso-ink)" font-size="15" font-weight="700">Não é uma meta-análise</text><text x="56" y="320" fill="var(--riso-muted)" font-size="14">Tarefa, amostra, população, período e desfecho diferem; as barras não formam uma escala comum.</text>
+      <text x="34" y="378" fill="var(--riso-muted)" font-size="13">Fontes: experimento controlado [11], campo [12], estudo empresarial [13] e manutenção OSS [14].</text>
+    </g>
+  </svg>
+  <figcaption>Os sinais variam porque os desenhos medem coisas diferentes em contextos diferentes. As barras são uma comparação visual de resultados publicados, não estimativas intercambiáveis.</figcaption>
+</figure>
+<h3>O que pode explicar a divergência</h3>
+<p>Uma tarefa nova e delimitada pode ser bem servida por uma sugestão rápida. Um projeto familiar pode exigir conhecimento histórico que a ferramenta não possui. Uma alteração empresarial pode depender de documentação interna; um repositório aberto pode ter testes frágeis. Familiaridade e qualidade do contexto mudam a relação entre assistência e esforço.</p>
+<p>Também importa quem participa. Profissionais iniciantes podem ganhar velocidade em atividades que ainda não automatizaram mentalmente, mas podem não perceber erros. Especialistas podem reconhecer limites mais depressa e rejeitar saídas ruins; ao mesmo tempo, o custo de explicar contexto e revisar uma sugestão pode superar o benefício em tarefas que já executam rapidamente.</p>
+<p>O instrumento muda a intervenção. Alguns estudos oferecem completamento, outros chat, geração de testes ou edição de repositório. A pessoa pode aceitar, adaptar, rejeitar ou pedir novas versões. Medir somente o acesso não explica a estratégia de uso nem a quantidade de retrabalho.</p>
+<p>Por fim, o efeito pode aparecer em margens diferentes. Uma pessoa termina antes, mas a equipe precisa revisar mais. Um desenvolvedor responde a mais solicitações, mas o sistema recebe mudanças menos consistentes. Uma empresa pode reduzir trabalho repetitivo sem alterar o total de entregas porque prioridades e dependências limitam a capacidade de produção.</p>
+<h3>Como desenhar uma nova pesquisa de produtividade</h3>
+<p>O estudo deve declarar previamente a população, as tarefas, a intervenção, a comparação e o resultado principal. Para trabalho profissional, registrar tempo, retrabalho, revisão, defeitos e satisfação ajuda a evitar uma narrativa baseada em apenas uma métrica. Em amostras pequenas, intervalos e casos individuais importam.</p>
+<p>É desejável acompanhar usuários por tempo suficiente para observar aprendizagem, mudanças de comportamento e manutenção. O estudo também deve registrar a experiência prévia, a familiaridade com o sistema, as permissões disponíveis, as tarefas tentadas e as que foram abandonadas.</p>
+<p>Publicar resultados nulos ou negativos melhora o campo. Se um estudo só publica casos em que a ferramenta ajudou, a literatura apresenta uma imagem enviesada. Protocolos pré-registrados, reanálises, replicações independentes e sínteses de evidência ajudam a distinguir efeito estável de acaso ou seleção de exemplos.</p>
+
+<h2 id="qualidade">Qualidade, segurança, manutenção e responsabilidade</h2>
+<p>Qualidade de software é multidimensional. Correção funcional é essencial, mas o produto também precisa ser seguro, acessível, confiável, eficiente, compatível, compreensível e passível de manutenção. A combinação adequada depende do contexto, dos usuários e do dano potencial de uma falha.</p>
+<p>Uma saída pode passar pelos testes e ainda introduzir uma dependência vulnerável, expor um dado, reduzir acessibilidade ou dificultar uma migração. Por isso, avaliação de código não deve tratar compilação como sinônimo de qualidade global. Testes são uma evidência, nunca uma prova completa de adequação.</p>
+<h3>Qualidade precisa ter contexto de uso</h3>
+<p>O mesmo defeito tem impactos diferentes em um protótipo, uma ferramenta interna e um serviço crítico. O artigo precisa descrever quem usa o sistema, que decisão depende dele, quais dados circulam e como uma falha será detectada e recuperada. Isso permite interpretar a relevância prática do resultado.</p>
+<p>Métricas de manutenibilidade também são aproximações. Complexidade, duplicação, tamanho de patch, cobertura e comentários podem indicar propriedades locais, mas não substituem revisão de projeto nem experiência de manutenção. Uma alteração curta pode esconder uma mudança conceitual ampla, enquanto uma mudança longa pode ser mecânica e rastreável.</p>
+<h3>Segurança não é um atributo que se adiciona no fim</h3>
+<p>Uma análise de segurança deve começar na definição de ameaças e fronteiras de confiança. O que pode ser fornecido como entrada? Quais informações são sensíveis? Que ações têm privilégio? Quais dependências podem ser alteradas? O fluxo de revisão precisa incluir esses riscos antes de uma mudança ser aceita.</p>
+<p>Testes automatizados e análise estática podem detectar padrões conhecidos, mas podem não reconhecer uma vulnerabilidade de lógica ou uma política incorreta. Revisores humanos também erram, sobretudo sob pressão. Uma política robusta combina controles técnicos, treinamento, segregação de permissões, análise humana e resposta a incidentes.</p>
+<p>O NIST publicou um perfil de gestão de riscos para sistemas generativos que organiza considerações de governança, mapeamento, medição e gestão. O documento não certifica produtos nem resolve decisões locais; oferece vocabulário e ações que pesquisadores podem adaptar e avaliar. <a href="#fonte-15">[15]</a></p>
+<h3>Privacidade, propriedade e fluxo de dados</h3>
+<p>Um experimento sobre uso profissional deve informar quais conteúdos saem do ambiente local, que termos regulam o serviço, como registros são retidos e que opções de controle existem. Mesmo quando os dados não identificam pessoas, código e histórico podem revelar estratégia, vulnerabilidades ou estrutura operacional.</p>
+<p>Estudos acadêmicos podem conter código de estudantes, entrevistas, registros empresariais ou incidentes. Consentimento, minimização, anonimização, retenção, acesso e descarte precisam aparecer no protocolo. Um conjunto de código aberto não é automaticamente livre de dados pessoais, segredos acidentais ou licenças incompatíveis.</p>
+<p>Propriedade intelectual não admite resposta simplificada. Uma equipe precisa verificar licenças de entrada e saída, proveniência, atribuição, política institucional e jurisdição pertinente. A pesquisa pode comparar políticas, estudar fluxo de trabalho ou analisar riscos, mas não deve prometer uma interpretação jurídica universal.</p>
+<h3>Responsabilidade e supervisão</h3>
+<p>“Human-in-the-loop” é uma expressão fraca se não descreve o poder real da pessoa. Alguém pode estar formalmente presente e não ter tempo, conhecimento, informação ou autoridade para contestar a sugestão. A pesquisa deve observar quem revisa, com que critério, em qual etapa e com que possibilidade de reversão.</p>
+<p>Uma revisão eficaz precisa de contexto suficiente, critérios claros, dados de teste, atribuição de decisão e registro do que mudou. Um segundo sistema que repete a mesma hipótese não substitui validação independente. A responsabilidade por aprovar uma alteração deve permanecer explícita em processos organizacionais.</p>
+<h3>Impactos de longo prazo</h3>
+<p>O uso intensivo pode alterar a forma como as pessoas aprendem, documentam, discutem soluções e reconhecem autoria. Essas mudanças não são automaticamente positivas ou negativas. Estudos longitudinais podem acompanhar qualidade, autonomia, distribuição de tarefas, entrada na profissão, confiança, satisfação e evolução de habilidades.</p>
+<p>O sistema também pode deslocar trabalho. Uma tarefa automatizada pode reduzir esforço individual e aumentar a revisão, ou transferir custos para suporte e operação. Uma pesquisa que acompanha apenas a pessoa que digita não vê necessariamente os efeitos sobre quem valida, recebe incidentes e mantém o produto.</p>
+
+<h2 id="pessoas">Pessoas, equipes e organização do trabalho</h2>
+<p>A adoção acontece dentro de organizações que já têm papéis, incentivos, padrões, prazos e desigualdades de poder. Uma ferramenta não substitui esses elementos; ela interage com eles. Para compreender efeitos, pesquisadores precisam estudar a prática completa e os participantes afetados.</p>
+<h3>Confiança calibrada em vez de confiança máxima</h3>
+<p>Confiança adequada significa usar uma saída quando a evidência e o risco permitem, e interromper ou verificar quando não permitem. Um sistema que parece convincente pode induzir confiança excessiva; um sistema útil, mas difícil de explicar, pode ser rejeitado mesmo em tarefas de baixo risco.</p>
+<p>Pesquisas podem medir confiança antes e depois de um resultado, comparar julgamento declarado com comportamento e examinar se as pessoas detectam erros inseridos experimentalmente. Entrevistas ajudam a revelar como experiência, urgência e responsabilidade influenciam a decisão de aceitar uma sugestão.</p>
+<h3>Divisão de tarefas e colaboração</h3>
+<p>O fluxo de equipe pode mudar quando uma pessoa gera alternativas rapidamente, outra revisa e uma terceira responde por padrões de segurança. Esse arranjo pode reduzir espera, mas também criar gargalos, conflitos sobre autoria e perda de contexto entre quem produz e quem valida.</p>
+<p>Uma unidade de análise individual não mostra a qualidade da colaboração. Pesquisas podem observar reuniões, revisões, conversas e histórico de alterações; analisar redes de dependência; ou comparar os papéis que os participantes atribuem a si mesmos e aos sistemas.</p>
+<p>Também é preciso estudar as pessoas que não usam a intervenção. Profissionais podem não ter acesso por política, privacidade, infraestrutura ou preferência. Essa escolha deve ser registrada, sem classificar automaticamente a ausência de uso como resistência ou atraso.</p>
+<h3>Aprendizagem e desenvolvimento profissional</h3>
+<p>Apoio imediato não equivale a aprendizado. Para estudar educação, use tarefas de transferência, retenção após intervalo, explicação de soluções e capacidade de depuração independente. Compare condições com recursos pedagógicos diferentes e registre o conhecimento anterior dos participantes.</p>
+<p>O sistema pode oferecer exemplos, pistas graduais, perguntas reflexivas e explicações de erro. A avaliação deve verificar se a pessoa entende por que uma solução funciona, consegue adaptá-la a outra situação e reconhece quando não se aplica. Autoavaliação isolada não mede essas competências.</p>
+<p>Para profissionais experientes, formação inclui novas práticas de revisão, segurança e design de fluxo. Não basta ensinar a formular pedidos. As equipes precisam desenvolver competência para delimitar tarefas, fornecer contexto necessário, reconhecer falhas, registrar decisões e verificar impactos.</p>
+<h3>Viés e acessibilidade</h3>
+<p>Dados e interfaces podem favorecer linguagens, estilos de código, idiomas e perfis mais representados. Pesquisas devem testar diferenças entre contextos e participantes, publicar resultados desagregados quando ético e estatisticamente adequado, e explicar limitações da amostra.</p>
+<p>Uma melhoria média pode esconder uma regressão em determinado grupo. Avaliar acessibilidade requer tarefas e participantes relevantes, padrões compatíveis, tecnologias assistivas e inclusão desde o desenho. Não é suficiente inferir acessibilidade por uma pontuação automatizada ou por inspeção visual.</p>
+
+<h2 id="mestrado-doutorado">Como transformar o campo em pesquisa de mestrado ou doutorado</h2>
+<p>Um tema amplo é ponto de partida, não pergunta de pesquisa. Uma dissertação precisa delimitar contribuição, contexto, método, participantes ou artefatos, critério de avaliação e prazo. Uma tese de doutorado normalmente precisa construir uma contribuição mais profunda, com validação e implicações além de um caso único.</p>
+<p>Na escolha do tema, a pessoa pesquisadora deve alinhar interesse, orientação disponível, acesso a dados, autorização ética, infraestrutura, competências e tempo. Uma pergunta sofisticada, mas impossível de observar, produz menos conhecimento do que uma questão modesta bem estudada.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Nível</th><th>Contribuição possível</th><th>Escopo plausível</th><th>Evidência necessária</th></tr></thead><tbody>
+<tr><th>Iniciação científica</th><td>Mapear evidência, reproduzir estudo, caracterizar um conjunto de tarefas</td><td>Uma etapa, uma população ou um corpus definido</td><td>Protocolo, extração revisada, análise transparente</td></tr>
+<tr><th>Mestrado</th><td>Investigar uma prática, avaliar método ou explicar um fenômeno delimitado</td><td>Um domínio, contexto ou grupo com fronteiras explícitas</td><td>Estudo empírico consistente, validação e limites</td></tr>
+<tr><th>Doutorado</th><td>Propor teoria, método, processo ou instrumento generalizável</td><td>Programa de estudos com múltiplos contextos e iterações</td><td>Contribuição original, evidência acumulada e replicabilidade</td></tr>
+</tbody></table></div>
+<h3>Modelos de perguntas de pesquisa</h3>
+<p>“Como profissionais identificam mudanças que exigem revisão humana em alterações parcialmente geradas?” pode levar a observação, entrevistas e análise de pull requests. O estudo precisa definir categorias de risco, critérios de amostragem, consentimento e como diferenciar uso declarado de uso registrado.</p>
+<p>“Quais propriedades de uma história de usuário são preservadas por um processo assistido?” pode comparar documentos de entrada e saída, com avaliadores independentes e discussão de desacordos. O método deve incluir critérios para ambiguidade, omissão, rastreabilidade e adequação ao domínio.</p>
+<p>“Que tipos de falha aparecem em testes sugeridos para um sistema de domínio específico?” pode combinar execução, mutação, inspeção de especialistas e análise qualitativa. Um protocolo claro de falhas permite comparar tipos de tarefa sem reduzir a avaliação a porcentagem de linhas cobertas.</p>
+<p>“Como equipes mantêm a qualidade quando a frequência de mudanças aumenta?” exige acompanhamento longitudinal. O estudo pode integrar métricas de entrega, revisão, incidentes e entrevistas, tratando mudanças organizacionais concomitantes como parte do contexto e não como ruído descartável.</p>
+<p>“Como um método de documentação torna verificáveis requisitos de sistemas baseados em modelos?” pode usar pesquisa-ação ou estudo de caso em parceria com uma organização. A contribuição precisa demonstrar uso e adequação, sem concluir que um modelo documental funciona em todos os domínios.</p>
+<h3>Mestrado: delimitar sem reduzir demais</h3>
+<p>Um mestrado pode realizar revisão sistemática, mapear uma tarefa emergente, reproduzir resultado, entrevistar profissionais, analisar um conjunto de artefatos ou criar e avaliar um método. O importante é que o objetivo acadêmico seja claro, e que a contribuição não dependa de uma promessa vaga de “automatizar o desenvolvimento”.</p>
+<p>Um plano de dissertação deve verificar acesso antes de começar. Se a pergunta depende de registros empresariais, é necessário negociar autorização e anonimização. Se depende de participantes, deve planejar recrutamento e aprovação ética. Se depende de benchmark, precisa examinar licença, versão, ambiente e validade.</p>
+<p>Uma pesquisa de mestrado também pode produzir um protocolo de avaliação aberto, taxonomia revisada, replicação, instrumento de entrevista validado, conjunto de exemplos anotados ou ferramenta de análise. Contribuições científicas nem sempre precisam ser um novo algoritmo.</p>
+<h3>Doutorado: construir evidência cumulativa</h3>
+<p>Um doutorado pode organizar-se como programa com estudos progressivos: mapear evidência, construir uma teoria ou intervenção, avaliar em condições controladas, colaborar com equipes e observar implantação. As etapas devem compartilhar uma questão coerente, sem virar artigos desconectados unidos apenas por tema.</p>
+<p>A originalidade pode residir em explicar um mecanismo, criar uma abordagem de avaliação, demonstrar uma intervenção em múltiplos contextos ou revelar impactos que métricas tradicionais deixam invisíveis. A contribuição deve ser comparada ao estado da arte e explicada em termos que pesquisadores possam reproduzir ou contestar.</p>
+<p>Um programa de doutorado pode incluir resultados negativos. Uma hipótese refutada, quando o desenho é válido, ainda restringe explicações possíveis e orienta novas pesquisas. O valor científico depende de como a pergunta foi formulada, a evidência construída e as limitações discutidas.</p>
+<h3>Onde procurar orientação e temas</h3>
+<p>Comece pelas páginas de grupos, laboratórios e programas de pós-graduação. Leia dissertações e teses recentes, observe projetos em andamento, confira publicações dos orientadores e converse sobre disponibilidade de dados, prazos e critérios de sucesso. O título de um grupo raramente representa sozinho todo o trabalho feito ali.</p>
+<p>Conferências de Engenharia de Software, simpósios de experiência industrial, workshops de inteligência artificial, eventos de requisitos, testes, segurança, interação e educação oferecem recortes diferentes. A comunidade adequada depende da pergunta; um estudo sociotécnico pode ter público distinto de um método de análise de programas.</p>
+<p>Artigos de revisão são bons pontos de entrada, mas suas listas de lacunas não devem ser copiadas sem avaliação. Uma oportunidade de pesquisa nasce quando uma lacuna é relevante, viável, sustentada por fontes e vinculada a uma contribuição que um método pode realmente demonstrar.</p>
+
+<h3>Como diferenciar projeto de mestrado e projeto de doutorado</h3>
+<p>Um mestrado pode mapear uma linha, desenvolver um instrumento, reproduzir um resultado ou estudar uma intervenção em um domínio. O limite não é “pesquisar pouco”; é concentrar a contribuição em uma pergunta que possa ser respondida com rigor, dados acessíveis e método compatível com o tempo disponível.</p>
+<p>Uma tese de doutorado precisa oferecer contribuição original sustentada por evidência acumulada. Isso pode envolver uma teoria explicativa, um processo, um método, uma taxonomia, uma infraestrutura de avaliação ou um conjunto de estudos que investigam mecanismos em diferentes condições.</p>
+<p>A diferença não está apenas no tamanho do código ou no número de participantes. Um doutorado pode aprofundar um fenômeno em poucas organizações; um mestrado pode produzir uma replicação robusta em múltiplos conjuntos. A contribuição, os riscos e a validação devem ser definidos com orientação desde o início.</p>
+<p>Quando o tema muda rapidamente, estabilidade científica vem da pergunta, não da versão da ferramenta. Uma tese sobre como equipes avaliam sugestões continua relevante mesmo quando a interface muda. Um estudo sobre acurácia de uma versão específica precisa registrar essa versão e deixar claro seu horizonte temporal.</p>
+<h3>Exemplos de recortes acadêmicos viáveis</h3>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Pergunta delimitada</th><th>Método candidato</th><th>Contribuição possível</th><th>Risco metodológico</th></tr></thead><tbody>
+<tr><th>Que omissões persistem quando requisitos são resumidos?</th><td>Estudo controlado com corpus anotado e avaliação por especialistas</td><td>Taxonomia de omissões e protocolo de validação</td><td>Rubrica pode privilegiar um domínio ou estilo de escrita</td></tr>
+<tr><th>Como muda a revisão de alterações com assistência?</th><td>Experimento com revisores e análise de patches</td><td>Modelo de custo, detecção e confiança</td><td>Tarefa de laboratório pode não representar rotina da equipe</td></tr>
+<tr><th>Quais erros aparecem em testes sugeridos?</th><td>Experimento com mutações e defeitos conhecidos</td><td>Classificação de falhas e critérios de cobertura</td><td>Mutantes não representam todas as falhas de produção</td></tr>
+<tr><th>Como equipes registram proveniência de uma mudança?</th><td>Estudo de campo, observação e entrevistas</td><td>Processo de rastreabilidade e implicações organizacionais</td><td>O acesso a registros internos pode limitar replicação</td></tr>
+<tr><th>Como monitorar sistemas com componentes aprendidos?</th><td>Estudo de caso longitudinal e análise de incidentes</td><td>Modelo de monitoramento ou estratégia de teste</td><td>Eventos raros exigem período longo e vários sistemas</td></tr>
+</tbody></table></div>
+<h3>Como procurar grupos, dissertações e orientadores globalmente</h3>
+<p>Uma busca global deve combinar páginas de programas de pós-graduação, repositórios institucionais, serviços nacionais de teses, bases bibliográficas e páginas de grupos. A cobertura varia por país; um catálogo nacional pode incluir todas as defesas de um sistema e outro aceitar apenas submissões voluntárias.</p>
+<p>OpenAlex auxilia a descobrir autores e instituições, enquanto DBLP facilita localizar publicações em Computação. ACM Digital Library, IEEE Xplore, Scopus e Web of Science oferecem coberturas editoriais e mecanismos de busca diferentes. Repositórios universitários continuam essenciais para teses e dissertações.</p>
+<p>Use termos temáticos e termos de etapa: requisitos, arquitetura, testes, revisão de código, manutenção, gestão de projetos, educação em Engenharia de Software, sistemas confiáveis de IA e Engenharia de Software empírica. Procure variações em mais de um idioma e acompanhe referências de revisões recentes.</p>
+<p>Ao encontrar um grupo, leia as dissertações recentes e observe quem orienta, que dados são usados, quais métodos se repetem e se há parceria com indústria ou governo. Uma página genérica de laboratório não informa se a vaga de orientação está disponível nem se um tema se encaixa no programa.</p>
+<p>Converse com orientadores potenciais sobre pergunta, prazo, supervisão, coorientação, ética, acesso a dados, autoria e critérios de conclusão. Esses detalhes evitam escolher um projeto por uma descrição atraente que não corresponde a uma possibilidade real de pesquisa.</p>
+<h3>Infraestrutura acadêmica e sustentabilidade do projeto</h3>
+<p>Uma pesquisa extensa depende de condições que raramente aparecem no título: acesso a bases, licença de dados, ambiente de execução, participantes, orientação metodológica e tempo para acompanhar efeitos. O desenho deve caber nas condições reais do programa e declarar quais dependências permanecem frágeis.</p>
+<p>Estudos com organizações exigem negociação, proteção de informação e confiança entre equipe acadêmica e participantes. A parceria precisa esclarecer objetivos, direitos de publicação, limites de confidencialidade e como resultados agregados serão apresentados antes da coleta começar.</p>
+<p>Um projeto baseado em repositórios públicos pode ter menor custo de acesso, mas depende de seleção de projetos, qualidade de registros e estabilidade do ambiente. Deve explicar por que esses projetos respondem à pergunta e que tipo de software permanece fora da amostra.</p>
+<p>Colaborações entre universidades podem reunir experiência em métodos, domínio, infraestrutura e avaliação. Para que a colaboração produza uma evidência comparável, os grupos precisam alinhar definições, instrumentos, treinamento e registro de decisões antes de dividir a coleta.</p>
+<p>Uma tese pode preservar material útil para pesquisas futuras: protocolo versionado, rubricas, scripts, documentação de corpus, análise de ameaças e exemplos sintéticos. A abertura deve respeitar direitos, privacidade e segurança, explicando com clareza quais partes não podem ser compartilhadas.</p>
+<p>Projetos longos se beneficiam de marcos que produzem conhecimento mesmo se uma intervenção não funcionar. Uma revisão pode mapear a pergunta; um piloto testa o procedimento; um estudo principal estima ou explica o fenômeno; uma replicação verifica seus limites.</p>
+<p>O plano também deve prever que serviços e bibliotecas mudam. Arquive configurações permitidas, versões e datas; se a execução original não puder ser repetida, preserve os dados e descreva quais componentes se tornaram indisponíveis.</p>
+<p>Orientação é parte da infraestrutura científica. Reuniões regulares, revisão de escrita, acompanhamento de ética e acesso a especialistas ajudam a identificar problemas antes que se tornem bloqueios. Uma proposta deve ser ambiciosa na pergunta e realista nas dependências.</p>
+<p>Um resultado acadêmico durável permite que outra pessoa entenda o raciocínio, identifique os limites e decida como reutilizar o método. Essa qualidade depende tanto de documentação e supervisão quanto da intervenção técnica estudada.</p>
+
+<h2 id="agenda">Perguntas que podem orientar novos estudos</h2>
+<p>Uma agenda útil combina tarefas técnicas com questões de processo e de longo prazo. As perguntas abaixo podem ser convertidas em estudos primários, desde que cada uma seja reduzida a uma população, contexto e critério de avaliação específicos.</p>
+<h3>Requisitos e desenho</h3>
+<p>Como preservar a incerteza de uma conversa de descoberta quando ela é transformada em requisito? Em que condições uma descrição automática omite grupos de usuários ou restrições não funcionais? Que forma de rastreabilidade ajuda a equipe a voltar à fonte original?</p>
+<p>Como avaliar alternativas arquiteturais sem premiar somente a semelhança com uma solução conhecida? Quais critérios de qualidade precisam ser incluídos para evitar uma arquitetura plausível, mas impossível de operar no contexto do projeto?</p>
+<h3>Implementação e qualidade</h3>
+<p>Quais mudanças são mais fáceis de avaliar por testes e quais exigem inspeção especializada? Como uma equipe identifica uma alteração que compila, passa pela suíte e ainda introduz complexidade, comportamento inseguro ou dependência inadequada?</p>
+<p>O que acontece com a compreensão do sistema quando uma pessoa aprova mudanças que não produziu? Quais interfaces mostram origem, testes, diffs e incerteza em uma forma que melhora a revisão, em vez de apenas aumentar sua velocidade?</p>
+<h3>Segurança e dados</h3>
+<p>Como desenhar fluxos seguros para uma organização que não pode enviar código a serviços externos? Que métodos permitem avaliar sugestão de código sem publicar informação vulnerável? Como medir se a correção remove o risco e não cria outro?</p>
+<p>Que tipos de conteúdo são necessários para uma tarefa e quais podem ser minimizados? Como registrar a proveniência de exemplos, dados de treinamento, saídas e decisões de revisão sem aumentar exposição de informação?</p>
+<h3>Organizações e sociedade</h3>
+<p>Como responsabilidades mudam quando várias pessoas interagem com diferentes sistemas durante uma tarefa? Que atividade passa a consumir mais tempo quando a geração fica mais rápida? Como mudanças de processo afetam pessoas iniciantes, especialistas, equipes de suporte e usuários finais?</p>
+<p>Que custos aparecem fora do orçamento da equipe de desenvolvimento? Como dependência de serviço, consumo de energia, latência e política de dados alteram autonomia técnica, sustentabilidade e capacidade de responder a incidentes?</p>
+<h3>Educação e formação</h3>
+<p>Quais atividades de ensino desenvolvem pensamento crítico e depuração quando uma sugestão automática está disponível? Como distinguir assistência pedagógica de dependência? Como medir retenção, transferência e capacidade de explicar decisões após o fim da disciplina?</p>
+<p>Como cursos de Engenharia de Software podem ensinar a avaliar requisitos, arquitetura, segurança e operação, sem transformar o currículo numa sequência de interfaces de produtos que mudam rapidamente? Essa pergunta exige colaboração entre docentes, pesquisadores, estudantes e profissionais.</p>
+<h3>Replicação e infraestrutura científica</h3>
+<p>Quais artefatos mínimos precisam ser compartilhados para que um experimento possa ser reproduzido? Como manter tarefas atualizadas sem perder comparabilidade histórica? Como apoiar replicações em mais de um país, idioma, domínio e tipo de organização?</p>
+<p>Uma agenda de infraestrutura pode criar conjuntos de avaliação renováveis, protocolos versionados, taxonomias, rubricas e ambientes isolados. Para serem sustentáveis, esses recursos precisam de manutenção, governança, documentação, licença, financiamento e processo para reportar erro.</p>
+
+<h2 id="aplicacao">Como levar evidência para a prática de engenharia</h2>
+<p>Uma equipe que considera adotar assistência generativa pode tratar a mudança como experimento operacional. Primeiro, escolhe uma tarefa frequente e de baixo risco; registra a prática atual; define resultados que importam; e combina critérios para interromper ou ampliar o piloto.</p>
+<p>O piloto não deve ser avaliado apenas pelo número de sugestões aceitas. Registre tempo de preparação, tempo de revisão, retrabalho, defeitos, perguntas de suporte, segurança, compreensão da alteração e efeito sobre a equipe. Compare com uma tarefa semelhante sem assistência, quando isso for viável.</p>
+<p>O contexto precisa ser controlado sem criar uma falsa equivalência. Se uma tarefa teve documentação completa e outra exigiu investigação, o tempo bruto não é comparável. Descreva complexidade, familiaridade, dependências, tamanho da mudança e experiência das pessoas.</p>
+<h3>Começar por uma tarefa, não por uma promessa</h3>
+<p>Uma hipótese operacional poderia dizer que a assistência reduz o esforço para produzir rascunhos de testes para uma classe de funções, sem reduzir cobertura de requisitos ou aumentar falsos alarmes. Essa afirmação pode ser testada, revisada e abandonada sem fazer promessas sobre todo o processo de desenvolvimento.</p>
+<p>Começar por baixo risco não significa ignorar segurança. O piloto deve usar dados permitidos, ambiente isolado, acessos mínimos e revisão antes de qualquer integração. Uma atividade de documentação pública pode ter risco diferente de uma alteração em autenticação ou processamento de dados.</p>
+<h3>Medir o fluxo completo</h3>
+<p>Um teste bem desenhado acompanha a tarefa desde a preparação até a conclusão revisada. Inclua a descoberta de contexto, instruções, iterações, execução, revisão e correções. Se a ferramenta economiza tempo em uma etapa e o transfere a outra pessoa, a equipe precisa enxergar essa transferência.</p>
+<p>O efeito pode variar entre pessoas e tarefas. Uma média do piloto não explica diferenças entre experiência, tipo de trabalho ou familiaridade. Reportar distribuição e casos ajuda a identificar quem se beneficia, quem enfrenta mais trabalho e quais condições precisam de apoio adicional.</p>
+<p>Qualidade precisa de várias dimensões. Além de defeitos funcionais, avalie legibilidade, segurança, compatibilidade, dependências, desempenho, acessibilidade, manutenção e clareza de autoria. Nem todo projeto precisa de uma bateria igual, mas critérios de alto risco precisam ser explicitados antes do teste.</p>
+<h3>Revisar política e governança</h3>
+<p>Organizações devem definir quais dados podem circular, como registrar assistência, quem aprova mudanças, como auditar dependências e como reportar incidentes. A política deve distinguir experimentação, desenvolvimento interno, produtos voltados a clientes e sistemas regulados.</p>
+<p>Uma regra genérica pode ser difícil de aplicar. Exemplos concretos, listas de dados proibidos, níveis de acesso, modelos de ameaça e caminhos de exceção ajudam as equipes. Revisões periódicas são necessárias porque interfaces, serviços e contratos podem mudar.</p>
+<p>Controles devem ser avaliados por comportamento observado, não pela existência de um documento. Uma política pode ser clara e pouco seguida; uma prática informal pode funcionar bem até a equipe crescer. Pesquisa organizacional pode comparar intenção, uso, revisão e resposta a falhas.</p>
+<h3>Decidir se o resultado merece expansão</h3>
+<p>Um piloto pode justificar continuidade quando apresenta benefício consistente, revisão sustentável, riscos mitigáveis e aceitação de quem mantém o produto. Um benefício de tempo pequeno pode valer em tarefa repetitiva; um ganho alto não justifica exposição de dados ou risco sem controle.</p>
+<p>Se os resultados forem mistos, refine a hipótese. Talvez a intervenção funcione para rascunho, mas não para aprovação; para documentação nova, mas não para código legado; para uma equipe, mas não para outra. Uma segmentação clara gera uma política mais útil do que uma média corporativa.</p>
+<p>Às vezes, a melhor decisão é não adotar. Se a revisão custa mais que a produção manual, o contexto não pode ser compartilhado com segurança ou o resultado é instável, a equipe pode esperar por evidência e testar outro fluxo. A experimentação inclui a possibilidade de rejeitar a intervenção.</p>
+<p>Registrar o raciocínio ajuda a reaprender. Guarde a pergunta inicial, a configuração, os resultados, incidentes, decisões e limitações. Uma equipe que consegue explicar por que adotou ou recusou uma prática tem mais chance de revisar essa decisão quando tecnologia e necessidades mudarem.</p>
+
+<h2 id="validade">Ameaças à validade e limites das conclusões</h2>
+<p>Todo estudo responde a uma pergunta sob condições específicas. A validade interna examina se a intervenção, e não uma mudança paralela, explica o resultado. A validade de construto pergunta se a medida representa o conceito. A validade externa considera a possibilidade de aplicação em outros contextos.</p>
+<p>Em tarefas de programação, participantes podem diferir em experiência, familiaridade com a linguagem ou conhecimento do repositório. A distribuição aleatória ajuda, mas amostras pequenas podem manter diferenças importantes. Registrar características e analisar subgrupos com cautela melhora a interpretação.</p>
+<p>Uma métrica pode medir a coisa errada. Tempo de entrega ignora revisão; número de testes ignora qualidade; avaliação por preferência ignora correção; taxa de sucesso ignora severidade da falha. Cada medida deve ser justificada e acompanhada de resultados complementares.</p>
+<p>É comum testar muitas tarefas, critérios e configurações. Se o artigo publica apenas o melhor resultado, sua conclusão pode refletir seleção. Protocolos pré-registrados, análise de todas as condições, correção para comparações múltiplas e divulgação de resultados nulos reduzem esse risco.</p>
+<p>Publicação rápida cria um risco específico de contaminação entre benchmark e dados de treinamento. Uma tarefa pode já aparecer em documentação, código, fórum ou artigo. A data de corte, a exposição pública e a política de atualização precisam acompanhar a pontuação.</p>
+<p>Há viés de publicação quando resultados positivos têm maior probabilidade de serem submetidos ou aceitos. Uma revisão pode atenuá-lo ao buscar preprints e relatórios, mas deve separar condições de publicação. O campo também precisa de replicações que testem resultados conhecidos, não apenas novos protótipos.</p>
+<p>Dados abertos são uma vantagem para reproduzir experiências, mas projetos públicos não representam todo software. Eles podem ter processos de revisão diferentes, documentação acessível, mantenedores voluntários e linguagens populares. A inferência a sistemas empresariais, governamentais ou críticos exige cautela.</p>
+<p>Estudos de campo ganham realismo e perdem controle experimental. Uma mudança de política, gerente, prazo ou arquitetura pode coincidir com a adoção de assistência. O artigo precisa descrever o contexto e considerar explicações alternativas em vez de atribuir toda variação à ferramenta.</p>
+<p>Resultados obtidos com uma versão não são garantias sobre outra. Interface, modelo, configuração, documentação e permissões podem mudar. Um protocolo temporal registra a versão e, se possível, reexecuta tarefas-chave em períodos distintos para distinguir efeito específico de tendência.</p>
+<p>Uma boa conclusão nomeia sua fronteira: tarefa, participantes, sistema, período e resultado medido. Ela pode ser importante sem ser universal. A ciência avança acumulando evidência com fronteiras compatíveis, reconhecendo contradições e ajustando explicações quando um novo contexto produz outro resultado.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Risco</th><th>Como aparece</th><th>Resposta possível</th></tr></thead><tbody>
+<tr><th>Seleção</th><td>Corpus ou participantes representam apenas tarefas acessíveis</td><td>Explicitar critérios, analisar ausências e replicar em outro cenário</td></tr>
+<tr><th>Métrica inadequada</th><td>Velocidade é tratada como sinônimo de qualidade</td><td>Combinar tempo, correção, revisão, segurança e efeitos posteriores</td></tr>
+<tr><th>Contaminação</th><td>Tarefas de avaliação são conhecidas antes do experimento</td><td>Registrar datas, renovar tarefas e testar conjuntos independentes</td></tr>
+<tr><th>Viés de publicação</th><td>Resultados favoráveis aparecem mais que nulos ou negativos</td><td>Pré-registro, replicação, materiais e divulgação de todas as condições</td></tr>
+<tr><th>Deriva temporal</th><td>Configuração ou serviço muda durante a coleta</td><td>Versionar ambiente, repetir amostras e documentar alteração</td></tr>
+</tbody></table></div>
+
+<h2 id="conclusao">Síntese e perguntas frequentes</h2>
+<h3>O campo está substituindo Engenharia de Software?</h3>
+<p>As evidências reunidas não permitem essa conclusão. Sistemas podem apoiar ou automatizar tarefas, enquanto engenharia envolve especificação, decisões, coordenação, verificação, operação e responsabilidade. O efeito sobre papéis profissionais depende do contexto, da tecnologia, das organizações e do horizonte observado.</p>
+<h3>Qual é a linha mais promissora?</h3>
+<p>Não existe uma linha universalmente superior. Requisitos, projeto, implementação, qualidade, segurança, manutenção, educação e integração de sistemas com IA trazem perguntas relevantes. A oportunidade mais forte é aquela que une problema real, lacuna demonstrável, método adequado e acesso factível à evidência.</p>
+<h3>Os estudos de produtividade provam que a IA funciona?</h3>
+<p>Alguns estudos encontram benefícios em condições específicas; outros não. O desenho, a população, a tarefa e a métrica precisam acompanhar qualquer resultado. Média de tempo ou tarefas concluídas não substitui qualidade, segurança, sustentabilidade e acompanhamento do produto.</p>
+<h3>Como evitar um estudo superficial?</h3>
+<p>Defina a unidade de análise, justifique a pergunta, descreva a intervenção, compare com uma prática real, valide medidas e divulgue limitações. Sempre que possível, combine evidências, acompanhe consequências e publique materiais que permitam reanálise.</p>
+<h3>Conclusão</h3>
+<p>A pesquisa global sobre inteligência artificial e Engenharia de Software está crescendo e diversificando suas perguntas. Seu avanço depende de passar de demonstrações isoladas para avaliações contextualizadas, cumulativas e transparentes, que incluam pessoas, sistemas, organizações e consequências de longo prazo.</p>
+<p>Para quem deseja pesquisar, o caminho é delimitar uma pergunta, procurar estudos primários e secundários, conferir onde cada resultado foi publicado, selecionar um método que caiba no contexto e produzir evidência capaz de orientar decisões sem prometer mais do que mediu.</p>
+
+<h2 id="fontes">Fontes e método</h2>
+<p>Este panorama foi elaborado a partir de revisões sistemáticas, estudos empíricos, propostas de pesquisa e documentação de bases acadêmicas. Os achados foram descritos conforme o escopo de cada fonte; não fiz uma meta-análise, nem uma classificação quantitativa de todas as universidades ou pesquisadores do mundo.</p>
+<p>Uma revisão de literatura é um retrato construído por consultas, critérios e datas específicas. O crescimento recente torna as contagens especialmente sensíveis à inclusão de preprints, duplicatas, novos vocabulários e atualizações contínuas. Consulte os estudos primários antes de reutilizar resultados.</p>
+<ol class="blog-sources">
+<li id="fonte-1"><a href="https://doi.org/10.1145/3695988" target="_blank" rel="noreferrer">Revisão sistemática de 395 estudos sobre modelos de linguagem e Engenharia de Software, 2017–janeiro de 2024.</a></li>
+<li id="fonte-2"><a href="https://doi.org/10.1002/spe.70005" target="_blank" rel="noreferrer">Agenda de pesquisa em inteligência artificial generativa para Engenharia de Software: revisão, grupos focais e 78 questões abertas.</a></li>
+<li id="fonte-3"><a href="https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1519437/full" target="_blank" rel="noreferrer">Revisão sistemática de linhas de pesquisa em requisitos de software apoiadas por modelos de linguagem.</a></li>
+<li id="fonte-4"><a href="https://doi.org/10.1007/s10664-026-10921-4" target="_blank" rel="noreferrer">Mapeamento sistemático de 86 estudos sobre modelos de linguagem em engenharia orientada a modelos.</a></li>
+<li id="fonte-5"><a href="https://doi.org/10.1007/s10515-025-00551-3" target="_blank" rel="noreferrer">Revisão sistemática de técnicas de geração automática de código em Engenharia de Software.</a></li>
+<li id="fonte-6"><a href="https://doi.org/10.1145/3708519" target="_blank" rel="noreferrer">Revisão histórica e técnica sobre programação automática, qualidade, segurança, teste e responsabilidade.</a></li>
+<li id="fonte-7"><a href="https://doi.org/10.1145/3722108" target="_blank" rel="noreferrer">Investigação sistemática de estratégias para geração de código seguro.</a></li>
+<li id="fonte-8"><a href="https://arxiv.org/abs/2011.03751" target="_blank" rel="noreferrer">Revisão de práticas de Engenharia de Software para sistemas de aprendizado de máquina.</a></li>
+<li id="fonte-9"><a href="https://docs.openalex.org/" target="_blank" rel="noreferrer">Documentação da base bibliográfica aberta e de sua API de consulta e agrupamento.</a></li>
+<li id="fonte-10"><a href="https://arxiv.org/abs/2310.06770" target="_blank" rel="noreferrer">Benchmark de alterações baseadas em questões e solicitações reais de repositórios de software.</a></li>
+<li id="fonte-11"><a href="https://doi.org/10.48550/arXiv.2302.06590" target="_blank" rel="noreferrer">Experimento controlado sobre tempo para implementar uma tarefa de programação definida.</a></li>
+<li id="fonte-12"><a href="https://doi.org/10.1287/mnsc.2025.00535" target="_blank" rel="noreferrer">Três experimentos de campo com desenvolvedores em contextos empresariais.</a></li>
+<li id="fonte-13"><a href="https://doi.org/10.1109/ICSE-SEIP66354.2025.00060" target="_blank" rel="noreferrer">Ensaio controlado em tarefas de Engenharia de Software de uma grande empresa.</a></li>
+<li id="fonte-14"><a href="https://arxiv.org/abs/2507.09089" target="_blank" rel="noreferrer">Experimento com mantenedores experientes em questões de projetos de código aberto.</a></li>
+<li id="fonte-15"><a href="https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf" target="_blank" rel="noreferrer">Perfil de gestão de riscos de sistemas de inteligência artificial generativa, publicado pelo NIST.</a></li>
+</ol>

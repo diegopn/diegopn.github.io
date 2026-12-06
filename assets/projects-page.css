@@ -201,6 +201,12 @@
   gap: 6px;
 }
 
+.projects-page .work-pagination-ellipsis {
+  min-width: 14px;
+  color: var(--riso-muted);
+  text-align: center;
+}
+
 .projects-page .work-pagination button {
   min-width: 38px;
   min-height: 38px;
@@ -398,6 +404,23 @@
   .projects-page .work-pagination-buttons {
     width: 100%;
     justify-content: space-between;
+    gap: 4px;
+  }
+
+  .projects-page .work-pagination-pages {
+    gap: 3px;
+  }
+
+  .projects-page .work-pagination button {
+    min-width: 34px;
+    min-height: 36px;
+    padding: 6px 7px;
+    font-size: 11px;
+  }
+
+  .projects-page .work-pagination .work-pagination-page {
+    min-width: 32px;
+    padding-inline: 4px;
   }
 
   .projects-page .project-material-row {

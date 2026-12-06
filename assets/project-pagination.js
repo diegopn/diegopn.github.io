@@ -13,6 +13,7 @@
   const previous = controls.querySelector("[data-project-pagination-previous]");
   const next = controls.querySelector("[data-project-pagination-next]");
   if (!status || !pages || !previous || !next) return;
+  const compactViewport = window.matchMedia("(max-width: 759px)");
   const language = document.documentElement.lang.toLowerCase();
   const spanish = language.startsWith("es");
   const english = language.startsWith("en");
@@ -23,16 +24,45 @@
       : { page: "Página", showing: "Mostrando", of: "de", projects: "projetos" };
 
   let currentPage = 1;
-  const pageButtons = Array.from({ length: pageCount }, (_, index) => {
-    const page = index + 1;
+  function addPageButton(page) {
     const button = document.createElement("button");
     button.type = "button";
+    button.className = "work-pagination-page";
     button.textContent = String(page);
     button.setAttribute("aria-label", `${labels.page} ${page}`);
+    if (page === currentPage) button.setAttribute("aria-current", "page");
     button.addEventListener("click", () => renderPage(page));
     pages.append(button);
-    return button;
-  });
+  }
+
+  function renderPageNumbers() {
+    const compact = compactViewport.matches;
+    const visiblePages = pageCount <= (compact ? 5 : 7)
+      ? Array.from({ length: pageCount }, (_, index) => index + 1)
+      : compact
+        ? [1, currentPage, pageCount]
+        : [1, currentPage - 1, currentPage, currentPage + 1, pageCount];
+    const pageNumbers = [...new Set(visiblePages.filter(page => page >= 1 && page <= pageCount))]
+      .sort((a, b) => a - b);
+
+    pages.replaceChildren();
+    let lastPage = 0;
+
+    pageNumbers.forEach(page => {
+      const gap = page - lastPage;
+      if (lastPage && gap === 2) addPageButton(lastPage + 1);
+      else if (lastPage && gap > 2) {
+        const ellipsis = document.createElement("span");
+        ellipsis.className = "work-pagination-ellipsis";
+        ellipsis.setAttribute("aria-hidden", "true");
+        ellipsis.textContent = "…";
+        pages.append(ellipsis);
+      }
+
+      addPageButton(page);
+      lastPage = page;
+    });
+  }
 
   function renderPage(page) {
     currentPage = Math.min(pageCount, Math.max(1, page));
@@ -43,10 +73,7 @@
       item.hidden = index < first || index >= last;
     });
 
-    pageButtons.forEach((button, index) => {
-      if (index + 1 === currentPage) button.setAttribute("aria-current", "page");
-      else button.removeAttribute("aria-current");
-    });
+    renderPageNumbers();
 
     previous.disabled = currentPage === 1;
     next.disabled = currentPage === pageCount;
@@ -55,6 +82,8 @@
 
   previous.addEventListener("click", () => renderPage(currentPage - 1));
   next.addEventListener("click", () => renderPage(currentPage + 1));
+  if (compactViewport.addEventListener) compactViewport.addEventListener("change", renderPageNumbers);
+  else compactViewport.addListener(renderPageNumbers);
   controls.hidden = false;
   renderPage(1);
 })();

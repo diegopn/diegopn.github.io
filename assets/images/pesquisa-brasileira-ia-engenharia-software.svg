@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 640" role="img" aria-labelledby="title desc">
+  <title id="title">Panorama da pesquisa brasileira em IA e engenharia de software</title>
+  <desc id="desc">Mapa de pesquisa conecta universidades, temas científicos, dissertações, conferências e colaboração.</desc>
+  <rect width="920" height="640" rx="18" fill="#f4effb"/>
+  <path d="M0 0h920v14H0z" fill="#c43d4c"/>
+  <text x="54" y="70" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#2442b9">BRASIL · PRODUÇÃO CIENTÍFICA</text>
+  <text x="54" y="118" font-family="Georgia,serif" font-size="38" fill="#191821">Uma rede de perguntas e métodos</text>
+  <g stroke="#b8abd2" stroke-width="3" fill="none"><path d="M224 274 402 218M224 274 410 366M402 218 604 274M410 366 604 274M604 274 770 216M604 274 770 367"/></g>
+  <g font-family="Arial,sans-serif">
+    <rect x="54" y="222" width="180" height="104" rx="8" fill="#fff" stroke="#c8d2e7" stroke-width="2"/>
+    <rect x="324" y="166" width="176" height="104" rx="8" fill="#fff" stroke="#c8d2e7" stroke-width="2"/>
+    <rect x="324" y="314" width="176" height="104" rx="8" fill="#fff" stroke="#c8d2e7" stroke-width="2"/>
+    <rect x="554" y="222" width="176" height="104" rx="8" fill="#fff" stroke="#c8d2e7" stroke-width="2"/>
+    <rect x="754" y="166" width="112" height="104" rx="8" fill="#fff" stroke="#c8d2e7" stroke-width="2"/>
+    <rect x="754" y="314" width="112" height="104" rx="8" fill="#fff" stroke="#c8d2e7" stroke-width="2"/>
+    <path d="M54 222h180v8H54zM324 166h176v8H324zM324 314h176v8H324zM554 222h176v8H554zM754 166h112v8H754zM754 314h112v8H754z" fill="#2d4bc8"/>
+    <g fill="#2442b9" font-size="12" font-weight="700" letter-spacing=".8">
+      <text x="72" y="260">UNIVERSIDADES</text><text x="342" y="204">REQUISITOS E DESIGN</text><text x="342" y="352">TESTE E SEGURANÇA</text>
+      <text x="572" y="260">CONFERÊNCIAS</text><text x="770" y="205">MESTRADO</text><text x="770" y="353">DOUTORADO</text>
+    </g>
+    <g stroke="#a8b7d6" stroke-width="3" stroke-linecap="round"><path d="M74 284h126M74 301h98M344 228h128M344 246h99M344 376h125M344 394h105M574 284h125M574 301h107M770 230h79M770 378h78"/></g>
+    <circle cx="520" cy="274" r="43" fill="#2d4bc8"/><text x="520" y="281" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">IA</text>
+    <rect x="54" y="478" width="812" height="94" rx="8" fill="#fff" stroke="#c8d2e7" stroke-width="2"/>
+    <rect x="54" y="478" width="9" height="94" rx="4" fill="#9b71da"/>
+    <text x="84" y="516" fill="#5d5968" font-size="12" font-weight="700" letter-spacing="1.5">LEITURA RESPONSÁVEL</text>
+    <text x="84" y="546" fill="#191821" font-family="Georgia,serif" font-size="23">Contagens bibliográficas indicam presença; não medem excelência.</text>
+  </g>
+  <text x="54" y="610" font-family="Arial,sans-serif" font-size="15" fill="#5d5968">Recortes, bases, afiliações e datas precisam acompanhar todo resultado.</text>
+</svg>
