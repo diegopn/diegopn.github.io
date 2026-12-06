@@ -1,0 +1,956 @@
+[
+  {
+    "slug": "inteli",
+    "pt-BR": {
+      "title": "Instituto de Tecnologia e Liderança",
+      "description": "Coordenação de atividades técnicas em projetos WordPress, com foco em performance e escalabilidade.",
+      "meta": "2025—atual · Educação"
+    },
+    "en-US": {
+      "title": "Institute of Technology and Leadership",
+      "description": "Coordinated technical work on WordPress projects, with a focus on performance and scalability.",
+      "meta": "2025–present · Education"
+    },
+    "es-ES": {
+      "title": "Instituto de Tecnología y Liderazgo",
+      "description": "Coordinación de actividades técnicas en proyectos WordPress, con foco en rendimiento y escalabilidad.",
+      "meta": "2025–actualidad · Educación"
+    }
+  },
+  {
+    "slug": "defensoria-mg",
+    "pt-BR": {
+      "title": "Portal da Defensoria Pública de Minas Gerais",
+      "description": "Liderei a equipe do novo portal, com requisitos próprios e dependências de APIs internas.",
+      "meta": "jan—mai 2025 · Stefanini Brasil"
+    },
+    "en-US": {
+      "title": "Public Defender’s Office of Minas Gerais portal",
+      "description": "Led the team delivering a new portal with specific requirements and internal API dependencies.",
+      "meta": "Jan–May 2025 · Stefanini Brasil"
+    },
+    "es-ES": {
+      "title": "Portal de la Defensoría Pública de Minas Gerais",
+      "description": "Lideré el equipo que desarrolló un nuevo portal con requisitos propios y dependencias de API internas.",
+      "meta": "ene–may 2025 · Stefanini Brasil"
+    }
+  },
+  {
+    "slug": "neon",
+    "pt-BR": {
+      "title": "Neon Aprenda",
+      "description": "Portal de notícias, tutoriais e educação financeira; atuei em SEO, performance e otimizações de código.",
+      "meta": "dez 2022—dez 2024"
+    },
+    "en-US": {
+      "title": "Neon Aprenda",
+      "description": "A financial education portal for news and tutorials; my work included SEO, performance, and code optimization.",
+      "meta": "Dec 2022–Dec 2024"
+    },
+    "es-ES": {
+      "title": "Neon Aprenda",
+      "description": "Portal de noticias y educación financiera; trabajé en SEO, rendimiento y optimización del código.",
+      "meta": "dic 2022–dic 2024"
+    }
+  },
+  {
+    "slug": "mei-facil",
+    "pt-BR": {
+      "title": "Blog MEI Fácil",
+      "description": "SEO, manutenção técnica e redesign para um blog voltado a microempreendedores; o conteúdo foi integrado ao Neon Aprenda.",
+      "meta": "dez 2022—out 2024"
+    },
+    "en-US": {
+      "title": "MEI Fácil blog",
+      "description": "SEO, technical maintenance, and redesign for a blog for small business owners, later integrated into Neon Aprenda.",
+      "meta": "Dec 2022–Oct 2024 · Storm Group"
+    },
+    "es-ES": {
+      "title": "Blog MEI Fácil",
+      "description": "SEO, mantenimiento técnico y rediseño de un blog para microempresarios, luego integrado en Neon Aprenda.",
+      "meta": "dic 2022–oct 2024 · Storm Group"
+    }
+  },
+  {
+    "slug": "dootax",
+    "pt-BR": {
+      "title": "Dootax · site institucional",
+      "description": "Atualização do site para a nova identidade visual e revisão da captação de leads no site e nas landing pages.",
+      "meta": "dez 2021—out 2022"
+    },
+    "en-US": {
+      "title": "Dootax institutional website",
+      "description": "Updated the site for a new visual identity and improved how the website and landing pages captured leads.",
+      "meta": "Aug 2021–Oct 2022"
+    },
+    "es-ES": {
+      "title": "Sitio institucional de Dootax",
+      "description": "Actualización del sitio para una nueva identidad visual y mejora de la captación de clientes potenciales.",
+      "meta": "ago 2021–oct 2022"
+    }
+  },
+  {
+    "slug": "dootax-blog",
+    "pt-BR": {
+      "title": "Blog Dootax",
+      "description": "Separação do blog em base própria, redesign e otimizações de SEO e performance.",
+      "meta": "fev—out 2022 · Dootax"
+    },
+    "en-US": {
+      "title": "Dootax blog",
+      "description": "Separated the blog into its own platform, with a redesign and SEO and performance improvements.",
+      "meta": "Feb–Aug 2022"
+    },
+    "es-ES": {
+      "title": "Blog Dootax",
+      "description": "Separación del blog en una plataforma propia, con rediseño y mejoras de SEO y rendimiento.",
+      "meta": "feb–ago 2022"
+    }
+  },
+  {
+    "slug": "teologico",
+    "pt-BR": {
+      "title": "Enciclopédia Teológica · Teológico",
+      "description": "Projeto pessoal em WordPress para compartilhar conteúdo teológico acessível.",
+      "meta": "ago 2023—atual"
+    },
+    "en-US": {
+      "title": "Teológico",
+      "description": "An independent WordPress project for sharing accessible theological content.",
+      "meta": "Independent project"
+    },
+    "es-ES": {
+      "title": "Teológico",
+      "description": "Proyecto independiente en WordPress para compartir contenido teológico accesible.",
+      "meta": "Proyecto independiente"
+    }
+  },
+  {
+    "slug": "somos-leve",
+    "pt-BR": {
+      "title": "Somos Leve",
+      "description": "Ajustes no site para adequá-lo aos padrões da Neon.",
+      "meta": "jun—jul 2023"
+    },
+    "en-US": {
+      "title": "Somos Leve",
+      "description": "Updates to align the Somos Leve website with Neon standards, including WordPress and security work.",
+      "meta": "Jun—Jul 2023"
+    },
+    "es-ES": {
+      "title": "Somos Leve",
+      "description": "Ajustes en el sitio de Somos Leve para adecuarlo a los estándares de Neon, incluidos aspectos de WordPress y seguridad.",
+      "meta": "jun—jul 2023"
+    }
+  },
+  {
+    "slug": "peregrinos",
+    "pt-BR": {
+      "title": "Peregrinos Moda Cristã",
+      "description": "Loja virtual concebida por Karina; o registro associa ao projeto competências de e-commerce, SEO e operações de vendas.",
+      "meta": "mai 2023—jun 2024"
+    },
+    "en-US": {
+      "title": "Peregrinos Christian Fashion",
+      "description": "An online store conceived by Karina; the project record associates my participation with e-commerce, SEO, and sales operations.",
+      "meta": "May 2023—Jun 2024"
+    },
+    "es-ES": {
+      "title": "Peregrinos Moda Cristã",
+      "description": "Tienda en línea concebida por Karina; el registro asocia mi participación con comercio electrónico, SEO y operaciones de venta.",
+      "meta": "may 2023—jun 2024"
+    }
+  },
+  {
+    "slug": "tictax",
+    "pt-BR": {
+      "title": "TicTax",
+      "description": "Portal de notícias sobre tributos e tecnologia associado à Dootax; o LinkedIn não indica um endereço público atual.",
+      "meta": "mar—abr 2022 · Dootax"
+    },
+    "en-US": {
+      "title": "TicTax",
+      "description": "A tax and technology news portal associated with Dootax; no current public site is listed.",
+      "meta": "Mar—Apr 2022 · Dootax"
+    },
+    "es-ES": {
+      "title": "TicTax",
+      "description": "Portal de noticias sobre impuestos y tecnología asociado a Dootax; el registro no indica un sitio público actual.",
+      "meta": "mar—abr 2022 · Dootax"
+    }
+  },
+  {
+    "slug": "jogo-tempo-dootax",
+    "pt-BR": {
+      "title": "Jogo do tempo desperdiçado · Dootax",
+      "description": "Experiência do Fórum SPED 2021 para estimar o tempo de emissão de notas em três esferas tributárias.",
+      "meta": "out—nov 2021 · Dootax"
+    },
+    "en-US": {
+      "title": "The Time Lost Game · Dootax",
+      "description": "An interactive experience estimating time to issue randomly selected invoices across federal, state, and municipal taxes.",
+      "meta": "Oct—Nov 2021 · Dootax"
+    },
+    "es-ES": {
+      "title": "El juego del tiempo perdido · Dootax",
+      "description": "Experiencia interactiva para estimar el tiempo de emisión de cantidades aleatorias de notas de impuestos federales, estatales y municipales.",
+      "meta": "oct—nov 2021 · Dootax"
+    }
+  },
+  {
+    "slug": "acquamedic",
+    "pt-BR": {
+      "title": "Acquamedic",
+      "description": "Atualização de um site antigo para melhorar apresentação, estrutura e posicionamento em buscas.",
+      "meta": "Site institucional · Saúde · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Acquamedic",
+      "description": "Updated an older site to improve its presentation, structure, and visibility in search.",
+      "meta": "Institutional website · Healthcare · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Acquamedic",
+      "description": "Actualicé un sitio antiguo para mejorar su presentación, estructura y visibilidad en las búsquedas.",
+      "meta": "Sitio institucional · Salud · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "bioin",
+    "pt-BR": {
+      "title": "BioIn Biotecnologia · Controle biológico de pragas",
+      "description": "Site para uma startup de biotecnologia organizar e apresentar seus trabalhos com mais clareza.",
+      "meta": "Site institucional · Biotecnologia · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "BioIn Biotechnology · Biological pest control",
+      "description": "A website to organize and present the work of a biotechnology startup more clearly.",
+      "meta": "Institutional website · Biotechnology · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "BioIn Biotecnología · Control biológico de plagas",
+      "description": "Sitio para organizar y presentar con más claridad el trabajo de una startup de biotecnología.",
+      "meta": "Sitio institucional · Biotecnología · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "empreiteira-rsoares",
+    "pt-BR": {
+      "title": "Empreiteira R'Soares",
+      "description": "Novo site com apresentação moderna, profissional e alinhada ao perfil da empresa.",
+      "meta": "Site institucional · Construção · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "R'Soares Construction",
+      "description": "A new website with a modern, professional presentation aligned with the company’s profile.",
+      "meta": "Institutional website · Construction · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Constructora R'Soares",
+      "description": "Un nuevo sitio con una presentación moderna y profesional, acorde con el perfil de la empresa.",
+      "meta": "Sitio institucional · Construcción · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "placas-autos-blog",
+    "pt-BR": {
+      "title": "Placas Autos · Blog e loja",
+      "description": "Projeto híbrido para aproximar a loja da Placas Autos do conteúdo do blog.",
+      "meta": "Conteúdo e e-commerce · Automotivo · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Placas Autos · Blog and store",
+      "description": "A hybrid site combining the Placas Autos store with blog content to support product discovery.",
+      "meta": "Content and e-commerce · Automotive · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Placas Autos · Blog y tienda",
+      "description": "Sitio híbrido que combina la tienda de Placas Autos con el contenido del blog para facilitar el descubrimiento de productos.",
+      "meta": "Contenido y comercio electrónico · Automoción · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "innsite",
+    "pt-BR": {
+      "title": "Innsite · Agência Web de Marketing Digital",
+      "description": "Redesenho do site da agência para explicar serviços, portfólio e forma de atuação.",
+      "meta": "Site institucional · Serviços digitais · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Innsite digital agency",
+      "description": "Redesigned the agency website to explain its services, portfolio, and approach.",
+      "meta": "Digital services"
+    },
+    "es-ES": {
+      "title": "Agencia digital Innsite",
+      "description": "Rediseño del sitio de la agencia para explicar sus servicios, portafolio y forma de trabajo.",
+      "meta": "Servicios digitales"
+    }
+  },
+  {
+    "slug": "instituto-dilly-troy",
+    "pt-BR": {
+      "title": "Instituto Dilly Troy",
+      "description": "Site alinhado à identidade visual do instituto e à experiência sofisticada que queria transmitir.",
+      "meta": "Site institucional · Saúde e estética · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Dilly Troy Institute",
+      "description": "A website aligned with the institute’s visual identity and the experience it wanted to convey.",
+      "meta": "Institutional website · Healthcare e estética · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Instituto Dilly Troy",
+      "description": "Sitio alineado con la identidad visual del instituto y con la experiencia que quería transmitir.",
+      "meta": "Sitio institucional · Salud e estética · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "new-plastic",
+    "pt-BR": {
+      "title": "New Plastic",
+      "description": "Loja online para ampliar a venda de produtos de limpeza a empresas fora da região atendida.",
+      "meta": "Loja virtual · Produtos de limpeza · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "New Plastic",
+      "description": "An online store helping the company reach business customers outside its existing region.",
+      "meta": "Online store · Cleaning products · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "New Plastic",
+      "description": "Tienda en línea para ampliar las ventas de productos de limpieza a empresas de otras regiones.",
+      "meta": "Tienda en línea · Productos de limpieza · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "recriar-pedagogico",
+    "pt-BR": {
+      "title": "Recriar Pedagógico",
+      "description": "Site para organizar um volume amplo de conteúdo educacional e apresentar a instituição.",
+      "meta": "Site institucional · Educação · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Recriar Pedagógico",
+      "description": "A website organizing a broad range of educational content and introducing the institution.",
+      "meta": "Institutional website · Education · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Recriar Pedagógico",
+      "description": "Sitio para organizar un amplio volumen de contenido educativo y presentar la institución.",
+      "meta": "Sitio institucional · Educación · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "smash-center",
+    "pt-BR": {
+      "title": "Smash Center Academia de Tênis",
+      "description": "Site da academia com apresentação atual e linguagem visual ligada ao universo do tênis.",
+      "meta": "Site institucional · Esporte · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Smash Center Tennis Academy",
+      "description": "An updated website with a visual language connected to the world of tennis.",
+      "meta": "Institutional website · Sports · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Academia de Tenis Smash Center",
+      "description": "Sitio de la academia con una presentación actual y un lenguaje visual vinculado al tenis.",
+      "meta": "Sitio institucional · Deporte · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "smash-online",
+    "pt-BR": {
+      "title": "Smash Online",
+      "description": "Loja online para reduzir a dependência de vendas feitas somente por um marketplace.",
+      "meta": "Loja virtual · Esporte · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Smash Online",
+      "description": "An online store reducing reliance on marketplace-only sales.",
+      "meta": "Online store · Sports · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Smash Online",
+      "description": "Tienda en línea para reducir la dependencia de las ventas realizadas solo en marketplaces.",
+      "meta": "Tienda en línea · Deporte · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "agro-sampaio",
+    "pt-BR": {
+      "title": "Agro Sampaio",
+      "description": "Site de uma página para apresentar o negócio com clareza e apoiar sua divulgação.",
+      "meta": "Site institucional · Agronegócio · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Agro Sampaio",
+      "description": "A one-page website that presents the business clearly and supports its promotion.",
+      "meta": "Institutional website · Agribusiness · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Agro Sampaio",
+      "description": "Un sitio de una sola página que presenta el negocio con claridad y apoya su difusión.",
+      "meta": "Sitio institucional · Agronegocios · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "bau-missionario",
+    "pt-BR": {
+      "title": "Baú Missionário",
+      "description": "Site simples para apresentar a iniciativa, quem ela apoia e como contribuir.",
+      "meta": "Site de iniciativa · Ação social · Projeto independente"
+    },
+    "en-US": {
+      "title": "Baú Missionário",
+      "description": "A simple website explaining the initiative, whom it supports, and how to contribute.",
+      "meta": "Initiative website · Social initiative · Independent project"
+    },
+    "es-ES": {
+      "title": "Baú Missionário",
+      "description": "Un sitio sencillo para presentar la iniciativa, a quién apoya y cómo colaborar.",
+      "meta": "Sitio de iniciativa · Acción social · Proyecto independiente"
+    }
+  },
+  {
+    "slug": "ctg-brasil-colaboradores",
+    "pt-BR": {
+      "title": "Colaboradores · CTG Brasil",
+      "description": "Site interno para apresentar equipes por setor e tornar visíveis os resultados de cada área.",
+      "meta": "Plataforma interna · Energia · Projeto em equipe"
+    },
+    "en-US": {
+      "title": "CTG Brasil employee portal",
+      "description": "An internal site to present teams by department and make each area’s results visible.",
+      "meta": "Energy · Team project"
+    },
+    "es-ES": {
+      "title": "Portal de colaboradores de CTG Brasil",
+      "description": "Sitio interno para presentar equipos por área y hacer visibles los resultados de cada equipo.",
+      "meta": "Energía · Proyecto en equipo"
+    }
+  },
+  {
+    "slug": "militao-engenharia",
+    "pt-BR": {
+      "title": "Militão Engenharia",
+      "description": "Site de página única que concentrou a apresentação da empresa e seu conteúdo principal.",
+      "meta": "Site institucional · Engenharia · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Militão Engineering",
+      "description": "A one-page website bringing together the company introduction and its core content.",
+      "meta": "Institutional website · Engineering · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Militão Engenharia",
+      "description": "Sitio de una sola página que reúne la presentación de la empresa y su contenido principal.",
+      "meta": "Sitio institucional · Ingeniería · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "aimes",
+    "pt-BR": {
+      "title": "AIMES",
+      "description": "Site enxuto para dar visibilidade à instituição e publicar notícias.",
+      "meta": "Site institucional · Educação · Projeto institucional"
+    },
+    "en-US": {
+      "title": "AIMES",
+      "description": "A concise website to increase the institution’s visibility and publish news.",
+      "meta": "Institutional website · Education · Institutional project"
+    },
+    "es-ES": {
+      "title": "AIMES",
+      "description": "Un sitio sencillo para dar visibilidad a la institución y publicar noticias.",
+      "meta": "Sitio institucional · Educación · Proyecto institucional"
+    }
+  },
+  {
+    "slug": "bazar-sao-judas-tadeu",
+    "pt-BR": {
+      "title": "Bazar São Judas Tadeu",
+      "description": "Migração da loja para facilitar gestão e integração com o catálogo das redes sociais.",
+      "meta": "Loja virtual · Varejo · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Bazar São Judas Tadeu",
+      "description": "Migrated the online store to simplify management and connect it with social media product catalogs.",
+      "meta": "Online store · Retail · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Bazar São Judas Tadeu",
+      "description": "Migración de la tienda en línea para simplificar su gestión e integrarla con los catálogos de productos en redes sociales.",
+      "meta": "Tienda en línea · Comercio minorista · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "simone-silva-personal-trainer",
+    "pt-BR": {
+      "title": "Simone Silva · Personal Trainer",
+      "description": "Site e blog para divulgar os serviços de personal training e apoiar a descoberta local.",
+      "meta": "Site e conteúdo · Atividade física · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Simone Silva · Personal Trainer",
+      "description": "A website and blog promoting personal-training services and supporting local discovery.",
+      "meta": "Website and content · Fitness · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Simone Silva · Entrenadora personal",
+      "description": "Sitio y blog para difundir los servicios de entrenamiento personal y mejorar su visibilidad local.",
+      "meta": "Sitio y contenido · Actividad física · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "casa-bella",
+    "pt-BR": {
+      "title": "Casa Bella",
+      "description": "Loja online reconstruída para superar limitações da plataforma anterior.",
+      "meta": "Loja virtual · Decoração · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Casa Bella",
+      "description": "Rebuilt the online store to address limitations in its previous platform.",
+      "meta": "Online store · Home décor · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Casa Bella",
+      "description": "Reconstrucción de la tienda en línea para superar las limitaciones de la plataforma anterior.",
+      "meta": "Tienda en línea · Decoración · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "imobiliaria-domingues",
+    "pt-BR": {
+      "title": "Imobiliária Domingues",
+      "description": "Atualização de um site imobiliário antigo para melhorar uso em dispositivos móveis e descoberta local.",
+      "meta": "Site institucional · Imobiliário · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Domingues Real Estate",
+      "description": "Updated an older real-estate website for mobile use and local search visibility.",
+      "meta": "Institutional website · Real estate · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "Inmobiliaria Domingues",
+      "description": "Actualización de un sitio inmobiliario antiguo para mejorar su uso en móviles y su presencia en búsquedas locales.",
+      "meta": "Sitio institucional · Inmobiliario · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "mb-transportes",
+    "pt-BR": {
+      "title": "MB Transportes",
+      "description": "Site responsivo para apresentar os serviços e facilitar a descoberta da transportadora na região.",
+      "meta": "Site institucional · Logística · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "MB Transportes",
+      "description": "A responsive website presenting the services and helping local customers find the carrier.",
+      "meta": "Institutional website · Logistics · Innsite Web Agency"
+    },
+    "es-ES": {
+      "title": "MB Transportes",
+      "description": "Sitio adaptable que presenta los servicios y facilita que clientes de la región encuentren a la transportista.",
+      "meta": "Sitio institucional · Logística · Agencia Web Innsite"
+    }
+  },
+  {
+    "slug": "placas-autos",
+    "pt-BR": {
+      "title": "Placas.Autos · Loja virtual",
+      "description": "Nova loja com integrações de marketing e pagamento e uma apresentação mais simples.",
+      "meta": "Loja virtual · Automotivo · Innsite Agência Web"
+    },
+    "en-US": {
+      "title": "Placas Autos online store",
+      "description": "A new storefront with marketing and payment integrations and a simpler customer journey.",
+      "meta": "Automotive · Innsite"
+    },
+    "es-ES": {
+      "title": "Tienda en línea Placas Autos",
+      "description": "Nueva tienda con integraciones de marketing y pago y un recorrido de compra más sencillo.",
+      "meta": "Automoción · Innsite"
+    }
+  },
+  {
+    "slug": "sahao-sabiao-advogados",
+    "pt-BR": {
+      "title": "Sahão Sabião Advogados",
+      "description": "Ajustes no site para aproximar a interface do que o escritório precisava e melhorar a presença em buscas.",
+      "meta": "Site institucional · Advocacia · Projeto independente"
+    },
+    "en-US": {
+      "title": "Sahão Sabião Law Firm",
+      "description": "Updates to the website interface and search presence to better fit the law firm’s needs.",
+      "meta": "Institutional website · Law · Independent project"
+    },
+    "es-ES": {
+      "title": "Estudio jurídico Sahão Sabião",
+      "description": "Ajustes al sitio para acercar la interfaz a las necesidades del estudio y mejorar su presencia en búsquedas.",
+      "meta": "Sitio institucional · Derecho · Proyecto independiente"
+    }
+  },
+  {
+    "slug": "temperos-tentacoes",
+    "pt-BR": {
+      "title": "Temperos & Tentações",
+      "description": "Página única para apresentar os produtos da empresa e seus canais de contato.",
+      "meta": "Site institucional · Alimentação · NovaMCP"
+    },
+    "en-US": {
+      "title": "Temperos & Tentações",
+      "description": "A one-page website introducing the company’s products and contact channels.",
+      "meta": "Institutional website · Food · NovaMCP"
+    },
+    "es-ES": {
+      "title": "Temperos & Tentações",
+      "description": "Página única para presentar los productos de la empresa y sus canales de contacto.",
+      "meta": "Sitio institucional · Alimentación · NovaMCP"
+    }
+  },
+  {
+    "slug": "blog-garen",
+    "pt-BR": {
+      "title": "Blog da Garen",
+      "description": "Redesenho do blog com melhorias de SEO e leitura dos artigos.",
+      "meta": "Blog · Indústria · NovaMCP"
+    },
+    "en-US": {
+      "title": "Garen Blog",
+      "description": "Redesigned the blog to improve search visibility and make articles easier to read.",
+      "meta": "Blog · Industry · NovaMCP"
+    },
+    "es-ES": {
+      "title": "Blog de Garen",
+      "description": "Rediseño del blog para mejorar su visibilidad en buscadores y facilitar la lectura de los artículos.",
+      "meta": "Blog · Industria · NovaMCP"
+    }
+  },
+  {
+    "slug": "garen-institucional",
+    "pt-BR": {
+      "title": "Garen · Site institucional",
+      "description": "Novo site institucional em WordPress para apresentar melhor os produtos da empresa.",
+      "meta": "Site institucional · Indústria · NovaMCP"
+    },
+    "en-US": {
+      "title": "Garen · Institutional website",
+      "description": "A new WordPress website presenting the company and its products more clearly.",
+      "meta": "Institutional website · Industry · NovaMCP"
+    },
+    "es-ES": {
+      "title": "Garen · Sitio institucional",
+      "description": "Nuevo sitio institucional en WordPress para presentar con más claridad a la empresa y sus productos.",
+      "meta": "Sitio institucional · Industria · NovaMCP"
+    }
+  },
+  {
+    "slug": "loja-cafe-jaguari",
+    "pt-BR": {
+      "title": "Loja Café Jaguari",
+      "description": "Integração entre site institucional e loja virtual, acompanhada de ações para ampliar as vendas online.",
+      "meta": "E-commerce · Café · NovaMCP"
+    },
+    "en-US": {
+      "title": "Café Jaguari Store",
+      "description": "Connected the institutional website and online store, alongside work to support online sales.",
+      "meta": "E-commerce · Coffee · NovaMCP"
+    },
+    "es-ES": {
+      "title": "Tienda Café Jaguari",
+      "description": "Integración del sitio institucional con la tienda en línea, junto con acciones para impulsar las ventas digitales.",
+      "meta": "Comercio electrónico · Café · NovaMCP"
+    }
+  },
+  {
+    "slug": "loja-crp",
+    "pt-BR": {
+      "title": "Loja CRP",
+      "description": "Loja online do Circuito Rancho Primavera, com acompanhamento de vendas e integração a marketplaces.",
+      "meta": "E-commerce · Eventos · NovaMCP"
+    },
+    "en-US": {
+      "title": "CRP Store",
+      "description": "An online store for Circuito Rancho Primavera, with sales monitoring and marketplace integration.",
+      "meta": "E-commerce · Events · NovaMCP"
+    },
+    "es-ES": {
+      "title": "Tienda CRP",
+      "description": "Tienda en línea de Circuito Rancho Primavera, con seguimiento de ventas e integración con marketplaces.",
+      "meta": "Comercio electrónico · Eventos · NovaMCP"
+    }
+  },
+  {
+    "slug": "novaxd",
+    "pt-BR": {
+      "title": "NovaXD",
+      "description": "Site de lançamento para apresentar a empresa, seus trabalhos e seus casos em um prazo curto.",
+      "meta": "Site institucional · Tecnologia · NovaMCP"
+    },
+    "en-US": {
+      "title": "NovaXD",
+      "description": "A launch website introducing the company, its work, and its case studies on a short timeline.",
+      "meta": "Institutional website · Technology · NovaMCP"
+    },
+    "es-ES": {
+      "title": "NovaXD",
+      "description": "Sitio de lanzamiento para presentar la empresa, sus trabajos y casos en un plazo breve.",
+      "meta": "Sitio institucional · Tecnología · NovaMCP"
+    }
+  },
+  {
+    "slug": "comunidade-restauracao",
+    "pt-BR": {
+      "title": "Comunidade Restauração",
+      "description": "Redesenho do site da comunidade com conteúdo acessível em três idiomas.",
+      "meta": "Site de iniciativa · Saúde · NovaMCP"
+    },
+    "en-US": {
+      "title": "Restauração Community",
+      "description": "Redesigned the community website and prepared its content in three languages.",
+      "meta": "Initiative website · Healthcare · NovaMCP"
+    },
+    "es-ES": {
+      "title": "Comunidad Restauração",
+      "description": "Rediseño del sitio de la comunidad y preparación del contenido en tres idiomas.",
+      "meta": "Sitio de iniciativa · Salud · NovaMCP"
+    }
+  },
+  {
+    "slug": "bebidas-conquistas",
+    "pt-BR": {
+      "title": "Bebidas Conquistas",
+      "description": "Redesenho do site e migração para WordPress, com conteúdo em quatro idiomas.",
+      "meta": "Site institucional · Bebidas · NovaMCP"
+    },
+    "en-US": {
+      "title": "Bebidas Conquistas",
+      "description": "Redesigned the website and moved it to WordPress, with content in four languages.",
+      "meta": "Institutional website · Beverages · NovaMCP"
+    },
+    "es-ES": {
+      "title": "Bebidas Conquistas",
+      "description": "Rediseño del sitio y migración a WordPress, con contenido en cuatro idiomas.",
+      "meta": "Sitio institucional · Bebidas · NovaMCP"
+    }
+  },
+  {
+    "slug": "codornas-vicami",
+    "pt-BR": {
+      "title": "Codornas Vicami",
+      "description": "Site institucional alinhado ao layout aprovado pela empresa e adequado ao público da marca.",
+      "meta": "Site institucional · Agronegócio · NovaMCP"
+    },
+    "en-US": {
+      "title": "Codornas Vicami",
+      "description": "An institutional website aligned with the approved design and the brand’s audience.",
+      "meta": "Institutional website · Agribusiness · NovaMCP"
+    },
+    "es-ES": {
+      "title": "Codornas Vicami",
+      "description": "Sitio institucional alineado con el diseño aprobado y el público de la marca.",
+      "meta": "Sitio institucional · Agronegocios · NovaMCP"
+    }
+  },
+  {
+    "slug": "clinica-botter",
+    "pt-BR": {
+      "title": "Clínica Botter",
+      "description": "Site para apresentar os serviços e tratamentos da clínica de forma simples de consultar.",
+      "meta": "Site institucional · Saúde · NovaMCP"
+    },
+    "en-US": {
+      "title": "Botter Clinic",
+      "description": "A website presenting the clinic’s services and treatments in a straightforward structure.",
+      "meta": "Institutional website · Healthcare · NovaMCP"
+    },
+    "es-ES": {
+      "title": "Clínica Botter",
+      "description": "Sitio para presentar los servicios y tratamientos de la clínica con una estructura fácil de consultar.",
+      "meta": "Sitio institucional · Salud · NovaMCP"
+    }
+  },
+  {
+    "slug": "alpha-convites",
+    "pt-BR": {
+      "title": "Alpha Convites",
+      "description": "Redesenho dos sites Alpha Convites e Alpha Ultrapress para apresentar produtos e serviços com mais clareza.",
+      "meta": "Sites institucionais · Eventos · NovaMCP"
+    },
+    "en-US": {
+      "title": "Alpha Convites",
+      "description": "Redesigned the Alpha Convites and Alpha Ultrapress websites to present products and services more clearly.",
+      "meta": "Institutional websites · Events · NovaMCP"
+    },
+    "es-ES": {
+      "title": "Alpha Convites",
+      "description": "Rediseño de los sitios de Alpha Convites y Alpha Ultrapress para presentar mejor sus productos y servicios.",
+      "meta": "Sitios institucionales · Eventos · NovaMCP"
+    }
+  },
+  {
+    "slug": "liloca-fotografia",
+    "pt-BR": {
+      "title": "Liloca Fotografia",
+      "description": "Portfólio digital para apresentar o trabalho fotográfico da cliente.",
+      "meta": "Site portfólio · Fotografia · Projeto com Agência de Campos"
+    },
+    "en-US": {
+      "title": "Liloca Photography",
+      "description": "A digital portfolio presenting the client’s photography work.",
+      "meta": "Portfolio website · Photography · Project with Agência de Campos"
+    },
+    "es-ES": {
+      "title": "Liloca Fotografía",
+      "description": "Portafolio digital para presentar el trabajo fotográfico de la clienta.",
+      "meta": "Sitio de portafolio · Fotografía · Proyecto con Agencia de Campos"
+    }
+  },
+  {
+    "slug": "blog-da-qualidade",
+    "pt-BR": {
+      "title": "Blog da Qualidade",
+      "description": "Evolução de um blog de referência em gestão da qualidade, com foco em leitura, aquisição de leads e integração de conteúdo.",
+      "meta": "Blog · Gestão da qualidade · Grupo Forlogic Software"
+    },
+    "en-US": {
+      "title": "Blog da Qualidade",
+      "description": "Evolved a recognized quality-management blog, focusing on reading, lead acquisition, and content integration.",
+      "meta": "2016–2017 · Grupo Forlogic"
+    },
+    "es-ES": {
+      "title": "Blog da Qualidade",
+      "description": "Evolución de un blog reconocido sobre gestión de calidad, con foco en lectura, captación de contactos e integración de contenidos.",
+      "meta": "2016–2017 · Grupo Forlogic"
+    }
+  },
+  {
+    "slug": "grupo-forlogic",
+    "pt-BR": {
+      "title": "Portal Grupo Forlogic",
+      "description": "Reformulação do portal institucional, migrando de uma solução em .NET para WordPress.",
+      "meta": "Site institucional · Software · Grupo Forlogic Software"
+    },
+    "en-US": {
+      "title": "Forlogic Group Portal",
+      "description": "Rebuilt the institutional portal, moving from a .NET solution to WordPress.",
+      "meta": "Institutional website · Software · Forlogic Software Group"
+    },
+    "es-ES": {
+      "title": "Portal del Grupo Forlogic",
+      "description": "Reformulación del portal institucional, migrando de una solución en .NET a WordPress.",
+      "meta": "Sitio institucional · Software · Grupo Forlogic Software"
+    }
+  },
+  {
+    "slug": "ferramentas-qualidade",
+    "pt-BR": {
+      "title": "Ferramentas da Qualidade",
+      "description": "Glossário online que apresenta ferramentas usadas por profissionais de gestão da qualidade.",
+      "meta": "Glossário · Gestão da qualidade · Grupo Forlogic Software"
+    },
+    "en-US": {
+      "title": "Quality Management Tools",
+      "description": "An online glossary introducing tools used by quality-management professionals.",
+      "meta": "Glossary · Quality management · Forlogic Software Group"
+    },
+    "es-ES": {
+      "title": "Herramientas de Calidad",
+      "description": "Glosario en línea de herramientas utilizadas por profesionales de gestión de calidad.",
+      "meta": "Glosario · Gestión de calidad · Grupo Forlogic Software"
+    }
+  },
+  {
+    "slug": "qualicast",
+    "pt-BR": {
+      "title": "Qualicast · Podcast sobre qualidade, excelência e gestão",
+      "description": "Site e infraestrutura de publicação para o podcast da Forlogic sobre gestão da qualidade.",
+      "meta": "Site de podcast · Gestão da qualidade · Grupo Forlogic Software"
+    },
+    "en-US": {
+      "title": "Qualicast · Quality management podcast",
+      "description": "A website and publishing setup for Forlogic’s quality-management podcast.",
+      "meta": "Podcast website · Quality management · Forlogic Software Group"
+    },
+    "es-ES": {
+      "title": "Qualicast · Pódcast sobre gestión de calidad",
+      "description": "Sitio y sistema de publicación para el pódcast de gestión de calidad de Forlogic.",
+      "meta": "Sitio de pódcast · Gestión de calidad · Grupo Forlogic Software"
+    }
+  },
+  {
+    "slug": "software-calibracao",
+    "pt-BR": {
+      "title": "Software de Calibração",
+      "description": "Reformulação do site do produto para apresentar informações com uma navegação mais atual.",
+      "meta": "Site institucional · Software · Grupo Forlogic Software"
+    },
+    "en-US": {
+      "title": "Calibration Software",
+      "description": "Redesigned the product website to present information with a more current navigation.",
+      "meta": "Institutional website · Software · Forlogic Software Group"
+    },
+    "es-ES": {
+      "title": "Software de Calibración",
+      "description": "Reformulación del sitio del producto para presentar la información con una navegación más actual.",
+      "meta": "Sitio institucional · Software · Grupo Forlogic Software"
+    }
+  },
+  {
+    "slug": "gente-forlogic",
+    "pt-BR": {
+      "title": "Gente Forlogic",
+      "description": "Projeto para facilitar candidaturas e a gestão de currículos pela equipe de RH.",
+      "meta": "Plataforma de recrutamento · Software · Grupo Forlogic Software"
+    },
+    "en-US": {
+      "title": "Forlogic Careers",
+      "description": "A project to make job applications and résumé management easier for the HR team.",
+      "meta": "Recruitment platform · Software · Forlogic Software Group"
+    },
+    "es-ES": {
+      "title": "Gente Forlogic",
+      "description": "Proyecto para facilitar las postulaciones y la gestión de currículums por parte de Recursos Humanos.",
+      "meta": "Plataforma de contratación · Software · Grupo Forlogic Software"
+    }
+  },
+  {
+    "slug": "wiki-qualiex",
+    "pt-BR": {
+      "title": "Wiki Qualiex",
+      "description": "Registro de um projeto chamado Wiki Qualiex associado à Forlogic Software.",
+      "meta": "Documentação · Software · Grupo Forlogic Software"
+    },
+    "en-US": {
+      "title": "Wiki Qualiex",
+      "description": "A project record for Wiki Qualiex associated with Forlogic Software.",
+      "meta": "Documentation · Software · Forlogic Software Group"
+    },
+    "es-ES": {
+      "title": "Wiki Qualiex",
+      "description": "Registro de un proyecto llamado Wiki Qualiex, asociado a Forlogic Software.",
+      "meta": "Documentación · Software · Grupo Forlogic Software"
+    }
+  },
+  {
+    "slug": "famintoo",
+    "pt-BR": {
+      "title": "Famintoo",
+      "description": "Plataforma de cardápios online para divulgar restaurantes da região de Cornélio Procópio.",
+      "meta": "Plataforma de cardápios · Alimentação · Faminto"
+    },
+    "en-US": {
+      "title": "Faminto.com",
+      "description": "Built the first version of the website and database routines for the product.",
+      "meta": "Nov 2014–Feb 2016"
+    },
+    "es-ES": {
+      "title": "Faminto.com",
+      "description": "Desarrollo de la primera versión del sitio y de las rutinas de base de datos del producto.",
+      "meta": "nov 2014–feb 2016"
+    }
+  }
+]

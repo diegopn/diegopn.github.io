@@ -1,4 +1,4 @@
-<svg viewBox="0 0 760 260" width="760" height="260" role="img" aria-labelledby="cycle-title cycle-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img" aria-labelledby="cycle-title cycle-desc">
           <title id="cycle-title">Ciclo de trabalho de uma equipe de engenharia de software</title>
           <desc id="cycle-desc">A equipe compreende o problema, escolhe uma abordagem, constrói e verifica a solução, acompanha seu uso e usa o que aprendeu para iniciar um novo ciclo.</desc>
           <rect x="0" y="0" width="760" height="260" fill="#eef2fa"/>

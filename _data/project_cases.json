@@ -16,12 +16,16 @@
           "value": "Project and engineering"
         },
         {
-          "label": "Technology",
+          "label": "Technical base",
           "value": "Rust · GTK · Relm4"
         },
         {
+          "label": "Focus",
+          "value": "Learning programming logic"
+        },
+        {
           "label": "Status",
-          "value": "Public releases and documentation"
+          "value": "Application with public releases"
         }
       ],
       "sections": [
@@ -41,7 +45,17 @@
         },
         {
           "id": "section-3",
-          "title": "Evidence and limits",
+          "title": "What the architecture communicates",
+          "paragraphs": [
+            "The input program is read by the corresponding interpreter. This boundary makes it possible to explain errors according to each dialect’s rules and to evolve integrations without mixing their implementations."
+          ],
+          "code_label": "Example input · Portugol",
+          "code_type": "illustrative",
+          "code_sample": "algoritmo \"saudacao\"\ninicio\n  escreva(\"Olá, mundo!\")\nfimalgoritmo"
+        },
+        {
+          "id": "section-4",
+          "title": "Status and evidence",
           "paragraphs": [
             "The project has public source code, documentation, a website, and releases. Its catalog distinguishes available integrations from languages still under evaluation; it does not promise identical support for every dialect."
           ]
@@ -75,12 +89,16 @@
           "value": "Proyecto e ingeniería"
         },
         {
-          "label": "Tecnología",
+          "label": "Base técnica",
           "value": "Rust · GTK · Relm4"
         },
         {
+          "label": "Enfoque",
+          "value": "Aprendizaje de lógica"
+        },
+        {
           "label": "Estado",
-          "value": "Versiones y documentación públicas"
+          "value": "Aplicación con versiones públicas"
         }
       ],
       "sections": [
@@ -100,7 +118,17 @@
         },
         {
           "id": "section-3",
-          "title": "Evidencias y límites",
+          "title": "Qué comunica la arquitectura",
+          "paragraphs": [
+            "El programa de entrada se procesa con el intérprete correspondiente. Esta separación permite explicar los errores según las reglas de cada dialecto y evolucionar las integraciones sin mezclar sus implementaciones."
+          ],
+          "code_label": "Ejemplo de entrada · Portugol",
+          "code_type": "ilustrativo",
+          "code_sample": "algoritmo \"saudacao\"\ninicio\n  escreva(\"Olá, mundo!\")\nfimalgoritmo"
+        },
+        {
+          "id": "section-4",
+          "title": "Estado y evidencias",
           "paragraphs": [
             "El proyecto tiene código, documentación, sitio y versiones públicas. El catálogo distingue integraciones disponibles de lenguajes en evaluación; no promete el mismo soporte para todos los dialectos."
           ]
@@ -136,12 +164,16 @@
           "value": "Project and development"
         },
         {
-          "label": "Platform",
+          "label": "Technical base",
           "value": "Rust · GTK · Libadwaita"
         },
         {
           "label": "Workflow",
           "value": "Write · compile · review"
+        },
+        {
+          "label": "Data",
+          "value": "Local files and references"
         }
       ],
       "sections": [
@@ -161,9 +193,16 @@
         },
         {
           "id": "section-3",
-          "title": "Limits and result",
+          "title": "Deliberate limits",
           "paragraphs": [
             "Compilation still depends on an installed TeX distribution and packages. The project coordinates writing and review; it does not hide setup requirements or remove the need to check the generated PDF."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Observable result",
+          "paragraphs": [
+            "The project has a public website, source code, and releases. The Ovenbird manual explains how to use the workspace, and the application and example files show the workflow."
           ]
         }
       ],
@@ -195,12 +234,16 @@
           "value": "Proyecto y desarrollo"
         },
         {
-          "label": "Plataforma",
+          "label": "Base técnica",
           "value": "Rust · GTK · Libadwaita"
         },
         {
           "label": "Flujo",
           "value": "Escribir · compilar · revisar"
+        },
+        {
+          "label": "Datos",
+          "value": "Archivos y referencias locales"
         }
       ],
       "sections": [
@@ -220,9 +263,16 @@
         },
         {
           "id": "section-3",
-          "title": "Límites y resultado",
+          "title": "Límites deliberados",
           "paragraphs": [
             "La compilación depende de una distribución TeX y de los paquetes disponibles. El proyecto coordina escritura y revisión, pero no oculta los requisitos de instalación ni la necesidad de revisar el PDF generado."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Resultado observable",
+          "paragraphs": [
+            "El proyecto tiene sitio web, código fuente y versiones públicas. El manual de Ovenbird explica cómo usar el entorno, y la aplicación y los archivos de ejemplo muestran el flujo de trabajo."
           ]
         }
       ],
@@ -262,6 +312,10 @@
         {
           "label": "Processing",
           "value": "Local processing"
+        },
+        {
+          "label": "Output",
+          "value": "Editable .tex file"
         }
       ],
       "sections": [
@@ -281,9 +335,18 @@
         },
         {
           "id": "section-3",
-          "title": "Output limits",
+          "title": "Clear output limits",
+          "points": [
+            "Bellbird exports an editable .tex file; it does not compile documents or generate PDFs.",
+            "Images and attachments are not exported as separate files. Image descriptions remain as text when available.",
+            "Review the generated document against the institution, publication, and source material."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Observable result",
           "paragraphs": [
-            "Conversion cannot infer every layout choice or recover every embedded object. Tables, citations, and styles may need manual review. Bellbird generates LaTeX source; it does not compile a PDF or promise a perfect replica."
+            "The workflow needs no account or network connection to process files locally. The source code is public, and the Bellbird manual explains supported input formats and conversion limits."
           ]
         }
       ],
@@ -321,6 +384,10 @@
         {
           "label": "Procesamiento",
           "value": "Procesamiento local"
+        },
+        {
+          "label": "Salida",
+          "value": "Archivo .tex editable"
         }
       ],
       "sections": [
@@ -340,9 +407,18 @@
         },
         {
           "id": "section-3",
-          "title": "Límites de salida",
+          "title": "Límites claros de salida",
+          "points": [
+            "Bellbird exporta un archivo .tex editable; no compila documentos ni genera PDF.",
+            "Las imágenes y los adjuntos no se exportan como archivos separados. Las descripciones de imágenes se conservan como texto cuando están disponibles.",
+            "El documento generado debe revisarse según la institución, la publicación y el contenido de origen."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Resultado observable",
           "paragraphs": [
-            "La conversión no infiere todas las decisiones de diseño ni recupera todos los objetos incrustados. Tablas, citas y estilos pueden requerir revisión. Bellbird genera LaTeX; no compila PDF ni garantiza una réplica perfecta."
+            "El flujo no requiere una cuenta ni conexión para procesar archivos localmente. El código es público y el manual de Bellbird explica los formatos de entrada admitidos y los límites de la conversión."
           ]
         }
       ],
@@ -380,7 +456,11 @@
           "value": "2025–present"
         },
         {
-          "label": "Contribution",
+          "label": "Context",
+          "value": "Institute of Technology and Leadership"
+        },
+        {
+          "label": "Scope",
           "value": "Technical coordination"
         }
       ],
@@ -439,7 +519,11 @@
           "value": "2025–actualidad"
         },
         {
-          "label": "Aporte",
+          "label": "Contexto",
+          "value": "Instituto de Tecnología y Liderazgo"
+        },
+        {
+          "label": "Alcance",
           "value": "Coordinación técnica"
         }
       ],
@@ -496,12 +580,16 @@
           "value": "Led the development team"
         },
         {
-          "label": "Engagement",
-          "value": "Jan–May 2025 · Stefanini Brasil"
+          "label": "Period",
+          "value": "Jan–May 2025"
+        },
+        {
+          "label": "Employer",
+          "value": "Stefanini Brasil"
         },
         {
           "label": "Platform",
-          "value": "WordPress · internal APIs"
+          "value": "WordPress"
         }
       ],
       "sections": [
@@ -555,12 +643,16 @@
           "value": "Lideré el equipo de desarrollo"
         },
         {
-          "label": "Periodo y empresa",
-          "value": "ene–may 2025 · Stefanini Brasil"
+          "label": "Periodo",
+          "value": "ene–may 2025"
+        },
+        {
+          "label": "Empresa",
+          "value": "Stefanini Brasil"
         },
         {
           "label": "Plataforma",
-          "value": "WordPress · API internas"
+          "value": "WordPress"
         }
       ],
       "sections": [
@@ -613,15 +705,19 @@
       "facts": [
         {
           "label": "Role",
-          "value": "SEO · performance · code evolution"
+          "value": "SEO · performance · code"
         },
         {
-          "label": "Organization and period",
-          "value": "Dec 2022–Dec 2024 · Banco Neon"
+          "label": "Period",
+          "value": "Dec 2022–Dec 2024"
         },
         {
           "label": "Product",
-          "value": "Financial education portal"
+          "value": "Content portal"
+        },
+        {
+          "label": "Organization",
+          "value": "Banco Neon"
         }
       ],
       "sections": [
@@ -672,15 +768,19 @@
       "facts": [
         {
           "label": "Rol",
-          "value": "SEO · rendimiento · evolución del código"
+          "value": "SEO · rendimiento · código"
         },
         {
-          "label": "Organización y periodo",
-          "value": "dic 2022–dic 2024 · Banco Neon"
+          "label": "Periodo",
+          "value": "dic 2022–dic 2024"
         },
         {
           "label": "Producto",
-          "value": "Portal de educación financiera"
+          "value": "Portal de contenido"
+        },
+        {
+          "label": "Organización",
+          "value": "Banco Neon"
         }
       ],
       "sections": [
@@ -740,6 +840,10 @@
           "value": "Dec 2022–Oct 2024"
         },
         {
+          "label": "Audience",
+          "value": "Microentrepreneurs"
+        },
+        {
           "label": "Current status",
           "value": "Content integrated into Neon Aprenda"
         }
@@ -797,6 +901,10 @@
         {
           "label": "Periodo",
           "value": "dic 2022–oct 2024"
+        },
+        {
+          "label": "Público",
+          "value": "Microemprendedores"
         },
         {
           "label": "Estado actual",
@@ -860,8 +968,12 @@
           "value": "Dec 2021–Oct 2022"
         },
         {
+          "label": "Organization",
+          "value": "Dootax"
+        },
+        {
           "label": "Scope",
-          "value": "Institutional and landing pages"
+          "value": "Institutional website and landing pages"
         }
       ],
       "sections": [
@@ -919,8 +1031,12 @@
           "value": "dic 2021–oct 2022"
         },
         {
+          "label": "Organización",
+          "value": "Dootax"
+        },
+        {
           "label": "Alcance",
-          "value": "Páginas institucionales y landing pages"
+          "value": "Sitio institucional y landing pages"
         }
       ],
       "sections": [
@@ -996,15 +1112,10 @@
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed the first version of the site and database routines supporting the product, connecting a public-facing experience with information used to maintain restaurant and menu listings."
-          ]
-        },
-        {
-          "id": "section-3",
-          "title": "Scope",
-          "paragraphs": [
+            "I developed the first version of the site and database routines supporting the product, connecting a public-facing experience with information used to maintain restaurant and menu listings.",
             "This early project is part of my web-development background. The account focuses on the first product version and does not imply the original system remains in operation."
-          ]
+          ],
+          "points": []
         }
       ],
       "project_url": null,
@@ -1055,15 +1166,10 @@
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé la primera versión del sitio y rutinas de base de datos, conectando una experiencia pública con la información necesaria para mantener restaurantes y menús."
-          ]
-        },
-        {
-          "id": "section-3",
-          "title": "Alcance",
-          "paragraphs": [
+            "Desarrollé la primera versión del sitio y rutinas de base de datos, conectando una experiencia pública con la información necesaria para mantener restaurantes y menús.",
             "Este proyecto inicial forma parte de mi trayectoria web. El relato se limita a la primera versión y no afirma que el sistema original siga activo."
-          ]
+          ],
+          "points": []
         }
       ],
       "project_url": null,
@@ -1100,8 +1206,12 @@
           "value": "Feb–Oct 2022"
         },
         {
+          "label": "Organization",
+          "value": "Dootax"
+        },
+        {
           "label": "Scope",
-          "value": "Publishing platform"
+          "value": "Blog and editorial infrastructure"
         }
       ],
       "sections": [
@@ -1159,8 +1269,12 @@
           "value": "feb–oct 2022"
         },
         {
+          "label": "Organización",
+          "value": "Dootax"
+        },
+        {
           "label": "Alcance",
-          "value": "Plataforma editorial"
+          "value": "Blog e infraestructura editorial"
         }
       ],
       "sections": [
@@ -1220,8 +1334,12 @@
           "value": "Aug 2023–present"
         },
         {
-          "label": "Format and platform",
-          "value": "Online encyclopedia · WordPress"
+          "label": "Format",
+          "value": "Online encyclopedia"
+        },
+        {
+          "label": "Platform",
+          "value": "WordPress"
         }
       ],
       "sections": [
@@ -1279,8 +1397,12 @@
           "value": "ago 2023–actualidad"
         },
         {
-          "label": "Formato y plataforma",
-          "value": "Enciclopedia en línea · WordPress"
+          "label": "Formato",
+          "value": "Enciclopedia en línea"
+        },
+        {
+          "label": "Plataforma",
+          "value": "WordPress"
         }
       ],
       "sections": [
@@ -1356,15 +1478,10 @@
           "id": "section-2",
           "title": "Contribution",
           "paragraphs": [
-            "I contributed to moving the store from OpenCart to Tray and connecting services for payments, email, marketing automation, and SEO."
-          ]
-        },
-        {
-          "id": "section-3",
-          "title": "Collaboration",
-          "paragraphs": [
+            "I contributed to moving the store from OpenCart to Tray and connecting services for payments, email, marketing automation, and SEO.",
             "This was agency work. The case describes the website and integrations without implying sole ownership of the client’s business or all product decisions."
-          ]
+          ],
+          "points": []
         }
       ],
       "project_url": null,
@@ -1415,15 +1532,10 @@
           "id": "section-2",
           "title": "Contribución",
           "paragraphs": [
-            "Participé en la migración de OpenCart a Tray y en la conexión con servicios de pagos, correo, automatización de marketing y SEO."
-          ]
-        },
-        {
-          "id": "section-3",
-          "title": "Colaboración",
-          "paragraphs": [
+            "Participé en la migración de OpenCart a Tray y en la conexión con servicios de pagos, correo, automatización de marketing y SEO.",
             "Fue un trabajo de agencia. El caso describe la web y sus integraciones sin atribuirme la propiedad del negocio ni todas las decisiones de producto."
-          ]
+          ],
+          "points": []
         }
       ],
       "project_url": null,
@@ -1476,15 +1588,10 @@
           "id": "section-2",
           "title": "Contribution",
           "paragraphs": [
-            "I worked on the blog layout and evolution, including landing pages connected to RD Station, integration with Qualicast, hosting, and technical support for marketing activity."
-          ]
-        },
-        {
-          "id": "section-3",
-          "title": "Scope",
-          "paragraphs": [
+            "I worked on the blog layout and evolution, including landing pages connected to RD Station, integration with Qualicast, hosting, and technical support for marketing activity.",
             "The project context reported audience and newsletter activity at the time, but this page does not present those historical figures as current metrics."
-          ]
+          ],
+          "points": []
         }
       ],
       "project_url": null,
@@ -1535,15 +1642,10 @@
           "id": "section-2",
           "title": "Contribución",
           "paragraphs": [
-            "Trabajé en el diseño y evolución del blog, páginas conectadas con RD Station, integración con Qualicast, alojamiento y soporte técnico a iniciativas de marketing."
-          ]
-        },
-        {
-          "id": "section-3",
-          "title": "Alcance",
-          "paragraphs": [
+            "Trabajé en el diseño y evolución del blog, páginas conectadas con RD Station, integración con Qualicast, alojamiento y soporte técnico a iniciativas de marketing.",
             "El contexto registró actividad de audiencia y boletín en aquel momento, pero esta página no presenta esas cifras históricas como métricas actuales."
-          ]
+          ],
+          "points": []
         }
       ],
       "project_url": null,
@@ -1797,6 +1899,3994 @@
       "resource_link_label": "Repositorio de código ↗",
       "closing_label": "Contexto del proyecto",
       "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos."
+    }
+  },
+  "acquamedic": {
+    "en-US": {
+      "title": "Acquamedic",
+      "kicker": "Institutional website · Healthcare · Innsite Web Agency",
+      "lead": "Updated an older site to improve its presentation, structure, and visibility in search.",
+      "visual_label": "Institutional website",
+      "visual_title": "Acquamedic",
+      "visual_note": "Updated an older site to improve its presentation, structure, and visibility in search.",
+      "image_alt": "Project illustration for Acquamedic",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Healthcare"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The previous site needed a visual and structural update. The clinic worked in a highly specialized field, which made content production challenging."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I updated the layout and structure to make the site more functional and easier to understand."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The record describes a functional website better prepared for search."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Acquamedic",
+      "kicker": "Sitio institucional · Salud · Agencia Web Innsite",
+      "lead": "Actualicé un sitio antiguo para mejorar su presentación, estructura y visibilidad en las búsquedas.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Acquamedic",
+      "visual_note": "Actualicé un sitio antiguo para mejorar su presentación, estructura y visibilidad en las búsquedas.",
+      "image_alt": "Ilustración del proyecto Acquamedic",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Salud"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El sitio anterior necesitaba una actualización visual y estructural. La clínica trabajaba en un área muy especializada, lo que dificultaba producir contenido."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Actualicé el diseño y la estructura para que el sitio fuera más funcional y fácil de entender."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro describe un sitio funcional y mejor preparado para las búsquedas."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "agro-sampaio": {
+    "en-US": {
+      "title": "Agro Sampaio",
+      "kicker": "Institutional website · Agribusiness · Innsite Web Agency",
+      "lead": "A one-page website that presents the business clearly and supports its promotion.",
+      "visual_label": "Institutional website",
+      "visual_title": "Agro Sampaio",
+      "visual_note": "A one-page website that presents the business clearly and supports its promotion.",
+      "image_alt": "Project illustration for Agro Sampaio",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Agribusiness"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The previous site was outdated and hard to find in search. With little content available, a large multi-page structure was not suitable."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I built a single page with the information needed to present the company and worked on search optimization."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The record says the site improved its visibility on Google and was ready for digital campaigns."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Agro Sampaio",
+      "kicker": "Sitio institucional · Agronegocios · Agencia Web Innsite",
+      "lead": "Un sitio de una sola página que presenta el negocio con claridad y apoya su difusión.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Agro Sampaio",
+      "visual_note": "Un sitio de una sola página que presenta el negocio con claridad y apoya su difusión.",
+      "image_alt": "Ilustración del proyecto Agro Sampaio",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Agronegocios"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El sitio anterior estaba desactualizado y era difícil de encontrar en las búsquedas. Como había poco contenido, una estructura extensa no era adecuada."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé una página única con la información necesaria para presentar la empresa y trabajé en el SEO."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro indica que el sitio mejoró su visibilidad en Google y quedó preparado para campañas digitales."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "aimes": {
+    "en-US": {
+      "title": "AIMES",
+      "kicker": "Institutional website · Education · Institutional project",
+      "lead": "A concise website to increase the institution’s visibility and publish news.",
+      "visual_label": "Institutional website",
+      "visual_title": "AIMES",
+      "visual_note": "A concise website to increase the institution’s visibility and publish news.",
+      "image_alt": "Project illustration for AIMES",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Institutional project"
+        },
+        {
+          "label": "Area",
+          "value": "Education"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "AIMES needed to be easier to find in search and to publish institutional news without a large site structure."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed a simple website with a small number of pages and a section for institutional news."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "AIMES",
+      "kicker": "Sitio institucional · Educación · Proyecto institucional",
+      "lead": "Un sitio sencillo para dar visibilidad a la institución y publicar noticias.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "AIMES",
+      "visual_note": "Un sitio sencillo para dar visibilidad a la institución y publicar noticias.",
+      "image_alt": "Ilustración del proyecto AIMES",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Proyecto institucional"
+        },
+        {
+          "label": "Área",
+          "value": "Educación"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "AIMES necesitaba mejorar su visibilidad en búsquedas y publicar noticias institucionales sin una estructura extensa."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé un sitio sencillo, con pocas páginas y un espacio para las noticias de la institución."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "alpha-convites": {
+    "en-US": {
+      "title": "Alpha Convites",
+      "kicker": "Institutional websites · Events · NovaMCP",
+      "lead": "Redesigned the Alpha Convites and Alpha Ultrapress websites to present products and services more clearly.",
+      "visual_label": "Institutional websites",
+      "visual_title": "Alpha Convites",
+      "visual_note": "Redesigned the Alpha Convites and Alpha Ultrapress websites to present products and services more clearly.",
+      "image_alt": "Project illustration for Alpha Convites",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional websites"
+        },
+        {
+          "label": "Context",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Area",
+          "value": "Events"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The project brought together two digital presences. It needed to highlight invitations and other products while making room for news."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the layouts with the designer and added a simple blog for Alpha content."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Alpha Convites",
+      "kicker": "Sitios institucionales · Eventos · NovaMCP",
+      "lead": "Rediseño de los sitios de Alpha Convites y Alpha Ultrapress para presentar mejor sus productos y servicios.",
+      "visual_label": "Sitios institucionales",
+      "visual_title": "Alpha Convites",
+      "visual_note": "Rediseño de los sitios de Alpha Convites y Alpha Ultrapress para presentar mejor sus productos y servicios.",
+      "image_alt": "Ilustración del proyecto Alpha Convites",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitios institucionales"
+        },
+        {
+          "label": "Contexto",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Área",
+          "value": "Eventos"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El proyecto reunió dos presencias digitales. Necesitaba destacar invitaciones y otros productos, además de abrir espacio para noticias."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé los diseños junto con el diseñador e incorporé un blog sencillo para publicar contenido de Alpha."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "bau-missionario": {
+    "en-US": {
+      "title": "Baú Missionário",
+      "kicker": "Initiative website · Social initiative · Independent project",
+      "lead": "A simple website explaining the initiative, whom it supports, and how to contribute.",
+      "visual_label": "Initiative website",
+      "visual_title": "Baú Missionário",
+      "visual_note": "A simple website explaining the initiative, whom it supports, and how to contribute.",
+      "image_alt": "Project illustration for Baú Missionário",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Initiative website"
+        },
+        {
+          "label": "Context",
+          "value": "Independent project"
+        },
+        {
+          "label": "Area",
+          "value": "Social initiative"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "A missionary wanted to introduce the initiative and explain whom it supported and how people could help."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I created a concise presentation of the initiative, including information about the project and ways to contribute."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Baú Missionário",
+      "kicker": "Sitio de iniciativa · Acción social · Proyecto independiente",
+      "lead": "Un sitio sencillo para presentar la iniciativa, a quién apoya y cómo colaborar.",
+      "visual_label": "Sitio de iniciativa",
+      "visual_title": "Baú Missionário",
+      "visual_note": "Un sitio sencillo para presentar la iniciativa, a quién apoya y cómo colaborar.",
+      "image_alt": "Ilustración del proyecto Baú Missionário",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio de iniciativa"
+        },
+        {
+          "label": "Contexto",
+          "value": "Proyecto independiente"
+        },
+        {
+          "label": "Área",
+          "value": "Acción social"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "Un misionero quería presentar la iniciativa y explicar a quién apoyaba y cómo colaborar."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé una presentación sencilla del proyecto, con información sobre la iniciativa y formas de colaborar."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "bazar-sao-judas-tadeu": {
+    "en-US": {
+      "title": "Bazar São Judas Tadeu",
+      "kicker": "Online store · Retail · Innsite Web Agency",
+      "lead": "Migrated the online store to simplify management and connect it with social media product catalogs.",
+      "visual_label": "Online store",
+      "visual_title": "Bazar São Judas Tadeu",
+      "visual_note": "Migrated the online store to simplify management and connect it with social media product catalogs.",
+      "image_alt": "Project illustration for Bazar São Judas Tadeu",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Online store"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Retail"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The old OpenCart store made administration and integration with Facebook and Instagram catalogs difficult."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I rebuilt the store on Tray to simplify operations and support the requested integrations."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Bazar São Judas Tadeu",
+      "kicker": "Tienda en línea · Comercio minorista · Agencia Web Innsite",
+      "lead": "Migración de la tienda en línea para simplificar su gestión e integrarla con los catálogos de productos en redes sociales.",
+      "visual_label": "Tienda en línea",
+      "visual_title": "Bazar São Judas Tadeu",
+      "visual_note": "Migración de la tienda en línea para simplificar su gestión e integrarla con los catálogos de productos en redes sociales.",
+      "image_alt": "Ilustración del proyecto Bazar São Judas Tadeu",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Tienda en línea"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Comercio minorista"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "La tienda anterior, en OpenCart, dificultaba la administración y la integración con los catálogos de Facebook e Instagram."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Reconstruí la tienda en Tray para simplificar su operación y atender las integraciones solicitadas."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "bebidas-conquistas": {
+    "en-US": {
+      "title": "Bebidas Conquistas",
+      "kicker": "Institutional website · Beverages · NovaMCP",
+      "lead": "Redesigned the website and moved it to WordPress, with content in four languages.",
+      "visual_label": "Institutional website",
+      "visual_title": "Bebidas Conquistas",
+      "visual_note": "Redesigned the website and moved it to WordPress, with content in four languages.",
+      "image_alt": "Project illustration for Bebidas Conquistas",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Area",
+          "value": "Beverages"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The existing site was fully redesigned to present the company more clearly and support international communication."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I moved the site from Wix to WordPress, worked on search optimization, and integrated Mautic for email automation."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The content was prepared in Portuguese, Spanish, English, and Chinese."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Bebidas Conquistas",
+      "kicker": "Sitio institucional · Bebidas · NovaMCP",
+      "lead": "Rediseño del sitio y migración a WordPress, con contenido en cuatro idiomas.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Bebidas Conquistas",
+      "visual_note": "Rediseño del sitio y migración a WordPress, con contenido en cuatro idiomas.",
+      "image_alt": "Ilustración del proyecto Bebidas Conquistas",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Área",
+          "value": "Bebidas"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El sitio existente se rediseñó por completo para presentar la empresa con más claridad y apoyar su comunicación internacional."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Migré el sitio de Wix a WordPress, trabajé el SEO e integré Mautic para automatizar correos electrónicos."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El contenido se preparó en portugués, español, inglés y chino."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "bioin": {
+    "en-US": {
+      "title": "BioIn Biotechnology · Biological pest control",
+      "kicker": "Institutional website · Biotechnology · Innsite Web Agency",
+      "lead": "A website to organize and present the work of a biotechnology startup more clearly.",
+      "visual_label": "Institutional website",
+      "visual_title": "BioIn Biotechnology · Biological pest control",
+      "visual_note": "A website to organize and present the work of a biotechnology startup more clearly.",
+      "image_alt": "Project illustration for BioIn Biotechnology · Biological pest control",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Biotechnology"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "BioIn needed an engaging way to gather completed work and help visitors understand what the biotechnology startup does."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed a website to organize the company’s projects and present them more clearly."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The record describes a space organizing BioIn’s work."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "BioIn Biotecnología · Control biológico de plagas",
+      "kicker": "Sitio institucional · Biotecnología · Agencia Web Innsite",
+      "lead": "Sitio para organizar y presentar con más claridad el trabajo de una startup de biotecnología.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "BioIn Biotecnología · Control biológico de plagas",
+      "visual_note": "Sitio para organizar y presentar con más claridad el trabajo de una startup de biotecnología.",
+      "image_alt": "Ilustración del proyecto BioIn Biotecnología · Control biológico de plagas",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Biotecnología"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "BioIn necesitaba reunir de forma atractiva los trabajos realizados y explicar qué hace la startup de biotecnología."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé un sitio para organizar los proyectos de la empresa y presentarlos con mayor claridad."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro describe un espacio que organiza el trabajo de BioIn."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "blog-garen": {
+    "en-US": {
+      "title": "Garen Blog",
+      "kicker": "Blog · Industry · NovaMCP",
+      "lead": "Redesigned the blog to improve search visibility and make articles easier to read.",
+      "visual_label": "Blog",
+      "visual_title": "Garen Blog",
+      "visual_note": "Redesigned the blog to improve search visibility and make articles easier to read.",
+      "image_alt": "Project illustration for Garen Blog",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Blog"
+        },
+        {
+          "label": "Context",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Area",
+          "value": "Industry"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The project aimed to update the blog’s design and improve its content structure for readers and search engines."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I worked with the designer on the layout, reviewed titles and metadata, improved performance, and reorganized articles for easier reading."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Blog de Garen",
+      "kicker": "Blog · Industria · NovaMCP",
+      "lead": "Rediseño del blog para mejorar su visibilidad en buscadores y facilitar la lectura de los artículos.",
+      "visual_label": "Blog",
+      "visual_title": "Blog de Garen",
+      "visual_note": "Rediseño del blog para mejorar su visibilidad en buscadores y facilitar la lectura de los artículos.",
+      "image_alt": "Ilustración del proyecto Blog de Garen",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Blog"
+        },
+        {
+          "label": "Contexto",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Área",
+          "value": "Industria"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El proyecto buscaba actualizar el diseño del blog y mejorar su estructura de contenido para quienes lo leían y para los buscadores."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Trabajé con el diseñador en el diseño, revisé títulos y metadatos, optimicé el rendimiento y reorganizé los artículos para facilitar su lectura."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "casa-bella": {
+    "en-US": {
+      "title": "Casa Bella",
+      "kicker": "Online store · Home décor · Innsite Web Agency",
+      "lead": "Rebuilt the online store to address limitations in its previous platform.",
+      "visual_label": "Online store",
+      "visual_title": "Casa Bella",
+      "visual_note": "Rebuilt the online store to address limitations in its previous platform.",
+      "image_alt": "Project illustration for Casa Bella",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Online store"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Home décor"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The OpenCart store had limitations that made daily operations and future improvements difficult."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I implemented a simple, appealing store on Tray and connected it to the Facebook product catalog."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The record says the new store supported sales and delivery through integrated services."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Casa Bella",
+      "kicker": "Tienda en línea · Decoración · Agencia Web Innsite",
+      "lead": "Reconstrucción de la tienda en línea para superar las limitaciones de la plataforma anterior.",
+      "visual_label": "Tienda en línea",
+      "visual_title": "Casa Bella",
+      "visual_note": "Reconstrucción de la tienda en línea para superar las limitaciones de la plataforma anterior.",
+      "image_alt": "Ilustración del proyecto Casa Bella",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Tienda en línea"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Decoración"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "La tienda en OpenCart tenía limitaciones que dificultaban la operación y su evolución."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Implementé una tienda sencilla y atractiva en Tray e integré el catálogo de productos de Facebook."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro indica que la nueva tienda permitió gestionar ventas y entregas con los servicios integrados."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "clinica-botter": {
+    "en-US": {
+      "title": "Botter Clinic",
+      "kicker": "Institutional website · Healthcare · NovaMCP",
+      "lead": "A website presenting the clinic’s services and treatments in a straightforward structure.",
+      "visual_label": "Institutional website",
+      "visual_title": "Botter Clinic",
+      "visual_note": "A website presenting the clinic’s services and treatments in a straightforward structure.",
+      "image_alt": "Project illustration for Botter Clinic",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Area",
+          "value": "Healthcare"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The clinic needed an intuitive structure for publishing its services and treatments."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the website in WordPress, worked on search optimization, and configured hosting and email accounts."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Clínica Botter",
+      "kicker": "Sitio institucional · Salud · NovaMCP",
+      "lead": "Sitio para presentar los servicios y tratamientos de la clínica con una estructura fácil de consultar.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Clínica Botter",
+      "visual_note": "Sitio para presentar los servicios y tratamientos de la clínica con una estructura fácil de consultar.",
+      "image_alt": "Ilustración del proyecto Clínica Botter",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Área",
+          "value": "Salud"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "La clínica necesitaba una estructura intuitiva para publicar sus servicios y tratamientos."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé el sitio en WordPress, trabajé el SEO y configuré el alojamiento y las cuentas de correo."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "codornas-vicami": {
+    "en-US": {
+      "title": "Codornas Vicami",
+      "kicker": "Institutional website · Agribusiness · NovaMCP",
+      "lead": "An institutional website aligned with the approved design and the brand’s audience.",
+      "visual_label": "Institutional website",
+      "visual_title": "Codornas Vicami",
+      "visual_note": "An institutional website aligned with the approved design and the brand’s audience.",
+      "image_alt": "Project illustration for Codornas Vicami",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Area",
+          "value": "Agribusiness"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The goal was to launch a website presenting the company in a way that made sense to its audience."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I implemented the designer’s approved layout and handled SEO adjustments and email-account setup."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The record describes a site aligned with the company’s audience."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Codornas Vicami",
+      "kicker": "Sitio institucional · Agronegocios · NovaMCP",
+      "lead": "Sitio institucional alineado con el diseño aprobado y el público de la marca.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Codornas Vicami",
+      "visual_note": "Sitio institucional alineado con el diseño aprobado y el público de la marca.",
+      "image_alt": "Ilustración del proyecto Codornas Vicami",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Área",
+          "value": "Agronegocios"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El objetivo era publicar un sitio que presentara la empresa de forma coherente con su público."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Implementé el diseño aprobado y realicé ajustes de SEO y configuración de cuentas de correo."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro describe un sitio alineado con el público de la empresa."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "comunidade-restauracao": {
+    "en-US": {
+      "title": "Restauração Community",
+      "kicker": "Initiative website · Healthcare · NovaMCP",
+      "lead": "Redesigned the community website and prepared its content in three languages.",
+      "visual_label": "Initiative website",
+      "visual_title": "Restauração Community",
+      "visual_note": "Redesigned the community website and prepared its content in three languages.",
+      "image_alt": "Project illustration for Restauração Community",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Initiative website"
+        },
+        {
+          "label": "Context",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Area",
+          "value": "Healthcare"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The initiative supports people affected by substance dependence and needed to update its digital presence."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I rebuilt the website in WordPress, configured hosting, worked on SEO, and prepared content in Portuguese, Spanish, and English."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Comunidad Restauração",
+      "kicker": "Sitio de iniciativa · Salud · NovaMCP",
+      "lead": "Rediseño del sitio de la comunidad y preparación del contenido en tres idiomas.",
+      "visual_label": "Sitio de iniciativa",
+      "visual_title": "Comunidad Restauração",
+      "visual_note": "Rediseño del sitio de la comunidad y preparación del contenido en tres idiomas.",
+      "image_alt": "Ilustración del proyecto Comunidad Restauração",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio de iniciativa"
+        },
+        {
+          "label": "Contexto",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Área",
+          "value": "Salud"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "La iniciativa acompaña a personas con dependencia química y necesitaba actualizar su presencia digital."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Reconstruí el sitio en WordPress, configuré el alojamiento, trabajé el SEO y preparé el contenido en portugués, español e inglés."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "empreiteira-rsoares": {
+    "en-US": {
+      "title": "R'Soares Construction",
+      "kicker": "Institutional website · Construction · Innsite Web Agency",
+      "lead": "A new website with a modern, professional presentation aligned with the company’s profile.",
+      "visual_label": "Institutional website",
+      "visual_title": "R'Soares Construction",
+      "visual_note": "A new website with a modern, professional presentation aligned with the company’s profile.",
+      "image_alt": "Project illustration for R'Soares Construction",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Construction"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The company wanted to replace its previous site with a more current and professional presentation."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the website with a restrained, corporate visual language."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The record highlights an elegant presentation with a darker corporate tone."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Constructora R'Soares",
+      "kicker": "Sitio institucional · Construcción · Agencia Web Innsite",
+      "lead": "Un nuevo sitio con una presentación moderna y profesional, acorde con el perfil de la empresa.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Constructora R'Soares",
+      "visual_note": "Un nuevo sitio con una presentación moderna y profesional, acorde con el perfil de la empresa.",
+      "image_alt": "Ilustración del proyecto Constructora R'Soares",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Construcción"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "La empresa quería reemplazar el sitio anterior por una presentación más actual y profesional."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé el sitio con un lenguaje visual sobrio y corporativo."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro destaca una presentación elegante, con un tono corporativo más oscuro."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "ferramentas-qualidade": {
+    "en-US": {
+      "title": "Quality Management Tools",
+      "kicker": "Glossary · Quality management · Forlogic Software Group",
+      "lead": "An online glossary introducing tools used by quality-management professionals.",
+      "visual_label": "Glossary",
+      "visual_title": "Quality Management Tools",
+      "visual_note": "An online glossary introducing tools used by quality-management professionals.",
+      "image_alt": "Project illustration for Quality Management Tools",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Glossary"
+        },
+        {
+          "label": "Context",
+          "value": "Forlogic Software Group"
+        },
+        {
+          "label": "Area",
+          "value": "Quality management"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The project organized quality-management concepts and tools into a reference resource for professionals."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I contributed to the digital presentation of the glossary."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Herramientas de Calidad",
+      "kicker": "Glosario · Gestión de calidad · Grupo Forlogic Software",
+      "lead": "Glosario en línea de herramientas utilizadas por profesionales de gestión de calidad.",
+      "visual_label": "Glosario",
+      "visual_title": "Herramientas de Calidad",
+      "visual_note": "Glosario en línea de herramientas utilizadas por profesionales de gestión de calidad.",
+      "image_alt": "Ilustración del proyecto Herramientas de Calidad",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Glosario"
+        },
+        {
+          "label": "Contexto",
+          "value": "Grupo Forlogic Software"
+        },
+        {
+          "label": "Área",
+          "value": "Gestión de calidad"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El proyecto organizaba conceptos y herramientas de gestión de calidad como material de consulta para profesionales."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Contribuí a la presentación digital del glosario."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "garen-institucional": {
+    "en-US": {
+      "title": "Garen · Institutional website",
+      "kicker": "Institutional website · Industry · NovaMCP",
+      "lead": "A new WordPress website presenting the company and its products more clearly.",
+      "visual_label": "Institutional website",
+      "visual_title": "Garen · Institutional website",
+      "visual_note": "A new WordPress website presenting the company and its products more clearly.",
+      "image_alt": "Project illustration for Garen · Institutional website",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Area",
+          "value": "Industry"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "Garen needed a new institutional presence that made products and information easier to find."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the site with the designer, made SEO adjustments, and prepared content in Portuguese, Spanish, and English."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Garen · Sitio institucional",
+      "kicker": "Sitio institucional · Industria · NovaMCP",
+      "lead": "Nuevo sitio institucional en WordPress para presentar con más claridad a la empresa y sus productos.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Garen · Sitio institucional",
+      "visual_note": "Nuevo sitio institucional en WordPress para presentar con más claridad a la empresa y sus productos.",
+      "image_alt": "Ilustración del proyecto Garen · Sitio institucional",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Área",
+          "value": "Industria"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "Garen necesitaba una nueva presencia institucional que facilitara encontrar sus productos e información."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé el sitio junto con el diseñador, realicé ajustes de SEO y preparé el contenido en portugués, español e inglés."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "gente-forlogic": {
+    "en-US": {
+      "title": "Forlogic Careers",
+      "kicker": "Recruitment platform · Software · Forlogic Software Group",
+      "lead": "A project to make job applications and résumé management easier for the HR team.",
+      "visual_label": "Recruitment platform",
+      "visual_title": "Forlogic Careers",
+      "visual_note": "A project to make job applications and résumé management easier for the HR team.",
+      "image_alt": "Project illustration for Forlogic Careers",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Recruitment platform"
+        },
+        {
+          "label": "Context",
+          "value": "Forlogic Software Group"
+        },
+        {
+          "label": "Area",
+          "value": "Software"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "Forlogic needed a workflow to receive applications and help the HR team organize candidates."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the project with the company’s HR and marketing teams."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Gente Forlogic",
+      "kicker": "Plataforma de contratación · Software · Grupo Forlogic Software",
+      "lead": "Proyecto para facilitar las postulaciones y la gestión de currículums por parte de Recursos Humanos.",
+      "visual_label": "Plataforma de contratación",
+      "visual_title": "Gente Forlogic",
+      "visual_note": "Proyecto para facilitar las postulaciones y la gestión de currículums por parte de Recursos Humanos.",
+      "image_alt": "Ilustración del proyecto Gente Forlogic",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Plataforma de contratación"
+        },
+        {
+          "label": "Contexto",
+          "value": "Grupo Forlogic Software"
+        },
+        {
+          "label": "Área",
+          "value": "Software"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "Forlogic necesitaba un flujo para recibir postulaciones y ayudar al equipo de Recursos Humanos a organizar candidaturas."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé el proyecto junto con los equipos de Recursos Humanos y marketing."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "grupo-forlogic": {
+    "en-US": {
+      "title": "Forlogic Group Portal",
+      "kicker": "Institutional website · Software · Forlogic Software Group",
+      "lead": "Rebuilt the institutional portal, moving from a .NET solution to WordPress.",
+      "visual_label": "Institutional website",
+      "visual_title": "Forlogic Group Portal",
+      "visual_note": "Rebuilt the institutional portal, moving from a .NET solution to WordPress.",
+      "image_alt": "Project illustration for Forlogic Group Portal",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Forlogic Software Group"
+        },
+        {
+          "label": "Area",
+          "value": "Software"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The portal needed a more current presentation and a lighter structure that could be found more easily through search."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I rebuilt the site in WordPress with the team, focusing on content organization, indexing, and load time."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The project record reports improvements in Google indexing and load time."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Portal del Grupo Forlogic",
+      "kicker": "Sitio institucional · Software · Grupo Forlogic Software",
+      "lead": "Reformulación del portal institucional, migrando de una solución en .NET a WordPress.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Portal del Grupo Forlogic",
+      "visual_note": "Reformulación del portal institucional, migrando de una solución en .NET a WordPress.",
+      "image_alt": "Ilustración del proyecto Portal del Grupo Forlogic",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Grupo Forlogic Software"
+        },
+        {
+          "label": "Área",
+          "value": "Software"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El portal necesitaba una presentación más actual y una estructura más ligera para facilitar su visibilidad en búsquedas."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Reformulé el sitio en WordPress con el equipo, atendiendo a la organización del contenido, la indexación y la velocidad de carga."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro señala mejoras en la indexación de Google y en el tiempo de carga."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "imobiliaria-domingues": {
+    "en-US": {
+      "title": "Domingues Real Estate",
+      "kicker": "Institutional website · Real estate · Innsite Web Agency",
+      "lead": "Updated an older real-estate website for mobile use and local search visibility.",
+      "visual_label": "Institutional website",
+      "visual_title": "Domingues Real Estate",
+      "visual_note": "Updated an older real-estate website for mobile use and local search visibility.",
+      "image_alt": "Project illustration for Domingues Real Estate",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Real estate"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The site relied on unsupported technologies and had a layout that was difficult to use on mobile devices."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I implemented a WordPress theme adapted by the designer and reorganized the content."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The recorded work took about one week across visual adaptation and development."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Inmobiliaria Domingues",
+      "kicker": "Sitio institucional · Inmobiliario · Agencia Web Innsite",
+      "lead": "Actualización de un sitio inmobiliario antiguo para mejorar su uso en móviles y su presencia en búsquedas locales.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Inmobiliaria Domingues",
+      "visual_note": "Actualización de un sitio inmobiliario antiguo para mejorar su uso en móviles y su presencia en búsquedas locales.",
+      "image_alt": "Ilustración del proyecto Inmobiliaria Domingues",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Inmobiliario"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El sitio utilizaba tecnologías sin soporte y tenía un diseño poco adaptable y difícil de usar."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Implementé un tema de WordPress adaptado por el diseñador y organicé el contenido."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El trabajo tomó cerca de una semana entre los ajustes visuales y el desarrollo."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "instituto-dilly-troy": {
+    "en-US": {
+      "title": "Dilly Troy Institute",
+      "kicker": "Institutional website · Healthcare e estética · Innsite Web Agency",
+      "lead": "A website aligned with the institute’s visual identity and the experience it wanted to convey.",
+      "visual_label": "Institutional website",
+      "visual_title": "Dilly Troy Institute",
+      "visual_note": "A website aligned with the institute’s visual identity and the experience it wanted to convey.",
+      "image_alt": "Project illustration for Dilly Troy Institute",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Institutional website · Health and aesthetics · Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Health and aesthetics"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The dental and aesthetics institute needed a digital presence consistent with its brand and services."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the site from the institute’s visual identity, aiming for a clear and refined presentation."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Instituto Dilly Troy",
+      "kicker": "Sitio institucional · Salud e estética · Agencia Web Innsite",
+      "lead": "Sitio alineado con la identidad visual del instituto y con la experiencia que quería transmitir.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Instituto Dilly Troy",
+      "visual_note": "Sitio alineado con la identidad visual del instituto y con la experiencia que quería transmitir.",
+      "image_alt": "Ilustración del proyecto Instituto Dilly Troy",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Sitio institucional · Salud y estética · Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Salud y estética"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El instituto de odontología y estética necesitaba una presencia digital coherente con su marca y sus servicios."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé el sitio a partir de la identidad visual del instituto, buscando una presentación clara y cuidada."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "jogo-tempo-dootax": {
+    "en-US": {
+      "title": "The Time Lost Game · Dootax",
+      "kicker": "Interactive experience · SPED Forum 2021 · 2021",
+      "lead": "An interactive experience estimating time to issue randomly selected invoices across federal, state, and municipal taxes.",
+      "visual_label": "Interactive experience",
+      "visual_title": "The Time Lost Game · Dootax",
+      "visual_note": "An interactive experience estimating time to issue randomly selected invoices across federal, state, and municipal taxes.",
+      "image_alt": "Project illustration for The Time Lost Game · Dootax",
+      "facts": [
+        {
+          "label": "Organization",
+          "value": "Dootax"
+        },
+        {
+          "label": "Period",
+          "value": "Oct–Nov 2021"
+        },
+        {
+          "label": "Context",
+          "value": "Fórum SPED 2021"
+        },
+        {
+          "label": "Format",
+          "value": "Interactive experience"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "Created for Fórum SPED 2021, the game selected invoice counts across federal, state, and municipal taxes and asked people to estimate the time required to issue them."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "The experience connected those estimates with time lost to invoice processing in Brazil. The project record says the campaign generated leads and helped explain the issue."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The available profile does not describe individual task allocation or give participation and conversion figures. It does not list a campaign URL."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "El juego del tiempo perdido · Dootax",
+      "kicker": "Experiencia interactiva · Foro SPED 2021 · 2021",
+      "lead": "Experiencia interactiva para estimar el tiempo de emisión de cantidades aleatorias de notas de impuestos federales, estatales y municipales.",
+      "visual_label": "Experiencia interactiva",
+      "visual_title": "El juego del tiempo perdido · Dootax",
+      "visual_note": "Experiencia interactiva para estimar el tiempo de emisión de cantidades aleatorias de notas de impuestos federales, estatales y municipales.",
+      "image_alt": "Ilustración del proyecto El juego del tiempo perdido · Dootax",
+      "facts": [
+        {
+          "label": "Organización",
+          "value": "Dootax"
+        },
+        {
+          "label": "Periodo",
+          "value": "oct–nov 2021"
+        },
+        {
+          "label": "Contexto",
+          "value": "Fórum SPED 2021"
+        },
+        {
+          "label": "Formato",
+          "value": "Experiencia interactiva"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "Creado para el Fórum SPED 2021, el juego proponía cantidades de notas de impuestos federales, estatales y municipales y pedía estimar cuánto tiempo tomaría emitirlas."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "La experiencia relacionaba esas estimaciones con el tiempo perdido en la emisión de notas en Brasil. El registro indica que la campaña generó contactos y ayudó a explicar el problema."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El perfil no detalla la distribución individual de tareas ni ofrece cifras de participación o conversión. Tampoco indica una URL de campaña."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "liloca-fotografia": {
+    "en-US": {
+      "title": "Liloca Photography",
+      "kicker": "Portfolio website · Photography · Project with Agência de Campos",
+      "lead": "A digital portfolio presenting the client’s photography work.",
+      "visual_label": "Portfolio website",
+      "visual_title": "Liloca Photography",
+      "visual_note": "A digital portfolio presenting the client’s photography work.",
+      "image_alt": "Project illustration for Liloca Photography",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Portfolio website"
+        },
+        {
+          "label": "Context",
+          "value": "Project with Agência de Campos"
+        },
+        {
+          "label": "Area",
+          "value": "Photography"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The project was developed with Agência de Campos, which created the layout to present the photographer’s work."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I implemented the layout in WordPress, keeping the photographs central to the experience."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Liloca Fotografía",
+      "kicker": "Sitio de portafolio · Fotografía · Proyecto con Agência de Campos",
+      "lead": "Portafolio digital para presentar el trabajo fotográfico de la clienta.",
+      "visual_label": "Sitio de portafolio",
+      "visual_title": "Liloca Fotografía",
+      "visual_note": "Portafolio digital para presentar el trabajo fotográfico de la clienta.",
+      "image_alt": "Ilustración del proyecto Liloca Fotografía",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio de portafolio"
+        },
+        {
+          "label": "Contexto",
+          "value": "Proyecto con Agencia de Campos"
+        },
+        {
+          "label": "Área",
+          "value": "Fotografía"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El proyecto se desarrolló junto con Agência de Campos, que creó el diseño para presentar el trabajo de la fotógrafa."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Implementé el diseño en WordPress, manteniendo las fotografías como foco de la experiencia."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "loja-cafe-jaguari": {
+    "en-US": {
+      "title": "Café Jaguari Store",
+      "kicker": "E-commerce · Coffee · NovaMCP",
+      "lead": "Connected the institutional website and online store, alongside work to support online sales.",
+      "visual_label": "E-commerce",
+      "visual_title": "Café Jaguari Store",
+      "visual_note": "Connected the institutional website and online store, alongside work to support online sales.",
+      "image_alt": "Project illustration for Café Jaguari Store",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "E-commerce"
+        },
+        {
+          "label": "Context",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Area",
+          "value": "Coffee"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The company had an online store but had not yet developed consistent initiatives to promote digital sales."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I connected its institutional site to the store, redesigned the presentation, worked on SEO and promotions, integrated a marketplace, and followed sales development."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Tienda Café Jaguari",
+      "kicker": "E-commerce · Café · NovaMCP",
+      "lead": "Integración del sitio institucional con la tienda en línea, junto con acciones para impulsar las ventas digitales.",
+      "visual_label": "E-commerce",
+      "visual_title": "Tienda Café Jaguari",
+      "visual_note": "Integración del sitio institucional con la tienda en línea, junto con acciones para impulsar las ventas digitales.",
+      "image_alt": "Ilustración del proyecto Tienda Café Jaguari",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "E-commerce"
+        },
+        {
+          "label": "Contexto",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Área",
+          "value": "Café"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "La empresa tenía una tienda en línea, pero aún no había desarrollado acciones constantes para impulsar las ventas digitales."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Conecté el sitio institucional con la tienda, rediseñé su presentación, trabajé el SEO y las promociones, integré un marketplace y acompañé la evolución de las ventas."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "loja-crp": {
+    "en-US": {
+      "title": "CRP Store",
+      "kicker": "E-commerce · Events · NovaMCP",
+      "lead": "An online store for Circuito Rancho Primavera, with sales monitoring and marketplace integration.",
+      "visual_label": "E-commerce",
+      "visual_title": "CRP Store",
+      "visual_note": "An online store for Circuito Rancho Primavera, with sales monitoring and marketplace integration.",
+      "image_alt": "Project illustration for CRP Store",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "E-commerce"
+        },
+        {
+          "label": "Context",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Area",
+          "value": "Events"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The project launched an online store for Circuito Rancho Primavera and connected sales with existing systems."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I helped implement the store on Tray and connect it with the Bling ERP. I also followed sales and work involving email marketing, social media, Google Ads, and Mercado Livre."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Tienda CRP",
+      "kicker": "E-commerce · Eventos · NovaMCP",
+      "lead": "Tienda en línea de Circuito Rancho Primavera, con seguimiento de ventas e integración con marketplaces.",
+      "visual_label": "E-commerce",
+      "visual_title": "Tienda CRP",
+      "visual_note": "Tienda en línea de Circuito Rancho Primavera, con seguimiento de ventas e integración con marketplaces.",
+      "image_alt": "Ilustración del proyecto Tienda CRP",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "E-commerce"
+        },
+        {
+          "label": "Contexto",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Área",
+          "value": "Eventos"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El proyecto lanzó la tienda en línea de Circuito Rancho Primavera y conectó las ventas con los sistemas existentes."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Participé en la implementación de la tienda en Tray y su integración con el ERP Bling. También acompañé las ventas y acciones de correo, redes sociales, Google Ads y Mercado Livre."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "mb-transportes": {
+    "en-US": {
+      "title": "MB Transportes",
+      "kicker": "Institutional website · Logistics · Innsite Web Agency",
+      "lead": "A responsive website presenting the services and helping local customers find the carrier.",
+      "visual_label": "Institutional website",
+      "visual_title": "MB Transportes",
+      "visual_note": "A responsive website presenting the services and helping local customers find the carrier.",
+      "image_alt": "Project illustration for MB Transportes",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Logistics"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The company needed a more current website, adapted to mobile screens and easier to find through local search."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the site in WordPress and structured its pages to support regional search optimization."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The project record says customers could find the company more easily on Google within its service area."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "MB Transportes",
+      "kicker": "Sitio institucional · Logística · Agencia Web Innsite",
+      "lead": "Sitio adaptable que presenta los servicios y facilita que clientes de la región encuentren a la transportista.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "MB Transportes",
+      "visual_note": "Sitio adaptable que presenta los servicios y facilita que clientes de la región encuentren a la transportista.",
+      "image_alt": "Ilustración del proyecto MB Transportes",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Logística"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "La empresa necesitaba un sitio más actual, adaptado a móviles y más fácil de encontrar en búsquedas locales."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé el sitio en WordPress y organicé las páginas para apoyar el SEO regional."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro indica que la empresa pasó a ser más fácil de encontrar en Google en su área de atención."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "militao-engenharia": {
+    "en-US": {
+      "title": "Militão Engineering",
+      "kicker": "Institutional website · Engineering · Innsite Web Agency",
+      "lead": "A one-page website bringing together the company introduction and its core content.",
+      "visual_label": "Institutional website",
+      "visual_title": "Militão Engineering",
+      "visual_note": "A one-page website bringing together the company introduction and its core content.",
+      "image_alt": "Project illustration for Militão Engineering",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Engineering"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "Website development had continued for years, but the available content did not justify the planned multi-page structure."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I reorganized the presentation into one page with the company’s essential information."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The record describes a clear presentation and improved Google positioning."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Militão Engenharia",
+      "kicker": "Sitio institucional · Ingeniería · Agencia Web Innsite",
+      "lead": "Sitio de una sola página que reúne la presentación de la empresa y su contenido principal.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Militão Engenharia",
+      "visual_note": "Sitio de una sola página que reúne la presentación de la empresa y su contenido principal.",
+      "image_alt": "Ilustración del proyecto Militão Engenharia",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Ingeniería"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El desarrollo del sitio se había prolongado durante años, pero el contenido no justificaba la estructura de varias páginas prevista."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Reorganicé la presentación en una sola página con la información esencial de la empresa."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro describe una presentación clara y un mejor posicionamiento en Google."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "new-plastic": {
+    "en-US": {
+      "title": "New Plastic",
+      "kicker": "Online store · Cleaning products · Innsite Web Agency",
+      "lead": "An online store helping the company reach business customers outside its existing region.",
+      "visual_label": "Online store",
+      "visual_title": "New Plastic",
+      "visual_note": "An online store helping the company reach business customers outside its existing region.",
+      "image_alt": "Project illustration for New Plastic",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Online store"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Cleaning products"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "New Plastic wanted to sell to cleaning businesses and needed an online catalog to support campaigns and orders from other regions."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed a simple online store to present the products and enable online purchases."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "New Plastic",
+      "kicker": "Tienda en línea · Productos de limpieza · Agencia Web Innsite",
+      "lead": "Tienda en línea para ampliar las ventas de productos de limpieza a empresas de otras regiones.",
+      "visual_label": "Tienda en línea",
+      "visual_title": "New Plastic",
+      "visual_note": "Tienda en línea para ampliar las ventas de productos de limpieza a empresas de otras regiones.",
+      "image_alt": "Ilustración del proyecto New Plastic",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Tienda en línea"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Productos de limpieza"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "New Plastic quería vender a empresas de limpieza y necesitaba llevar su catálogo a internet para apoyar campañas y pedidos de otras regiones."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé una tienda sencilla para presentar los productos y permitir compras en línea."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "novaxd": {
+    "en-US": {
+      "title": "NovaXD",
+      "kicker": "Institutional website · Technology · NovaMCP",
+      "lead": "A launch website introducing the company, its work, and its case studies on a short timeline.",
+      "visual_label": "Institutional website",
+      "visual_title": "NovaXD",
+      "visual_note": "A launch website introducing the company, its work, and its case studies on a short timeline.",
+      "image_alt": "Project illustration for NovaXD",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Area",
+          "value": "Technology"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "NovaXD, previously Nova 3D, needed a modern site that conveyed movement and highlighted its projects."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the site in WordPress, worked on SEO, and configured an AWS EC2 server, including SSL and the database."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The layout, website, and infrastructure were launched within one week, according to the record."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "NovaXD",
+      "kicker": "Sitio institucional · Tecnología · NovaMCP",
+      "lead": "Sitio de lanzamiento para presentar la empresa, sus trabajos y casos en un plazo breve.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "NovaXD",
+      "visual_note": "Sitio de lanzamiento para presentar la empresa, sus trabajos y casos en un plazo breve.",
+      "image_alt": "Ilustración del proyecto NovaXD",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Área",
+          "value": "Tecnología"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "NovaXD, antes Nova 3D, necesitaba un sitio moderno que transmitiera dinamismo y destacara sus proyectos."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé el sitio en WordPress, trabajé el SEO y configuré un servidor AWS EC2, incluidos SSL y la base de datos."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "Según el registro, el diseño, el sitio y la infraestructura se publicaron en una semana."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "peregrinos": {
+    "en-US": {
+      "title": "Peregrinos Christian Fashion",
+      "kicker": "Online store · Christian fashion · 2023—2024",
+      "lead": "An online store conceived by Karina; the project record associates my participation with e-commerce, SEO, and sales operations.",
+      "visual_label": "Online store",
+      "visual_title": "Peregrinos Christian Fashion",
+      "visual_note": "An online store conceived by Karina; the project record associates my participation with e-commerce, SEO, and sales operations.",
+      "image_alt": "Project illustration for Peregrinos Christian Fashion",
+      "facts": [
+        {
+          "label": "Concept",
+          "value": "Karina’s project"
+        },
+        {
+          "label": "Related skills",
+          "value": "E-commerce · SEO · sales"
+        },
+        {
+          "label": "Period",
+          "value": "May 2023–Jun 2024"
+        },
+        {
+          "label": "Format",
+          "value": "Online store"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "Peregrinos Moda Cristã is an online store conceived by Karina to promote Christian fashion in Brazil."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "The record connects my experience to e-commerce, SEO, and sales operations, but does not specify individual tasks. It identifies Karina as the business’s creator."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The public store may have changed since the period in the record; this page describes the project as documented then."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Peregrinos Moda Cristã",
+      "kicker": "Tienda en línea · Moda cristiana · 2023—2024",
+      "lead": "Tienda en línea concebida por Karina; el registro asocia mi participación con comercio electrónico, SEO y operaciones de venta.",
+      "visual_label": "Tienda en línea",
+      "visual_title": "Peregrinos Moda Cristã",
+      "visual_note": "Tienda en línea concebida por Karina; el registro asocia mi participación con comercio electrónico, SEO y operaciones de venta.",
+      "image_alt": "Ilustración del proyecto Peregrinos Moda Cristã",
+      "facts": [
+        {
+          "label": "Concepto",
+          "value": "Proyecto de Karina"
+        },
+        {
+          "label": "Competencias relacionadas",
+          "value": "Comercio electrónico · SEO · ventas"
+        },
+        {
+          "label": "Periodo",
+          "value": "may 2023–jun 2024"
+        },
+        {
+          "label": "Formato",
+          "value": "Tienda en línea"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "Peregrinos Moda Cristã es una tienda en línea concebida por Karina para promover la moda cristiana en Brasil."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "El registro vincula mi experiencia con comercio electrónico, SEO y operaciones de venta, pero no detalla tareas individuales. Identifica a Karina como creadora del negocio."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "La tienda pública puede haber cambiado desde el período indicado; esta página describe el proyecto según quedó registrado entonces."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "placas-autos-blog": {
+    "en-US": {
+      "title": "Placas Autos · Blog and store",
+      "kicker": "Conteúdo e e-commerce · Automotive · Innsite Web Agency",
+      "lead": "A hybrid site combining the Placas Autos store with blog content to support product discovery.",
+      "visual_label": "Conteúdo e e-commerce",
+      "visual_title": "Placas Autos · Blog and store",
+      "visual_note": "A hybrid site combining the Placas Autos store with blog content to support product discovery.",
+      "image_alt": "Project illustration for Placas Autos · Blog and store",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Conteúdo e e-commerce"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Automotive"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The previous blog generated few organic results, and the platform made it difficult for search engines to index the store."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "The project brought the store and blog content together on one site and supported lead-generation campaigns."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The record reports organic traffic and use of the website in lead-generation campaigns."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Placas Autos · Blog y tienda",
+      "kicker": "Conteúdo e e-commerce · Automoción · Agencia Web Innsite",
+      "lead": "Sitio híbrido que combina la tienda de Placas Autos con el contenido del blog para facilitar el descubrimiento de productos.",
+      "visual_label": "Conteúdo e e-commerce",
+      "visual_title": "Placas Autos · Blog y tienda",
+      "visual_note": "Sitio híbrido que combina la tienda de Placas Autos con el contenido del blog para facilitar el descubrimiento de productos.",
+      "image_alt": "Ilustración del proyecto Placas Autos · Blog y tienda",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Conteúdo e e-commerce"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Automoción"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El blog anterior generaba pocos resultados orgánicos y la plataforma dificultaba la indexación de la tienda."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "El proyecto reunió la tienda y el contenido del blog en un mismo sitio y apoyó campañas de captación de contactos."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro menciona tráfico orgánico y el uso del sitio en campañas de captación."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "qualicast": {
+    "en-US": {
+      "title": "Qualicast · Quality management podcast",
+      "kicker": "Podcast website · Quality management · Forlogic Software Group",
+      "lead": "A website and publishing setup for Forlogic’s quality-management podcast.",
+      "visual_label": "Podcast website",
+      "visual_title": "Qualicast · Quality management podcast",
+      "visual_note": "A website and publishing setup for Forlogic’s quality-management podcast.",
+      "image_alt": "Project illustration for Qualicast · Quality management podcast",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Podcast website"
+        },
+        {
+          "label": "Context",
+          "value": "Forlogic Software Group"
+        },
+        {
+          "label": "Area",
+          "value": "Quality management"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "Qualicast was starting out and needed a website and a setup for distributing episodes and supporting downloads."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I built a WordPress site, configured distribution through iTunes Podcasts and Blubrry, worked on SEO, and prepared the server for episode files."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Qualicast · Pódcast sobre gestión de calidad",
+      "kicker": "Sitio de pódcast · Gestión de calidad · Grupo Forlogic Software",
+      "lead": "Sitio y sistema de publicación para el pódcast de gestión de calidad de Forlogic.",
+      "visual_label": "Sitio de pódcast",
+      "visual_title": "Qualicast · Pódcast sobre gestión de calidad",
+      "visual_note": "Sitio y sistema de publicación para el pódcast de gestión de calidad de Forlogic.",
+      "image_alt": "Ilustración del proyecto Qualicast · Pódcast sobre gestión de calidad",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio de pódcast"
+        },
+        {
+          "label": "Contexto",
+          "value": "Grupo Forlogic Software"
+        },
+        {
+          "label": "Área",
+          "value": "Gestión de calidad"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "Qualicast estaba comenzando y necesitaba un sitio y una configuración para distribuir episodios y permitir descargas."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Creé un sitio en WordPress, configuré la distribución en iTunes Podcasts y Blubrry, trabajé el SEO y preparé el servidor para los archivos de episodios."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "recriar-pedagogico": {
+    "en-US": {
+      "title": "Recriar Pedagógico",
+      "kicker": "Institutional website · Education · Innsite Web Agency",
+      "lead": "A website organizing a broad range of educational content and introducing the institution.",
+      "visual_label": "Institutional website",
+      "visual_title": "Recriar Pedagógico",
+      "visual_note": "A website organizing a broad range of educational content and introducing the institution.",
+      "image_alt": "Project illustration for Recriar Pedagógico",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Education"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The project had many rules and a large amount of content to organize, while the client team had little time to prepare and review materials."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I structured the site to accommodate the content and support page publishing and review."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The record says the client approved the site and notes its SEO score and readiness for indexing and campaigns."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Recriar Pedagógico",
+      "kicker": "Sitio institucional · Educación · Agencia Web Innsite",
+      "lead": "Sitio para organizar un amplio volumen de contenido educativo y presentar la institución.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Recriar Pedagógico",
+      "visual_note": "Sitio para organizar un amplio volumen de contenido educativo y presentar la institución.",
+      "image_alt": "Ilustración del proyecto Recriar Pedagógico",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Educación"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El proyecto reunía muchas reglas y contenidos, mientras que el equipo del cliente tenía poco tiempo para preparar y revisar materiales."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Estructuré el sitio para organizar el contenido y facilitar la publicación y revisión de las páginas."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro indica que el cliente aprobó el sitio y destaca su puntuación de SEO y su preparación para indexación y campañas."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "sahao-sabiao-advogados": {
+    "en-US": {
+      "title": "Sahão Sabião Law Firm",
+      "kicker": "Institutional website · Law · Independent project",
+      "lead": "Updates to the website interface and search presence to better fit the law firm’s needs.",
+      "visual_label": "Institutional website",
+      "visual_title": "Sahão Sabião Law Firm",
+      "visual_note": "Updates to the website interface and search presence to better fit the law firm’s needs.",
+      "image_alt": "Project illustration for Sahão Sabião Law Firm",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Independent project"
+        },
+        {
+          "label": "Area",
+          "value": "Law"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The project involved targeted changes to an existing site, with attention to search positioning and interface presentation."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I adjusted code and layout to support SEO and bring the site closer to the client’s expectations."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Estudio jurídico Sahão Sabião",
+      "kicker": "Sitio institucional · Derecho · Proyecto independiente",
+      "lead": "Ajustes al sitio para acercar la interfaz a las necesidades del estudio y mejorar su presencia en búsquedas.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Estudio jurídico Sahão Sabião",
+      "visual_note": "Ajustes al sitio para acercar la interfaz a las necesidades del estudio y mejorar su presencia en búsquedas.",
+      "image_alt": "Ilustración del proyecto Estudio jurídico Sahão Sabião",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Proyecto independiente"
+        },
+        {
+          "label": "Área",
+          "value": "Derecho"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El proyecto incluyó ajustes puntuales en un sitio existente, con atención al posicionamiento en Google y a la interfaz."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Ajusté el código y el diseño para apoyar el SEO y acercar el sitio a las expectativas del cliente."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "simone-silva-personal-trainer": {
+    "en-US": {
+      "title": "Simone Silva · Personal Trainer",
+      "kicker": "Website and content · Fitness · Innsite Web Agency",
+      "lead": "A website and blog promoting personal-training services and supporting local discovery.",
+      "visual_label": "Website and content",
+      "visual_title": "Simone Silva · Personal Trainer",
+      "visual_note": "A website and blog promoting personal-training services and supporting local discovery.",
+      "image_alt": "Project illustration for Simone Silva · Personal Trainer",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Website and content"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Fitness"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The professional needed to promote her services in search and publish blog content, focusing on Sorocaba."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the site and organized its content to support Google Ads campaigns and local visibility."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Simone Silva · Entrenadora personal",
+      "kicker": "Sitio y contenido · Actividad física · Agencia Web Innsite",
+      "lead": "Sitio y blog para difundir los servicios de entrenamiento personal y mejorar su visibilidad local.",
+      "visual_label": "Sitio y contenido",
+      "visual_title": "Simone Silva · Entrenadora personal",
+      "visual_note": "Sitio y blog para difundir los servicios de entrenamiento personal y mejorar su visibilidad local.",
+      "image_alt": "Ilustración del proyecto Simone Silva · Entrenadora personal",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio y contenido"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Actividad física"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "La profesional necesitaba difundir sus servicios en buscadores y publicar contenido en un blog, con foco en Sorocaba."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé el sitio y organicé el contenido para apoyar campañas de Google Ads y la visibilidad local."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "smash-center": {
+    "en-US": {
+      "title": "Smash Center Tennis Academy",
+      "kicker": "Institutional website · Sports · Innsite Web Agency",
+      "lead": "An updated website with a visual language connected to the world of tennis.",
+      "visual_label": "Institutional website",
+      "visual_title": "Smash Center Tennis Academy",
+      "visual_note": "An updated website with a visual language connected to the world of tennis.",
+      "image_alt": "Project illustration for Smash Center Tennis Academy",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Sports"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The business needed a more modern website that reflected its field and appealed to its audience."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the site from the academy’s layout, using a sports-oriented style and motion."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The record describes a modern presentation focused on sports."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Academia de Tenis Smash Center",
+      "kicker": "Sitio institucional · Deporte · Agencia Web Innsite",
+      "lead": "Sitio de la academia con una presentación actual y un lenguaje visual vinculado al tenis.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Academia de Tenis Smash Center",
+      "visual_note": "Sitio de la academia con una presentación actual y un lenguaje visual vinculado al tenis.",
+      "image_alt": "Ilustración del proyecto Academia de Tenis Smash Center",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Deporte"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "La empresa necesitaba un sitio moderno que representara su actividad y atrajera a su público."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé el sitio a partir del diseño de la academia, con un estilo deportivo y elementos de movimiento."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro describe una presentación moderna y orientada al deporte."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "smash-online": {
+    "en-US": {
+      "title": "Smash Online",
+      "kicker": "Online store · Sports · Innsite Web Agency",
+      "lead": "An online store reducing reliance on marketplace-only sales.",
+      "visual_label": "Online store",
+      "visual_title": "Smash Online",
+      "visual_note": "An online store reducing reliance on marketplace-only sales.",
+      "image_alt": "Project illustration for Smash Online",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Online store"
+        },
+        {
+          "label": "Context",
+          "value": "Innsite Web Agency"
+        },
+        {
+          "label": "Area",
+          "value": "Sports"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "Smash Center sold products through Mercado Livre and wanted an option with lower commissions and marketplace integration."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I implemented the store on Tray, which supports catalog integration with Mercado Livre and other sales channels."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Smash Online",
+      "kicker": "Tienda en línea · Deporte · Agencia Web Innsite",
+      "lead": "Tienda en línea para reducir la dependencia de las ventas realizadas solo en marketplaces.",
+      "visual_label": "Tienda en línea",
+      "visual_title": "Smash Online",
+      "visual_note": "Tienda en línea para reducir la dependencia de las ventas realizadas solo en marketplaces.",
+      "image_alt": "Ilustración del proyecto Smash Online",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Tienda en línea"
+        },
+        {
+          "label": "Contexto",
+          "value": "Agencia Web Innsite"
+        },
+        {
+          "label": "Área",
+          "value": "Deporte"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "Smash Center vendía sus productos en Mercado Livre y buscaba una opción con menores comisiones e integración con marketplaces."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Implementé la tienda en Tray, que permite integrar el catálogo con Mercado Livre y otros canales de venta."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "software-calibracao": {
+    "en-US": {
+      "title": "Calibration Software",
+      "kicker": "Institutional website · Software · Forlogic Software Group",
+      "lead": "Redesigned the product website to present information with a more current navigation.",
+      "visual_label": "Institutional website",
+      "visual_title": "Calibration Software",
+      "visual_note": "Redesigned the product website to present information with a more current navigation.",
+      "image_alt": "Project illustration for Calibration Software",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "Forlogic Software Group"
+        },
+        {
+          "label": "Area",
+          "value": "Software"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The previous site had been developed in .NET and needed a more current, intuitive presentation."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I redesigned the site using WordPress and reorganized its presentation."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Software de Calibración",
+      "kicker": "Sitio institucional · Software · Grupo Forlogic Software",
+      "lead": "Reformulación del sitio del producto para presentar la información con una navegación más actual.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Software de Calibración",
+      "visual_note": "Reformulación del sitio del producto para presentar la información con una navegación más actual.",
+      "image_alt": "Ilustración del proyecto Software de Calibración",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "Grupo Forlogic Software"
+        },
+        {
+          "label": "Área",
+          "value": "Software"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El sitio anterior se había desarrollado en .NET y necesitaba una presentación más actual e intuitiva."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Reformulé el sitio con WordPress y organicé su presentación."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "somos-leve": {
+    "en-US": {
+      "title": "Somos Leve",
+      "kicker": "Product website · Adequação de padrões · 2023",
+      "lead": "Updates to align the Somos Leve website with Neon standards, including WordPress and security work.",
+      "visual_label": "Product website",
+      "visual_title": "Somos Leve",
+      "visual_note": "Updates to align the Somos Leve website with Neon standards, including WordPress and security work.",
+      "image_alt": "Project illustration for Somos Leve",
+      "facts": [
+        {
+          "label": "Participation",
+          "value": "Technical adjustments and adaptation"
+        },
+        {
+          "label": "Period",
+          "value": "Jun–Jul 2023"
+        },
+        {
+          "label": "Context",
+          "value": "Neon standards"
+        },
+        {
+          "label": "Work areas",
+          "value": "WordPress and security"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "Somos Leve’s site was adjusted to align with Neon’s standards. The project description is brief, so this case stays within its documented scope."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I made site adjustments and worked on WordPress and security. The record does not describe a full restructuring or attribute product ownership to me."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The current public site may differ from the version in the project record."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Somos Leve",
+      "kicker": "Sitio de producto · Adequação de padrões · 2023",
+      "lead": "Ajustes en el sitio de Somos Leve para adecuarlo a los estándares de Neon, incluidos aspectos de WordPress y seguridad.",
+      "visual_label": "Sitio de producto",
+      "visual_title": "Somos Leve",
+      "visual_note": "Ajustes en el sitio de Somos Leve para adecuarlo a los estándares de Neon, incluidos aspectos de WordPress y seguridad.",
+      "image_alt": "Ilustración del proyecto Somos Leve",
+      "facts": [
+        {
+          "label": "Participación",
+          "value": "Ajustes y adecuación técnica"
+        },
+        {
+          "label": "Periodo",
+          "value": "jun–jul 2023"
+        },
+        {
+          "label": "Contexto",
+          "value": "Estándares de Neon"
+        },
+        {
+          "label": "Áreas",
+          "value": "WordPress y seguridad"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El sitio de Somos Leve se ajustó para adecuarse a los estándares de Neon. Como la descripción es breve, este caso se limita al alcance documentado."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Realicé ajustes en el sitio y trabajé en aspectos de WordPress y seguridad. El registro no describe una reestructuración completa ni me atribuye la autoría del producto."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El sitio público actual puede diferir de la versión incluida en el registro."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "temperos-tentacoes": {
+    "en-US": {
+      "title": "Temperos & Tentações",
+      "kicker": "Institutional website · Food · NovaMCP",
+      "lead": "A one-page website introducing the company’s products and contact channels.",
+      "visual_label": "Institutional website",
+      "visual_title": "Temperos & Tentações",
+      "visual_note": "A one-page website introducing the company’s products and contact channels.",
+      "image_alt": "Project illustration for Temperos & Tentações",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Institutional website"
+        },
+        {
+          "label": "Context",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Area",
+          "value": "Food"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The goal was to bring a summary of the company’s products and contact details together on one page."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "I developed the layout with the designer, adjusted SEO, and configured hosting."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Temperos & Tentações",
+      "kicker": "Sitio institucional · Alimentación · NovaMCP",
+      "lead": "Página única para presentar los productos de la empresa y sus canales de contacto.",
+      "visual_label": "Sitio institucional",
+      "visual_title": "Temperos & Tentações",
+      "visual_note": "Página única para presentar los productos de la empresa y sus canales de contacto.",
+      "image_alt": "Ilustración del proyecto Temperos & Tentações",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Sitio institucional"
+        },
+        {
+          "label": "Contexto",
+          "value": "NovaMCP"
+        },
+        {
+          "label": "Área",
+          "value": "Alimentación"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El objetivo era reunir en una página un resumen de los productos de la empresa y la información de contacto."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "Desarrollé el diseño junto con el diseñador, ajusté el SEO y configuré el alojamiento."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "tictax": {
+    "en-US": {
+      "title": "TicTax",
+      "kicker": "News portal · Tributos e tecnologia · 2022",
+      "lead": "A tax and technology news portal associated with Dootax; no current public site is listed.",
+      "visual_label": "News portal",
+      "visual_title": "TicTax",
+      "visual_note": "A tax and technology news portal associated with Dootax; no current public site is listed.",
+      "image_alt": "Project illustration for TicTax",
+      "facts": [
+        {
+          "label": "Topic",
+          "value": "Tax and technology"
+        },
+        {
+          "label": "Period",
+          "value": "Mar–Apr 2022"
+        },
+        {
+          "label": "Organization",
+          "value": "Dootax"
+        },
+        {
+          "label": "Status",
+          "value": "No current public URL is listed"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "TicTax was a news portal about tax and technology associated with Dootax."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "The profile describes its editorial purpose and connection to Dootax but does not detail individual responsibilities or give a current address."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The LinkedIn project entry is the public reference available; no current public site is listed."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "TicTax",
+      "kicker": "Portal de noticias · Tributos e tecnologia · 2022",
+      "lead": "Portal de noticias sobre impuestos y tecnología asociado a Dootax; el registro no indica un sitio público actual.",
+      "visual_label": "Portal de noticias",
+      "visual_title": "TicTax",
+      "visual_note": "Portal de noticias sobre impuestos y tecnología asociado a Dootax; el registro no indica un sitio público actual.",
+      "image_alt": "Ilustración del proyecto TicTax",
+      "facts": [
+        {
+          "label": "Tema",
+          "value": "Tributos y tecnología"
+        },
+        {
+          "label": "Periodo",
+          "value": "mar–abr 2022"
+        },
+        {
+          "label": "Organización",
+          "value": "Dootax"
+        },
+        {
+          "label": "Estado",
+          "value": "No se indica una URL pública actual"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "TicTax era un portal de noticias sobre impuestos y tecnología asociado a Dootax."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "El perfil describe su propósito editorial y vínculo con Dootax, pero no detalla responsabilidades individuales ni indica una dirección activa."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El registro del proyecto en LinkedIn es la referencia pública disponible; no se indica un sitio actual."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
+    }
+  },
+  "wiki-qualiex": {
+    "en-US": {
+      "title": "Wiki Qualiex",
+      "kicker": "Documentation · Software · Forlogic Software Group",
+      "lead": "A project record for Wiki Qualiex associated with Forlogic Software.",
+      "visual_label": "Documentation",
+      "visual_title": "Wiki Qualiex",
+      "visual_note": "A project record for Wiki Qualiex associated with Forlogic Software.",
+      "image_alt": "Project illustration for Wiki Qualiex",
+      "facts": [
+        {
+          "label": "Project type",
+          "value": "Documentation"
+        },
+        {
+          "label": "Context",
+          "value": "Forlogic Software Group"
+        },
+        {
+          "label": "Area",
+          "value": "Software"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Context and goal",
+          "paragraphs": [
+            "The professional profile lists Wiki Qualiex as a project associated with Forlogic but gives no additional public description."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "My contribution",
+          "paragraphs": [
+            "The available record does not detail my individual scope or project decisions, so this case preserves only documented information."
+          ]
+        }
+      ],
+      "catalog_url": "/en/projects/",
+      "catalog_label": "All projects",
+      "contents_label": "On this page",
+      "closing_label": "Project record",
+      "closing_text": "This case stays within the scope described in the available project record."
+    },
+    "es-ES": {
+      "title": "Wiki Qualiex",
+      "kicker": "Documentación · Software · Grupo Forlogic Software",
+      "lead": "Registro de un proyecto llamado Wiki Qualiex, asociado a Forlogic Software.",
+      "visual_label": "Documentación",
+      "visual_title": "Wiki Qualiex",
+      "visual_note": "Registro de un proyecto llamado Wiki Qualiex, asociado a Forlogic Software.",
+      "image_alt": "Ilustración del proyecto Wiki Qualiex",
+      "facts": [
+        {
+          "label": "Tipo de proyecto",
+          "value": "Documentación"
+        },
+        {
+          "label": "Contexto",
+          "value": "Grupo Forlogic Software"
+        },
+        {
+          "label": "Área",
+          "value": "Software"
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Contexto y objetivo",
+          "paragraphs": [
+            "El perfil profesional incluye Wiki Qualiex como un proyecto asociado a Forlogic, pero no ofrece una descripción pública adicional."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Mi contribución",
+          "paragraphs": [
+            "El registro no detalla mi alcance individual ni las decisiones del proyecto; por eso, este caso conserva solo la información documentada."
+          ]
+        }
+      ],
+      "catalog_url": "/es/proyectos/",
+      "catalog_label": "Todos los proyectos",
+      "contents_label": "En esta página",
+      "closing_label": "Registro del proyecto",
+      "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto."
     }
   }
 }

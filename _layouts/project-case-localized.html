@@ -43,6 +43,7 @@ layout: site
             <h2>{{ section.title | escape }}</h2>
             {% for paragraph in section.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}
             {% if section.points %}<ul>{% for point in section.points %}<li>{{ point | escape }}</li>{% endfor %}</ul>{% endif %}
+            {% if section.code_sample %}<div class="code-sample"><div class="code-title"><span>{{ section.code_label | escape }}</span><span>{{ section.code_type | escape }}</span></div><div class="code-lines"><pre><code>{{ section.code_sample | escape }}</code></pre></div></div>{% endif %}
           </section>
         {% endfor %}
         <div class="case-callout">
