@@ -65,6 +65,7 @@ Some Portuguese landing and index pages currently contain their own complete HTM
 - Open a pull request from `develop` to `main` for review and merge.
 - `main` is protected, requires pull requests, and rejects force pushes and branch deletion.
 - GitHub Pages builds the Jekyll site from the repository root on `main`; merging to `main` triggers a new published build.
+- Check the “pages build and deployment” run after each merge to confirm that publication completed.
 - Changes on `develop` are not published to the live site.
 
 ## Search, analytics, and sharing
