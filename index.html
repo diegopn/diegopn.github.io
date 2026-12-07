@@ -9,6 +9,19 @@ translations:
   pt: /
   en: /en/
   es: /es/
+section_nav:
+  - id: atuacao
+    label: Atuação
+  - id: projetos-em-destaque
+    label: Projetos
+  - id: experiencia
+    label: Experiência
+  - id: pesquisa-aplicada
+    label: Pesquisa
+  - id: caderno
+    label: Artigos
+  - id: contato
+    label: Contato
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -32,6 +45,7 @@ translations:
 <body class="home-page home-story-v2">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   {% include localized-header.html %}
+  {% include page-context-nav.html %}
 
   <main id="conteudo">
     <section class="home-hero">

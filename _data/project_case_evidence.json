@@ -10,18 +10,45 @@
       "pt": "PHP executava as rotinas do servidor e PostgreSQL armazenava os dados dos restaurantes e cardápios. JavaScript e jQuery davam suporte às interações nas páginas públicas, conectando o catálogo de estabelecimentos à consulta dos menus.",
       "en": "PHP handled server-side routines, while PostgreSQL stored restaurant and menu data. JavaScript and jQuery supported interactions on public pages, connecting the directory of establishments with menu browsing.",
       "es": "PHP ejecutaba las rutinas del servidor y PostgreSQL almacenaba los datos de restaurantes y menús. JavaScript y jQuery daban soporte a las interacciones de las páginas públicas, conectando el directorio de establecimientos con la consulta de sus cartas."
-    }
+    },
+    "technology_status": "documented"
   },
   "placas-autos": {
     "technologies": [
       "OpenCart → Tray",
       "RD Station",
-      "Google Analytics"
+      "Google Analytics",
+      "Google Ads",
+      "Gateways de pagamento"
     ],
     "technology_context": {
-      "pt": "A migração de OpenCart para Tray respondeu a limitações concretas de integração e operação da loja anterior. RD Station apoiou o fluxo de e-mail marketing, enquanto Google Analytics permitiu acompanhar acessos e campanhas; as plataformas foram escolhidas para reduzir atritos na rotina comercial.",
-      "en": "The migration from OpenCart to Tray addressed specific integration and operational limits in the previous store. RD Station supported email marketing, while Google Analytics tracked visits and campaigns; the platform choices aimed to reduce friction in daily commerce.",
-      "es": "La migración de OpenCart a Tray respondió a límites concretos de integración y operación de la tienda anterior. RD Station apoyó el flujo de email marketing y Google Analytics permitió seguir visitas y campañas; las plataformas buscaban reducir fricciones en la rutina comercial."
+      "pt": "A migração de OpenCart para Tray respondeu a limites de integração e operação da loja anterior. RD Station apoiava o e-mail marketing; Google Analytics e as etiquetas do Google Ads ajudavam a acompanhar campanhas. A nova operação também conectava meios de pagamento usados pela equipe.",
+      "en": "The move from OpenCart to Tray addressed integration and operational limits in the previous store. RD Station supported email marketing; Google Analytics and Google Ads tags helped track campaigns. The new setup also connected the payment methods used by the team.",
+      "es": "El cambio de OpenCart a Tray respondió a límites de integración y operación de la tienda anterior. RD Station apoyaba el email marketing; Google Analytics y las etiquetas de Google Ads ayudaban a seguir las campañas. La nueva operación también conectaba los medios de pago usados por el equipo."
+    },
+    "technology_status": "documented",
+    "technology_labels": {
+      "pt": [
+        "OpenCart → Tray",
+        "RD Station",
+        "Google Analytics",
+        "Google Ads",
+        "Gateways de pagamento"
+      ],
+      "en": [
+        "OpenCart → Tray",
+        "RD Station",
+        "Google Analytics",
+        "Google Ads",
+        "Payment gateways"
+      ],
+      "es": [
+        "OpenCart → Tray",
+        "RD Station",
+        "Google Analytics",
+        "Google Ads",
+        "Pasarelas de pago"
+      ]
     }
   },
   "blog-da-qualidade": {
@@ -33,7 +60,8 @@
       "pt": "RD Station era usado nas landing pages e ações de relacionamento; o Qualicast conectava o blog à distribuição de podcasts. O case reúne essas integrações com atualizações editoriais, apoio ao marketing, manutenção de servidor e otimizações de SEO.",
       "en": "RD Station supported landing pages and audience communications, while Qualicast connected the blog with podcast distribution. The case brings those integrations together with editorial updates, marketing support, server maintenance, and SEO improvements.",
       "es": "RD Station se utilizaba en las landing pages y comunicaciones, mientras Qualicast conectaba el blog con la distribución de podcasts. El caso reúne esas integraciones con actualizaciones editoriales, apoyo al marketing, mantenimiento del servidor y mejoras de SEO."
-    }
+    },
+    "technology_status": "documented"
   },
   "bazar-sao-judas-tadeu": {
     "technologies": [
@@ -44,6 +72,21 @@
       "pt": "A mudança de OpenCart para Tray buscou simplificar a administração da loja e facilitar a publicação do catálogo em Facebook e Instagram. O ponto central foi aproximar o cadastro dos produtos e os canais de venda usados pela equipe.",
       "en": "The move from OpenCart to Tray aimed to simplify store administration and make it easier to publish the catalog to Facebook and Instagram. The main concern was connecting product management with the sales channels used by the team.",
       "es": "El cambio de OpenCart a Tray buscó simplificar la administración de la tienda y facilitar la publicación del catálogo en Facebook e Instagram. El objetivo era acercar la gestión de productos a los canales de venta utilizados por el equipo."
+    },
+    "technology_status": "documented",
+    "technology_labels": {
+      "pt": [
+        "OpenCart → Tray",
+        "Catálogos de produtos do Facebook e Instagram"
+      ],
+      "en": [
+        "OpenCart → Tray",
+        "Facebook and Instagram product catalogs"
+      ],
+      "es": [
+        "OpenCart → Tray",
+        "Catálogos de productos de Facebook e Instagram"
+      ]
     }
   },
   "casa-bella": {
@@ -55,6 +98,21 @@
       "pt": "A migração de OpenCart para Tray respondeu às limitações da loja anterior e preparou o catálogo para integração com o Facebook. A escolha buscou uma operação mais simples para vender e organizar entregas, sem perder uma apresentação visual convidativa.",
       "en": "The migration from OpenCart to Tray addressed limits in the previous store and prepared the catalog for Facebook integration. The choice aimed to simplify selling and delivery workflows while keeping the storefront inviting.",
       "es": "La migración de OpenCart a Tray respondió a los límites de la tienda anterior y preparó el catálogo para integrarse con Facebook. La elección buscó simplificar las ventas y las entregas sin perder una presentación atractiva."
+    },
+    "technology_status": "documented",
+    "technology_labels": {
+      "pt": [
+        "OpenCart → Tray",
+        "Catálogo de produtos do Facebook"
+      ],
+      "en": [
+        "OpenCart → Tray",
+        "Facebook product catalog"
+      ],
+      "es": [
+        "OpenCart → Tray",
+        "Catálogo de productos de Facebook"
+      ]
     }
   },
   "bebidas-conquistas": {
@@ -67,7 +125,8 @@
       "pt": "A migração de Wix para WordPress renovou a estrutura de publicação; Mautic apoiou a automação de e-mails, e a hospedagem ficou na Hostinger. A produção em quatro idiomas ampliou a cobertura editorial para português, espanhol, inglês e chinês.",
       "en": "The move from Wix to WordPress renewed the publishing structure; Mautic supported email automation, and the site was hosted on Hostinger. Content in four languages extended its editorial reach across Portuguese, Spanish, English, and Chinese.",
       "es": "La migración de Wix a WordPress renovó la estructura de publicación; Mautic apoyó la automatización de correos y el alojamiento quedó en Hostinger. El contenido en cuatro idiomas amplió la cobertura editorial en portugués, español, inglés y chino."
-    }
+    },
+    "technology_status": "documented"
   },
   "clinica-botter": {
     "technologies": [
@@ -78,7 +137,8 @@
       "pt": "WordPress permitiu organizar serviços e tratamentos em uma estrutura de páginas intuitiva. A hospedagem e as contas de e-mail foram configuradas na Hostinger, enquanto o trabalho de SEO ajudou a preparar o conteúdo para ser encontrado.",
       "en": "WordPress made it possible to organize services and treatments in an intuitive page structure. Hosting and email accounts were configured with Hostinger, while SEO work prepared the content to be discoverable.",
       "es": "WordPress permitió organizar servicios y tratamientos en una estructura de páginas intuitiva. El alojamiento y las cuentas de correo se configuraron en Hostinger, mientras el trabajo de SEO preparó el contenido para que pudiera encontrarse."
-    }
+    },
+    "technology_status": "documented"
   },
   "codornas-vicami": {
     "technologies": [
@@ -88,7 +148,8 @@
       "pt": "WordPress foi a base de publicação do site, com o layout criado pelo designer implementado para apresentar a empresa a seu público. Os ajustes de SEO e a configuração de e-mail completaram a infraestrutura de presença digital descrita no projeto.",
       "en": "WordPress provided the publishing base for the site, where the designer’s layout was implemented to present the company to its audience. SEO adjustments and email setup completed the digital-presence work recorded for the project.",
       "es": "WordPress fue la base de publicación del sitio, donde se implementó el diseño creado por el diseñador para presentar la empresa a su público. Los ajustes de SEO y la configuración del correo completaron el trabajo de presencia digital registrado."
-    }
+    },
+    "technology_status": "documented"
   },
   "comunidade-restauracao": {
     "technologies": [
@@ -99,7 +160,8 @@
       "pt": "O site foi reconstruído em WordPress e hospedado na Hostinger. Além de reorganizar a presença digital e trabalhar SEO, o conteúdo foi preparado em português, espanhol e inglês para atender diferentes públicos da iniciativa.",
       "en": "The site was rebuilt in WordPress and hosted on Hostinger. Alongside reorganizing its digital presence and working on SEO, content was prepared in Portuguese, Spanish, and English for different audiences of the initiative.",
       "es": "El sitio se reconstruyó en WordPress y se alojó en Hostinger. Además de reorganizar su presencia digital y trabajar el SEO, el contenido se preparó en portugués, español e inglés para distintos públicos de la iniciativa."
-    }
+    },
+    "technology_status": "documented"
   },
   "garen-institucional": {
     "technologies": [
@@ -109,7 +171,8 @@
       "pt": "WordPress sustentou o novo site institucional, enquanto o trabalho conjunto com o designer definiu a apresentação dos produtos e conteúdos. Os textos em português, espanhol e inglês foram organizados para apoiar a comunicação da empresa em diferentes mercados.",
       "en": "WordPress supported the new institutional site, while collaboration with the designer shaped how products and information were presented. Content in Portuguese, Spanish, and English supported communication across different markets.",
       "es": "WordPress sostuvo el nuevo sitio institucional, mientras el trabajo junto al diseñador definió la presentación de productos y contenidos. Los textos en portugués, español e inglés apoyaron la comunicación de la empresa en distintos mercados."
-    }
+    },
+    "technology_status": "documented"
   },
   "grupo-forlogic": {
     "technologies": [
@@ -119,7 +182,8 @@
       "pt": "A migração de .NET para WordPress reformulou a base de publicação e facilitou a atualização do conteúdo pela equipe. O trabalho também considerou indexação e carregamento, sem atribuir toda a evolução do portal a uma única mudança técnica.",
       "en": "The migration from .NET to WordPress changed the publishing base and made content updates easier for the team. The work also considered indexing and load time without attributing the portal’s overall progress to a single technical change.",
       "es": "La migración de .NET a WordPress cambió la base de publicación y facilitó la actualización de contenidos por parte del equipo. El trabajo también tuvo en cuenta la indexación y la carga, sin atribuir toda la evolución del portal a un único cambio técnico."
-    }
+    },
+    "technology_status": "documented"
   },
   "imobiliaria-domingues": {
     "technologies": [
@@ -129,7 +193,8 @@
       "pt": "O WordPress e um tema existente ajudaram a substituir a tecnologia sem suporte e acelerar a reconstrução. O layout foi ajustado com o designer para melhorar a adaptação a telas móveis e tornar a navegação mais simples.",
       "en": "WordPress and an existing theme helped replace unsupported technology and speed up the rebuild. The layout was adjusted with the designer to improve mobile behavior and make navigation easier.",
       "es": "WordPress y un tema existente ayudaron a sustituir la tecnología sin soporte y acelerar la reconstrucción. El diseño se ajustó junto al diseñador para mejorar la adaptación a móviles y simplificar la navegación."
-    }
+    },
+    "technology_status": "documented"
   },
   "liloca-fotografia": {
     "technologies": [
@@ -139,7 +204,8 @@
       "pt": "WordPress serviu como plataforma para implementar o layout criado pela Agência de Campos. A estrutura priorizou as fotografias e uma apresentação visual simples, adequada ao portfólio da profissional.",
       "en": "WordPress was used to implement the layout created by Agência de Campos. The structure prioritized photography and a simple visual presentation suited to the professional portfolio.",
       "es": "WordPress sirvió como plataforma para implementar el diseño creado por Agência de Campos. La estructura priorizó las fotografías y una presentación visual sencilla, adecuada al portafolio de la profesional."
-    }
+    },
+    "technology_status": "documented"
   },
   "loja-crp": {
     "technologies": [
@@ -151,7 +217,8 @@
       "pt": "A loja foi implementada na Tray e integrada ao ERP Bling para apoiar a emissão de notas fiscais. O Mercado Livre ampliou os canais acompanhados; o trabalho também envolveu monitoramento de vendas, e-mail marketing, redes sociais e Google Ads.",
       "en": "The store was implemented on Tray and connected to the Bling ERP to support invoice generation. Mercado Livre extended the sales channels being managed; the work also covered sales monitoring, email marketing, social media, and Google Ads.",
       "es": "La tienda se implementó en Tray y se integró con el ERP Bling para apoyar la emisión de facturas. Mercado Livre amplió los canales de venta gestionados; el trabajo también incluyó seguimiento de ventas, email marketing, redes sociales y Google Ads."
-    }
+    },
+    "technology_status": "documented"
   },
   "loja-cafe-jaguari": {
     "technologies": [
@@ -161,18 +228,23 @@
       "pt": "A integração com o Mercado Livre complementou o e-commerce próprio. O trabalho combinou a união entre site institucional e loja, SEO, campanhas e ofertas para apoiar a descoberta e a evolução das vendas digitais; a plataforma principal não está detalhada no registro.",
       "en": "The Mercado Livre integration complemented the company’s own e-commerce. The work combined the institutional site and store, SEO, campaigns, and offers to support discovery and the growth of digital sales; the main platform is not specified in the record.",
       "es": "La integración con Mercado Livre complementó el comercio electrónico propio. El trabajo combinó el sitio institucional y la tienda, SEO, campañas y ofertas para apoyar el descubrimiento y la evolución de las ventas digitales; el registro no detalla la plataforma principal."
-    }
+    },
+    "technology_status": "documented"
   },
   "mb-transportes": {
     "technologies": [
       "WordPress",
-      "Astra"
+      "Astra",
+      "Semrush",
+      "Ubersuggest",
+      "Google Ads"
     ],
     "technology_context": {
-      "pt": "O site foi desenvolvido em WordPress com o tema Astra. A pesquisa de termos locais e a organização das páginas apoiaram o SEO regional; redes sociais e anúncios complementaram a divulgação na área atendida.",
-      "en": "The site was built with WordPress and the Astra theme. Local keyword research and page organization supported regional SEO, while social media and ads complemented outreach in the service area.",
-      "es": "El sitio se desarrolló en WordPress con el tema Astra. La investigación de términos locales y la organización de páginas apoyaron el SEO regional; las redes sociales y los anuncios complementaron la difusión en el área atendida."
-    }
+      "pt": "O site foi desenvolvido em WordPress com o tema Astra. Semrush e Ubersuggest apoiaram a pesquisa de palavras-chave para o SEO regional. As campanhas de Google Ads eram uma frente complementar da divulgação local.",
+      "en": "The site was built with WordPress and the Astra theme. Semrush and Ubersuggest supported keyword research for regional SEO. Google Ads campaigns were a complementary part of local outreach.",
+      "es": "El sitio se desarrolló en WordPress con el tema Astra. Semrush y Ubersuggest apoyaron la investigación de palabras clave para el SEO regional. Las campañas de Google Ads eran una vía complementaria de difusión local."
+    },
+    "technology_status": "documented"
   },
   "novaxd": {
     "technologies": [
@@ -183,7 +255,8 @@
       "pt": "WordPress foi usado para publicar o site; a infraestrutura foi configurada em uma instância AWS EC2, com SSL e banco de dados. O trabalho reuniu desenvolvimento e implantação em um prazo curto, registrado como uma semana.",
       "en": "WordPress was used to publish the site, with infrastructure configured on an AWS EC2 instance, including SSL and a database. Development and deployment were completed within the short one-week timeline recorded for the project.",
       "es": "WordPress se utilizó para publicar el sitio y la infraestructura se configuró en una instancia de AWS EC2, con SSL y base de datos. El desarrollo y el despliegue se completaron en el plazo breve de una semana registrado para el proyecto."
-    }
+    },
+    "technology_status": "documented"
   },
   "qualicast": {
     "technologies": [
@@ -195,7 +268,8 @@
       "pt": "WordPress hospedava o site do podcast; Blubrry e iTunes Podcasts apoiavam a distribuição dos episódios. A configuração do servidor para os arquivos de áudio e o SEO completaram a estrutura de publicação.",
       "en": "WordPress hosted the podcast site, while Blubrry and iTunes Podcasts supported episode distribution. Server setup for audio files and SEO completed the publishing structure.",
       "es": "WordPress alojaba el sitio del podcast, mientras Blubrry e iTunes Podcasts apoyaban la distribución de episodios. La configuración del servidor para los archivos de audio y el SEO completaron la estructura de publicación."
-    }
+    },
+    "technology_status": "documented"
   },
   "smash-online": {
     "technologies": [
@@ -206,7 +280,8 @@
       "pt": "Tray ofereceu uma loja própria com integração ao Mercado Livre e a outros marketplaces. A decisão respondia à dependência das vendas por um único canal e à necessidade de reduzir as comissões associadas à operação anterior.",
       "en": "Tray provided a standalone store integrated with Mercado Livre and other marketplaces. The decision addressed reliance on a single sales channel and the need to reduce commissions associated with the previous setup.",
       "es": "Tray permitió crear una tienda propia integrada con Mercado Livre y otros marketplaces. La decisión respondió a la dependencia de un solo canal de ventas y a la necesidad de reducir las comisiones de la operación anterior."
-    }
+    },
+    "technology_status": "documented"
   },
   "temperos-tentacoes": {
     "technologies": [
@@ -216,7 +291,8 @@
       "pt": "A hospedagem foi configurada na Hostinger. Como a plataforma de publicação não está especificada no registro, este case destaca o que está documentado: uma página única de produtos e contato, construída com o designer e preparada para buscas.",
       "en": "Hosting was configured with Hostinger. Since the publishing platform is not specified in the record, this case focuses on the documented scope: a single page for products and contact, developed with a designer and prepared for search.",
       "es": "El alojamiento se configuró en Hostinger. Como el registro no especifica la plataforma de publicación, este caso se centra en el alcance documentado: una página única de productos y contacto, desarrollada junto al diseñador y preparada para búsquedas."
-    }
+    },
+    "technology_status": "documented"
   },
   "software-calibracao": {
     "technologies": [
@@ -226,7 +302,8 @@
       "pt": "A reformulação substituiu um site anterior em .NET por uma estrutura WordPress, com apresentação reorganizada e navegação mais intuitiva. O foco foi atualizar o produto digital sem presumir detalhes de arquitetura que não aparecem no registro.",
       "en": "The redesign replaced a previous .NET site with a WordPress structure and a reorganized, more intuitive presentation. The focus was updating the digital presence without assuming architectural details absent from the record.",
       "es": "La renovación sustituyó el sitio anterior en .NET por una estructura WordPress, con una presentación reorganizada y navegación más intuitiva. El objetivo fue actualizar la presencia digital sin suponer detalles de arquitectura que no aparecen en el registro."
-    }
+    },
+    "technology_status": "documented"
   },
   "ovenbird": {
     "screenshots": [
@@ -265,8 +342,12 @@
     "technologies": [
       "Rust",
       "GTK",
-      "Libadwaita"
-    ]
+      "Libadwaita",
+      "GNOME",
+      "LaTeX"
+    ],
+    "section_id": "section-2",
+    "technology_status": "documented"
   },
   "bellbird": {
     "screenshots": [
@@ -292,20 +373,41 @@
     "technologies": [
       "Rust",
       "GTK",
-      "Libadwaita"
-    ]
+      "Libadwaita",
+      "GNOME",
+      "LaTeX"
+    ],
+    "section_id": "section-2",
+    "technology_status": "documented"
   },
   "potoo": {
-    "technology_context": {
-      "pt": "Rust sustenta o núcleo da aplicação; GTK e Relm4 estruturam a interface desktop. As integrações com interpretadores ficam em projetos separados, o que mantém explícitas as diferenças entre dialetos e facilita evoluir cada implementação.",
-      "en": "Rust supports the application core, while GTK and Relm4 shape the desktop interface. Interpreter integrations remain separate projects, keeping dialect differences explicit and allowing each implementation to evolve independently.",
-      "es": "Rust sostiene el núcleo de la aplicación, mientras GTK y Relm4 estructuran la interfaz de escritorio. Las integraciones con intérpretes permanecen en proyectos separados, lo que mantiene explícitas las diferencias entre dialectos y permite evolucionar cada implementación por separado."
-    },
+    "diagrams": [
+      {
+        "src": "/assets/images/potoo-flow.svg",
+        "alt": {
+          "pt": "Diagrama do fluxo do Potoo: programa, interpretador da linguagem e resultado da execução.",
+          "en": "Diagram of the Potoo flow: program, language interpreter, and execution result.",
+          "es": "Diagrama del flujo de Potoo: programa, intérprete del lenguaje y resultado de la ejecución."
+        },
+        "caption": {
+          "pt": "Diagrama do fluxo de execução; a ilustração não é uma captura da interface.",
+          "en": "Diagram of the execution flow; this illustration is not an interface screenshot.",
+          "es": "Diagrama del flujo de ejecución; la ilustración no es una captura de la interfaz."
+        }
+      }
+    ],
+    "section_id": "section-3",
     "technologies": [
       "Rust",
       "GTK",
       "Relm4"
-    ]
+    ],
+    "technology_context": {
+      "pt": "Rust, GTK e Relm4 formam a base da IDE desktop. O Potoo integra interpretadores mantidos em repositórios próprios e organiza o fluxo entre edição, execução e saída, preservando as diferenças entre dialetos educacionais.",
+      "en": "Rust, GTK, and Relm4 form the desktop IDE foundation. Potoo integrates interpreters maintained in separate repositories and organizes editing, execution, and output while preserving differences between educational language dialects.",
+      "es": "Rust, GTK y Relm4 forman la base de la IDE de escritorio. Potoo integra intérpretes mantenidos en repositorios propios y organiza el flujo entre edición, ejecución y salida, respetando las diferencias entre dialectos educativos."
+    },
+    "technology_status": "documented"
   },
   "inteli": {
     "technology_context": {
@@ -315,7 +417,8 @@
     },
     "technologies": [
       "WordPress"
-    ]
+    ],
+    "technology_status": "documented"
   },
   "defensoria-mg": {
     "technology_context": {
@@ -326,7 +429,22 @@
     "technologies": [
       "WordPress",
       "APIs internas"
-    ]
+    ],
+    "technology_status": "documented",
+    "technology_labels": {
+      "pt": [
+        "WordPress",
+        "APIs internas"
+      ],
+      "en": [
+        "WordPress",
+        "Internal APIs"
+      ],
+      "es": [
+        "WordPress",
+        "APIs internas"
+      ]
+    }
   },
   "teologico": {
     "technologies": [
@@ -336,6 +454,102 @@
       "pt": "WordPress dá suporte à publicação e à organização dos verbetes da enciclopédia. Como projeto pessoal, o trabalho também inclui manter a estrutura de consulta e ampliar gradualmente o conteúdo para estudantes de seminário e leitores interessados em teologia.",
       "en": "WordPress supports publishing and organizing the encyclopedia entries. As a personal project, the work also involves maintaining the reference structure and gradually expanding content for seminary students and readers interested in theology.",
       "es": "WordPress facilita la publicación y organización de las entradas de la enciclopedia. Como proyecto personal, el trabajo también incluye mantener la estructura de consulta y ampliar gradualmente el contenido para estudiantes de seminario y lectores interesados en teología."
+    },
+    "technology_status": "documented"
+  },
+  "neon": {
+    "technology_status": "not_documented"
+  },
+  "mei-facil": {
+    "technology_status": "not_documented"
+  },
+  "dootax": {
+    "technology_status": "not_documented"
+  },
+  "dootax-blog": {
+    "technology_status": "not_documented"
+  },
+  "ctg-brasil-colaboradores": {
+    "technology_status": "not_documented"
+  },
+  "innsite": {
+    "technology_status": "not_documented"
+  },
+  "acquamedic": {
+    "technology_status": "not_documented"
+  },
+  "agro-sampaio": {
+    "technology_status": "not_documented"
+  },
+  "aimes": {
+    "technology_status": "not_documented"
+  },
+  "alpha-convites": {
+    "technology_status": "not_documented"
+  },
+  "bau-missionario": {
+    "technology_status": "not_documented"
+  },
+  "bioin": {
+    "technology_status": "not_documented"
+  },
+  "blog-garen": {
+    "technology_status": "not_documented"
+  },
+  "empreiteira-rsoares": {
+    "technology_status": "not_documented"
+  },
+  "ferramentas-qualidade": {
+    "technology_status": "not_documented"
+  },
+  "gente-forlogic": {
+    "technology_status": "not_documented"
+  },
+  "instituto-dilly-troy": {
+    "technology_status": "not_documented"
+  },
+  "jogo-tempo-dootax": {
+    "technology_status": "not_documented"
+  },
+  "militao-engenharia": {
+    "technology_status": "not_documented"
+  },
+  "new-plastic": {
+    "technology_status": "not_documented"
+  },
+  "peregrinos": {
+    "technology_status": "not_documented"
+  },
+  "placas-autos-blog": {
+    "technology_status": "not_documented"
+  },
+  "recriar-pedagogico": {
+    "technology_status": "not_documented"
+  },
+  "sahao-sabiao-advogados": {
+    "technology_status": "not_documented"
+  },
+  "simone-silva-personal-trainer": {
+    "technology_status": "not_documented"
+  },
+  "smash-center": {
+    "technology_status": "not_documented"
+  },
+  "somos-leve": {
+    "technologies": [
+      "WordPress"
+    ],
+    "technology_status": "documented",
+    "technology_context": {
+      "pt": "O projeto registra o uso do WordPress e ajustes de segurança ao adequar o site aos padrões da Neon. O perfil não informa plugins, hospedagem ou arquitetura da instalação.",
+      "en": "The project record mentions WordPress and security adjustments while aligning the site with Neon’s standards. It does not identify plugins, hosting, or the installation architecture.",
+      "es": "El registro del proyecto menciona WordPress y ajustes de seguridad para adaptar el sitio a los estándares de Neon. No identifica plugins, alojamiento ni la arquitectura de la instalación."
     }
+  },
+  "tictax": {
+    "technology_status": "not_documented"
+  },
+  "wiki-qualiex": {
+    "technology_status": "not_documented"
   }
 }

@@ -10,7 +10,8 @@ layout: site
         <h1>{{ project.title | escape }}</h1>
         <p class="lead">{{ project.lead | escape }}</p>
         <div class="hero-actions">
-          {% if project.project_url %}<a class="button button-primary" href="{{ project.project_url }}" target="_blank" rel="noreferrer">{{ project.project_link_label | escape }} <span aria-hidden="true">↗</span></a>{% endif %}
+          {% if project.project_url %}<a class="button button-primary" href="{{ project.project_url | escape }}" target="_blank" rel="noreferrer">{{ project.project_link_label | escape }} <span aria-hidden="true">↗</span></a>{% endif %}
+          {% if project.repo_url %}<a class="button button-outline" href="{{ project.repo_url | escape }}" target="_blank" rel="noreferrer">{{ project.repo_link_label | default: project.resource_link_label | escape }} <span aria-hidden="true">↗</span></a>{% endif %}
           <a class="button button-outline" href="{{ project.catalog_url | relative_url }}">{{ project.catalog_label | escape }}</a>
         </div>
         <dl class="case-facts case-facts--project">
@@ -18,40 +19,35 @@ layout: site
         </dl>
       </div>
       <figure class="case-image project-case-image">
-        {% if project.image %}<img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | escape }}" fetchpriority="high">{% else %}
-          <div class="project-case-art" aria-label="{{ project.visual_label | escape }}">
-            <p class="meta-label">{{ project.visual_label | escape }}</p>
-            <div class="project-case-art-lines" aria-hidden="true"><span></span><span></span><span></span></div>
-            <strong>{{ project.visual_title | escape }}</strong>
-            <small>{{ project.visual_note | escape }}</small>
-          </div>
-        {% endif %}
-        {% if project.caption %}<figcaption>{{ project.caption | escape }}</figcaption>{% endif %}
+        <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | escape }}" fetchpriority="high">
       </figure>
     </div>
   </header>
-  {% include project-case-evidence.html case_id=page.case_id %}
   <section class="case-body container">
     <div class="case-layout">
-      <aside class="case-sidebar">
+      <aside class="case-sidebar" aria-label="{{ project.contents_label | escape }}">
         <p class="meta-label">{{ project.contents_label | escape }}</p>
         {% for section in project.sections %}<a href="#{{ section.id }}">{{ section.title | escape }}</a>{% endfor %}
-        {% if project.resource_url %}<p class="meta-label project-case-resource-label">{{ project.resource_label | escape }}</p><a href="{{ project.resource_url }}" target="_blank" rel="noreferrer">{{ project.resource_link_label | escape }} ↗</a>{% endif %}
+        {% if project.resource_url %}<p class="meta-label project-case-resource-label">{{ project.resource_label | escape }}</p><a href="{{ project.resource_url | escape }}" target="_blank" rel="noreferrer">{{ project.resource_link_label | escape }} ↗</a>{% endif %}
+        {% for resource in project.resources %}<a href="{{ resource.url | escape }}"{% if resource.external %} target="_blank" rel="noreferrer"{% endif %}>{{ resource.label | escape }}{% if resource.external %} ↗{% endif %}</a>{% endfor %}
       </aside>
       <article class="case-content">
         {% for section in project.sections %}
-          <section id="{{ section.id }}">
-            <h2>{{ section.title | escape }}</h2>
-            {% for paragraph in section.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}
-            {% if section.points %}<ul>{% for point in section.points %}<li>{{ point | escape }}</li>{% endfor %}</ul>{% endif %}
-            {% if section.code_sample %}<div class="code-sample"><div class="code-title"><span>{{ section.code_label | escape }}</span><span>{{ section.code_type | escape }}</span></div><div class="code-lines"><pre><code>{{ section.code_sample | escape }}</code></pre></div></div>{% endif %}
+          <section id="{{ section.id }}" class="case-content-section">
+            <p class="case-section-number">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</p>
+            <div class="case-section-copy">
+              <h2>{{ section.title | escape }}</h2>
+              {% for paragraph in section.paragraphs %}<p>{{ paragraph | escape }}</p>{% endfor %}
+              {% if section.points %}<ul>{% for point in section.points %}<li>{{ point | escape }}</li>{% endfor %}</ul>{% endif %}
+              {% if section.code_sample %}<div class="code-sample"><div class="code-title"><span>{{ section.code_label | escape }}</span><span>{{ section.code_type | escape }}</span></div><div class="code-lines"><pre><code>{{ section.code_sample | escape }}</code></pre></div></div>{% endif %}
+              {% include project-case-evidence.html case_id=page.case_id section_id=section.id %}
+            </div>
           </section>
         {% endfor %}
         {% include project-case-technologies.html case_id=page.case_id %}
         <div class="case-callout">
-          <p class="meta-label">{{ project.closing_label | escape }}</p>
-          <p>{{ project.closing_text | escape }}</p>
-          <a class="text-link" href="{{ project.catalog_url | relative_url }}">{{ project.catalog_label | escape }} <span aria-hidden="true">↗</span></a>
+          <p class="meta-label">{% if project.next_case %}{{ project.next_case_label | escape }}{% else %}{{ project.catalog_label | escape }}{% endif %}</p>
+          <a class="text-link" href="{% if project.next_case %}{{ project.next_case.url | relative_url }}{% else %}{{ project.catalog_url | relative_url }}{% endif %}">{% if project.next_case %}{{ project.next_case.title | escape }}{% else %}{{ project.catalog_label | escape }}{% endif %} <span aria-hidden="true">↗</span></a>
         </div>
       </article>
     </div>

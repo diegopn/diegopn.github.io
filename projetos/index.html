@@ -9,6 +9,13 @@ translations:
   pt: /projetos/
   en: /en/projects/
   es: /es/proyectos/
+section_nav:
+  - id: aplicacoes
+    label: Aplicações
+  - id: web
+    label: Sites e plataformas
+  - id: pesquisas
+    label: Pesquisas
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -34,6 +41,7 @@ translations:
 <body class="interior-page projects-page">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   {% include localized-header.html %}
+  {% include page-context-nav.html %}
 
   <main id="conteudo">
   <header class="page-intro projects-intro projects-intro--portfolio">

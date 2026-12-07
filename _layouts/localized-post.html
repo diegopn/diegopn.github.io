@@ -3,7 +3,7 @@ layout: site
 ---
 {% assign word_count = content | strip_html | number_of_words %}{% assign reading_minutes = word_count | plus: 199 | divided_by: 200 %}
 <main id="conteudo" class="blog-main">
-  <header class="blog-article-intro blog-article-intro--lilac">
+  <header class="blog-article-intro blog-article-intro--cobalt">
     <div class="container blog-article-intro-inner">
       <div class="blog-article-copy">
         <p class="section-index">{% if page.lang == 'es-ES' %}ARTÍCULO · {{ page.categories | first | replace: '-', ' ' | upcase }}{% elsif page.lang == 'pt-BR' %}ARTIGO · {{ page.categories | first | replace: '-', ' ' | upcase }}{% else %}ARTICLE · {{ page.categories | first | replace: '-', ' ' | upcase }}{% endif %}</p>

@@ -10,16 +10,21 @@
   {% when "en-US" %}
     {% assign locale = "en" %}
     {% assign technology_title = "Technologies and platforms" %}
+    {% assign technology_note = "The profile does not identify a specific platform or tool for this project." %}
   {% when "es-ES" %}
     {% assign locale = "es" %}
     {% assign technology_title = "Tecnologías y plataformas" %}
+    {% assign technology_note = "El perfil no identifica una plataforma o herramienta concreta para este proyecto." %}
   {% else %}
     {% assign technology_title = "Tecnologias e plataformas" %}
+    {% assign technology_note = "O perfil não identifica uma plataforma ou ferramenta específica para este projeto." %}
 {% endcase %}
-{% if evidence.technologies and evidence.technologies.size > 0 %}
-  <section class="case-technology-context" aria-labelledby="case-technology-title">
-    <h2 id="case-technology-title">{{ technology_title | escape }}</h2>
-    {% if evidence.technology_context[locale] %}<p>{{ evidence.technology_context[locale] | escape }}</p>{% endif %}
-    <ul aria-label="{{ technology_title | escape }}">{% for technology in evidence.technologies %}<li>{{ technology | escape }}</li>{% endfor %}</ul>
-  </section>
-{% endif %}
+{% assign technologies = evidence.technologies %}
+{% if evidence.technology_labels[locale] %}{% assign technologies = evidence.technology_labels[locale] %}{% endif %}
+<section class="case-technology-context" aria-labelledby="case-technology-title">
+  <h2 id="case-technology-title">{{ technology_title | escape }}</h2>
+  {% if evidence.technology_context[locale] %}<p>{{ evidence.technology_context[locale] | escape }}</p>{% else %}<p>{{ technology_note | escape }}</p>{% endif %}
+  {% if technologies and technologies.size > 0 %}
+    <ul aria-label="{{ technology_title | escape }}">{% for technology in technologies %}<li>{{ technology | escape }}</li>{% endfor %}</ul>
+  {% endif %}
+</section>

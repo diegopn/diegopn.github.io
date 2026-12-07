@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
   <title id="title">Comparação pareada de documentos em repositórios de IA e aprendizado de máquina</title>
   <desc id="desc">Cada repositório é observado em dois snapshots históricos e os documentos são avaliados por sete critérios de privacidade.</desc>
-  <rect x="22" y="22" width="856" height="576" rx="4" fill="#eef2fa"/>
+  <rect x="22" y="22" width="856" height="576" rx="4" fill="#ffffff"/>
   <circle cx="784" cy="110" r="52" fill="#e8dafa"/>
   <circle cx="821" cy="79" r="8" fill="#ef626e"/>
   <rect x="74" y="121" width="246" height="300" rx="5" fill="#fff" stroke="#ced8e8" stroke-width="2"/>

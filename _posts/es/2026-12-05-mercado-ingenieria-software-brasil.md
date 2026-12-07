@@ -8,11 +8,11 @@ lang: es-ES
 permalink: /es/blog/mercado-ingenieria-software-brasil/
 categories: [ingenieria-de-software]
 tags: [mercado de ingeniería de software en Brasil, empleos tecnológicos, TIC, carrera]
-image: /assets/images/mercado-engenharia-software-brasil-featured-es.svg
-featured_image: /assets/images/mercado-engenharia-software-brasil-featured-es.svg
-featured_image_alt: "Empleo formal en empresas de TIC en Brasil: 1.184.140 vínculos en 2023, 1.217.068 en 2024 y 1.239.078 en 2025."
-featured_image_caption: "El empleo formal aumentó en los dos años mostrados. Son vínculos laborales, no personas únicas ni vacantes abiertas."
-featured_image_style: contain
+image: "/assets/images/blog-cover-brazil-tech-market.jpg"
+featured_image: "/assets/images/blog-cover-brazil-tech-market.jpg"
+featured_image_alt: "Ilustración editorial de profesionales de tecnología que colaboran en una ciudad brasileña."
+featured_image_caption: "El trabajo digital reúne equipos y sectores distintos; los indicadores del artículo describen diferentes partes del mercado."
+featured_image_style: "cover"
 translations:
   pt: /blog/mercado-engenharia-software-brasil/
   en: /en/blog/software-engineering-market-brazil/
@@ -39,6 +39,7 @@ toc:
 schema_kind: blog_post
 schema_headline: "Ingeniería de software en Brasil: qué muestran los datos del mercado"
 sitemap: true
+image_alt: "Ilustración editorial de profesionales de tecnología que colaboran en una ciudad brasileña."
 ---
 
 <p class="blog-opening">“¿Cómo está el mercado de ingeniería de software en Brasil?” parece una pregunta con una respuesta: el valor de la industria, un salario o una cifra de vacantes. Cada número describe una parte distinta de la economía. Combinarlos es útil solo si mantenemos visibles sus definiciones y límites.</p>

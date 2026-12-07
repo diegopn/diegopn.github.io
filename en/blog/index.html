@@ -11,6 +11,9 @@ translations:
   en: /en/blog/
   es: /es/blog/
 schema_kind: blog_index
+section_nav:
+  - id: blog-catalog-title
+    label: Articles
 ---
 {% assign english_posts = site.posts | where: "lang", "en-US" | sort: "date" | reverse %}
 <main id="conteudo">

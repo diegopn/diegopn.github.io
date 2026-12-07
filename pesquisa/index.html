@@ -9,6 +9,13 @@ translations:
   pt: /pesquisa/
   en: /en/research/
   es: /es/investigacion/
+section_nav:
+  - id: estudos
+    label: Estudos
+  - id: abordagem
+    label: Abordagem
+  - id: mestrado
+    label: Mestrado
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -32,6 +39,7 @@ translations:
 <body class="interior-page research-page">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   {% include localized-header.html %}
+  {% include page-context-nav.html %}
   <main id="conteudo">
 <header class="page-intro research-overview-hero">
   <div class="container">
