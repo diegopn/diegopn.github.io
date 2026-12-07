@@ -9,6 +9,17 @@ translations:
   pt: /curriculo/
   en: /en/resume/
   es: /es/curriculum/
+section_nav:
+  - id: atuacao
+    label: Atuação
+  - id: experiencia
+    label: Experiência
+  - id: formacao
+    label: Formação
+  - id: certificacoes
+    label: Certificações
+  - id: projetos
+    label: Projetos
 ---
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffffff" data-theme-color>
@@ -19,7 +30,7 @@ translations:
   {% include social-meta.html %}
   <link rel="alternate" hreflang="pt-BR" href="https://diegopn.github.io/curriculo/"><link rel="alternate" hreflang="en" href="https://diegopn.github.io/en/resume/"><link rel="alternate" hreflang="es" href="https://diegopn.github.io/es/curriculum/"><link rel="alternate" hreflang="x-default" href="https://diegopn.github.io/curriculo/">
 </head>
-<body class="interior-page curriculum-page"><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>{% include localized-header.html %}
+<body class="interior-page curriculum-page"><a class="skip-link" href="#conteudo">Pular para o conteúdo</a>{% include localized-header.html %}{% include page-context-nav.html %}
 <main id="conteudo">
   <header class="page-intro page-intro--with-art curriculum-intro">
     <div class="container page-hero-grid curriculum-hero-grid">

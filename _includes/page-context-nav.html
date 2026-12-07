@@ -1,0 +1,11 @@
+{% if page.section_nav and page.section_nav.size > 0 %}
+  {% assign current_page_language = page.lang | default: 'pt-BR' %}
+  <div class="page-context-row">
+    <div class="container page-context-inner">
+      <span class="context-label">{% if current_page_language == 'es-ES' %}En esta página{% elsif current_page_language == 'en-US' %}On this page{% else %}Nesta página{% endif %}</span>
+      <nav class="context-nav" aria-label="{% if current_page_language == 'es-ES' %}Secciones de esta página{% elsif current_page_language == 'en-US' %}Sections on this page{% else %}Seções desta página{% endif %}">
+        {% for section in page.section_nav %}<a href="#{{ section.id }}">{{ section.label | escape }}</a>{% endfor %}
+      </nav>
+    </div>
+  </div>
+{% endif %}
