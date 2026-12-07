@@ -8,11 +8,11 @@ lang: en-US
 permalink: /en/blog/what-software-engineers-do/
 categories: [software-engineering]
 tags: [what software engineers do, software engineering work, digital products, careers]
-image: /assets/images/o-que-faz-engenheiro-software-featured-en.svg
-featured_image: /assets/images/o-que-faz-engenheiro-software-featured-en.svg
-featured_image_alt: "A workflow diagram connecting a real need, a system decision, implementation, verification, and operation."
-featured_image_caption: "Engineering work connects the problem, the system, and what happens after release."
-featured_image_style: contain
+image: "/assets/images/blog-cover-engineering-work.jpg"
+featured_image: "/assets/images/blog-cover-engineering-work.jpg"
+featured_image_alt: "Editorial illustration of a software professional connecting user needs, system decisions, and product verification."
+featured_image_caption: "Engineering work brings discussion, decisions, implementation, and verification together."
+featured_image_style: "cover"
 translations:
   pt: /blog/o-que-faz-engenheiro-software/
   en: /en/blog/what-software-engineers-do/
@@ -43,6 +43,7 @@ toc:
 schema_kind: blog_post
 schema_headline: "What does a software engineer do? Work beyond code"
 sitemap: true
+image_alt: "Editorial illustration of a software professional connecting user needs, system decisions, and product verification."
 ---
 
 <p class="blog-opening">A software engineer does more than write code. The work applies technical judgment to build, operate, and evolve systems around a real need, the people who use them, and the conditions they must handle.</p>

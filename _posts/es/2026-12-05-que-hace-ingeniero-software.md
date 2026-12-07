@@ -8,11 +8,11 @@ lang: es-ES
 permalink: /es/blog/que-hace-ingeniero-software/
 categories: [ingenieria-de-software]
 tags: [qué hace un ingeniero de software, trabajo de ingeniería de software, productos digitales, carrera]
-image: /assets/images/o-que-faz-engenheiro-software-featured-es.svg
-featured_image: /assets/images/o-que-faz-engenheiro-software-featured-es.svg
-featured_image_alt: "Diagrama de un flujo que conecta una necesidad real, una decisión de sistema, implementación, verificación y operación."
-featured_image_caption: "La ingeniería conecta el problema, el sistema y lo que ocurre después del lanzamiento."
-featured_image_style: contain
+image: "/assets/images/blog-cover-engineering-work.jpg"
+featured_image: "/assets/images/blog-cover-engineering-work.jpg"
+featured_image_alt: "Ilustración editorial de una profesional de software que conecta necesidades, decisiones del sistema y validación de un producto."
+featured_image_caption: "El trabajo de ingeniería combina conversación, decisiones, construcción y validación."
+featured_image_style: "cover"
 translations:
   pt: /blog/o-que-faz-engenheiro-software/
   en: /en/blog/what-software-engineers-do/
@@ -43,6 +43,7 @@ toc:
 schema_kind: blog_post
 schema_headline: "¿Qué hace un ingeniero de software? El trabajo más allá del código"
 sitemap: true
+image_alt: "Ilustración editorial de una profesional de software que conecta necesidades, decisiones del sistema y validación de un producto."
 ---
 
 <p class="blog-opening">Un ingeniero de software hace más que escribir código. Aplica criterio técnico para construir, operar y evolucionar sistemas alrededor de una necesidad real, de las personas que los usan y de las condiciones que deben soportar.</p>

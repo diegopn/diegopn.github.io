@@ -7,11 +7,11 @@ lang: pt-BR
 permalink: /blog/nixos-reprodutibilidade/
 body_class: "interior-page blog-article-page blog-article-page--nixos"
 categories: ["engenharia-de-software"]
-image: /assets/images/nixos-system-flow.svg
-featured_image: /assets/images/nixos-system-flow.svg
-featured_image_alt: "Diagrama do NixOS: uma configuração declarativa é avaliada e construída em caminhos do Nix store para formar uma geração ativa que pode ser revertida."
-featured_image_caption: "A configuração descreve o estado desejado; Nix constrói uma geração que pode ser ativada e, depois, revertida."
-featured_image_style: contain
+image: "/assets/images/blog-cover-nixos-reproducibility.jpg"
+featured_image: "/assets/images/blog-cover-nixos-reproducibility.jpg"
+featured_image_alt: "Ilustração editorial de um computador compacto e camadas de configuração reproduzíveis, que representam as gerações do NixOS."
+featured_image_caption: "Uma configuração declarativa descreve o estado do sistema; gerações reconstruíveis tornam as mudanças mais previsíveis."
+featured_image_style: "cover"
 date_label: "16 ago 2026"
 translations:
   pt: /blog/nixos-reprodutibilidade/
@@ -31,6 +31,7 @@ toc:
 schema_kind: blog_post
 schema_headline: "NixOS, reprodutibilidade e gestão declarativa"
 sitemap: true
+image_alt: "Ilustração editorial de um computador compacto e camadas de configuração reproduzíveis, que representam as gerações do NixOS."
 ---
 <p class="blog-opening">NixOS não começou como uma coleção de opções de sistema. Sua história começa numa pergunta sobre implantação de software: como tornar dependências e atualizações previsíveis quando máquinas acumulam estado? A resposta foi evoluindo do gerenciador Nix para uma distribuição Linux cuja configuração completa pode ser descrita e reconstruída.</p>
       <h2 id="origem">A pergunta sobre implantação</h2>

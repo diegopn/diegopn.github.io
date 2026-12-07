@@ -7,11 +7,11 @@ lang: es-ES
 permalink: /es/blog/nixos-reproducibilidad/
 categories: [linux, nixos, devops]
 tags: [nixos, reproducibilidad, declarativo, linux, infraestructura]
-image: "https://diegopndev.wordpress.com/wp-content/uploads/2026/08/capa-artigo-nix-os.png"
-image_alt: "Imagen de portada del artículo sobre NixOS."
-featured_image: /assets/images/nixos-system-flow-es.svg
-featured_image_alt: "Una configuración declarativa se evalúa y construye en rutas aisladas de Nix store para formar una generación activa del sistema que puede revertirse."
-featured_image_caption: "La configuración declara el estado deseado; Nix construye una generación que se puede activar y revertir."
+image: "/assets/images/blog-cover-nixos-reproducibility.jpg"
+image_alt: "Ilustración editorial de un equipo compacto y capas de configuración reproducibles que representan las generaciones de NixOS."
+featured_image: "/assets/images/blog-cover-nixos-reproducibility.jpg"
+featured_image_alt: "Ilustración editorial de un equipo compacto y capas de configuración reproducibles que representan las generaciones de NixOS."
+featured_image_caption: "Una configuración declarativa describe el estado del sistema; las generaciones reconstruibles hacen más previsibles los cambios."
 translations:
   pt: /blog/nixos-reprodutibilidade/
   en: /en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/
@@ -31,6 +31,7 @@ toc:
     label: Costes y límites
   - id: fuentes
     label: Fuentes
+featured_image_style: "cover"
 ---
 
 NixOS no empezó como una lista de opciones del sistema. Su historia parte de una pregunta sobre el despliegue de software: ¿cómo mantener predecibles las dependencias y las actualizaciones cuando las máquinas acumulan estado? La respuesta fue evolucionando desde el gestor de paquetes Nix hasta una distribución Linux cuya configuración puede describir y reconstruir el sistema completo.

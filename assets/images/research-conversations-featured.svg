@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
   <title id="title">Conversas públicas transformadas em evidência de pesquisa</title>
   <desc id="desc">Mensagens de projetos passam por filtros de seleção e são organizadas por temas e etapas do desenvolvimento de software.</desc>
-  <rect x="22" y="22" width="856" height="576" rx="4" fill="#eef2fa"/>
+  <rect x="22" y="22" width="856" height="576" rx="4" fill="#ffffff"/>
   <circle cx="791" cy="118" r="58" fill="#e8dafa"/>
   <circle cx="831" cy="90" r="8" fill="#ef626e"/>
   <path d="M68 116h220M68 131h144" stroke="#d5deed" stroke-width="2"/>

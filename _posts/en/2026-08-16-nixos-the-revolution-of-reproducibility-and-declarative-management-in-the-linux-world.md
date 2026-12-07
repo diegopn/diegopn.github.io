@@ -7,11 +7,11 @@ lang: en-US
 permalink: /en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/
 categories: [linux, nixos, devops]
 tags: [nixos, reproducibility, declarative, linux, devops]
-image: "https://diegopndev.wordpress.com/wp-content/uploads/2026/08/capa-artigo-nix-os.png"
-image_alt: "Cover image for the article about NixOS"
-featured_image: /assets/images/nixos-system-flow-en.svg
-featured_image_alt: "A declarative configuration is evaluated and built into isolated Nix store paths, forming an active system generation that can be rolled back."
-featured_image_caption: "A system configuration describes the desired state; Nix builds a generation that can be activated and rolled back."
+image: "/assets/images/blog-cover-nixos-reproducibility.jpg"
+image_alt: "Editorial illustration of a compact computer and reproducible configuration layers representing NixOS system generations."
+featured_image: "/assets/images/blog-cover-nixos-reproducibility.jpg"
+featured_image_alt: "Editorial illustration of a compact computer and reproducible configuration layers representing NixOS system generations."
+featured_image_caption: "A declarative configuration describes the system state; rebuildable generations make changes more predictable."
 translations:
   pt: /blog/nixos-reprodutibilidade/
   en: /en/blog/nixos-the-revolution-of-reproducibility-and-declarative-management-in-the-linux-world/
@@ -32,6 +32,7 @@ toc:
   - id: sources
     label: Sources
 translation_url: /blog/nixos-reprodutibilidade/
+featured_image_style: "cover"
 ---
 
 NixOS emerges as a compelling proposal for anyone who is tired of relying on imperative configurations, fragile environments, and machines that “work on my computer.” In an ecosystem where productivity is often shaped by scripts, apt-get commands, conflicting packages, and manual adjustments, NixOS offers a different vision: systems configured in a declarative and reproducible way.

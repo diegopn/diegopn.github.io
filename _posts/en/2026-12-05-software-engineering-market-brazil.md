@@ -8,11 +8,11 @@ lang: en-US
 permalink: /en/blog/software-engineering-market-brazil/
 categories: [software-engineering]
 tags: [software engineering market Brazil, technology jobs Brazil, ICT, careers]
-image: /assets/images/mercado-engenharia-software-brasil-featured-en.svg
-featured_image: /assets/images/mercado-engenharia-software-brasil-featured-en.svg
-featured_image_alt: "Formal employment in ICT companies in Brazil: 1,184,140 links in 2023, 1,217,068 in 2024, and 1,239,078 in 2025."
-featured_image_caption: "Formal employment increased in both years shown. These are employment links, not unique workers or open vacancies."
-featured_image_style: contain
+image: "/assets/images/blog-cover-brazil-tech-market.jpg"
+featured_image: "/assets/images/blog-cover-brazil-tech-market.jpg"
+featured_image_alt: "Editorial illustration of technology professionals collaborating in a Brazilian city."
+featured_image_caption: "Digital work spans many teams and sectors; the article’s indicators describe different parts of the market."
+featured_image_style: "cover"
 translations:
   pt: /blog/mercado-engenharia-software-brasil/
   en: /en/blog/software-engineering-market-brazil/
@@ -39,6 +39,7 @@ toc:
 schema_kind: blog_post
 schema_headline: "Software engineering in Brazil: what the market data shows"
 sitemap: true
+image_alt: "Editorial illustration of technology professionals collaborating in a Brazilian city."
 ---
 
 <p class="blog-opening">“How is the software engineering market in Brazil?” sounds like a question with one answer: a market value, a salary, or a count of vacancies. Each number describes a different part of the economy. Reading them together is useful only when we keep their definitions and limits visible.</p>

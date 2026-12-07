@@ -266,7 +266,8 @@
       "Rust",
       "GTK",
       "Libadwaita"
-    ]
+    ],
+    "section_id": "section-2"
   },
   "bellbird": {
     "screenshots": [
@@ -293,19 +294,26 @@
       "Rust",
       "GTK",
       "Libadwaita"
-    ]
+    ],
+    "section_id": "section-2"
   },
   "potoo": {
-    "technology_context": {
-      "pt": "Rust sustenta o núcleo da aplicação; GTK e Relm4 estruturam a interface desktop. As integrações com interpretadores ficam em projetos separados, o que mantém explícitas as diferenças entre dialetos e facilita evoluir cada implementação.",
-      "en": "Rust supports the application core, while GTK and Relm4 shape the desktop interface. Interpreter integrations remain separate projects, keeping dialect differences explicit and allowing each implementation to evolve independently.",
-      "es": "Rust sostiene el núcleo de la aplicación, mientras GTK y Relm4 estructuran la interfaz de escritorio. Las integraciones con intérpretes permanecen en proyectos separados, lo que mantiene explícitas las diferencias entre dialectos y permite evolucionar cada implementación por separado."
-    },
-    "technologies": [
-      "Rust",
-      "GTK",
-      "Relm4"
-    ]
+    "diagrams": [
+      {
+        "src": "/assets/images/potoo-flow.svg",
+        "alt": {
+          "pt": "Diagrama do fluxo do Potoo: programa, interpretador da linguagem e resultado da execução.",
+          "en": "Diagram of the Potoo flow: program, language interpreter, and execution result.",
+          "es": "Diagrama del flujo de Potoo: programa, intérprete del lenguaje y resultado de la ejecución."
+        },
+        "caption": {
+          "pt": "Diagrama do fluxo de execução; a ilustração não é uma captura da interface.",
+          "en": "Diagram of the execution flow; this illustration is not an interface screenshot.",
+          "es": "Diagrama del flujo de ejecución; la ilustración no es una captura de la interfaz."
+        }
+      }
+    ],
+    "section_id": "section-3"
   },
   "inteli": {
     "technology_context": {

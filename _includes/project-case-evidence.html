@@ -4,34 +4,29 @@
   {% assign case_id = case_path[1] %}
 {% endif %}
 {% assign evidence = site.data.project_case_evidence[case_id] %}
+{% assign evidence_section = evidence.section_id | default: "section-2" %}
 {% assign lang = page.lang | default: "pt-BR" %}
 {% assign locale = "pt" %}
+{% assign evidence_label = "Evidências visuais do projeto" %}
 {% case lang %}
-  {% when "en-US" %}
-    {% assign locale = "en" %}
-    {% assign screenshot_kicker = "REAL INTERFACE CAPTURES" %}
-    {% assign screenshot_title = "Screens from the application" %}
-  {% when "es-ES" %}
-    {% assign locale = "es" %}
-    {% assign screenshot_kicker = "CAPTURAS REALES DE LA INTERFAZ" %}
-    {% assign screenshot_title = "Pantallas de la aplicación" %}
-  {% else %}
-    {% assign screenshot_kicker = "CAPTURAS REAIS DA INTERFACE" %}
-    {% assign screenshot_title = "Telas do aplicativo" %}
+  {% when "en-US" %}{% assign locale = "en" %}{% assign evidence_label = "Project visuals" %}
+  {% when "es-ES" %}{% assign locale = "es" %}{% assign evidence_label = "Evidencia visual del proyecto" %}
 {% endcase %}
-{% if evidence.screenshots and evidence.screenshots.size > 0 %}
-  <section class="case-screenshots container" aria-labelledby="case-screenshots-title">
-    <header class="case-screenshots-heading">
-      <p class="section-index">{{ screenshot_kicker | escape }}</p>
-      <h2 id="case-screenshots-title">{{ screenshot_title | escape }}</h2>
-    </header>
-    <div class="case-screenshot-grid">
+{% if evidence_section == include.section_id %}
+  {% if evidence.screenshots and evidence.screenshots.size > 0 or evidence.diagrams and evidence.diagrams.size > 0 %}
+    <div class="case-inline-media" role="group" aria-label="{{ evidence_label | escape }}">
       {% for screenshot in evidence.screenshots %}
-        <figure class="case-screenshot">
+        <figure class="case-inline-figure">
           <img src="{{ screenshot.src | relative_url }}" alt="{{ screenshot.alt[locale] | escape }}" loading="lazy">
           <figcaption>{{ screenshot.caption[locale] | escape }}</figcaption>
         </figure>
       {% endfor %}
+      {% for diagram in evidence.diagrams %}
+        <figure class="case-inline-figure case-inline-figure--diagram">
+          <img src="{{ diagram.src | relative_url }}" alt="{{ diagram.alt[locale] | escape }}" loading="lazy">
+          <figcaption>{{ diagram.caption[locale] | escape }}</figcaption>
+        </figure>
+      {% endfor %}
     </div>
-  </section>
+  {% endif %}
 {% endif %}
