@@ -1,3 +1,36 @@
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/assets/fonts/literata-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/assets/fonts/literata-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
 :root {
   color-scheme: light;
   --white: #ffffff;
@@ -49,12 +82,65 @@ body {
   margin: 0; background: var(--page-bg); color: var(--ink);
   font: 400 16px/1.65 var(--sans); text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased;
 }
-img { display: block; max-width: 100%; }
+img,
+picture { display: block; max-width: 100%; }
+.back-to-top {
+  --scroll-progress: 0deg;
+  position: fixed;
+  z-index: 1200;
+  right: clamp(16px, 2.4vw, 32px);
+  bottom: clamp(16px, 2.4vw, 32px);
+  display: grid;
+  width: 60px;
+  height: 60px;
+  place-items: center;
+  padding: 4px;
+  border: 0;
+  border-radius: 50%;
+  background: conic-gradient(var(--riso-cobalt) 0deg var(--scroll-progress), var(--riso-line) var(--scroll-progress) 360deg);
+  color: var(--riso-cobalt-deep);
+  box-shadow: 0 4px 18px rgb(17 17 17 / 16%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
+  cursor: pointer;
+}
+.back-to-top::before {
+  position: absolute;
+  inset: 4px;
+  border: 1px solid var(--riso-line);
+  border-radius: inherit;
+  background: var(--riso-paper);
+  content: "";
+  transition: background-color .18s ease, border-color .18s ease;
+}
+.back-to-top svg {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+  transition: color .18s ease, transform .18s ease;
+}
+.back-to-top.is-visible { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0); }
+.back-to-top:hover::before { border-color: var(--riso-cobalt); background: var(--riso-cobalt); }
+.back-to-top:hover svg { color: #fff; transform: translateY(-2px); }
+.back-to-top:focus-visible { outline: 3px solid var(--riso-coral); outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  .back-to-top,
+  .back-to-top::before,
+  .back-to-top svg { transition: none; }
+}
 a { color: var(--petrol); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { color: var(--petrol-dark); }
 button, summary { font: inherit; }
 button, a, summary { -webkit-tap-highlight-color: transparent; }
-:focus-visible { outline: var(--focus); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--petrol); outline-offset: 3px; }
 h1, h2, h3, p, figure { margin-top: 0; }
 h1, h2, h3 { color: var(--ink); font-family: var(--display); font-weight: 500; letter-spacing: -.025em; line-height: 1.13; text-wrap: pretty; }
 h1 { font-size: clamp(2.35rem, 5.2vw, 3.5rem); }
@@ -687,7 +773,7 @@ h3 { font-size: clamp(1.3rem, 2.2vw, 1.65rem); }
 /* Selected homepage opening: portrait first on mobile, split editorial layout on desktop. */
 .home-hero { padding-block: 0; background: var(--surface-teal); --home-hero-text-measure: 44rem; }
 .home-hero-grid { width: 100%; max-width: none; grid-template-columns: minmax(0, 1fr); align-items: stretch; gap: 0; }
-.home-portrait { min-width: 0; min-height: 0; height: clamp(280px, 72vw, 360px); margin: 0; overflow: hidden; background-color: var(--portrait-placeholder); background-image: url("/assets/images/diego-professional-portrait-natural.png"); background-position: center; background-size: cover; background-repeat: no-repeat; }
+.home-portrait { min-width: 0; min-height: 0; height: clamp(280px, 72vw, 360px); margin: 0; overflow: hidden; background-color: var(--portrait-placeholder); }
 .home-hero-copy { width: 100%; max-width: 760px; margin-inline: auto; padding: 25px var(--gutter) 30px; }
 .home-hero h1 { margin: 12px 0 15px; font-size: clamp(2rem, 8.5vw, 2.25rem); line-height: 1.12; }
 .home-hero .lead { margin-bottom: 22px; font-size: 16px; }
@@ -1632,12 +1718,13 @@ body.home-story-v2 .home-v2-contact h2 { max-width: 18ch; margin-bottom: 13px; c
 body.home-story-v2 .home-v2-contact-main > p:not(.section-index) { max-width: 48ch; margin: 0 0 17px; color: #F2F3FF; }
 body.home-story-v2 .home-v2-contact .button-primary { background: var(--riso-coral-action); color: #FFFFFF; }
 body.home-story-v2 .home-v2-contact .button-primary:hover { border-color: #FFFFFF; background: #FFFFFF; color: var(--riso-cobalt); }
-body.home-story-v2 .home-v2-contact-email { display: none; }
-body.home-story-v2 .home-v2-contact-links { display: flex; flex-wrap: wrap; grid-column: 1 / -1; gap: 9px 20px; margin-top: 5px; padding-top: 12px; border-top: 1px solid rgb(255 255 255 / .4); }
+body.home-story-v2 .home-v2-contact-email { display: flex; min-width: 0; flex-direction: column; gap: 7px; padding-top: 19px; border-top: 1px solid rgb(255 255 255 / .4); }
+body.home-story-v2 .home-v2-contact-links { display: flex; flex-wrap: wrap; gap: 9px 20px; margin-top: 2px; }
 body.home-story-v2 .home-v2-contact-links a { color: #FFFFFF; font-size: 13px; font-weight: 600; text-decoration: none; text-underline-offset: 3px; }
 body.home-story-v2 .home-v2-contact-links a:hover { color: #E5DEFF; text-decoration: underline; }
 
 body.home-story-v2 .home-v2-contact-email > span { color: #E5DEFF; font-size: 10px; font-weight: 700; letter-spacing: .1em; line-height: 1.4; text-transform: uppercase; }
+body.home-story-v2 .home-v2-contact-email > .home-v2-contact-social-label { margin-top: 12px; }
 body.home-story-v2 .home-v2-contact-email > a { color: #FFFFFF; font: 500 clamp(1.45rem, 2.3vw, 2rem)/1.3 var(--display); text-decoration-thickness: 1px; text-underline-offset: 4px; overflow-wrap: anywhere; }
 body.home-story-v2 .home-v2-contact-email > a span { color: #E5DEFF; font-family: var(--sans); font-size: .8em; }
 html[data-theme="dark"] body.home-story-v2 .home-v2-research { background: var(--riso-wash); box-shadow: 0 0 0 100vmax var(--riso-wash); }
@@ -1672,9 +1759,8 @@ html[data-theme="dark"] body.home-story-v2 .home-v2-research { background: var(-
   body.home-story-v2 .home-v2-reading > .text-link { justify-self: end; }
   body.home-story-v2 .home-v2-contact-grid { align-items: start; }
   body.home-story-v2 .home-v2-contact { padding-block: 62px; }
-  body.home-story-v2 .home-v2-contact-email { display: flex; min-width: 0; min-height: 150px; flex-direction: column; justify-content: center; gap: 7px; grid-column: 2; grid-row: 1; padding-left: clamp(20px, 3vw, 38px); border-left: 1px solid rgb(255 255 255 / .45); }
+  body.home-story-v2 .home-v2-contact-email { min-height: 150px; justify-content: center; grid-column: 2; grid-row: 1; padding-top: 0; padding-left: clamp(20px, 3vw, 38px); border-top: 0; border-left: 1px solid rgb(255 255 255 / .45); }
   body.home-story-v2 .home-v2-contact-main { grid-column: 1; grid-row: 1; }
-  body.home-story-v2 .home-v2-contact-links { grid-row: 2; }
 }
 @media (prefers-reduced-motion: reduce) {
   body.home-story-v2 .home-v2-flow-node,

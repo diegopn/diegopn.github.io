@@ -318,7 +318,9 @@
           "pt": "Captura da interface durante a edição e a conferência do PDF compilado.",
           "en": "Interface screenshot during editing and review of the compiled PDF.",
           "es": "Captura de la interfaz durante la edición y revisión del PDF compilado."
-        }
+        },
+        "width": 1920,
+        "height": 996
       },
       {
         "src": "/assets/images/ovenbird-references-list.png",
@@ -331,7 +333,9 @@
           "pt": "Captura da biblioteca local de referências, com busca, filtros e dados bibliográficos.",
           "en": "Screenshot of the local reference library with search, filters, and bibliographic details.",
           "es": "Captura de la biblioteca local de referencias, con búsqueda, filtros y datos bibliográficos."
-        }
+        },
+        "width": 1920,
+        "height": 996
       }
     ],
     "technology_context": {
@@ -362,7 +366,9 @@
           "pt": "Captura real da interface: seleção do estilo bibliográfico aplicado à conversão.",
           "en": "Actual interface screenshot: selecting the bibliography style used in the conversion.",
           "es": "Captura real de la interfaz: selección del estilo bibliográfico para la conversión."
-        }
+        },
+        "width": 1920,
+        "height": 998
       }
     ],
     "technology_context": {
@@ -393,7 +399,9 @@
           "pt": "Diagrama do fluxo de execução; a ilustração não é uma captura da interface.",
           "en": "Diagram of the execution flow; this illustration is not an interface screenshot.",
           "es": "Diagrama del flujo de ejecución; la ilustración no es una captura de la interfaz."
-        }
+        },
+        "width": 900,
+        "height": 560
       }
     ],
     "section_id": "section-3",

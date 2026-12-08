@@ -44,6 +44,10 @@ schema_kind: blog_post
 schema_headline: "¿Qué hace un ingeniero de software? El trabajo más allá del código"
 sitemap: true
 image_alt: "Ilustración editorial de una profesional de software que conecta necesidades, decisiones del sistema y validación de un producto."
+featured_image_width: 1200
+featured_image_height: 676
+date_created: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 <p class="blog-opening">Un ingeniero de software hace más que escribir código. Aplica criterio técnico para construir, operar y evolucionar sistemas alrededor de una necesidad real, de las personas que los usan y de las condiciones que deben soportar.</p>

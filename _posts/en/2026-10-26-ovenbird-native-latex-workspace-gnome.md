@@ -33,6 +33,10 @@ toc:
     label: Who Ovenbird is for
   - id: project
     label: Explore the project
+featured_image_width: 896
+featured_image_height: 896
+date_created: 2026-10-26
+last_modified_at: 2026-12-08
 ---
 
 Writing in LaTeX involves more than editing a `.tex` file. A writer also organizes project files, manages references, compiles the document, and checks the resulting PDF. Ovenbird brings those tasks together in a native GNOME application while keeping documents as ordinary files and the BibTeX library on the computer.

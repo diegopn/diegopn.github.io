@@ -40,6 +40,10 @@ schema_kind: blog_post
 schema_headline: "Ingeniería de software en Brasil: qué muestran los datos del mercado"
 sitemap: true
 image_alt: "Ilustración editorial de profesionales de tecnología que colaboran en una ciudad brasileña."
+featured_image_width: 1200
+featured_image_height: 676
+date_created: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 <p class="blog-opening">“¿Cómo está el mercado de ingeniería de software en Brasil?” parece una pregunta con una respuesta: el valor de la industria, un salario o una cifra de vacantes. Cada número describe una parte distinta de la economía. Combinarlos es útil solo si mantenemos visibles sus definiciones y límites.</p>

@@ -44,6 +44,10 @@ schema_kind: blog_post
 schema_headline: "What does a software engineer do? Work beyond code"
 sitemap: true
 image_alt: "Editorial illustration of a software professional connecting user needs, system decisions, and product verification."
+featured_image_width: 1200
+featured_image_height: 676
+date_created: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 <p class="blog-opening">A software engineer does more than write code. The work applies technical judgment to build, operate, and evolve systems around a real need, the people who use them, and the conditions they must handle.</p>

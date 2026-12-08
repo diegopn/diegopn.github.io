@@ -32,6 +32,8 @@ schema_kind: blog_post
 schema_headline: "NixOS, reprodutibilidade e gestão declarativa"
 sitemap: true
 image_alt: "Ilustração editorial de um computador compacto e camadas de configuração reproduzíveis, que representam as gerações do NixOS."
+date_created: 2026-08-16
+last_modified_at: 2026-12-08
 ---
 <p class="blog-opening">NixOS não começou como uma coleção de opções de sistema. Sua história começa numa pergunta sobre implantação de software: como tornar dependências e atualizações previsíveis quando máquinas acumulam estado? A resposta foi evoluindo do gerenciador Nix para uma distribuição Linux cuja configuração completa pode ser descrita e reconstruída.</p>
       <h2 id="origem">A pergunta sobre implantação</h2>
@@ -40,7 +42,7 @@ image_alt: "Ilustração editorial de um computador compacto e camadas de config
       <p>Essa pesquisa sobre Nix começou na Universidade de Utrecht por volta de 2003. Os textos iniciais discutiam como identificar componentes e dependências de forma mais segura; a ideia do NixOS ampliou esse raciocínio para a configuração do sistema operacional inteiro. O marco de 2003 descreve o começo do projeto Nix, não o lançamento inicial da distribuição.</p>
       <h2 id="historia">Marcos na história do Nix e do NixOS</h2>
       <p>A evolução pode ser lida como uma mudança de escala: da implantação de componentes para a descrição do sistema completo e, depois, para uma organização comunitária que mantém a infraestrutura do projeto.</p>
-      <figure class="blog-figure"><img src="/assets/images/nixos-history.svg" alt="Linha do tempo ilustrada com os marcos de 2003, 2004, 2008, 2013 e 2015 na evolução de Nix e NixOS." loading="lazy"><figcaption>Os marcos registram a passagem de pesquisa sobre implantação para uma distribuição e seu ecossistema.</figcaption></figure>
+      <figure class="blog-figure"><img src="/assets/images/nixos-history.svg" width="960" height="250" alt="Linha do tempo ilustrada com os marcos de 2003, 2004, 2008, 2013 e 2015 na evolução de Nix e NixOS." loading="lazy" decoding="async"><figcaption>Os marcos registram a passagem de pesquisa sobre implantação para uma distribuição e seu ecossistema.</figcaption></figure>
       <ol class="blog-history">
         <li><time datetime="2003">2003</time><div><h3>Pesquisa sobre construção e implantação</h3><p>Nix aparece como tema de pesquisa na Universidade de Utrecht, explorando como integrar construção e implantação de software. <a href="https://nixos.org/research/" target="_blank" rel="noreferrer">A coleção de publicações do projeto</a> registra esse começo.</p></div></li>
         <li><time datetime="2004">2004</time><div><h3>Dependências e caminhos identificáveis</h3><p>O artigo <a href="https://nixos.org/~eelco/pubs/nspfssd-lisa2004-final.pdf" target="_blank" rel="noreferrer">Nix: A Safe and Policy-Free System for Software Deployment</a> descreve um modelo de implantação que calcula caminhos únicos a partir dos componentes e suas entradas.</p></div></li>

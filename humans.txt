@@ -1,0 +1,14 @@
+/* TEAM */
+Name: Diego Pereira do Nascimento
+Role: Site owner and maintainer; Software Engineer
+Contact: mailto:diego@teologico.club
+Location: Assis, Brazil
+LinkedIn: https://www.linkedin.com/in/diegopn/
+GitHub: https://github.com/diegopn
+ORCID: https://orcid.org/0009-0008-6487-9890
+Lattes: https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344
+
+/* SITE */
+Last update: 2026/12/08
+Languages: Portuguese (Brazil), English, Spanish
+Standards: HTML5, CSS, JavaScript, Schema.org JSON-LD

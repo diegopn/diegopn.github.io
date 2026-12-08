@@ -3,6 +3,8 @@ name: Diego Pereira do Nascimento
 description: Engenharia de Software aplicada a produtos digitais, aplicações desktop e pesquisa.
 url: "https://diegopn.github.io"
 permalink: pretty
+include:
+  - .well-known
 defaults:
   - scope:
       path: "projetos"

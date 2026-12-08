@@ -35,9 +35,11 @@ toc:
 schema_kind: blog_post
 schema_headline: "Bellbird: converter documentos para LaTeX no GNOME"
 sitemap: true
+date_created: 2026-10-26
+last_modified_at: 2026-12-08
 ---
 <p class="blog-opening">Mudar um texto de Word ou OpenDocument para LaTeX costuma significar recriar títulos, listas e parágrafos à mão. Esse trabalho consome tempo antes mesmo de começar a revisão. O Bellbird foi criado para automatizar parte dessa passagem e entregar um arquivo-fonte que continua visível e editável.</p>
-      <figure class="blog-figure"><img src="/assets/images/bellbird-editor.png" alt="Janela do Bellbird exibindo um documento aberto, aviso sobre imagens omitidas e código LaTeX com linhas numeradas." fetchpriority="high"><figcaption>A saída aparece como fonte LaTeX, com o formato escolhido e os limites relevantes à vista.</figcaption></figure>
+      <figure class="blog-figure"><picture>{% include responsive-picture-sources.html avif="/assets/images/bellbird-editor.avif" webp="/assets/images/bellbird-editor.webp" src="/assets/images/bellbird-editor.png" width=1920 sizes="(min-width: 1200px) 800px, 100vw" %}<img src="/assets/images/bellbird-editor.png" width="1920" height="994" alt="Janela do Bellbird exibindo um documento aberto, aviso sobre imagens omitidas e código LaTeX com linhas numeradas." fetchpriority="high" decoding="async"></picture><figcaption>A saída aparece como fonte LaTeX, com o formato escolhido e os limites relevantes à vista.</figcaption></figure>
       <h2 id="pergunta">O problema não é só trocar a extensão</h2>
       <p>Um documento criado em um editor de escritório já contém uma organização: títulos, parágrafos, listas, tabelas e, às vezes, imagens e outros anexos. Para continuar em LaTeX, é preciso representar essas estruturas usando comandos e ambientes compatíveis com uma classe de documento.</p>
       <p>Fazer a tradução manualmente pode ser a escolha certa para um texto pequeno. Em documentos maiores, porém, reconstruir cada parte aumenta o trabalho mecânico e as chances de esquecer um título, alterar uma lista ou perder a hierarquia do original.</p>
@@ -55,7 +57,7 @@ sitemap: true
       <h2 id="formatos">Formatos de entrada e modelos</h2>
       <p>O projeto informa suporte a 12 formatos de entrada, incluindo DOCX, ODT, EPUB, HTML, Markdown, Org, reStructuredText, LaTeX e texto simples. O conjunto atende a documentos de escritório e a formatos usados por quem já escreve com ferramentas de texto.</p>
       <p>Para a saída, há modelos de referência para ABNT com abnTeX2, IEEE, ACM, Elsevier e Springer Nature. O menu permite escolher a classe antes de gerar o conteúdo, e a prévia mostra o código correspondente.</p>
-      <figure class="blog-figure"><img src="/assets/images/bellbird-formats.png" alt="Menu aberto do Bellbird com opções de modelos ABNT, IEEE, ACM, Elsevier e Springer Nature." loading="lazy"><figcaption>Os modelos oferecem pontos de partida conhecidos; a escolha depende do destino e das regras atuais.</figcaption></figure>
+      <figure class="blog-figure"><picture>{% include responsive-picture-sources.html avif="/assets/images/bellbird-formats.avif" webp="/assets/images/bellbird-formats.webp" src="/assets/images/bellbird-formats.png" width=1920 sizes="(min-width: 1200px) 800px, 100vw" %}<img src="/assets/images/bellbird-formats.png" width="1920" height="998" alt="Menu aberto do Bellbird com opções de modelos ABNT, IEEE, ACM, Elsevier e Springer Nature." loading="lazy" decoding="async"></picture><figcaption>Os modelos oferecem pontos de partida conhecidos; a escolha depende do destino e das regras atuais.</figcaption></figure>
       <p>O modelo selecionado organiza o documento; não verifica automaticamente as regras de cada disciplina, evento ou periódico. Uma instituição pode exigir configurações, citações ou elementos adicionais que precisam ser incluídos depois.</p>
       <h2 id="resultado">O que a pessoa recebe</h2>
       <p>A saída é um único arquivo <code>.tex</code>, que pode ser exportado ou copiado. O fonte pode ser aberto em um editor LaTeX, alterado manualmente e integrado ao projeto acadêmico que a pessoa já mantém.</p>

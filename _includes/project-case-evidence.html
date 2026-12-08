@@ -17,13 +17,17 @@
     <div class="case-inline-media" role="group" aria-label="{{ evidence_label | escape }}">
       {% for screenshot in evidence.screenshots %}
         <figure class="case-inline-figure">
-          <img src="{{ screenshot.src | relative_url }}" alt="{{ screenshot.alt[locale] | escape }}" loading="lazy">
+          {% assign screenshot_avif = screenshot.src | replace: '.jpg', '.avif' | replace: '.jpeg', '.avif' | replace: '.png', '.avif' %}
+          {% assign screenshot_webp = screenshot.src | replace: '.jpg', '.webp' | replace: '.jpeg', '.webp' | replace: '.png', '.webp' %}
+          <picture>{% if screenshot.src contains '.jpg' or screenshot.src contains '.jpeg' or screenshot.src contains '.png' %}{% include responsive-picture-sources.html avif=screenshot_avif webp=screenshot_webp src=screenshot.src width=screenshot.width sizes="(min-width: 1200px) 70vw, 100vw" %}{% endif %}<img src="{{ screenshot.src | relative_url }}" width="{{ screenshot.width }}" height="{{ screenshot.height }}" alt="{{ screenshot.alt[locale] | escape }}" loading="lazy" decoding="async"></picture>
           <figcaption>{{ screenshot.caption[locale] | escape }}</figcaption>
         </figure>
       {% endfor %}
       {% for diagram in evidence.diagrams %}
         <figure class="case-inline-figure case-inline-figure--diagram">
-          <img src="{{ diagram.src | relative_url }}" alt="{{ diagram.alt[locale] | escape }}" loading="lazy">
+          {% assign diagram_avif = diagram.src | replace: '.jpg', '.avif' | replace: '.jpeg', '.avif' | replace: '.png', '.avif' %}
+          {% assign diagram_webp = diagram.src | replace: '.jpg', '.webp' | replace: '.jpeg', '.webp' | replace: '.png', '.webp' %}
+          <picture>{% if diagram.src contains '.jpg' or diagram.src contains '.jpeg' or diagram.src contains '.png' %}{% include responsive-picture-sources.html avif=diagram_avif webp=diagram_webp src=diagram.src width=diagram.width sizes="(min-width: 1200px) 70vw, 100vw" %}{% endif %}<img src="{{ diagram.src | relative_url }}" width="{{ diagram.width }}" height="{{ diagram.height }}" alt="{{ diagram.alt[locale] | escape }}" loading="lazy" decoding="async"></picture>
           <figcaption>{{ diagram.caption[locale] | escape }}</figcaption>
         </figure>
       {% endfor %}

@@ -16,7 +16,10 @@ layout: site
       </div>
       {% if page.featured_image %}
         <figure class="blog-article-featured{% if page.featured_image_style == 'cover' %} blog-article-featured--cover{% endif %}">
-          <img src="{{ page.featured_image | relative_url }}" alt="{{ page.featured_image_alt | default: page.image_alt | default: page.title | escape }}" fetchpriority="high">
+          {% assign featured_image_avif = page.featured_image | replace: '.jpg', '.avif' | replace: '.jpeg', '.avif' | replace: '.png', '.avif' %}
+          {% assign featured_image_webp = page.featured_image | replace: '.jpg', '.webp' | replace: '.jpeg', '.webp' | replace: '.png', '.webp' %}
+          {% assign featured_image_width = page.featured_image_width | default: 1200 | plus: 0 %}
+          <picture>{% include responsive-picture-sources.html avif=featured_image_avif webp=featured_image_webp src=page.featured_image width=featured_image_width sizes="(min-width: 1200px) 48vw, 100vw" %}<img src="{{ page.featured_image | relative_url }}" width="{{ featured_image_width }}" height="{{ page.featured_image_height }}" alt="{{ page.featured_image_alt | default: page.image_alt | default: page.title | escape }}" fetchpriority="high" decoding="async"></picture>
           {% if page.featured_image_caption %}<figcaption>{{ page.featured_image_caption | escape }}</figcaption>{% endif %}
         </figure>
       {% endif %}
