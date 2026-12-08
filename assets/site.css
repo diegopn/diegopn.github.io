@@ -2349,7 +2349,8 @@ html[data-theme="dark"] body.blog-index-page #conteudo > .blog-intro {
 .blog-intro-visual { width: 100%; max-width: 560px; margin: 0 auto; padding: 9px; border: 1px solid var(--riso-line); background: var(--riso-paper); box-shadow: 5px 5px 0 var(--riso-lilac-line); }
 .blog-intro-visual img { display: block; width: 100%; height: auto; }
 .blog-intro-visual figcaption { padding: 10px 4px 2px; color: var(--riso-muted); font-size: 11px; line-height: 1.45; }
-.blog-catalog { padding-block: clamp(32px, 5vw, 54px) clamp(54px, 8vw, 88px); background: var(--riso-wash); box-shadow: 0 0 0 100vmax var(--riso-wash); }
+.blog-catalog-section { background: var(--riso-wash); }
+.blog-catalog { padding-block: clamp(32px, 5vw, 54px) clamp(54px, 8vw, 88px); }
 .blog-catalog-heading { max-width: 790px; margin-bottom: 27px; }
 .blog-catalog-heading .section-index { margin-bottom: 8px; }
 .blog-catalog-heading h2 { margin: 0 0 9px; font-size: clamp(1.8rem, 3.6vw, 2.45rem); }
