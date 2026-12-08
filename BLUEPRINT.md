@@ -12,7 +12,7 @@ This repository publishes a multilingual personal website with portfolio, resear
 - en/ and es/ contain localized landing and section pages.
 - projetos/ and pesquisa/ contain project and research case pages.
 - assets/ holds styles, scripts, icons, images, and illustrations.
-- .github/ contains publishing and repository automation.
+- .github/ holds repository metadata and funding information.
 
 ## Rendering and localization
 Jekyll builds pages from layouts, includes, front matter, and localized content. Language routes share the theme and navigation while preserving equivalent destinations. Compatibility pages retain selected older URLs.
