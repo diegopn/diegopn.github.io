@@ -16,7 +16,7 @@
   <div class="header-top">
     <div class="container header-inner">
       <a class="brand" href="{{ home_url | relative_url }}" aria-label="Diego Pereira do Nascimento — {{ home_label }}">
-        <img data-brand-mark data-logo-light="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" data-logo-dark="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" src="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" alt="">
+        <picture>{% include responsive-picture-sources.html avif='/assets/images/diego-risograph-home.avif' webp='/assets/images/diego-risograph-home.webp' src='/assets/images/diego-risograph-home.png' width=1090 widths='64,128,256,512' sizes='54px' %}<img data-brand-mark width="1090" height="1090" data-logo-light="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" data-logo-dark="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" src="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" alt="" decoding="async"></picture>
         <span class="brand-copy"><span class="brand-name">Diego Pereira do Nascimento</span><span class="brand-role">{% if lang == 'es-ES' %}Ingeniería de Software{% elsif lang == 'pt-BR' %}Engenharia de Software{% else %}Software Engineering{% endif %}</span></span>
       </a>
       <div class="header-controls">

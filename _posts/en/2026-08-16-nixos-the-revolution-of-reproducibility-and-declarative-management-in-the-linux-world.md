@@ -33,6 +33,10 @@ toc:
     label: Sources
 translation_url: /blog/nixos-reprodutibilidade/
 featured_image_style: "cover"
+featured_image_width: 1200
+featured_image_height: 676
+date_created: 2026-08-16
+last_modified_at: 2026-12-08
 ---
 
 NixOS emerges as a compelling proposal for anyone who is tired of relying on imperative configurations, fragile environments, and machines that “work on my computer.” In an ecosystem where productivity is often shaped by scripts, apt-get commands, conflicting packages, and manual adjustments, NixOS offers a different vision: systems configured in a declarative and reproducible way.

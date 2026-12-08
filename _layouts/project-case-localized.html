@@ -19,7 +19,9 @@ layout: site
         </dl>
       </div>
       <figure class="case-image project-case-image">
-        <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | escape }}" fetchpriority="high">
+        {% assign case_image_avif = project.image | replace: '.jpg', '.avif' | replace: '.jpeg', '.avif' | replace: '.png', '.avif' %}
+        {% assign case_image_webp = project.image | replace: '.jpg', '.webp' | replace: '.jpeg', '.webp' | replace: '.png', '.webp' %}
+        <picture>{% include responsive-picture-sources.html avif=case_image_avif webp=case_image_webp src=project.image width=1200 sizes="(min-width: 1200px) 48vw, 100vw" %}<img src="{{ project.image | relative_url }}" width="1200" height="800" alt="{{ project.image_alt | escape }}" fetchpriority="high" decoding="async"></picture>
       </figure>
     </div>
   </header>

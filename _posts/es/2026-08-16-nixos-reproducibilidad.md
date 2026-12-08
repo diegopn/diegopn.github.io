@@ -32,6 +32,10 @@ toc:
   - id: fuentes
     label: Fuentes
 featured_image_style: "cover"
+featured_image_width: 1200
+featured_image_height: 676
+date_created: 2026-08-16
+last_modified_at: 2026-12-08
 ---
 
 NixOS no empezó como una lista de opciones del sistema. Su historia parte de una pregunta sobre el despliegue de software: ¿cómo mantener predecibles las dependencias y las actualizaciones cuando las máquinas acumulan estado? La respuesta fue evolucionando desde el gestor de paquetes Nix hasta una distribución Linux cuya configuración puede describir y reconstruir el sistema completo.

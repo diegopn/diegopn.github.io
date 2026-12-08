@@ -1,0 +1,37 @@
+# Diego Pereira do Nascimento
+
+> Portfólio de Engenharia de Software, produtos digitais, projetos de código aberto e pesquisa aplicada. Conteúdo disponível em português, inglês e espanhol.
+
+## Páginas principais
+
+- [Página inicial em português](https://diegopn.github.io/): apresentação profissional, projetos e pesquisa.
+- [Página inicial em inglês](https://diegopn.github.io/en/): perfil e portfólio em inglês.
+- [Página inicial em espanhol](https://diegopn.github.io/es/): perfil e portfólio em espanhol.
+- [Currículo](https://diegopn.github.io/curriculo/): experiência, competências, formação e projetos.
+- [Resume](https://diegopn.github.io/en/resume/): currículo em inglês.
+- [Currículum](https://diegopn.github.io/es/curriculum/): currículo em espanhol.
+- [Contato](https://diegopn.github.io/contato/): canais para contato profissional.
+
+## Projetos
+
+- [Projetos em português](https://diegopn.github.io/projetos/): estudos de caso e aplicações desenvolvidas ou apoiadas.
+- [Projects in English](https://diegopn.github.io/en/projects/): project portfolio in English.
+- [Proyectos en español](https://diegopn.github.io/es/proyectos/): portafolio de proyectos en español.
+
+## Pesquisa
+
+- [Pesquisa em português](https://diegopn.github.io/pesquisa/): linhas e projetos de pesquisa aplicada em Engenharia de Software.
+- [Research in English](https://diegopn.github.io/en/research/): applied Software Engineering research.
+- [Investigación en español](https://diegopn.github.io/es/investigacion/): investigación aplicada en Ingeniería de Software.
+
+## Artigos
+
+- [Blog em português](https://diegopn.github.io/blog/): artigos sobre Engenharia de Software, ferramentas, produtos e pesquisa.
+- [Blog in English](https://diegopn.github.io/en/blog/): articles in English.
+- [Blog en español](https://diegopn.github.io/es/blog/): artículos en español.
+
+## Informações do site
+
+- [Mapa do site](https://diegopn.github.io/sitemap.xml): páginas publicadas e artigos.
+- [Perfil ORCID](https://orcid.org/0009-0008-6487-9890): identificador e perfil de pesquisa.
+- [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344): currículo acadêmico.

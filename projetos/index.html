@@ -2,6 +2,7 @@
 layout: null
 title: "Projetos — Diego Pereira do Nascimento"
 description: "Aplicações desktop, sites e plataformas desenvolvidos por Diego Pereira do Nascimento em Engenharia de Software."
+lang: pt-BR
 sitemap: true
 schema_type: CollectionPage
 schema_kind: project_collection
@@ -16,6 +17,8 @@ section_nav:
     label: Sites e plataformas
   - id: pesquisas
     label: Pesquisas
+date_created: 2026-10-12
+last_modified_at: 2026-12-08
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -24,18 +27,16 @@ section_nav:
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff" data-theme-color>
   <script>try{const savedTheme=localStorage.getItem("personal-site-theme");const darkTheme=savedTheme==="dark";document.documentElement.dataset.theme=darkTheme?"dark":"light";document.documentElement.style.colorScheme=darkTheme?"dark":"light";const themeColor=document.querySelector("[data-theme-color]");if(themeColor&&darkTheme)themeColor.content="#171827";}catch{}</script>
-  <meta name="description" content="Aplicações desktop, sites e plataformas desenvolvidos por Diego Pereira do Nascimento em Engenharia de Software.">
-  <title>Projetos — Diego Pereira do Nascimento</title>
   <link rel="icon" data-site-icon data-icon-light="/assets/icons/favicon-boina-risograph.png" data-icon-dark="/assets/icons/favicon-boina-risograph.png" href="/assets/icons/favicon-boina-risograph.png" type="image/png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261208-context-nav-slide">
-<link rel="stylesheet" href="/assets/projects-page.css?v=20261206-dark-theme-contrast">
-  <script src="/assets/site.js?v=20261206-preference-persistence" defer></script>
-  <script src="/assets/project-pagination.js?v=20261206-compact-project-pagination" defer></script>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.min.css?v=20261208-responsive-images">
+<link rel="stylesheet" href="/assets/projects-page.min.css?v=20261208-minified">
+  <script src="/assets/site.min.js?v=20261208-minified" defer></script>
+  <script src="/assets/project-pagination.min.js?v=20261208-minified" defer></script>
   {% include analytics.html %}
-  {% include social-meta.html %}
+  {% include meta-tags.html %}
+  {% include structured-data.html %}
   <link rel="alternate" hreflang="pt-BR" href="https://diegopn.github.io/projetos/"><link rel="alternate" hreflang="en" href="https://diegopn.github.io/en/projects/"><link rel="alternate" hreflang="es" href="https://diegopn.github.io/es/proyectos/"><link rel="alternate" hreflang="x-default" href="https://diegopn.github.io/projetos/">
 </head>
 <body class="interior-page projects-page">
@@ -70,15 +71,15 @@ section_nav:
     </header>
     <div class="project-index-list" aria-label="Aplicações">
       <a class="project-index-row" href="/projetos/potoo/">
-        <span class="project-index-name"><img src="/assets/icons/potoo.svg" alt=""><span><small>Aprender programação</small><strong>Potoo IDE</strong></span></span>
+        <span class="project-index-name"><img src="/assets/icons/potoo.svg" width="96" height="96" alt=""><span><small>Aprender programação</small><strong>Potoo IDE</strong></span></span>
         <span class="project-index-summary">IDE desktop e interpretadores para linguagens educacionais, com cada dialeto tratado pelas próprias regras.</span>
       </a>
       <a class="project-index-row" href="/projetos/ovenbird/">
-        <span class="project-index-name"><img src="/assets/icons/ovenbird.svg" alt=""><span><small>Escrita acadêmica</small><strong>Ovenbird</strong></span></span>
+        <span class="project-index-name"><img src="/assets/icons/ovenbird.svg" width="128" height="128" alt=""><span><small>Escrita acadêmica</small><strong>Ovenbird</strong></span></span>
         <span class="project-index-summary">Ambiente nativo para editar LaTeX, organizar referências, compilar documentos e conferir o PDF.</span>
       </a>
       <a class="project-index-row" href="/projetos/bellbird/">
-        <span class="project-index-name"><img src="/assets/icons/bellbird.svg" alt=""><span><small>Conversão de documentos</small><strong>Bellbird</strong></span></span>
+        <span class="project-index-name"><img src="/assets/icons/bellbird.svg" width="512" height="512" alt=""><span><small>Conversão de documentos</small><strong>Bellbird</strong></span></span>
         <span class="project-index-summary">Aplicativo local que converte documentos em uma saída LaTeX editável e pronta para revisão.</span>
       </a>
     </div>

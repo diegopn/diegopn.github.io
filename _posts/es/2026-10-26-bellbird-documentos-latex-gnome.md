@@ -30,6 +30,10 @@ toc:
     label: A quién puede ayudar
   - id: proyecto
     label: Conoce el proyecto
+featured_image_width: 896
+featured_image_height: 896
+date_created: 2026-10-26
+last_modified_at: 2026-12-08
 ---
 
 Bellbird convierte documentos existentes en un punto de partida estructurado para trabajar con LaTeX. Es una aplicación integrada con GNOME que procesa archivos localmente, sin cuenta ni conexión a Internet para realizar la conversión.

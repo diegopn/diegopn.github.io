@@ -40,6 +40,10 @@ schema_kind: blog_post
 schema_headline: "Software engineering in Brazil: what the market data shows"
 sitemap: true
 image_alt: "Editorial illustration of technology professionals collaborating in a Brazilian city."
+featured_image_width: 1200
+featured_image_height: 676
+date_created: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 <p class="blog-opening">“How is the software engineering market in Brazil?” sounds like a question with one answer: a market value, a salary, or a count of vacancies. Each number describes a different part of the economy. Reading them together is useful only when we keep their definitions and limits visible.</p>

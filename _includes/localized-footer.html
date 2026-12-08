@@ -18,7 +18,7 @@
     <div class="footer-main">
       <div class="footer-note">
         <a class="footer-brand" href="{{ home_url | relative_url }}" aria-label="Diego Pereira do Nascimento">
-          <img data-brand-mark data-logo-light="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" data-logo-dark="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" src="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" alt="">
+          <picture>{% include responsive-picture-sources.html avif='/assets/images/diego-risograph-home.avif' webp='/assets/images/diego-risograph-home.webp' src='/assets/images/diego-risograph-home.png' width=1090 widths='64,128,256,512' sizes='54px' %}<img data-brand-mark width="1090" height="1090" data-logo-light="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" data-logo-dark="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" src="{{ '/assets/images/diego-risograph-home.png' | relative_url }}" alt="" loading="lazy" decoding="async"></picture>
           <span><strong>Diego Pereira do Nascimento</strong><small>{{ degree }}</small></span>
         </a>
         <p>{{ tagline }}</p>
@@ -45,3 +45,8 @@
     <div class="footer-bottom"><p>© <span data-year>2026</span> Diego Pereira do Nascimento</p><p>{{ degree }}</p></div>
   </div>
 </footer>
+{% assign back_to_top_label = 'Back to top' %}
+{% if lang == 'es-ES' %}{% assign back_to_top_label = 'Volver arriba' %}{% elsif lang == 'pt-BR' %}{% assign back_to_top_label = 'Voltar ao topo' %}{% endif %}
+<button class="back-to-top" type="button" data-back-to-top aria-label="{{ back_to_top_label }}" title="{{ back_to_top_label }}" tabindex="-1">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+</button>

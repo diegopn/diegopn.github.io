@@ -2,6 +2,7 @@
 layout: null
 title: "Diego Pereira do Nascimento — Engenharia de Software"
 description: "Diego Pereira do Nascimento apresenta sua trajetória em Engenharia de Software, aplicações abertas, decisões técnicas e pesquisa aplicada."
+lang: pt-BR
 sitemap: true
 schema_type: ProfilePage
 schema_kind: profile
@@ -22,6 +23,8 @@ section_nav:
     label: Artigos
   - id: contato
     label: Contato
+date_created: 2026-10-12
+last_modified_at: 2026-12-08
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -30,16 +33,15 @@ section_nav:
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff" data-theme-color>
   <script>try{const savedTheme=localStorage.getItem("personal-site-theme");const darkTheme=savedTheme==="dark";document.documentElement.dataset.theme=darkTheme?"dark":"light";document.documentElement.style.colorScheme=darkTheme?"dark":"light";const themeColor=document.querySelector("[data-theme-color]");if(themeColor&&darkTheme)themeColor.content="#171827";}catch{}</script>
-  <meta name="description" content="Diego Pereira do Nascimento apresenta sua trajetória em Engenharia de Software, aplicações abertas, decisões técnicas e pesquisa aplicada.">
-  <title>Diego Pereira do Nascimento — Engenharia de Software</title>
+
   <link rel="icon" data-site-icon data-icon-light="/assets/icons/favicon-boina-risograph.png" data-icon-dark="/assets/icons/favicon-boina-risograph.png" href="/assets/icons/favicon-boina-risograph.png" type="image/png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/site.css?v=20261208-context-nav-slide">
-  <script src="/assets/site.js?v=20261206-preference-persistence" defer></script>
+    <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.min.css?v=20261208-responsive-images">
+  <script src="/assets/site.min.js?v=20261208-minified" defer></script>
   {% include analytics.html %}
-  {% include social-meta.html %}
+  {% include meta-tags.html %}
+  {% include structured-data.html %}
   <link rel="alternate" hreflang="pt-BR" href="https://diegopn.github.io/"><link rel="alternate" hreflang="en" href="https://diegopn.github.io/en/"><link rel="alternate" hreflang="es" href="https://diegopn.github.io/es/"><link rel="alternate" hreflang="x-default" href="https://diegopn.github.io/">
 </head>
 <body class="home-page home-story-v2">
@@ -51,7 +53,7 @@ section_nav:
     <section class="home-hero">
       <div class="home-hero-grid">
         <figure class="home-portrait">
-          <img src="/assets/images/diego-risograph-home-transparent.png" alt="Retrato de Diego em estilo risográfico, com boina, óculos e camiseta azul, diante de formas circulares em coral, azul e lilás." fetchpriority="high">
+          <picture>{% include responsive-picture-sources.html avif='/assets/images/diego-risograph-home-transparent.avif' webp='/assets/images/diego-risograph-home-transparent.webp' src='/assets/images/diego-risograph-home-transparent.png' width=1090 widths='480,800' sizes='(min-width: 1200px) 38vw, (min-width: 700px) 45vw, 100vw' %}<img src="/assets/images/diego-risograph-home-transparent.png" width="1090" height="1090" alt="Retrato de Diego em estilo risográfico, com boina, óculos e camiseta azul, diante de formas circulares em coral, azul e lilás." fetchpriority="high" decoding="async"></picture>
         </figure>
         <div class="home-hero-copy">
           <p class="eyebrow">Engenharia de Software · Pesquisa aplicada</p>
@@ -145,7 +147,7 @@ section_nav:
         <div class="home-v2-highlights-grid">
           <article class="home-v2-highlight-card home-v2-highlight-card--potoo">
             <div class="home-v2-highlight-meta"><span>01</span><span>Aplicação desktop · Educação</span></div>
-            <div class="home-v2-highlight-brand"><img src="/assets/icons/potoo.svg" alt=""><h3>Potoo IDE</h3></div>
+            <div class="home-v2-highlight-brand"><img src="/assets/icons/potoo.svg" width="96" height="96" alt="" loading="lazy" decoding="async"><h3>Potoo IDE</h3></div>
             <p>Uma IDE para explorar linguagens de programação e pseudolinguagens educacionais, cada uma com suas próprias regras.</p>
             <a href="https://diegopn.github.io/potoo-site/" target="_blank" rel="noreferrer">Visitar o site <span aria-hidden="true">↗</span></a>
           </article>
@@ -157,7 +159,7 @@ section_nav:
           </article>
           <article class="home-v2-highlight-card home-v2-highlight-card--inteli">
             <div class="home-v2-highlight-meta"><span>03</span><span>Site institucional · Educação</span></div>
-            <div class="home-v2-highlight-brand home-v2-highlight-brand--inteli"><img class="home-v2-highlight-logo-inteli" src="/assets/logos/clients/inteli.svg" alt="Inteli"><h3>Instituto de Tecnologia e Liderança</h3></div>
+            <div class="home-v2-highlight-brand home-v2-highlight-brand--inteli"><img class="home-v2-highlight-logo-inteli" src="/assets/logos/clients/inteli.svg" width="75" height="41" alt="Inteli" loading="lazy" decoding="async"><h3>Instituto de Tecnologia e Liderança</h3></div>
             <p>Coordenei atividades técnicas em projetos WordPress, com foco em performance e escalabilidade.</p>
             <a href="https://www.inteli.edu.br/" target="_blank" rel="noreferrer">Visitar o site <span aria-hidden="true">↗</span></a>
           </article>
@@ -189,14 +191,14 @@ section_nav:
           <p>Contribuí para projetos de tecnologia, saúde, energia, serviços financeiros, educação e setor público.</p>
         </header>
         <ul class="home-v2-organizations-list" aria-label="Organizações para as quais contribuí em projetos">
-          <li><img class="client-logo client-logo--abbott" src="assets/logos/clients/abbott.svg" alt="Abbott" loading="lazy" decoding="async"></li>
-          <li><img class="client-logo client-logo--ctg" src="assets/logos/clients/ctg-brasil.png" alt="CTG Brasil" loading="lazy" decoding="async"></li>
-          <li><img class="client-logo client-logo--neon" src="assets/logos/clients/neon.svg" alt="Banco Neon" loading="lazy" decoding="async"></li>
-          <li><img class="client-logo client-logo--dpmg" src="assets/logos/clients/defensoria-mg.png" alt="Defensoria Pública de Minas Gerais" loading="lazy" decoding="async"></li>
-          <li><img class="client-logo client-logo--minha-biblioteca" src="assets/logos/clients/minha-biblioteca.webp" alt="Minha Biblioteca" loading="lazy" decoding="async"></li>
-          <li><img class="client-logo client-logo--iugu" src="assets/logos/clients/iugu.svg" alt="iugu" loading="lazy" decoding="async"></li>
-          <li><img class="client-logo client-logo--dootax" src="assets/logos/clients/dootax.svg" alt="Dootax" loading="lazy" decoding="async"></li>
-          <li><img class="client-logo client-logo--tracbel" src="assets/logos/clients/tracbel.svg" alt="Grupo Tracbel" loading="lazy" decoding="async"></li>
+          <li><img class="client-logo client-logo--abbott" src="assets/logos/clients/abbott.svg" width="121" height="20" alt="Abbott" loading="lazy" decoding="async"></li>
+          <li><picture><source type="image/avif" srcset="assets/logos/clients/ctg-brasil.avif"><source type="image/webp" srcset="assets/logos/clients/ctg-brasil.webp"><img class="client-logo client-logo--ctg" src="assets/logos/clients/ctg-brasil.png" width="143" height="33" alt="CTG Brasil" loading="lazy" decoding="async"></picture></li>
+          <li><img class="client-logo client-logo--neon" src="assets/logos/clients/neon.svg" width="354" height="83" alt="Banco Neon" loading="lazy" decoding="async"></li>
+          <li><picture><source type="image/avif" srcset="assets/logos/clients/defensoria-mg.avif"><source type="image/webp" srcset="assets/logos/clients/defensoria-mg.webp"><img class="client-logo client-logo--dpmg" src="assets/logos/clients/defensoria-mg.png" width="280" height="101" alt="Defensoria Pública de Minas Gerais" loading="lazy" decoding="async"></picture></li>
+          <li><picture><source type="image/avif" srcset="assets/logos/clients/minha-biblioteca.avif"><img class="client-logo client-logo--minha-biblioteca" src="assets/logos/clients/minha-biblioteca.webp" width="149" height="84" alt="Minha Biblioteca" loading="lazy" decoding="async"></picture></li>
+          <li><img class="client-logo client-logo--iugu" src="assets/logos/clients/iugu.svg" width="82" height="32" alt="iugu" loading="lazy" decoding="async"></li>
+          <li><img class="client-logo client-logo--dootax" src="assets/logos/clients/dootax.svg" width="1280" height="260" alt="Dootax" loading="lazy" decoding="async"></li>
+          <li><img class="client-logo client-logo--tracbel" src="assets/logos/clients/tracbel.svg" width="277" height="54" alt="Grupo Tracbel" loading="lazy" decoding="async"></li>
         </ul>
         <p class="home-v2-organizations-note">Marcas de organizações com as quais trabalhei em projetos ao longo da minha trajetória.</p>
       </div>
@@ -277,13 +279,14 @@ section_nav:
         <div class="home-v2-contact-email">
           <span>E-mail direto</span>
           <a href="mailto:diego@teologico.club">diego@teologico.club <span aria-hidden="true">↗</span></a>
+          <span class="home-v2-contact-social-label">Redes sociais</span>
+          <nav class="home-v2-contact-links" aria-label="Perfis profissionais">
+            <a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a>
+            <a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a>
+          </nav>
         </div>
-        <nav class="home-v2-contact-links" aria-label="Perfis profissionais">
-          <a href="https://www.linkedin.com/in/diegopn/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://github.com/diegopn" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344" target="_blank" rel="noreferrer">Lattes</a>
-          <a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noreferrer">ORCID</a>
-        </nav>
       </div>
     </section>
   </main>

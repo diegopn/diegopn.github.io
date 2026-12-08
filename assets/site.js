@@ -236,6 +236,7 @@ if (siteHeader) {
       siteHeader.classList.remove("is-nav-hidden");
       menuToggle.setAttribute("aria-expanded", String(isOpening));
       menuToggle.setAttribute("aria-label", isOpening ? interfaceText.closeMenu : interfaceText.openMenu);
+      if (isOpening) primaryNavigation.querySelector("a")?.focus();
       if (menuLabel) menuLabel.textContent = isOpening ? interfaceText.close : interfaceText.menu;
     });
 
@@ -318,4 +319,40 @@ if (blogToc && blogArticle && firstBlogHeading) {
 
   positionBlogToc();
   mobileTocBreakpoint.addEventListener("change", positionBlogToc);
+}
+
+const backToTopButton = document.querySelector("[data-back-to-top]");
+
+if (backToTopButton) {
+  let scrollUpdatePending = false;
+
+  const updateBackToTop = () => {
+    const scrollableDistance = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    const scrollPosition = Math.max(0, window.scrollY || document.documentElement.scrollTop);
+    const progress = scrollableDistance > 0 ? Math.min(1, scrollPosition / scrollableDistance) : 0;
+    const isVisible = scrollPosition > 120;
+
+    backToTopButton.style.setProperty("--scroll-progress", `${progress * 360}deg`);
+    backToTopButton.classList.toggle("is-visible", isVisible);
+    backToTopButton.tabIndex = isVisible ? 0 : -1;
+  };
+
+  const scheduleBackToTopUpdate = () => {
+    if (scrollUpdatePending) return;
+    scrollUpdatePending = true;
+    window.requestAnimationFrame(() => {
+      updateBackToTop();
+      scrollUpdatePending = false;
+    });
+  };
+
+  backToTopButton.addEventListener("click", () => {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+  });
+
+  window.addEventListener("scroll", scheduleBackToTopUpdate, { passive: true });
+  window.addEventListener("resize", scheduleBackToTopUpdate, { passive: true });
+  window.addEventListener("pageshow", scheduleBackToTopUpdate);
+  updateBackToTop();
 }

@@ -2,6 +2,7 @@
 layout: null
 title: "Pesquisa — Diego Pereira do Nascimento"
 description: "Pesquisa aplicada em Engenharia de Software: estudos sobre privacidade em conversas e documentação de projetos de IA/ML."
+lang: pt-BR
 sitemap: true
 schema_type: CollectionPage
 schema_kind: research_collection
@@ -16,6 +17,8 @@ section_nav:
     label: Abordagem
   - id: mestrado
     label: Mestrado
+date_created: 2026-10-12
+last_modified_at: 2026-12-08
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -24,16 +27,15 @@ section_nav:
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff" data-theme-color>
   <script>try{const savedTheme=localStorage.getItem("personal-site-theme");const darkTheme=savedTheme==="dark";document.documentElement.dataset.theme=darkTheme?"dark":"light";document.documentElement.style.colorScheme=darkTheme?"dark":"light";const themeColor=document.querySelector("[data-theme-color]");if(themeColor&&darkTheme)themeColor.content="#171827";}catch{}</script>
-  <meta name="description" content="Pesquisa aplicada em Engenharia de Software: estudos sobre privacidade em conversas e documentação de projetos de IA/ML.">
-  <title>Pesquisa — Diego Pereira do Nascimento</title>
+
   <link rel="icon" data-site-icon data-icon-light="/assets/icons/favicon-boina-risograph.png" data-icon-dark="/assets/icons/favicon-boina-risograph.png" href="/assets/icons/favicon-boina-risograph.png" type="image/png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/site.css?v=20261208-context-nav-slide">
-  <script src="/assets/site.js?v=20261206-preference-persistence" defer></script>
+    <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.min.css?v=20261208-responsive-images">
+  <script src="/assets/site.min.js?v=20261208-minified" defer></script>
   {% include analytics.html %}
-  {% include social-meta.html %}
+  {% include meta-tags.html %}
+  {% include structured-data.html %}
   <link rel="alternate" hreflang="pt-BR" href="https://diegopn.github.io/pesquisa/"><link rel="alternate" hreflang="en" href="https://diegopn.github.io/en/research/"><link rel="alternate" hreflang="es" href="https://diegopn.github.io/es/investigacion/"><link rel="alternate" hreflang="x-default" href="https://diegopn.github.io/pesquisa/">
 </head>
 <body class="interior-page research-page">
@@ -51,7 +53,7 @@ section_nav:
         <div class="research-overview-note"><span class="research-overview-note-mark" aria-hidden="true">↳</span><p>Os estudos atuais são recortes em construção de um interesse mais amplo por como o software é desenvolvido, documentado e evolui.</p></div>
       </div>
       <figure class="research-overview-visual">
-        <img src="/assets/images/research-overview-evidence.svg" alt="Diagrama conceitual: conversas e artefatos do desenvolvimento passam por análise para se tornarem evidências de pesquisa.">
+        <img src="/assets/images/research-overview-evidence.svg" width="680" height="470" alt="Diagrama conceitual: conversas e artefatos do desenvolvimento passam por análise para se tornarem evidências de pesquisa.">
         <figcaption>Da prática observada à evidência que pode ser analisada.</figcaption>
       </figure>
     </div>

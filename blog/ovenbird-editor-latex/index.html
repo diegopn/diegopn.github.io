@@ -35,9 +35,11 @@ toc:
 schema_kind: blog_post
 schema_headline: "Ovenbird: escrita científica em LaTeX no GNOME"
 sitemap: true
+date_created: 2026-10-26
+last_modified_at: 2026-12-08
 ---
 <p class="blog-opening">Um trabalho em LaTeX raramente se resume a digitar comandos. Também é preciso localizar arquivos, cuidar das referências, compilar o documento e conferir se o PDF corresponde ao fonte. O Ovenbird nasceu para aproximar essas tarefas em uma aplicação desktop integrada ao GNOME.</p>
-      <figure class="blog-figure"><img src="/assets/images/ovenbird-editor-compiled.png" alt="Ovenbird com a árvore de arquivos, o editor LaTeX e uma página PDF compilada na mesma janela." fetchpriority="high"><figcaption>Um documento de exemplo compilado aparece ao lado do fonte para conferência.</figcaption></figure>
+      <figure class="blog-figure"><picture>{% include responsive-picture-sources.html avif="/assets/images/ovenbird-editor-compiled.avif" webp="/assets/images/ovenbird-editor-compiled.webp" src="/assets/images/ovenbird-editor-compiled.png" width=1920 sizes="(min-width: 1200px) 800px, 100vw" %}<img src="/assets/images/ovenbird-editor-compiled.png" width="1920" height="996" alt="Ovenbird com a árvore de arquivos, o editor LaTeX e uma página PDF compilada na mesma janela." fetchpriority="high" decoding="async"></picture><figcaption>Um documento de exemplo compilado aparece ao lado do fonte para conferência.</figcaption></figure>
       <h2 id="problema">A tarefa de escrever vai além do editor</h2>
       <p>Em um fluxo comum, a pessoa alterna entre editor, gerenciador de arquivos, terminal, visualizador de PDF e uma ferramenta separada para referências. Cada peça pode funcionar bem sozinha, mas a troca frequente interrompe a leitura e dificulta entender a relação entre fonte, recursos e resultado final.</p>
       <p>Esse atrito fica mais evidente em documentos com vários arquivos. Um capítulo pode estar em outra pasta, uma imagem precisa de um caminho correto e uma citação depende de uma entrada bibliográfica. O desafio é manter tudo coerente enquanto o texto evolui.</p>
@@ -61,7 +63,7 @@ sitemap: true
       <p>Os dois modos compartilham o mesmo documento e o histórico de desfazer e refazer. Essa continuidade permite usar a visualização quando ela ajuda e retornar ao código quando o trabalho pede mais controle.</p>
       <h2 id="referencias">Referências bibliográficas junto da escrita</h2>
       <p>A biblioteca BibTeX local permite pesquisar referências, agrupá-las com etiquetas e importar ou exportar arquivos <code>.bib</code>. Ela complementa a edição porque mantém dados bibliográficos próximos ao documento, sem transformar a biblioteca em um serviço externo obrigatório.</p>
-      <figure class="blog-figure"><img src="/assets/images/ovenbird-references-list.png" alt="Biblioteca local do Ovenbird com busca, filtros por autor, ano, etiqueta e tipo de referência." loading="lazy"><figcaption>A biblioteca local ajuda a encontrar e organizar referências que podem ser reutilizadas entre projetos.</figcaption></figure>
+      <figure class="blog-figure"><picture>{% include responsive-picture-sources.html avif="/assets/images/ovenbird-references-list.avif" webp="/assets/images/ovenbird-references-list.webp" src="/assets/images/ovenbird-references-list.png" width=1920 sizes="(min-width: 1200px) 800px, 100vw" %}<img src="/assets/images/ovenbird-references-list.png" width="1920" height="996" alt="Biblioteca local do Ovenbird com busca, filtros por autor, ano, etiqueta e tipo de referência." loading="lazy" decoding="async"></picture><figcaption>A biblioteca local ajuda a encontrar e organizar referências que podem ser reutilizadas entre projetos.</figcaption></figure>
       <p>Uma referência cadastrada não garante que os metadados estejam corretos nem que a citação esteja no estilo exigido. É importante conferir autoria, título, ano, identificadores e a forma como a entrada aparece no documento compilado.</p>
       <h2 id="compilacao">Compilar e conferir sem perder o contexto</h2>
       <p>O Ovenbird pode trabalhar com <code>latexmk</code>, <code>pdflatex</code> ou Tectonic, conforme a configuração e as ferramentas instaladas. Quando a compilação termina, a pré-visualização do PDF fica perto do fonte para facilitar a conferência de páginas, tabelas e mudanças recentes.</p>

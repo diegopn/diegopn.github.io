@@ -51,9 +51,17 @@
 {%- assign schema_article_image = page.featured_image | default: page.image -%}
 {%- if schema_article_image == site.social_preview -%}
   {%- assign schema_article_image = "" -%}
-{%- elsif schema_article_image != "" -%}
+{%- elsif schema_article_image and schema_article_image != "" -%}
   {%- unless schema_article_image contains "://" -%}
     {%- assign schema_article_image = schema_article_image | absolute_url -%}
+  {%- endunless -%}
+{%- endif -%}
+{%- assign schema_project_image = "" -%}
+{%- if schema_is_project and page.case_id and site.data.project_cases[page.case_id] -%}
+  {%- assign schema_project_data = site.data.project_cases[page.case_id][schema_language] -%}
+  {%- assign schema_project_image = schema_project_data.image -%}
+  {%- unless schema_project_image contains "://" -%}
+    {%- assign schema_project_image = schema_project_image | absolute_url -%}
   {%- endunless -%}
 {%- endif -%}
 {%- assign schema_entity_type = page.schema_entity_type | default: "Project" -%}
@@ -103,6 +111,7 @@
       "headline": {{ schema_page_name | jsonify }},
       "description": {{ schema_description | jsonify }},
       "datePublished": {{ page.published_at | default: page.date | date_to_xmlschema | jsonify }},
+      "dateCreated": {{ page.date_created | default: page.published_at | default: page.date | date_to_xmlschema | jsonify }},
       "author": { "@id": {{ schema_person_id | jsonify }} },
       "publisher": { "@id": {{ schema_person_id | jsonify }} },
       "inLanguage": {{ schema_language | jsonify }},
@@ -118,7 +127,10 @@
       "name": {{ schema_page_name | jsonify }},
       "description": {{ schema_description | jsonify }},
       "url": {{ schema_entity_url | jsonify }},
-      "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} }{% if page.schema_application_category %},
+      "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} }{% if page.date_created %},
+      "dateCreated": {{ page.date_created | date_to_xmlschema | jsonify }}{% endif %}{% if page.last_modified_at %},
+      "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %}{% if schema_project_image != "" %},
+      "image": {{ schema_project_image | jsonify }}{% endif %}{% if page.schema_application_category %},
       "applicationCategory": {{ page.schema_application_category | jsonify }}{% endif %}
     }{% endif %}{% if schema_is_research %},
     {
@@ -127,7 +139,9 @@
       "name": {{ schema_page_name | jsonify }},
       "description": {{ schema_description | jsonify }},
       "url": {{ schema_entity_url | jsonify }},
-      "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} }{% if schema_article_image != "" %},
+      "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} }{% if page.date_created %},
+      "dateCreated": {{ page.date_created | date_to_xmlschema | jsonify }}{% endif %}{% if page.last_modified_at %},
+      "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %}{% if schema_article_image != "" %},
       "image": [{{ schema_article_image | jsonify }}]{% endif %}
     }{% endif %}{% if schema_is_blog_index %},
     {
@@ -137,7 +151,9 @@
       "name": {{ schema_page_name | jsonify }},
       "description": {{ schema_description | jsonify }},
       "inLanguage": {{ schema_language | jsonify }},
-      "author": { "@id": {{ schema_person_id | jsonify }} },
+      "author": { "@id": {{ schema_person_id | jsonify }} }{% if page.date_created %},
+      "dateCreated": {{ page.date_created | date_to_xmlschema | jsonify }}{% endif %}{% if page.last_modified_at %},
+      "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %},
       "blogPost": [
         {%- if schema_language == "pt-BR" -%}
           {%- assign schema_blog_posts = site.pages | where: "schema_kind", "blog_post" | where: "lang", schema_language | sort: "published_at" | reverse -%}
@@ -165,13 +181,15 @@
             "headline": {{ schema_post_headline | jsonify }},
             "description": {{ schema_post_description | jsonify }},
             "datePublished": {{ schema_post_date | date_to_xmlschema | jsonify }},
+            "dateCreated": {{ schema_post.date_created | default: schema_post.published_at | default: schema_post.date | date_to_xmlschema | jsonify }},
             "author": { "@id": {{ schema_person_id | jsonify }} },
             "publisher": { "@id": {{ schema_person_id | jsonify }} },
             "inLanguage": {{ schema_language | jsonify }},
             "isPartOf": { "@id": {{ schema_blog_id | jsonify }} }{% if schema_post_image != "" %},
             "image": [{{ schema_post_image | jsonify }}]{% endif %}{% if schema_post.categories and schema_post.categories.size > 0 %},
             "articleSection": {{ schema_post.categories | first | jsonify }}{% endif %}{% if schema_post.tags and schema_post.tags.size > 0 %},
-            "keywords": {{ schema_post.tags | jsonify }}{% endif %}
+            "keywords": {{ schema_post.tags | jsonify }}{% endif %}{% if schema_post.last_modified_at %},
+            "dateModified": {{ schema_post.last_modified_at | date_to_xmlschema | jsonify }}{% endif %}
           }{% unless forloop.last %},{% endunless %}
         {%- endfor %}
       ]
@@ -183,7 +201,9 @@
       "name": {{ schema_page_name | jsonify }},
       "description": {{ schema_description | jsonify }},
       "inLanguage": {{ schema_language | jsonify }},
-      "isPartOf": { "@id": {{ schema_website_id | jsonify }} }{% if schema_main_entity_id != "" %},
+      "isPartOf": { "@id": {{ schema_website_id | jsonify }} }{% if page.date_created %},
+      "dateCreated": {{ page.date_created | date_to_xmlschema | jsonify }}{% endif %}{% if page.last_modified_at %},
+      "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %}{% if schema_main_entity_id != "" %},
       "mainEntity": { "@id": {{ schema_main_entity_id | jsonify }} }{% endif %}
     }
   ]

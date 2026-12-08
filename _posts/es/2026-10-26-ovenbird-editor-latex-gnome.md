@@ -32,6 +32,10 @@ toc:
     label: Para quién es Ovenbird
   - id: proyecto
     label: Conoce el proyecto
+featured_image_width: 896
+featured_image_height: 896
+date_created: 2026-10-26
+last_modified_at: 2026-12-08
 ---
 
 Escribir en LaTeX implica más que editar un archivo `.tex`. También hay que organizar archivos, administrar referencias, compilar el documento y revisar el PDF resultante. Ovenbird reúne esas tareas en una aplicación nativa para GNOME, manteniendo los documentos como archivos normales y la biblioteca BibTeX en el propio equipo.

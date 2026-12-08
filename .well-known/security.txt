@@ -1,0 +1,4 @@
+Contact: mailto:diego@teologico.club
+Expires: 2027-12-07T23:59:59Z
+Preferred-Languages: pt, en, es
+Canonical: https://diegopn.github.io/.well-known/security.txt
