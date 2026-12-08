@@ -766,14 +766,12 @@ html[data-theme="dark"] .theme-icon-sun { display: block; }
   position: sticky; top: var(--sticky-site-header-height); z-index: 99; max-height: 60px; overflow: hidden;
   border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
   background: var(--soft); opacity: 1; transform: translateY(0); visibility: visible;
-  transition: max-height .28s cubic-bezier(.22,.61,.36,1), opacity .2s ease, transform .24s ease,
-    border-color .2s ease, visibility 0s;
+  transition: opacity .2s ease, transform .24s ease, border-color .2s ease, visibility 0s;
 }
 .site-header.is-nav-hidden + .page-context-row {
-  max-height: 0; transform: translateY(-6px); border-top-color: transparent; border-bottom-color: transparent;
+  transform: translateY(-100%); border-top-color: transparent; border-bottom-color: transparent;
   opacity: 0; visibility: hidden; pointer-events: none;
-  transition: max-height .28s cubic-bezier(.22,.61,.36,1), opacity .18s ease, transform .24s ease,
-    border-color .2s ease, visibility 0s linear .28s;
+  transition: opacity .18s ease, transform .24s ease, border-color .2s ease, visibility 0s linear .28s;
 }
 .page-context-inner { display: flex; min-height: 46px; align-items: center; justify-content: space-between; gap: 24px; }
 .context-label {
