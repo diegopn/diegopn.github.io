@@ -1,0 +1,158 @@
+from pathlib import Path
+import re
+import runpy
+import subprocess
+import sys
+import unittest
+import gzip
+
+
+ROOT = Path(__file__).resolve().parents[1]
+BUILD_SCRIPT = ROOT / "tools" / "build_css_bundles.py"
+
+
+class CssBundleTests(unittest.TestCase):
+    def test_generated_bundles_match_the_source_stylesheet(self):
+        result = subprocess.run(
+            [sys.executable, str(BUILD_SCRIPT), "--check"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_shared_layout_selects_a_bundle_for_every_page_family(self):
+        include = (ROOT / "_includes" / "site-stylesheets.html").read_text()
+        routes = {
+            "home-page": "home",
+            "curriculum-page": "curriculum",
+            "project-case-page": "projects",
+            "projects-page": "projects",
+            "blog-index-page": "blog",
+            "blog-article-page": "blog",
+            "research-page": "research",
+        }
+        for page_class, family in routes.items():
+            with self.subTest(page_class=page_class):
+                blocks = re.findall(
+                    r"\{%\s*(?:if|elsif)\s+([^%]+)%\}(.*?)(?=\{%\s*(?:elsif|else|endif)\b)",
+                    include,
+                    re.S,
+                )
+                route = next(
+                    (re.search(r"site-([a-z]+)\.css", body).group(1)
+                     for condition, body in blocks
+                     if f"'{page_class}'" in condition and re.search(r"site-([a-z]+)\.css", body)),
+                    None,
+                )
+                self.assertEqual(route, family)
+        self.assertIn("site-core.css", include)
+
+    def test_direct_entry_pages_use_the_shared_stylesheet_include(self):
+        pages = (
+            "index.html",
+            "blog/index.html",
+            "curriculo/index.html",
+            "pesquisa/index.html",
+            "projetos/index.html",
+        )
+        for page in pages:
+            with self.subTest(page=page):
+                source = (ROOT / page).read_text()
+                self.assertIn("{% include site-stylesheets.html %}", source)
+                self.assertNotIn("assets/site.min.css", source)
+
+    def test_direct_entry_pages_declare_the_body_class_used_for_bundle_selection(self):
+        expected = {
+            "index.html": "home-page home-story-v2",
+            "blog/index.html": "interior-page blog-index-page",
+            "curriculo/index.html": "interior-page curriculum-page",
+            "pesquisa/index.html": "interior-page research-page",
+            "projetos/index.html": "interior-page projects-page",
+        }
+        for page, body_class in expected.items():
+            with self.subTest(page=page):
+                source = (ROOT / page).read_text()
+                self.assertRegex(source, rf"(?m)^body_class: {re.escape(body_class)}$")
+
+    def test_all_front_matter_page_classes_have_a_bundle(self):
+        routes = {
+            "home-page": "home",
+            "curriculum-page": "curriculum",
+            "curriculum-project-page": "curriculum",
+            "project-case-page": "projects",
+            "projects-page": "projects",
+            "blog-index-page": "blog",
+            "blog-article-page": "blog",
+            "research-page": "research",
+        }
+        include = (ROOT / "_includes" / "site-stylesheets.html").read_text()
+        for path in ROOT.rglob("*.html"):
+            if ".git" in path.parts:
+                continue
+            source = path.read_text(errors="ignore")
+            match = re.search(r"^body_class:\s*[\"']?([^\n\"']+)", source, re.M)
+            if not match:
+                continue
+            body_classes = match.group(1).split()
+            expected = next((family for token, family in routes.items() if token in body_classes), None)
+            if expected:
+                self.assertIn(f"site-{expected}.css", include, str(path))
+
+    def test_generated_css_has_balanced_blocks(self):
+        for path in (ROOT / "assets").glob("site-*.css"):
+            css = path.read_text()
+            css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+            css = re.sub(r"(['\"]).*?\1", "", css, flags=re.S)
+            with self.subTest(path=path.name):
+                self.assertEqual(css.count("{"), css.count("}"))
+
+    def test_each_page_bundle_is_smaller_than_the_full_stylesheet(self):
+        full = gzip.compress((ROOT / "assets" / "site.min.css").read_bytes(), compresslevel=9)
+        for family in ("home", "curriculum", "projects", "blog", "research"):
+            bundle = gzip.compress(
+                (ROOT / "assets" / f"site-{family}.css").read_bytes(), compresslevel=9
+            )
+            with self.subTest(family=family):
+                self.assertLess(len(bundle), len(full))
+
+    def test_no_page_template_loads_the_old_full_bundle(self):
+        for path in ROOT.rglob("*.html"):
+            if ".git" in path.parts:
+                continue
+            with self.subTest(path=path.relative_to(ROOT)):
+                self.assertNotIn("assets/site.min.css", path.read_text(errors="ignore"))
+
+    def test_each_generated_bundle_contains_its_page_styles(self):
+        expected = {
+            "core": ("@font-face", ".site-header", ".site-footer"),
+            "home": (".home-story-v2", ".home-v2-contact"),
+            "curriculum": (".curriculum-page .curriculum-intro", ".curriculum-project-page"),
+            "projects": (".project-case-page", ".projects-page .work-pagination"),
+            "blog": (".blog-index-page .blog-intro", ".blog-article-intro"),
+            "research": (".research-overview-hero", ".research-case-hero-grid"),
+        }
+        for family, selectors in expected.items():
+            css = (ROOT / "assets" / f"site-{family}.css").read_text()
+            for selector in selectors:
+                with self.subTest(family=family, selector=selector):
+                    self.assertIn(selector, css)
+
+    def test_page_bundle_omits_styles_for_other_families(self):
+        home = (ROOT / "assets" / "site-home.css").read_text()
+        research = (ROOT / "assets" / "site-research.css").read_text()
+        self.assertNotIn(".research-case-hero-grid", home)
+        self.assertNotIn(".home-v2-contact", research)
+
+    def test_each_bundle_preserves_the_source_section_order(self):
+        namespace = runpy.run_path(str(BUILD_SCRIPT), run_name="css_bundle_test")
+        sections = namespace["divide_sections"]((ROOT / "assets" / "site.css").read_text())
+        for family in ("home", "curriculum", "projects", "blog", "research"):
+            expected = "".join(content for owner, content in sections if owner in ("core", family)).rstrip() + "\n"
+            actual = (ROOT / "assets" / f"site-{family}.css").read_text()
+            with self.subTest(family=family):
+                self.assertEqual(actual, expected)
+
+
+if __name__ == "__main__":
+    unittest.main()
