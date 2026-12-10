@@ -75,6 +75,22 @@ class CssBundleTests(unittest.TestCase):
                 source = (ROOT / page).read_text()
                 self.assertRegex(source, rf"(?m)^body_class: {re.escape(body_class)}$")
 
+    def test_project_case_layout_selects_the_projects_bundle(self):
+        include_lines = (ROOT / "_includes" / "site-stylesheets.html").read_text().splitlines()
+        layout_condition = next(
+            (index for index, line in enumerate(include_lines)
+             if "page.layout == 'project-case-localized'" in line),
+            None,
+        )
+        self.assertIsNotNone(layout_condition)
+        self.assertIn("site-projects.css", include_lines[layout_condition + 1])
+        case_pages = []
+        for path in ROOT.rglob("index.html"):
+            source = path.read_text(errors="ignore")
+            if re.search(r"(?m)^layout:\s*project-case-localized\s*$", source):
+                case_pages.append(path)
+        self.assertTrue(case_pages, "Expected localized project case pages")
+
     def test_all_front_matter_page_classes_have_a_bundle(self):
         routes = {
             "home-page": "home",
