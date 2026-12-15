@@ -61,7 +61,26 @@
       "en": "RD Station supported landing pages and audience communications, while Qualicast connected the blog with podcast distribution. The case brings those integrations together with editorial updates, marketing support, server maintenance, and SEO improvements.",
       "es": "RD Station se utilizaba en las landing pages y comunicaciones, mientras Qualicast conectaba el blog con la distribución de podcasts. El caso reúne esas integraciones con actualizaciones editoriales, apoyo al marketing, mantenimiento del servidor y mejoras de SEO."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/blog-da-qualidade-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-1",
+        "alt": {
+          "pt": "Página inicial atual do Blog da Qualidade, com navegação por categorias e artigos recentes.",
+          "en": "Current Blog da Qualidade homepage, with category navigation and recent articles.",
+          "es": "Página de inicio actual de Blog da Qualidade, con navegación por categorías y artículos recientes."
+        },
+        "caption": {
+          "pt": "Site consultado em 15/12/2026. A captura registra a versão atual e não representa o layout do período de 2016–2017.",
+          "en": "Website viewed on 15 Dec 2026. The screenshot records the current version and does not represent the 2016–2017 layout.",
+          "es": "Sitio consultado el 15/12/2026. La captura registra la versión actual y no representa el diseño del periodo 2016–2017."
+        }
+      }
+    ],
+    "section_id": "section-1"
   },
   "bazar-sao-judas-tadeu": {
     "technologies": [
@@ -336,6 +355,22 @@
         },
         "width": 1920,
         "height": 996
+      },
+      {
+        "src": "/assets/images/cases/evidence/ovenbird-site-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-1",
+        "alt": {
+          "pt": "Página inicial atual do site do Ovenbird, com a apresentação do editor LaTeX e gerenciador de referências.",
+          "en": "Current Ovenbird website homepage, presenting its LaTeX editor and reference manager.",
+          "es": "Página de inicio actual del sitio de Ovenbird, con la presentación del editor LaTeX y el gestor de referencias."
+        },
+        "caption": {
+          "pt": "Site do projeto consultado em 15/12/2026. As capturas reais da interface do aplicativo aparecem na seção sobre o editor.",
+          "en": "Project website viewed on 15 Dec 2026. Actual screenshots of the application appear in the section about the editor.",
+          "es": "Sitio del proyecto consultado el 15/12/2026. Las capturas reales de la aplicación aparecen en la sección dedicada al editor."
+        }
       }
     ],
     "technology_context": {
@@ -401,7 +436,8 @@
           "es": "Diagrama del flujo de ejecución; la ilustración no es una captura de la interfaz."
         },
         "width": 900,
-        "height": 560
+        "height": 560,
+        "section_id": "section-3"
       }
     ],
     "section_id": "section-3",
@@ -415,7 +451,25 @@
       "en": "Rust, GTK, and Relm4 form the desktop IDE foundation. Potoo integrates interpreters maintained in separate repositories and organizes editing, execution, and output while preserving differences between educational language dialects.",
       "es": "Rust, GTK y Relm4 forman la base de la IDE de escritorio. Potoo integra intérpretes mantenidos en repositorios propios y organiza el flujo entre edición, ejecución y salida, respetando las diferencias entre dialectos educativos."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/potoo-site-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-1",
+        "alt": {
+          "pt": "Página inicial atual do site do Potoo, com apresentação da IDE e ilustração conceitual.",
+          "en": "Current Potoo website homepage, presenting the IDE with a conceptual illustration.",
+          "es": "Página de inicio actual del sitio de Potoo, que presenta el IDE con una ilustración conceptual."
+        },
+        "caption": {
+          "pt": "Site do projeto consultado em 15/12/2026. A ilustração do destaque é conceitual e não é uma captura da aplicação.",
+          "en": "Project website viewed on 15 Dec 2026. The hero artwork is conceptual and is not a screenshot of the application.",
+          "es": "Sitio del proyecto consultado el 15/12/2026. La ilustración principal es conceptual y no es una captura de la aplicación."
+        }
+      }
+    ]
   },
   "inteli": {
     "technology_context": {
@@ -426,7 +480,25 @@
     "technologies": [
       "WordPress"
     ],
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/inteli-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-1",
+        "alt": {
+          "pt": "Página inicial atual do site institucional do Inteli, com o menu de cursos, educação continuada e informações institucionais.",
+          "en": "Current Inteli institutional website homepage, with navigation for degree programs, continuing education, and institutional information.",
+          "es": "Página de inicio actual del sitio institucional de Inteli, con navegación a programas, educación continua e información institucional."
+        },
+        "caption": {
+          "pt": "Site institucional consultado em 15/12/2026. A captura documenta a versão pública atual, não o estado do site durante o período da atuação.",
+          "en": "Institutional website viewed on 15 Dec 2026. This documents the current public version, not the site as it appeared during the engagement.",
+          "es": "Sitio institucional consultado el 15/12/2026. La captura documenta la versión pública actual, no el estado del sitio durante el periodo del trabajo."
+        }
+      }
+    ]
   },
   "defensoria-mg": {
     "technology_context": {
@@ -452,7 +524,25 @@
         "WordPress",
         "APIs internas"
       ]
-    }
+    },
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/defensoria-mg-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-1",
+        "alt": {
+          "pt": "Página inicial atual da Defensoria Pública de Minas Gerais, com atalhos para serviços, critérios de atendimento, documentos e solicitação de atendimento.",
+          "en": "Current homepage of the Public Defender’s Office of Minas Gerais, with links to services, eligibility, required documents, and requesting assistance.",
+          "es": "Página de inicio actual de la Defensoría Pública de Minas Gerais, con accesos a servicios, criterios de atención, documentos y solicitud de asistencia."
+        },
+        "caption": {
+          "pt": "Captura da página inicial consultada em 15/12/2026. Registra a versão disponível hoje e não reproduz necessariamente o portal entregue em 2025.",
+          "en": "Homepage captured on 15 Dec 2026. It documents the version available today and does not necessarily reproduce the portal delivered in 2025.",
+          "es": "Página de inicio capturada el 15/12/2026. Documenta la versión disponible hoy y no necesariamente reproduce el portal entregado en 2025."
+        }
+      }
+    ]
   },
   "teologico": {
     "technologies": [
@@ -466,7 +556,25 @@
     "technology_status": "documented"
   },
   "neon": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/neon-aprenda-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-1",
+        "alt": {
+          "pt": "Página atual do portal Aprenda da Neon, com artigo em destaque e lista de conteúdos recentes.",
+          "en": "Current page of Neon’s Aprenda portal, with a featured article and a list of recent content.",
+          "es": "Página actual del portal Aprenda de Neon, con un artículo destacado y una lista de contenidos recientes."
+        },
+        "caption": {
+          "pt": "Portal consultado em 15/12/2026. A captura mostra a versão atual e não comprova, por si só, como o portal estava no período de 2022–2024.",
+          "en": "Portal viewed on 15 Dec 2026. The screenshot shows the current version and does not, by itself, establish what the portal looked like in 2022–2024.",
+          "es": "Portal consultado el 15/12/2026. La captura muestra la versión actual y, por sí sola, no prueba cómo era el portal entre 2022 y 2024."
+        }
+      }
+    ]
   },
   "mei-facil": {
     "technology_status": "not_documented"

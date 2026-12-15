@@ -31,15 +31,20 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Problema e contexto",
+          "title": "Uma IDE desktop para aprender lógica",
           "paragraphs": [
-            "Aprender lógica de programação pode envolver linguagens didáticas com sintaxes diferentes. O projeto aproxima essas ferramentas de uma experiência desktop, mantendo visíveis os dialetos em vez de tratar Portugol como se fosse uma linguagem única."
+            "O Potoo IDE é uma aplicação desktop criada para apoiar estudantes e professores que aprendem ou ensinam lógica de programação. A proposta é escrever e executar algoritmos num mesmo ambiente, usando dialetos Portugol, pseudolinguagens e linguagens educacionais. O projeto está em desenvolvimento e tem versões públicas, código e manual. Por isso, o case descreve o que está disponível em uma versão identificada e mantém explícitos os limites de compatibilidade.",
+            "O ponto de partida é que “Portugol” não define uma sintaxe única. Existem variantes com regras e convenções próprias, enquanto outras ferramentas educacionais usam pseudocódigo ou linguagens com modelos diferentes. Para quem está aprendendo, essas diferenças fazem parte do material de estudo. Uma IDE que as reúne precisa permitir a escolha da opção usada no exercício sem sugerir que todos os programas seguem as mesmas regras."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribuição e decisões",
-          "paragraphs": [],
+          "title": "Do projeto ao resultado",
+          "paragraphs": [
+            "O fluxo documentado começa com a criação de um projeto e a organização dos arquivos-fonte. A pessoa escreve um algoritmo no editor, escolhe a opção compatível com aquele código, executa o programa e acompanha a saída. O resultado da execução fica junto do trabalho no aplicativo. O objetivo do produto é reunir essas etapas numa experiência desktop voltada ao estudo e ao ensino de lógica.",
+            "O editor oferece realce de sintaxe e conclusão de código quando esses recursos estão disponíveis para a linguagem escolhida. O aplicativo também pode apresentar diagnósticos e orientações de aprendizagem; algumas integrações permitem acompanhar a execução passo a passo. Esses qualificadores são parte importante do escopo: recursos de apoio não são idênticos em todas as opções. A documentação aponta o que existe e evita transformar uma capacidade específica em promessa para todo o catálogo.",
+            "Esse desenho aproxima o código da execução sem esconder o que o estudante escreveu. O programa permanece organizado em arquivos de projeto, enquanto a pessoa observa a saída e, quando houver suporte, consulta mensagens ou passos de depuração."
+          ],
           "points": [
             "Desenvolvimento da IDE desktop e da integração com interpretadores.",
             "Manutenção dos interpretadores em repositórios próprios, com gramáticas e comportamento associados a cada linguagem.",
@@ -48,9 +53,11 @@
         },
         {
           "id": "section-3",
-          "title": "O que a arquitetura comunica",
+          "title": "Dialetos com regras próprias",
           "paragraphs": [
-            "O programa de entrada é lido pelo interpretador correspondente. Essa fronteira facilita explicar erros conforme as regras de cada dialeto e permite evoluir integrações sem misturar as implementações."
+            "A integração usa interpretadores mantidos em repositórios separados. O Potoo encaminha cada programa ao interpretador correspondente à opção selecionada, em vez de tratar a família Portugol como um dialeto uniforme. Essa fronteira aparece tanto no catálogo quanto na organização pública do código. Ela permite documentar cada implementação segundo a linguagem ou notação que atende.",
+            "O README da release 0.4.0 organiza o catálogo por tipos e separa as opções disponíveis das que ainda estão em avaliação. Essa distinção faz parte do escopo: a presença de uma referência ou de uma proposta de integração não significa que a opção já seja executada pelo Potoo. O case deve indicar a versão consultada e manter a descrição alinhada à documentação daquela versão.",
+            "Essa distinção também evita apresentar o catálogo como uma compatibilidade completa. Cada interpretador pode cobrir comandos, diagnósticos e recursos diferentes; por isso, a cobertura deve ser entendida conforme a opção e a versão selecionadas. Uma referência educacional pode explicar uma linguagem sem confirmar que ela já seja executada pelo aplicativo."
           ],
           "code_sample": "algoritmo \"saudacao\"\ninicio\n  escreva(\"Olá, mundo!\")\nfimalgoritmo",
           "code_label": "Exemplo de entrada · Portugol ilustrativo",
@@ -58,9 +65,18 @@
         },
         {
           "id": "section-4",
+          "title": "Engenharia e distribuição",
+          "paragraphs": [
+            "A base da aplicação é escrita em Rust e usa GTK 4 e Relm4. A interface pode ser usada em português, inglês e espanhol. A release pública 0.4.0 oferece pacotes para Linux e Windows, além de um instalador para macOS Apple Silicon. O repositório descreve como baixar e instalar os pacotes e publica as notas e os arquivos de cada versão.",
+            "A distribuição multiplataforma faz parte do trabalho observável, mas não é apresentada como prova de que todos os recursos funcionam do mesmo modo em todos os sistemas. O alcance de cada capacidade depende do interpretador e da opção selecionada. Essa separação entre produto, integração e cobertura torna o estado do projeto mais verificável para quem estuda, ensina ou avalia a ferramenta."
+          ]
+        },
+        {
+          "id": "section-5",
           "title": "Estado e evidências",
           "paragraphs": [
-            "O Potoo tem código, site, documentação e releases públicos. A documentação distingue integrações disponíveis das linguagens e notações que ainda estão sob avaliação. O catálogo de interpretadores e a suíte de qualidade são parte do ecossistema, não uma promessa de suporte uniforme a todos os dialetos. Consulte o manual da IDE ↗"
+            "O Potoo continua em desenvolvimento. As versões públicas permitem acompanhar sua evolução, enquanto o manual documenta o fluxo de uso, as opções disponíveis e as que permanecem em avaliação. O repositório contém a aplicação; os repositórios vinculados descrevem os interpretadores. Esses materiais oferecem evidência concreta do escopo sem exigir que o case atribua a uma decisão técnica um resultado educacional que não foi medido.",
+            "O resultado apresentado aqui é uma IDE desktop funcional, com um fluxo de criação, edição e execução de algoritmos e integrações explicitamente delimitadas. Não há no registro público métricas de adoção em escolas, melhora de aprendizagem ou redução de tempo de ensino; portanto, o case não faz essas afirmações. Ele mostra o produto, a estrutura que sustenta as integrações e o estado documentado da versão, com a ressalva de que a cobertura continua evoluindo."
           ]
         }
       ],
@@ -115,25 +131,33 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Problem and context",
+          "title": "A desktop IDE for learning programming logic",
           "paragraphs": [
-            "Educational languages have different syntax and rules. Potoo brings them into one desktop workflow while keeping each dialect explicit, so learners can understand how a program behaves in its chosen language."
+            "Potoo IDE is a desktop application created to support students and teachers who are learning or teaching programming logic. Its proposal is to let people write and run algorithms in one environment, using Portugol dialects, pseudolanguages, and educational programming languages. The project is in development and has public releases, source code, and a user manual. This case therefore describes the product at an identified version and states the limits of its compatibility.",
+            "The starting point is that “Portugol” does not define a single syntax. Different variants have their own rules and conventions, while other educational tools use pseudocode or languages with different models. For someone learning, these differences are part of the material being studied. An IDE that brings them together needs to let the user select the option required by an exercise without suggesting that every program follows the same rules."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribution and decisions",
+          "title": "From project to result",
           "points": [
             "Desktop IDE development and interpreter integration.",
             "Interpreters remain in separate repositories, with grammar and behavior defined for each language.",
             "The interface connects code editing, interpretation, and program output."
+          ],
+          "paragraphs": [
+            "The documented workflow begins with creating a project and organizing its source files. A person writes an algorithm in the editor, chooses the option compatible with that code, runs the program, and follows its output. The execution result stays alongside the work in the application. The product aims to bring these steps together in a desktop experience for learning and teaching programming logic.",
+            "The editor offers syntax highlighting and code completion when those features are supported for the selected language. The application can also show diagnostics and learning guidance; some integrations support stepping through execution. These qualifiers are an important part of the scope: support features are not identical across all options. The documentation identifies what is available and avoids turning a capability of one integration into a promise for the whole catalog.",
+            "This design keeps the code close to its execution without hiding what the student wrote. The program remains organized in project files, while the person can inspect the output and, where supported, review messages or debugging steps."
           ]
         },
         {
           "id": "section-3",
-          "title": "What the architecture communicates",
+          "title": "Dialects with their own rules",
           "paragraphs": [
-            "The input program is read by the corresponding interpreter. This boundary makes it possible to explain errors according to each dialect’s rules and to evolve integrations without mixing their implementations."
+            "The integrations use interpreters maintained in separate repositories. Potoo routes each program to the interpreter corresponding to the selected option instead of treating the Portugol family as a uniform dialect. This boundary is reflected in both the catalog and the public code organization. It allows each implementation to be documented according to the language or notation it serves.",
+            "The README for release 0.4.0 groups the available options by type and keeps options still under evaluation in a separate section. That distinction matters: the presence of a reference page or a proposed integration does not mean that the option is already available in Potoo. The case should identify the version consulted and keep its description aligned with that version’s documentation.",
+            "This also avoids presenting the catalog as complete compatibility. Each interpreter can cover different commands, diagnostics, and features; the documentation recommends consulting the corresponding reference. Support therefore has to be understood within the scope of the selected option and version. An item in an educational reference can describe a language without confirming that the application executes it."
           ],
           "code_label": "Example input · Portugol",
           "code_type": "illustrative",
@@ -141,9 +165,18 @@
         },
         {
           "id": "section-4",
+          "title": "Engineering and distribution",
+          "paragraphs": [
+            "The application is built with Rust, GTK 4, and Relm4. Its interface is available in Portuguese, English, and Spanish. Public release 0.4.0 provides packages for Linux and Windows, as well as an installer for Apple Silicon Macs. The repository explains how to download and install the packages and publishes the release notes and files for each version.",
+            "Cross-platform distribution is part of the observable work, but it is not presented as proof that every feature works in the same way on every system. The scope of each capability depends on the interpreter and the selected option. This separation between the application, its integrations, and their coverage makes the project’s documented state easier to inspect for people studying, teaching, or evaluating the tool."
+          ]
+        },
+        {
+          "id": "section-5",
           "title": "Status and evidence",
           "paragraphs": [
-            "The project has public source code, documentation, a website, and releases. Its catalog distinguishes available integrations from languages still under evaluation; it does not promise identical support for every dialect."
+            "Potoo remains in development. Public releases make it possible to follow its progress, while the manual documents the workflow, the available options, and those still under evaluation. The application repository contains the IDE; linked repositories describe the interpreters. Together, these materials show the product’s documented scope without attributing an educational result to a technical decision when no such result has been measured.",
+            "The result presented here is a working desktop IDE with a workflow for creating, editing, and running algorithms, and with integrations whose boundaries are explicitly documented. The public record does not provide metrics for adoption in schools, improvement in learning, or reductions in teaching time, so this case makes none of those claims. It presents the product, the structure behind its integrations, and the documented state of a release, while recognizing that coverage continues to evolve."
           ]
         }
       ],
@@ -190,25 +223,33 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Problema y contexto",
+          "title": "Un IDE de escritorio para aprender lógica de programación",
           "paragraphs": [
-            "Los lenguajes educativos tienen sintaxis y reglas diferentes. Potoo los reúne en un flujo de escritorio y mantiene explícito cada dialecto para que se comprenda cómo se comporta un programa en el lenguaje elegido."
+            "Potoo IDE es una aplicación de escritorio creada para apoyar a estudiantes y docentes que aprenden o enseñan lógica de programación. Su propuesta es permitir escribir y ejecutar algoritmos en un mismo entorno, utilizando variantes de Portugol, pseudolenguajes y lenguajes educativos. El proyecto sigue en desarrollo y cuenta con versiones públicas, código fuente y un manual. Por eso, este caso describe el producto en una versión identificada y señala los límites de su compatibilidad.",
+            "El punto de partida es que “Portugol” no define una sola sintaxis. Las distintas variantes tienen sus propias reglas y convenciones, mientras que otras herramientas educativas utilizan pseudocódigo o lenguajes con modelos diferentes. Para quien está aprendiendo, esas diferencias forman parte del contenido de estudio. Un IDE que las reúne debe permitir elegir la opción requerida por un ejercicio sin sugerir que todos los programas siguen las mismas reglas."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribución y decisiones",
+          "title": "Del proyecto al resultado",
           "points": [
             "Desarrollo del IDE de escritorio y de la integración con intérpretes.",
             "Los intérpretes permanecen en repositorios separados, con gramáticas y comportamientos propios de cada lenguaje.",
             "La interfaz conecta la edición del código, la interpretación y el resultado del programa."
+          ],
+          "paragraphs": [
+            "El flujo documentado comienza con la creación de un proyecto y la organización de sus archivos fuente. La persona escribe un algoritmo en el editor, elige la opción compatible con ese código, ejecuta el programa y consulta su salida. El resultado de la ejecución permanece junto al trabajo dentro de la aplicación. El producto busca reunir estos pasos en una experiencia de escritorio orientada al aprendizaje y la enseñanza de la lógica de programación.",
+            "El editor ofrece resaltado de sintaxis y autocompletado cuando esas funciones están disponibles para el lenguaje seleccionado. La aplicación también puede mostrar diagnósticos y orientaciones de aprendizaje; algunas integraciones permiten seguir la ejecución paso a paso. Estos matices son una parte importante del alcance: las funciones de apoyo no son idénticas en todas las opciones. La documentación señala qué está disponible y evita convertir una capacidad de una integración en una promesa para todo el catálogo.",
+            "Este diseño mantiene el código cerca de su ejecución sin ocultar lo que escribió el estudiante. El programa permanece organizado en archivos de proyecto, mientras la persona puede consultar la salida y, cuando exista compatibilidad, revisar mensajes o pasos de depuración."
           ]
         },
         {
           "id": "section-3",
-          "title": "Qué comunica la arquitectura",
+          "title": "Variantes con reglas propias",
           "paragraphs": [
-            "El programa de entrada se procesa con el intérprete correspondiente. Esta separación permite explicar los errores según las reglas de cada dialecto y evolucionar las integraciones sin mezclar sus implementaciones."
+            "Las integraciones utilizan intérpretes mantenidos en repositorios separados. Potoo dirige cada programa al intérprete correspondiente a la opción seleccionada, en lugar de tratar la familia Portugol como un dialecto uniforme. Esta separación se refleja tanto en el catálogo como en la organización pública del código.",
+            "El README de la versión 0.4.0 agrupa las opciones disponibles por tipo y mantiene en una sección distinta las que siguen en evaluación. La diferencia importa: que exista una página de referencia o una propuesta de integración no significa que esa opción ya esté disponible en Potoo. El caso debe indicar la versión consultada y mantener la descripción alineada con la documentación de esa versión.",
+            "Esto también evita presentar el catálogo como una compatibilidad completa. Cada intérprete puede cubrir comandos, diagnósticos y funciones diferentes; la documentación recomienda consultar la referencia correspondiente. Por eso, el soporte debe entenderse dentro del alcance de la opción y la versión seleccionadas. Una entrada en una referencia educativa puede describir el lenguaje sin confirmar que la aplicación ya lo ejecute."
           ],
           "code_label": "Ejemplo de entrada · Portugol",
           "code_type": "ilustrativo",
@@ -216,9 +257,18 @@
         },
         {
           "id": "section-4",
+          "title": "Ingeniería y distribución",
+          "paragraphs": [
+            "La aplicación está construida con Rust, GTK 4 y Relm4. La interfaz está disponible en portugués, inglés y español. La versión pública 0.4.0 ofrece paquetes para Linux y Windows, además de un instalador para equipos Mac con Apple Silicon. El repositorio explica cómo descargar e instalar los paquetes y publica las notas y los archivos de cada versión.",
+            "La distribución multiplataforma forma parte del trabajo observable, pero no demuestra que todas las funciones operen del mismo modo en todos los sistemas. El alcance de cada capacidad depende del intérprete y de la opción seleccionada. Esta separación entre la aplicación, sus integraciones y la cobertura de cada una facilita revisar el estado documentado del proyecto a quienes estudian, enseñan o evalúan la herramienta."
+          ]
+        },
+        {
+          "id": "section-5",
           "title": "Estado y evidencias",
           "paragraphs": [
-            "El proyecto tiene código, documentación, sitio y versiones públicas. El catálogo distingue integraciones disponibles de lenguajes en evaluación; no promete el mismo soporte para todos los dialectos."
+            "Potoo sigue en desarrollo. Las versiones públicas permiten seguir su evolución, mientras que el manual documenta el flujo de uso, las opciones disponibles y las que permanecen en evaluación. El repositorio de la aplicación contiene el IDE; los repositorios vinculados describen los intérpretes. En conjunto, estos materiales muestran el alcance documentado del producto sin atribuir a una decisión técnica un resultado educativo que no se haya medido.",
+            "El resultado presentado aquí es un IDE de escritorio funcional, con un flujo para crear, editar y ejecutar algoritmos, y con integraciones cuyos límites están documentados de forma explícita. El registro público no incluye métricas de adopción en centros educativos, mejora del aprendizaje ni reducción del tiempo de enseñanza; por eso, este caso no hace esas afirmaciones. Presenta el producto, la estructura que sustenta sus integraciones y el estado documentado de una versión, reconociendo que la cobertura sigue evolucionando."
           ]
         }
       ],
@@ -270,33 +320,54 @@
           "id": "section-1",
           "title": "Problema e contexto",
           "paragraphs": [
-            "Um fluxo de escrita LaTeX combina edição, organização do projeto, referências, compilação e leitura do PDF. O Ovenbird aproxima essas etapas em uma aplicação desktop nativa, mantendo os arquivos visíveis e portáveis."
+            "Escrever um documento em LaTeX envolve mais que editar comandos. A pessoa também organiza capítulos e imagens, cuida das referências, compila o projeto e confere se o PDF corresponde ao fonte. Em um fluxo espalhado, essas tarefas podem exigir um editor, o gerenciador de arquivos, o terminal, uma ferramenta bibliográfica e um leitor de PDF. Essa separação dificulta acompanhar a relação entre o texto, seus recursos e o resultado.",
+            "Desenvolvi o Ovenbird como um ambiente de escrita para o desktop GNOME que aproxima essas etapas em uma aplicação. Construído com Rust, GTK 4, Libadwaita e GtkSourceView, o projeto reúne navegação pelos arquivos, edição LaTeX, uma biblioteca BibTeX local, compilação e conferência do PDF. A proposta é manter o fonte acessível enquanto operações frequentes ficam próximas do documento."
           ]
         },
         {
           "id": "section-2",
-          "title": "Decisões de engenharia",
-          "paragraphs": [],
+          "title": "Manter o projeto em arquivos abertos",
+          "paragraphs": [
+            "Um projeto do Ovenbird continua sendo uma pasta comum com arquivos `.tex`, subpastas, imagens e outros recursos. A pessoa escolhe onde guardar o material e pode abri-lo em outros editores. O formato não depende de converter o trabalho para um documento fechado nem de mantê-lo em um serviço online.",
+            "O navegador de arquivos permite criar pastas, mover e renomear itens, acompanhando a estrutura do projeto dentro do aplicativo. Capítulos, figuras e bibliografia permanecem associados ao material que compõe o documento. Classes, imagens, arquivos de estilo e pacotes também continuam visíveis como dependências, em vez de serem tratados como detalhes resolvidos automaticamente.",
+            "Essa decisão favorece a portabilidade. Os arquivos podem seguir em um repositório de controle de versão ou ser compartilhados como pasta, e continuam editáveis em outras ferramentas. O Ovenbird organiza e apresenta o trabalho, mas não se torna o único lugar capaz de ler o conteúdo."
+          ],
           "points": [
-            "Projetos permanecem como arquivos `.tex` e pastas comuns, que podem ser usados por outras ferramentas e controle de versão.",
-            "Os modos de código e visual compartilham o mesmo documento e o histórico de desfazer/refazer.",
+            "Projetos permanecem como arquivos `.tex` e pastas comuns, que podem ser usados por outras ferramentas e controle de versão."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Código e modo visual no mesmo documento",
+          "paragraphs": [
+            "O aplicativo oferece os modos Código e Visual para editar o mesmo documento. Código mantém os comandos LaTeX à vista e atende aos ajustes que dependem de controle direto do fonte. Visual oferece operações para elementos recorrentes, como formatação e inserção de conteúdo estruturado. Os dois modos compartilham o histórico de desfazer e refazer.",
+            "LaTeX permite macros, ambientes personalizados e convenções próprias de cada projeto. Por isso, a edição visual cobre um subconjunto deliberado da linguagem, em vez de tentar representar todos os comandos possíveis. Quando o Ovenbird não interpreta um trecho, esse conteúdo permanece no fonte e pode ser tratado pelo modo Código. Alternar de modo não apaga silenciosamente o que o editor não reconhece.",
+            "Com isso, operações recorrentes ficam próximas na interface, enquanto estruturas menos usuais continuam disponíveis no fonte. Quem escreve escolhe o nível de controle necessário sem converter o documento para uma representação proprietária."
+          ],
+          "points": [
+            "Os modos de código e visual compartilham o mesmo documento e o histórico de desfazer/refazer."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Referências, compilação e revisão",
+          "paragraphs": [
+            "A biblioteca BibTeX fica no computador e pode ser reutilizada em diferentes projetos. É possível pesquisar registros, organizá-los com etiquetas e importar ou exportar arquivos `.bib`. Assim, uma referência pode permanecer em uma biblioteca local e ser usada em mais de um texto, enquanto cada projeto ainda pode declarar suas próprias entradas.",
+            "Durante a compilação, o Ovenbird combina a biblioteca local com as referências declaradas no projeto para preparar os dados necessários ao documento. O aplicativo pode trabalhar com motores como `latexmk`, `pdflatex` e Tectonic. Depois, o PDF aparece perto do fonte para conferir páginas, tabelas e alterações recentes sem trocar de janela a cada revisão.",
+            "Esse caminho aproxima edição e conferência: a pessoa ajusta um trecho, gera uma nova saída e verifica o resultado no contexto da aplicação. A biblioteca organiza referências, mas não valida autoria, metadados ou formato de citação; essa revisão continua com quem prepara o documento.",
+            "A compilação depende das ferramentas exigidas pelo projeto. Classes e pacotes LaTeX precisam estar disponíveis no ambiente; em uma instalação nativa, os motores são instalados separadamente. A pré-visualização de PDF também depende do suporte Poppler-GLib. A interface mantém o fluxo próximo, mas não remove esses requisitos."
+          ],
+          "points": [
             "A biblioteca BibTeX é local e pode ser reutilizada entre projetos.",
             "Compilação por `latexmk`, `pdflatex` ou Tectonic; a disponibilidade depende do motor e das classes necessárias ao documento."
           ]
         },
         {
-          "id": "section-3",
-          "title": "Limites deliberados",
+          "id": "section-5",
+          "title": "Modelos e limites do projeto",
           "paragraphs": [
-            "A edição visual cobre um subconjunto de LaTeX. Comandos e ambientes desconhecidos continuam no texto-fonte, para que mudar de modo não apague conteúdo que o editor não interpreta.",
-            "A pré-visualização e a compilação também dependem das bibliotecas e ferramentas necessárias no ambiente. O aplicativo mantém esse trabalho perto da escrita, sem prometer que qualquer documento compila sem configuração."
-          ]
-        },
-        {
-          "id": "section-4",
-          "title": "Resultado observável",
-          "paragraphs": [
-            "O projeto tem site, código e releases públicos. O manual do Ovenbird ↗ reúne orientações para usar o ambiente. A experiência pode ser conferida no aplicativo e nos arquivos de exemplo."
+            "Ao criar um projeto, a pessoa pode começar de um arquivo vazio ou escolher modelos para ABNT, IEEE, ACM, Elsevier e Springer Nature. Eles fornecem uma estrutura inicial, mas não substituem as instruções vigentes de uma universidade, revista ou evento, que precisam ser conferidas para cada destino.",
+            "O Ovenbird é um aplicativo desktop para quem escreve em LaTeX no GNOME e prefere manter arquivos e referências localmente. Seu código-fonte, releases e manual estão públicos. O resultado observável é um ambiente que reúne organização, edição, referências, compilação e leitura do PDF, sem prometer que qualquer documento compile sem preparação. O modo visual não cobre toda a linguagem, e a compilação depende dos motores, classes e pacotes de cada trabalho."
           ]
         }
       ],
@@ -353,32 +424,54 @@
           "id": "section-1",
           "title": "Problem and context",
           "paragraphs": [
-            "A LaTeX workflow often spans an editor, terminal, bibliography manager, and PDF viewer. Ovenbird brings these tasks together while keeping project files portable and familiar."
+            "Writing in LaTeX involves more than editing commands. You also organize chapters and images, manage references, compile the project, and check that the PDF matches the source. In a spread-out workflow, these tasks may require an editor, file manager, terminal, bibliography tool, and PDF reader. Switching between applications makes it harder to follow the relationship between the text, its resources, and the compiled result.",
+            "I developed Ovenbird as a writing workspace for the GNOME desktop that brings these steps closer together in one application. Built with Rust, GTK 4, Libadwaita, and GtkSourceView, the project combines file navigation, LaTeX editing, a local BibTeX library, compilation, and PDF review. The aim is to keep the source accessible while placing frequent operations near the document."
           ]
         },
         {
           "id": "section-2",
-          "title": "Engineering decisions",
+          "title": "Keeping the project in ordinary files",
           "points": [
-            "Projects remain ordinary .tex files and folders that work with other tools and version control.",
-            "Code and visual editing use the same document and share undo/redo history.",
+            "Projects remain ordinary .tex files and folders that work with other tools and version control."
+          ],
+          "paragraphs": [
+            "An Ovenbird project remains an ordinary folder containing `.tex` files, subfolders, images, and other resources. Writers choose where to keep the material and can open it in other editors. The format does not depend on converting the work into a closed document or storing it in an online service.",
+            "The file browser lets people create folders, move and rename items, and follow the project structure within the application. Chapters, figures, and bibliography stay connected to the material that makes up the document. Classes, images, style files, and packages also remain visible as project dependencies instead of being treated as details the application resolves automatically.",
+            "This choice supports portability. Files can live in a version-control repository or be shared as a folder, and they remain editable in other tools. Ovenbird organizes and presents the work, but it does not become the only application that can read the content."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Code and visual editing in the same document",
+          "paragraphs": [
+            "The application offers Code and Visual modes for editing the same document. Code keeps LaTeX commands in view and supports changes that require direct control of the source. Visual provides operations for recurring elements, such as formatting and inserting structured content. Both modes share the same undo and redo history.",
+            "LaTeX allows macros, custom environments, and conventions specific to each project. For that reason, visual editing deliberately covers a subset of the language instead of trying to represent every possible command. When Ovenbird cannot interpret a passage, that content remains in the source and can be handled in Code mode. Switching modes does not silently delete what the editor does not recognize.",
+            "This division clarifies when each mode helps. Common operations are available in the interface, while less common structures remain accessible in the source. Writers choose the level of control they need without converting the document into a proprietary representation."
+          ],
+          "points": [
+            "Code and visual editing use the same document and share undo/redo history."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "References, compilation, and review",
+          "paragraphs": [
+            "The BibTeX library stays on the computer and can be reused across projects. People can search records, organize them with tags, and import or export `.bib` files. A reference can remain in one local library and be used in more than one text, while each project can still declare its own bibliography entries.",
+            "During compilation, Ovenbird combines the local library with references declared in the project to prepare the data needed for the document. The application can work with engines such as `latexmk`, `pdflatex`, and Tectonic. The PDF can then appear beside the source so writers can check pages, tables, and recent changes without switching windows for every review.",
+            "This keeps editing and review close together: writers adjust a passage, generate a new output, and check the result in the application. The library organizes references, but it does not validate authorship, metadata, or citation style; that review remains with the person preparing the document.",
+            "Compilation depends on the tools required by each project. LaTeX classes and packages must be available in the environment; with a native installation, engines are installed separately. PDF preview also depends on Poppler-GLib support. The application keeps the workflow nearby, but it does not remove these requirements."
+          ],
+          "points": [
             "The local BibTeX library can be reused across projects.",
             "Compilation uses latexmk, pdflatex, or Tectonic, depending on the installed engine and document classes."
           ]
         },
         {
-          "id": "section-3",
-          "title": "Deliberate limits",
+          "id": "section-5",
+          "title": "Templates and project limits",
           "paragraphs": [
-            "Visual editing covers a subset of LaTeX. Unknown commands and environments remain in the source, so switching modes does not discard content the editor cannot interpret.",
-            "Preview and compilation also depend on the libraries and tools available in the environment. The application keeps this work near the writing process without promising that every document will compile without setup."
-          ]
-        },
-        {
-          "id": "section-4",
-          "title": "Observable result",
-          "paragraphs": [
-            "The project has a public website, source code, and releases. The Ovenbird manual explains how to use the workspace, and the application and example files show the workflow."
+            "When creating a project, people can start with a blank file or choose a template for ABNT, IEEE, ACM, Elsevier, or Springer Nature. These provide an initial structure, but they do not replace the current instructions from a university, journal, or event. Requirements can change and need to be checked for each destination.",
+            "Ovenbird is a desktop application for people who write in LaTeX on GNOME and prefer to keep files and references local. Its source code, releases, and manual are public. The observable result is a workspace that brings together organization, editing, references, compilation, and PDF reading without promising that every document will compile without preparation. Visual mode does not cover the whole language, and compilation depends on the engines, classes, and packages each project requires."
           ]
         }
       ],
@@ -427,32 +520,54 @@
           "id": "section-1",
           "title": "Problema y contexto",
           "paragraphs": [
-            "Un flujo de LaTeX suele combinar editor, terminal, gestor bibliográfico y visor de PDF. Ovenbird reúne estas tareas y mantiene los archivos del proyecto portátiles y familiares."
+            "Escribir en LaTeX implica más que editar comandos. También hay que organizar capítulos e imágenes, gestionar referencias, compilar el proyecto y comprobar que el PDF corresponda al fuente. Si las tareas quedan repartidas entre editor, gestor de archivos, terminal, herramienta bibliográfica y lector de PDF, cambiar de aplicación dificulta seguir la relación entre texto, recursos y resultado compilado.",
+            "Desarrollé Ovenbird como entorno de escritura para GNOME que reúne estos pasos en una aplicación. Está construido con Rust, GTK 4, Libadwaita y GtkSourceView; ofrece navegación por archivos, edición LaTeX, biblioteca BibTeX local, compilación y revisión del PDF. La propuesta es mantener accesible el fuente y acercar al documento las operaciones frecuentes."
           ]
         },
         {
           "id": "section-2",
-          "title": "Decisiones de ingeniería",
+          "title": "Mantener el proyecto en archivos comunes",
           "points": [
-            "Los proyectos siguen siendo archivos .tex y carpetas comunes, compatibles con otras herramientas y con el control de versiones.",
-            "La edición de código y la visual comparten el mismo documento y el historial de deshacer y rehacer.",
+            "Los proyectos siguen siendo archivos .tex y carpetas comunes, compatibles con otras herramientas y con el control de versiones."
+          ],
+          "paragraphs": [
+            "Un proyecto de Ovenbird sigue siendo una carpeta común con archivos `.tex`, subcarpetas, imágenes y otros recursos. Quien escribe elige dónde guardar el material y puede abrirlo en otros editores. El formato no requiere convertir el trabajo a un documento cerrado ni guardarlo en un servicio en línea.",
+            "El explorador permite crear carpetas, mover y renombrar elementos, y seguir la estructura del proyecto. Los capítulos, figuras y bibliografía permanecen vinculados al documento. Las clases, imágenes, hojas de estilo y paquetes siguen visibles como dependencias, en vez de presentarse como detalles resueltos automáticamente.",
+            "Esta decisión favorece la portabilidad. Los archivos pueden estar en un repositorio de control de versiones o compartirse como una carpeta, y siguen editables en otras herramientas. Ovenbird organiza y presenta el trabajo, pero no se convierte en el único programa capaz de leer el contenido."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Código y edición visual en el mismo documento",
+          "paragraphs": [
+            "La aplicación ofrece los modos Código y Visual para editar el mismo documento. Código mantiene a la vista los comandos LaTeX y permite hacer cambios que requieren control directo del fuente. Visual ofrece operaciones para elementos frecuentes, como aplicar formato e insertar contenido estructurado. Ambos modos comparten el historial de deshacer y rehacer.",
+            "LaTeX permite macros, entornos personalizados y convenciones propias de cada proyecto. Por eso, la edición visual cubre deliberadamente un subconjunto del lenguaje, en vez de intentar representar todos los comandos posibles. Cuando Ovenbird no interpreta un fragmento, ese contenido permanece en el fuente y se puede trabajar desde el modo Código. Cambiar de modo no elimina silenciosamente lo que el editor no reconoce.",
+            "Así, las operaciones comunes están en la interfaz y las estructuras menos usuales siguen disponibles en el fuente. Quien escribe elige cuánto control necesita sin convertir el documento a un formato propietario."
+          ],
+          "points": [
+            "La edición de código y la visual comparten el mismo documento y el historial de deshacer y rehacer."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Referencias, compilación y revisión",
+          "paragraphs": [
+            "La biblioteca BibTeX permanece en el equipo y se puede reutilizar en distintos proyectos. Es posible buscar registros, organizarlos con etiquetas e importar o exportar archivos `.bib`. Así, una referencia puede mantenerse en una biblioteca local y usarse en más de un texto, mientras cada proyecto conserva sus propias entradas bibliográficas.",
+            "Durante la compilación, Ovenbird combina la biblioteca local con las referencias declaradas en el proyecto para preparar los datos necesarios para el documento. La aplicación puede trabajar con motores como `latexmk`, `pdflatex` y Tectonic. Después, el PDF puede aparecer junto al fuente para revisar páginas, tablas y cambios recientes sin cambiar de ventana en cada revisión.",
+            "Esto mantiene cerca la edición y la revisión: quien escribe ajusta un fragmento, genera una nueva salida y comprueba el resultado en la aplicación. La biblioteca organiza referencias, pero no valida autoría, metadatos ni formato de las citas; esa revisión sigue a cargo de quien prepara el documento.",
+            "La compilación depende de las herramientas que requiere cada proyecto. Las clases y los paquetes LaTeX deben estar disponibles en el entorno; en una instalación nativa, los motores se instalan por separado. La vista previa de PDF también depende del soporte de Poppler-GLib. La aplicación acerca el flujo, pero no elimina estos requisitos."
+          ],
+          "points": [
             "La biblioteca BibTeX local se puede reutilizar entre proyectos.",
             "La compilación usa latexmk, pdflatex o Tectonic, según el motor instalado y las clases del documento."
           ]
         },
         {
-          "id": "section-3",
-          "title": "Límites deliberados",
+          "id": "section-5",
+          "title": "Plantillas y límites del proyecto",
           "paragraphs": [
-            "La edición visual cubre un subconjunto de LaTeX. Los comandos y entornos desconocidos permanecen en el código fuente, para que cambiar de modo no elimine contenido que el editor no puede interpretar.",
-            "La vista previa y la compilación también dependen de las bibliotecas y herramientas disponibles en el entorno. La aplicación acerca este trabajo a la escritura sin prometer que cualquier documento se compile sin configuración."
-          ]
-        },
-        {
-          "id": "section-4",
-          "title": "Resultado observable",
-          "paragraphs": [
-            "El proyecto tiene sitio web, código fuente y versiones públicas. El manual de Ovenbird explica cómo usar el entorno, y la aplicación y los archivos de ejemplo muestran el flujo de trabajo."
+            "Al crear un proyecto, se puede empezar con un archivo vacío o elegir una plantilla para ABNT, IEEE, ACM, Elsevier o Springer Nature. Estas ofrecen una estructura inicial, pero no sustituyen las instrucciones vigentes de una universidad, revista o evento. Los requisitos pueden cambiar y es necesario comprobarlos para cada destino.",
+            "Ovenbird es una aplicación de escritorio para quienes escriben en LaTeX en GNOME y prefieren mantener los archivos y las referencias en local. Su código fuente, sus versiones publicadas y su manual son públicos. El resultado observable es un entorno que reúne organización, edición, referencias, compilación y lectura del PDF, sin prometer que cualquier documento compile sin preparación. El modo Visual no cubre todo el lenguaje y la compilación depende de los motores, las clases y los paquetes que requiera cada trabajo."
           ]
         }
       ],
@@ -730,23 +845,44 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Um projeto institucional, em um único site",
           "paragraphs": [
-            "O Inteli é o Instituto de Tecnologia e Liderança. Minha atuação está ligada a projetos WordPress institucionais, em um contexto de educação superior."
+            "Este case trata de um único projeto: o site institucional do Inteli. O escopo inclui as páginas do site e o blog que faz parte dele; não se trata de uma coleção de sites independentes. Essa delimitação ajuda a entender a atuação como trabalho sobre uma presença institucional completa, que reúne informações, conteúdo editorial e páginas destinadas a diferentes públicos. Meu cargo é Desenvolvedor WordPress Sênior, com atuação desde 2025. Coordeno frentes técnicas e alinho prioridades com as equipes que mantêm o site. O registro da atuação destaca evolução, desempenho, SEO e sustentação como focos do trabalho, sem atribuir a mim a autoria individual de cada página ou conteúdo."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "O contexto que o site precisa apresentar",
           "paragraphs": [
-            "Coordenei as frentes técnicas de projetos WordPress e alinhei prioridades com as equipes que mantêm as plataformas. O trabalho exigia equilibrar evolução, desempenho, SEO e sustentação em produtos institucionais em operação. O registro público não detalha quais entregas específicas couberam a cada pessoa."
+            "O Inteli é uma instituição de ensino superior ligada a tecnologia e liderança. Seu relatório anual de 2024 descreve uma metodologia de ensino baseada em projetos e competências, com módulos associados a demandas reais de parceiros. Esse contexto institucional ajuda a explicar por que o site reúne informações acadêmicas, institucionais e editoriais em um mesmo endereço. Ele não é prova de uma entrega técnica específica minha; serve para situar a organização para quem visita o case."
           ]
         },
         {
           "id": "section-3",
-          "title": "O que este recorte mostra",
+          "title": "Páginas para diferentes necessidades",
           "paragraphs": [
-            "Este recorte mostra coordenação técnica em plataformas institucionais em operação, não autoria integral de um portal específico. Como as descrições públicas não identificam entregas individuais nem métricas, não afirmo percentuais de desempenho, escalabilidade ou SEO."
+            "Na versão pública consultada em dezembro de 2026, a navegação do site conecta informações sobre graduação, cursos, metodologia, protótipos, experiência internacional, docentes, produção acadêmica, campus e processo seletivo. Também há páginas sobre bolsas, transferência, programas de educação executiva, soluções para empresas e escolas, parcerias, contato e perguntas frequentes. Essa variedade é uma referência do site atual, não uma afirmação de que cada página já tinha o mesmo formato durante todo o período da minha atuação. O ponto relevante para este case é o escopo confirmado: a coordenação técnica se dá sobre o site institucional como conjunto, incluindo as páginas que o compõem. O mapa atual também lista páginas de política de privacidade, avaliação institucional e cooperação internacional. Na página inicial consultada, a navegação reúne entradas para Graduação, Educação Continuada, Pré-Graduação, Institucional e Parceiros."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "O blog dentro da mesma presença digital",
+          "paragraphs": [
+            "O blog não é apresentado aqui como um segundo projeto. Ele integra o site institucional e acrescenta uma área de publicação editorial às páginas permanentes. No arquivo público atual, visitantes encontram artigos e publicações recentes; cada artigo também pertence à experiência geral do site, com acesso à navegação institucional. Isso amplia o tipo de conteúdo que a plataforma precisa sustentar: além de páginas que explicam a instituição e seus programas, há conteúdo publicado ao longo do tempo. A inclusão do blog no escopo do case foi confirmada pelo usuário. Não há, porém, informação que permita atribuir a mim a autoria dos textos, a seleção editorial ou a publicação de cada artigo."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Coordenação técnica e continuidade",
+          "paragraphs": [
+            "Na minha forma de atuar em projetos web, acompanho o ciclo do servidor à publicação. No Inteli, o escopo confirmado é a coordenação técnica do site institucional como conjunto — páginas e blog —, com alinhamento de prioridades e foco em evolução, desempenho, SEO e sustentação. Não há informação suficiente para atribuir a este projeto uma ferramenta, intervenção de infraestrutura, alteração de código ou decisão de arquitetura específica. Em um site que reúne páginas permanentes e conteúdo editorial, essas frentes precisam coexistir: quem busca informações institucionais e quem chega por um artigo devem encontrar uma plataforma que continue operando. A descrição não presume um processo interno que não esteja documentado."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "O que este case demonstra",
+          "paragraphs": [
+            "A captura da página inicial foi feita em dezembro de 2026 e ajuda a situar a presença institucional observável hoje. O site também reúne o blog, conforme indicado na navegação pública, mas essa imagem não comprova que páginas e conteúdos tenham permanecido iguais durante todo o período da minha atuação. O material disponível não apresenta métricas antes e depois nem resultados quantitativos atribuíveis ao meu trabalho. Por isso, o case enfatiza o escopo e o papel exercido, sem transformar objetivos de desempenho e SEO em ganhos comprovados ou atribuir autoria de páginas e decisões não confirmadas."
           ]
         }
       ],
@@ -800,23 +936,44 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context",
+          "title": "One institutional project, one website",
           "paragraphs": [
-            "The institutional website supports programs, services, and information that evolve over time. The work takes place within a team and across existing WordPress projects."
+            "This case covers one project: Inteli’s institutional website. Its scope includes the site’s pages and its blog; it is not a collection of separate websites. That boundary helps explain the work as responsibility across a complete institutional presence, bringing together information, editorial content, and pages for different audiences. My role is Senior WordPress Developer, a position I have held since 2025. I coordinate technical work and align priorities with the teams that maintain the site. The available project record identifies evolution, performance, SEO, and ongoing support as areas of focus. It does not claim that I individually authored every page or piece of content."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "The institutional context the website serves",
           "paragraphs": [
-            "I coordinated technical workstreams across WordPress projects and aligned priorities with the teams maintaining the platforms. The work balanced product evolution, performance, SEO, and ongoing support for institutional sites in operation. The public record does not detail which specific deliverables belonged to each person."
+            "Inteli is a higher education institution focused on technology and leadership. Its 2024 annual report describes a teaching model based on projects and competencies, with modules connected to real partner needs. This institutional context helps explain why the website brings academic, organizational, and editorial information together under one address. It is not evidence of a particular technical delivery by me; it gives visitors context about the organization behind the website and the kind of information its public presence needs to present."
           ]
         },
         {
           "id": "section-3",
-          "title": "Scope",
+          "title": "Pages for different needs",
           "paragraphs": [
-            "This case shows technical coordination across active institutional platforms, not sole authorship of a specific portal. Since the public descriptions identify neither individual deliverables nor metrics, I do not claim performance, scalability, or SEO percentages."
+            "In the public version reviewed in December 2026, the site navigation connects information about undergraduate study, courses, methodology, student prototypes, international experience, faculty, academic output, campus, and admissions. It also links to scholarships, transfers, executive education, solutions for businesses and schools, partnerships, contact information, and frequently asked questions. This is a reference to the current site, not a claim that every page had the same format throughout my period of work. The point relevant to this case is the confirmed scope: technical coordination covers the institutional website as a whole, including the pages that make it up. The current sitemap also lists pages on privacy, institutional assessment, and international cooperation. On the homepage viewed, the navigation groups links to Undergraduate, Continuing Education, Pre-College, Institutional, and Partner information."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "The blog within the same public presence",
+          "paragraphs": [
+            "The blog is not treated here as a second project. It is part of the institutional website and adds an editorial publishing area to its permanent pages. In the current public archive, visitors can browse articles and recent publications; individual articles also sit within the broader website experience and retain access to institutional navigation. This adds a publishing dimension to the platform: alongside pages explaining the institution and its programs, there is content released over time. The user confirmed that the blog belongs in this case’s scope. However, there is no information that would support attributing authorship, editorial selection, or publication of individual articles to me."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Technical coordination and continuity",
+          "paragraphs": [
+            "In my web projects, I follow the work from server operations through publication. For Inteli, the confirmed scope is technical coordination of the institutional website as a whole—its pages and blog—along with priority setting and a focus on evolution, performance, SEO, and maintenance. The available information does not support attributing a specific tool, infrastructure intervention, code change, or architectural decision to this project. On a site with both permanent pages and editorial content, these areas need to work together: people looking for institutional information and readers arriving through an article both rely on a platform that remains available. This description does not presume an undocumented internal process."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "What this case demonstrates",
+          "paragraphs": [
+            "The homepage screenshot was captured in December 2026 and helps situate the institutional presence visible today. The website also includes the blog, as shown in its public navigation, but this image does not prove that pages and content remained the same throughout my engagement. The available material includes no before-and-after metrics or quantitative outcomes attributable to my work. The case therefore focuses on the confirmed scope and role, without presenting performance and SEO goals as proven gains or assigning authorship of pages and decisions that have not been confirmed."
           ]
         }
       ],
@@ -863,23 +1020,44 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Un proyecto institucional, un solo sitio",
           "paragraphs": [
-            "El sitio institucional reúne programas, servicios e información que evolucionan con la organización. El trabajo ocurre en equipo y abarca proyectos WordPress existentes."
+            "Este caso se refiere a un solo proyecto: el sitio institucional de Inteli. El alcance incluye las páginas del sitio y el blog que forma parte de él; no es un conjunto de sitios independientes. Esta delimitación ayuda a entender el trabajo como una responsabilidad sobre una presencia institucional completa, que reúne información, contenido editorial y páginas destinadas a distintos públicos. Mi cargo es Desarrollador Sénior de WordPress desde 2025. Coordino frentes técnicos y alineo prioridades con los equipos que mantienen el sitio. El registro disponible identifica la evolución, el rendimiento, el SEO y el mantenimiento continuo como áreas de atención. No afirma que yo haya creado individualmente cada página o contenido."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "El contexto institucional que presenta el sitio",
           "paragraphs": [
-            "Coordiné frentes técnicas de proyectos WordPress y alineé prioridades con los equipos que mantienen las plataformas. El trabajo equilibraba evolución, rendimiento, SEO y soporte continuo de sitios institucionales en operación. El registro público no detalla qué entregas específicas correspondieron a cada persona."
+            "Inteli es una institución de educación superior vinculada con la tecnología y el liderazgo. Su informe anual de 2024 describe una metodología de enseñanza basada en proyectos y competencias, con módulos relacionados con demandas reales de socios. Este contexto institucional ayuda a explicar por qué el sitio reúne información académica, institucional y editorial en una misma dirección. No constituye una prueba de una entrega técnica específica mía; sirve para situar a la organización y el tipo de información que su presencia pública necesita presentar."
           ]
         },
         {
           "id": "section-3",
-          "title": "Alcance",
+          "title": "Páginas para distintas necesidades",
           "paragraphs": [
-            "Este recorte muestra coordinación técnica en plataformas institucionales activas, no autoría integral de un portal específico. Como las descripciones públicas no identifican entregas individuales ni métricas, no afirmo porcentajes de rendimiento, escalabilidad o SEO."
+            "En la versión pública consultada en diciembre de 2026, la navegación del sitio conecta información sobre grado, cursos, metodología, prototipos, experiencia internacional, docentes, producción académica, campus y proceso de admisión. También enlaza becas, traslados, educación ejecutiva, soluciones para empresas y escuelas, alianzas, contacto y preguntas frecuentes. Esta es una referencia al sitio actual, no una afirmación de que todas las páginas tuvieran el mismo formato durante todo el período de mi trabajo. Lo relevante para este caso es el alcance confirmado: la coordinación técnica cubre el sitio institucional en su conjunto, incluidas las páginas que lo componen. El mapa actual también incluye páginas sobre privacidad, evaluación institucional y cooperación internacional. En la página de inicio consultada, la navegación reúne accesos a Graduación, Educación Continua, Pregrado, información institucional y socios."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "El blog dentro de la misma presencia pública",
+          "paragraphs": [
+            "El blog no se presenta aquí como un segundo proyecto. Forma parte del sitio institucional y añade un espacio de publicación editorial a sus páginas permanentes. En el archivo público actual, los visitantes pueden consultar artículos y publicaciones recientes; cada artículo también forma parte de la experiencia general del sitio y mantiene acceso a la navegación institucional. Esto suma una dimensión editorial a la plataforma: junto con las páginas que explican la institución y sus programas, hay contenido que se publica a lo largo del tiempo. El usuario confirmó que el blog forma parte del alcance de este caso. Sin embargo, no hay información que permita atribuirme la autoría, la selección editorial o la publicación de cada artículo."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Coordinación técnica y continuidad",
+          "paragraphs": [
+            "En mis proyectos web, acompaño el trabajo desde el servidor hasta la publicación. En Inteli, el alcance confirmado es la coordinación técnica del sitio institucional en su conjunto —sus páginas y el blog—, además de la priorización y el foco en evolución, rendimiento, SEO y mantenimiento. La información disponible no permite atribuir a este proyecto una herramienta, intervención de infraestructura, cambio de código o decisión de arquitectura específicos. En un sitio con páginas permanentes y contenido editorial, estas áreas deben funcionar en conjunto: tanto quienes buscan información institucional como quienes llegan a un artículo dependen de una plataforma que siga disponible. Esta descripción no presupone un proceso interno que no esté documentado."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Qué demuestra este caso",
+          "paragraphs": [
+            "La captura de la página de inicio se realizó en diciembre de 2026 y ayuda a situar la presencia institucional visible hoy. El sitio también incluye el blog, según muestra la navegación pública, pero esta imagen no demuestra que las páginas y los contenidos se mantuvieran iguales durante todo mi periodo de trabajo. El material disponible no presenta métricas comparativas ni resultados cuantitativos atribuibles a mi trabajo. Por eso, el caso destaca el alcance y el papel confirmados, sin presentar los objetivos de rendimiento y SEO como mejoras probadas ni atribuirme la autoría de páginas o decisiones que no se han confirmado."
           ]
         }
       ],
@@ -929,23 +1107,35 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e desafio",
           "paragraphs": [
-            "A Defensoria precisava de um novo portal em WordPress, mantendo a plataforma usada anteriormente. O projeto tinha requisitos próprios e dependia de APIs internas do cliente."
+            "A Defensoria Pública de Minas Gerais presta orientação e assistência jurídica gratuita a pessoas que não podem pagar os custos de um processo ou contratar representação sem comprometer o sustento próprio ou da família. O portal institucional é uma das portas de entrada para quem precisa descobrir se pode receber atendimento, entender quais serviços estão disponíveis e localizar a unidade adequada. O próprio site atual organiza esse percurso em páginas de atendimento, áreas de atuação, documentos e unidades.",
+            "O desafio do projeto era construir um novo portal mantendo WordPress, a plataforma que a instituição já utilizava. Essa continuidade não tornou o trabalho simples: havia particularidades no escopo e dependências de APIs internas do cliente. O novo portal também precisava atender aos critérios técnicos definidos pela instituição para desempenho, SEO e segurança. A Defensoria registrou em seu relatório de gestão de 2024 a contratação do desenvolvimento de um novo portal como uma ação do plano de comunicação, o que situa o trabalho dentro de uma iniciativa institucional mais ampla."
           ]
         },
         {
           "id": "section-2",
-          "title": "Liderança e entrega",
+          "title": "Liderança e coordenação",
           "paragraphs": [
-            "Liderei a equipe responsável pelo novo portal WordPress e coordenei escopo, implementação e dependências de APIs internas. As decisões de layout, desempenho, SEO e segurança precisavam atender aos requisitos específicos do cliente. O trabalho foi coletivo; não exponho endpoints, dados ou contratos internos."
+            "Entre janeiro e maio de 2025, liderei a equipe de desenvolvimento responsável pelo projeto, na Stefanini Brasil. Minha atuação envolveu coordenar o escopo, acompanhar a implementação e organizar as dependências ligadas às APIs internas. Em uma entrega com integrações de sistemas do cliente, o trabalho não se resume a montar páginas: também é necessário alinhar o que cada parte precisa entregar e acompanhar os pontos que dependem de outras equipes ou serviços. Como padrão da minha atuação em projetos web, acompanhei também o ciclo do servidor à publicação; as fontes públicas desta entrega não identificam intervenções de infraestrutura específicas.",
+            "A liderança foi compartilhada com o restante do time e com as pessoas responsáveis pelos sistemas e requisitos da instituição. Este relato não atribui a mim, individualmente, decisões de design, conteúdo ou arquitetura que não estão documentadas. Também não detalha endpoints, dados, contratos ou mecanismos internos: essas informações não são necessárias para explicar o desafio público do projeto e não devem ser expostas em um portfólio."
           ]
         },
         {
           "id": "section-3",
-          "title": "Limites do estudo de caso",
+          "title": "Um portal para encontrar orientação e atendimento",
           "paragraphs": [
-            "O relato registra um portal concluído sob critérios próprios de desempenho, SEO e segurança. Como o projeto dependia de sistemas internos, o case deixa fora do texto interfaces, endpoints e dados operacionais; a participação descrita é de liderança e coordenação da equipe."
+            "A organização pública observável hoje mostra por que a navegação precisa responder a necessidades diferentes. Uma pessoa pode começar por uma área de atuação — como família, saúde, consumidor ou direitos humanos —, enquanto outra precisa consultar os critérios de atendimento, preparar documentos ou encontrar uma unidade pelo município. O portal também reúne notícias, eventos, projetos, conteúdos de orientação e informações institucionais. São tarefas distintas que convivem no mesmo ambiente digital.",
+            "Na leitura do portal atual, a estrutura editorial agrupa informações institucionais, áreas de atuação, atendimento e publicações em caminhos diferentes do menu principal. Isso permite que visitantes com objetivos diferentes encontrem pontos de entrada mais concretos do que uma lista indiferenciada de departamentos. Trata-se de uma observação da experiência disponível hoje, não de uma decisão de arquitetura que eu possa atribuir a mim sem documentação do processo.",
+            "Na versão atualmente publicada, a seção de atendimento explica quem pode ser atendido e oferece busca de unidades; a página de unidades permite pesquisar por município e consultar contatos e serviços. Essas telas ajudam a ilustrar o tipo de informação que o portal organiza. Como o site continua recebendo atualizações, as capturas atuais documentam a experiência disponível hoje e não devem ser apresentadas como uma cópia exata de cada página na data de lançamento do projeto."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Critérios técnicos e resultado verificável",
+          "paragraphs": [
+            "Desempenho, SEO e segurança fizeram parte dos critérios de escopo informados para a entrega. No contexto de um portal público, esses pontos se relacionam com tornar o conteúdo localizável, manter as páginas utilizáveis e tratar com cuidado as integrações e informações associadas aos serviços. O trabalho foi realizado sobre WordPress, mas a plataforma era apenas uma parte da solução: o portal também dependia de requisitos próprios e de conexões com sistemas internos.",
+            "O resultado verificável é a entrega de um novo portal institucional em WordPress, concluída após um trabalho de liderança e implementação em equipe. Não há métricas públicas de velocidade, posições em buscas, acessos ou indicadores de segurança que permitam quantificar o impacto ou atribuir melhorias a uma mudança específica. Por isso, o case descreve os critérios e a complexidade da entrega sem transformar objetivos em resultados numéricos. A participação que posso afirmar é a liderança da equipe e a coordenação de escopo, implementação e dependências; a contribuição foi coletiva."
           ]
         }
       ],
@@ -999,23 +1189,35 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context",
+          "title": "Context and challenge",
           "paragraphs": [
-            "The Public Defender’s Office of Minas Gerais needed a new portal for public services and institutional information, with requirements shaped by its service context."
+            "The Public Defender’s Office of Minas Gerais (DPMG) provides free legal guidance and assistance to people who cannot afford court costs or legal representation without compromising their own or their family’s livelihood. The institutional portal is one of the entry points for people who need to find out whether they can receive assistance, understand which services are available, and locate the appropriate office. The current website organizes this journey across pages for assistance, areas of practice, required documents, and offices.",
+            "The project involved building a new portal while keeping WordPress, the platform the institution already used. That continuity did not make the work straightforward: the project had specific requirements and depended on the client’s internal APIs. The new portal also had to meet the institution’s technical criteria for performance, SEO, and security. In its 2024 management report, DPMG listed contracting the development of a new portal as an action under its communications plan, placing this work within a broader institutional initiative."
           ]
         },
         {
           "id": "section-2",
-          "title": "Leadership and delivery",
+          "title": "Leadership and coordination",
           "paragraphs": [
-            "I led the team responsible for the new WordPress portal and coordinated scope, implementation, and dependencies on internal APIs. Layout, performance, SEO, and security decisions had to meet the client’s specific requirements. The work was collaborative; I do not disclose internal endpoints, data, or contracts."
+            "From January to May 2025, I led the development team responsible for the project at Stefanini Brasil. My work included coordinating scope, following the implementation, and organizing dependencies related to the client’s internal APIs. When a delivery depends on the client’s systems, the work involves more than building pages: it also requires aligning what each part needs to provide and tracking items that depend on other teams or services. Across my web projects, my scope also covers the path from server operations to publication; public sources for this delivery do not identify specific infrastructure changes.",
+            "The work was shared with the rest of the team and with the people responsible for the institution’s systems and requirements. This account does not attribute design, content, or architecture decisions to me individually when those responsibilities are not documented. It also does not disclose endpoints, data, contracts, or internal mechanisms. Those details are not necessary to explain the public-facing challenge and should not be exposed in a portfolio case study."
           ]
         },
         {
           "id": "section-3",
-          "title": "Limits",
+          "title": "A portal for finding guidance and services",
           "paragraphs": [
-            "The record describes a completed portal assessed against project-specific performance, SEO, and security criteria. Because it depended on internal systems, this case omits interfaces, endpoints, and operational data; the documented role was team leadership and coordination."
+            "The public information available on the current website shows why its navigation needs to support different needs. One person may start with an area of practice, such as family, health, consumer rights, or human rights. Another may need to check eligibility, prepare documents, or find an office by municipality. The portal also brings together news, events, projects, guidance content, and institutional information. These are distinct tasks that share the same digital environment.",
+            "The current portal’s information structure groups institutional information, areas of practice, assistance, and publications under different paths in the main menu. This gives visitors with different goals more concrete starting points than an undifferentiated list of departments. This is an observation about the experience available today, not an information-architecture decision I can attribute to myself without documentation of the project process.",
+            "In the version currently published, the assistance section explains who may receive service and provides an office search; the offices page lets visitors search by municipality and consult contact details and services. These pages help illustrate the kinds of information the portal organizes. Because the website continues to be updated, current screenshots document the experience available today and should not be presented as an exact copy of every page at the project’s launch."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Technical criteria and verifiable outcome",
+          "paragraphs": [
+            "Performance, SEO, and security were part of the scope criteria reported for the delivery. In the context of a public portal, these areas relate to making information findable, keeping pages usable, and handling integrations and information connected to services with care. The work used WordPress, but the platform was only one part of the solution: the portal also depended on project-specific requirements and connections to internal systems.",
+            "The verifiable outcome is the delivery of a new institutional portal on WordPress, completed through team leadership and implementation. No public metrics for speed, search rankings, visits, or security indicators are available to quantify the impact or attribute improvements to a specific change. For that reason, this case describes the requirements and complexity of the delivery without turning objectives into numerical results. What I can confirm about my contribution is that I led the team and coordinated scope, implementation, and dependencies; the work was collaborative."
           ]
         }
       ],
@@ -1062,23 +1264,35 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto y desafío",
           "paragraphs": [
-            "La Defensoría Pública de Minas Gerais necesitaba un nuevo portal para servicios e información institucional, con requisitos propios de su contexto de atención pública."
+            "La Defensoría Pública de Minas Gerais (DPMG) ofrece orientación y asistencia jurídica gratuita a personas que no pueden pagar las costas de un proceso o contratar representación legal sin comprometer el sustento propio o familiar. El portal institucional es una de las puertas de entrada para quienes necesitan saber si pueden recibir atención, entender qué servicios están disponibles y encontrar la unidad adecuada. El sitio actual organiza este recorrido en páginas de atención, áreas de actuación, documentos necesarios y unidades.",
+            "El proyecto consistía en construir un nuevo portal y mantener WordPress, la plataforma que la institución ya utilizaba. Esa continuidad no hizo que el trabajo fuera sencillo: el proyecto tenía requisitos específicos y dependencias de las API internas del cliente. El nuevo portal también debía cumplir los criterios técnicos de la institución en materia de rendimiento, SEO y seguridad. En su informe de gestión de 2024, la DPMG incluyó la contratación del desarrollo de un nuevo portal entre las acciones de su plan de comunicación, lo que sitúa este trabajo dentro de una iniciativa institucional más amplia."
           ]
         },
         {
           "id": "section-2",
-          "title": "Liderazgo y entrega",
+          "title": "Liderazgo y coordinación",
           "paragraphs": [
-            "Lideré al equipo responsable del nuevo portal WordPress y coordiné alcance, implementación y dependencias de APIs internas. Las decisiones de diseño, rendimiento, SEO y seguridad debían cumplir los requisitos específicos del cliente. El trabajo fue colectivo; no expongo endpoints, datos ni contratos internos."
+            "Entre enero y mayo de 2025, lideré al equipo de desarrollo responsable del proyecto en Stefanini Brasil. Mi trabajo incluyó coordinar el alcance, acompañar la implementación y organizar las dependencias relacionadas con las API internas del cliente. En una entrega que depende de los sistemas del cliente, el trabajo no consiste solamente en construir páginas: también requiere alinear lo que debe aportar cada parte y hacer seguimiento de los puntos que dependen de otros equipos o servicios. Como parte habitual de mi trabajo en proyectos web, también acompaño el ciclo desde el servidor hasta la publicación; las fuentes públicas de esta entrega no identifican intervenciones específicas de infraestructura.",
+            "El trabajo se realizó junto con el resto del equipo y las personas responsables de los sistemas y requisitos de la institución. Este relato no me atribuye individualmente decisiones de diseño, contenido o arquitectura cuando esas responsabilidades no están documentadas. Tampoco revela endpoints, datos, contratos ni mecanismos internos. Esos detalles no son necesarios para explicar el desafío público del proyecto y no deben exponerse en un caso de portafolio."
           ]
         },
         {
           "id": "section-3",
-          "title": "Límites",
+          "title": "Un portal para encontrar orientación y servicios",
           "paragraphs": [
-            "El registro describe un portal entregado bajo criterios propios de rendimiento, SEO y seguridad. Como dependía de sistemas internos, el caso omite interfaces, endpoints y datos operativos; la participación descrita fue de liderazgo y coordinación del equipo."
+            "La información pública disponible en el sitio actual muestra por qué la navegación debe responder a necesidades diferentes. Una persona puede empezar por un área de actuación, como familia, salud, defensa del consumidor o derechos humanos. Otra puede necesitar consultar los criterios de atención, preparar documentos o encontrar una unidad por municipio. El portal también reúne noticias, eventos, proyectos, contenidos de orientación e información institucional. Son tareas distintas que conviven en un mismo entorno digital.",
+            "La estructura de información del portal actual agrupa la información institucional, las áreas de actuación, la atención y las publicaciones en distintas rutas del menú principal. Esto ofrece a las personas con objetivos diferentes puntos de entrada más concretos que una lista indiferenciada de departamentos. Esta es una observación sobre la experiencia disponible hoy, no una decisión de arquitectura de información que pueda atribuirme sin documentación del proceso del proyecto.",
+            "En la versión publicada actualmente, la sección de atención explica quién puede recibir el servicio y ofrece una búsqueda de unidades; la página de unidades permite buscar por municipio y consultar contactos y servicios. Estas páginas ayudan a ilustrar los tipos de información que organiza el portal. Como el sitio sigue recibiendo actualizaciones, las capturas actuales documentan la experiencia disponible hoy y no deben presentarse como una copia exacta de todas las páginas en la fecha de lanzamiento del proyecto."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Criterios técnicos y resultado verificable",
+          "paragraphs": [
+            "El rendimiento, el SEO y la seguridad formaron parte de los criterios de alcance informados para la entrega. En el contexto de un portal público, estos aspectos se relacionan con facilitar que se encuentre la información, mantener las páginas utilizables y tratar con cuidado las integraciones y la información asociada a los servicios. El trabajo se realizó sobre WordPress, pero la plataforma era solo una parte de la solución: el portal también dependía de requisitos específicos y de conexiones con sistemas internos.",
+            "El resultado verificable es la entrega de un nuevo portal institucional en WordPress, completada mediante el liderazgo y la implementación de un equipo. No hay métricas públicas de velocidad, posiciones en buscadores, visitas o indicadores de seguridad que permitan cuantificar el impacto o atribuir mejoras a un cambio específico. Por eso, este caso describe los criterios y la complejidad de la entrega sin convertir objetivos en resultados numéricos. Lo que puedo confirmar sobre mi participación es el liderazgo del equipo y la coordinación del alcance, la implementación y las dependencias; el trabajo fue colaborativo."
           ]
         }
       ],
@@ -1128,23 +1342,44 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "O produto",
+          "title": "Um portal editorial em operação",
           "paragraphs": [
-            "O Neon Aprenda é o portal de notícias, tutoriais e dicas do Banco Neon. A publicação de conteúdo financeiro demanda uma base que continue acessível e bem organizada."
+            "O Neon Aprenda é o portal de conteúdo do Banco Neon voltado a notícias, tutoriais e orientações de educação financeira. Durante o período registrado no meu perfil, de dezembro de 2022 a dezembro de 2024, trabalhei em um produto que precisava continuar publicando enquanto sua base técnica era mantida e evoluída. O trabalho não se resumia à produção de uma página isolada: acontecia em um portal editorial ativo.",
+            "A natureza do produto ajuda a explicar o contexto da atuação. Um portal de educação financeira precisa permitir que leitores encontrem informações e consultem artigos publicados sobre diferentes temas. No site atual, essa organização aparece em categorias e páginas de conteúdo. Essa observação descreve a versão pública consultada hoje; não é prova de que a mesma navegação ou estrutura existisse durante todo o período em que trabalhei no projeto."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Do servidor ao site publicado",
           "paragraphs": [
-            "Entre dezembro de 2022 e dezembro de 2024, acompanhei SEO, desempenho e otimizações de código no Neon Aprenda. As mudanças aconteciam em paralelo à manutenção do portal e à publicação editorial, então precisavam preservar a continuidade de um serviço de educação financeira em operação."
+            "Minha responsabilidade cobria o ciclo completo do servidor até o site publicado. Isso significa que minha participação não ficava limitada a uma tarefa isolada no conteúdo ou em uma tela: eu acompanhava o trabalho através das camadas envolvidas para que a evolução técnica pudesse chegar ao ambiente publicado. Esse escopo de ponta a ponta é uma característica recorrente da minha atuação em projetos, e também se aplicava ao Neon Aprenda.",
+            "No case, essa amplitude é relevante porque SEO e desempenho não eram frentes separadas da operação do portal. Melhorias precisavam coexistir com a manutenção do serviço e com a publicação editorial. Eu cuidava desse caminho até o site publicado, mantendo a atenção no resultado acessível ao público. Não atribuo a essa descrição etapas ou procedimentos específicos que não estejam registrados.",
+            "Trabalhar do servidor à publicação também define com clareza o meu papel: contribuir para a evolução técnica de um produto que continuava em uso. O registro disponível não discrimina equipes, ferramentas, rotinas de revisão ou procedimentos de implantação. Por isso, o case se limita a dizer que minha atuação abrangia o ciclo completo, sem inventar um fluxo interno detalhado."
           ]
         },
         {
           "id": "section-3",
-          "title": "Evidências e limites",
+          "title": "SEO como frente de evolução",
           "paragraphs": [
-            "O perfil confirma o período de atuação e as frentes de SEO, desempenho e código, mas não registra plataforma, métricas comparativas ou mudanças associadas a cada publicação. Por isso, o resultado é descrito como trabalho contínuo de manutenção e evolução, não como um ganho isolado de tráfego ou velocidade."
+            "Uma das frentes do meu trabalho foi melhorar o SEO do Neon Aprenda. Em um portal de conteúdo, a descoberta por mecanismos de busca faz parte da forma como as pessoas chegam aos materiais publicados. Esse é o contexto geral da frente de SEO; o registro do projeto não lista quais ações específicas foram feitas, então não atribuo ao case alterações em metadados, links, dados estruturados ou páginas individuais.",
+            "O que posso afirmar é que o SEO fez parte da evolução contínua do portal durante minha atuação. Ele foi trabalhado junto da manutenção e das otimizações de código, no escopo que seguia do servidor até a publicação. Não apresento uma mudança isolada como causa de resultado, porque as informações disponíveis não associam atividades específicas a datas, páginas ou indicadores."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Desempenho e continuidade",
+          "paragraphs": [
+            "Também trabalhei para melhorar o desempenho do site. O registro profissional descreve essa frente em conjunto com SEO e otimizações contínuas de código. Como o Neon Aprenda permanecia em operação e recebia conteúdo editorial, a evolução técnica fazia parte da manutenção de um produto publicado, em vez de um exercício desconectado do serviço utilizado por leitores.",
+            "A descrição de ponta a ponta registra o alcance da minha responsabilidade, mas não identifica os componentes ou as técnicas usadas. Por isso, não afirmo que o trabalho envolveu uma tecnologia de servidor específica, uma estratégia de cache, uma alteração de imagens ou um framework determinado. Esses detalhes exigiriam evidências adicionais. O que permanece documentado é a atuação em desempenho, código e SEO, do servidor até o site publicado.",
+            "O resultado descrito pelo responsável pelo case é a melhoria de SEO e desempenho. Não há métricas comparativas publicadas, como valores de velocidade, posições de busca, acessos ou conversões, nem uma série temporal que permita quantificar a mudança. Assim, apresento a evolução como qualitativa e não atribuo percentuais ou impacto comercial ao trabalho."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "O que as evidências mostram",
+          "paragraphs": [
+            "O site público do Neon Aprenda pode ilustrar o produto editorial: a página atual apresenta categorias de conteúdo e artigos com títulos, datas e navegação entre materiais. Essas capturas ajudam a pessoa que lê o case a entender o tipo de experiência que o portal oferece hoje. Elas não demonstram quais ajustes foram feitos por mim entre 2022 e 2024, porque a versão atual pode ter mudado desde então.",
+            "Este case registra uma atuação de ciclo completo na evolução de SEO, desempenho e código de um portal financeiro em operação. Para além dessas frentes e do escopo entre servidor e publicação, as fontes disponíveis não confirmam a plataforma, entregas técnicas específicas ou números de resultado. Manter esse limite torna clara a contribuição sem transformar a descrição em uma lista de tarefas presumidas."
           ]
         }
       ],
@@ -1198,23 +1433,44 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Product",
+          "title": "An editorial portal in operation",
           "paragraphs": [
-            "Neon Aprenda publishes news, tutorials, and financial guidance for everyday decisions. The experience combines editorial content with a digital product used across topics and devices."
+            "Neon Aprenda is Banco Neon’s content portal for news, tutorials, and financial education guidance. During the period recorded in my profile, from December 2022 to December 2024, I worked on a product that needed to keep publishing while its technical foundation was maintained and improved. The work was not limited to a single page; it took place within an active editorial portal.",
+            "The product’s purpose helps explain the context of the work. A financial education portal needs to help readers find information and consult published articles across different subjects. On the current website, that organization appears through categories and content pages. This describes the public version I consulted today; it does not prove that the same navigation or structure was in place throughout my time on the project."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "From the server to the published website",
           "paragraphs": [
-            "From December 2022 to December 2024, I worked on SEO, performance, and code improvements for Neon Aprenda. Changes ran alongside portal maintenance and editorial publishing, so they had to preserve continuity for an active financial-education service."
+            "My responsibility covered the full cycle from the server to the published website. My contribution was not limited to an isolated content task or screen: I followed the work across the involved layers so technical improvements could reach the live environment. This end-to-end scope is a recurring feature of my work across projects, and it also applied to Neon Aprenda.",
+            "That breadth matters because SEO and performance were part of the portal’s operation, rather than separate tasks. Improvements had to coexist with service maintenance and editorial publishing. I was responsible for carrying this work through to the published site, keeping the public-facing result in view. I do not assign specific steps or procedures to this account when they are not documented.",
+            "Working from the server through publication also makes my role clear: I contributed to the technical evolution of a product that remained in use. The available record does not break down the teams, tools, review routines, or deployment procedures involved. For that reason, this case says that my work covered the full cycle without inventing a detailed internal workflow."
           ]
         },
         {
           "id": "section-3",
-          "title": "Evidence and limits",
+          "title": "SEO as an area of improvement",
           "paragraphs": [
-            "The profile confirms the period and the SEO, performance, and code workstreams, but records no platform, comparative metrics, or changes tied to individual releases. I therefore describe the outcome as ongoing maintenance and evolution, not as an isolated gain in traffic or speed."
+            "One area of my work was improving SEO for Neon Aprenda. For a content portal, discovery through search engines is part of how people reach published material. That is the general context for this workstream; the project record does not list the specific actions taken, so I do not claim changes to metadata, links, structured data, or individual pages.",
+            "What I can confirm is that SEO was part of the portal’s ongoing evolution during my time on the project. It was addressed alongside maintenance and code optimization, within the scope that ran from the server to publication. I do not present any single change as the cause of an outcome, because the available information does not connect specific activities to dates, pages, or indicators."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Performance and continuity",
+          "paragraphs": [
+            "I also worked to improve the website’s performance. The professional record describes this area together with SEO and ongoing code optimization. Neon Aprenda remained in operation and continued to receive editorial content, so technical improvements were part of maintaining a published product rather than an exercise disconnected from the service readers used.",
+            "The end-to-end description records the scope of my responsibility, but it does not identify the components or techniques used. I therefore do not claim that the work involved a particular server technology, caching strategy, image change, or framework. Those details would require additional evidence. What is documented is work on performance, code, and SEO, from the server through to the published website.",
+            "The result described by the case owner is improved SEO and performance. No comparative metrics are published, such as speed values, search positions, visits, or conversions, and there is no time series that would allow the change to be quantified. I therefore describe the evolution qualitatively and do not assign percentages or commercial impact to this work."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "What the evidence shows",
+          "paragraphs": [
+            "The public Neon Aprenda website can illustrate the current editorial product: its present pages show content categories and articles with titles, dates, and navigation between materials. These captures can help readers understand the type of experience the portal offers today. They do not demonstrate which changes I made between 2022 and 2024, because the current version may have changed since then.",
+            "This case records end-to-end work on SEO, performance, and code for an active financial content portal. Beyond those workstreams and the scope from server to publication, the available sources do not confirm the platform, specific technical deliverables, or numerical results. Keeping that boundary clear describes my contribution without turning the case into a list of assumed tasks."
           ]
         }
       ],
@@ -1261,23 +1517,44 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Producto",
+          "title": "Un portal editorial en funcionamiento",
           "paragraphs": [
-            "Neon Aprenda publica noticias, tutoriales y orientación financiera para decisiones cotidianas. La experiencia combina contenido editorial con un producto digital usado en distintos temas y dispositivos."
+            "Neon Aprenda es el portal de contenidos de Banco Neon, con noticias, tutoriales y orientación sobre educación financiera. Durante el período registrado en mi perfil, de diciembre de 2022 a diciembre de 2024, trabajé en un producto que debía seguir publicando mientras se mantenía y evolucionaba su base técnica. El trabajo no se limitaba a una página aislada; se desarrollaba dentro de un portal editorial activo.",
+            "La finalidad del producto ayuda a entender el contexto del trabajo. Un portal de educación financiera debe permitir que las personas encuentren información y consulten artículos publicados sobre distintos temas. En el sitio actual, esa organización se muestra mediante categorías y páginas de contenido. Esta observación describe la versión pública consultada hoy; no demuestra que la misma navegación o estructura estuviera presente durante todo mi período en el proyecto."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Del servidor al sitio publicado",
           "paragraphs": [
-            "Entre diciembre de 2022 y diciembre de 2024, trabajé en SEO, rendimiento y optimizaciones de código de Neon Aprenda. Los cambios se realizaban junto con el mantenimiento del portal y la publicación editorial, por lo que debían preservar la continuidad de un servicio de educación financiera activo."
+            "Mi responsabilidad cubría el ciclo completo, desde el servidor hasta el sitio publicado. Mi participación no se limitaba a una tarea aislada de contenido o a una pantalla: seguía el trabajo a través de las capas implicadas para que la evolución técnica llegara al entorno publicado. Este alcance de principio a fin es una característica recurrente de mi trabajo en distintos proyectos y también se aplicaba a Neon Aprenda.",
+            "Esta amplitud importa porque SEO y rendimiento formaban parte de la operación del portal y no eran tareas separadas. Las mejoras debían convivir con el mantenimiento del servicio y la publicación editorial. Me ocupaba de llevar ese trabajo hasta el sitio publicado, manteniendo presente el resultado accesible al público. No atribuyo a esta descripción pasos o procedimientos específicos que no estén documentados.",
+            "Trabajar desde el servidor hasta la publicación también define mi papel: contribuir a la evolución técnica de un producto que seguía en uso. El registro disponible no desglosa los equipos, las herramientas, las rutinas de revisión ni los procedimientos de despliegue. Por eso, este caso indica que mi trabajo cubría el ciclo completo, sin inventar un flujo interno detallado."
           ]
         },
         {
           "id": "section-3",
-          "title": "Evidencias y límites",
+          "title": "SEO como área de mejora",
           "paragraphs": [
-            "El perfil confirma el período y las frentes de SEO, rendimiento y código, pero no registra plataforma, métricas comparativas ni cambios asociados a cada publicación. Por eso, el resultado se describe como mantenimiento y evolución continuos, no como una mejora aislada de tráfico o velocidad."
+            "Una de mis áreas de trabajo fue mejorar el SEO de Neon Aprenda. En un portal de contenidos, la posibilidad de encontrar los materiales mediante buscadores forma parte de cómo las personas llegan a las publicaciones. Ese es el contexto general de esta área; el registro del proyecto no enumera las acciones específicas realizadas, así que no afirmo que se modificaran metadatos, enlaces, datos estructurados o páginas concretas.",
+            "Lo que puedo confirmar es que el SEO formó parte de la evolución continua del portal durante mi participación. Se trabajó junto con el mantenimiento y la optimización del código, dentro del alcance que iba desde el servidor hasta la publicación. No presento un cambio aislado como causa de un resultado, porque la información disponible no vincula actividades específicas con fechas, páginas o indicadores."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Rendimiento y continuidad",
+          "paragraphs": [
+            "También trabajé para mejorar el rendimiento del sitio. El registro profesional describe esta área junto con SEO y la optimización continua del código. Neon Aprenda seguía en funcionamiento y recibía contenidos editoriales, por lo que la evolución técnica formaba parte del mantenimiento de un producto publicado, no de un ejercicio separado del servicio que usaban sus lectores.",
+            "La descripción de principio a fin registra el alcance de mi responsabilidad, pero no identifica los componentes ni las técnicas utilizadas. Por eso, no afirmo que el trabajo incluyera una tecnología de servidor concreta, una estrategia de caché, cambios en imágenes o un framework determinado. Esos detalles exigirían pruebas adicionales. Lo que está documentado es el trabajo en rendimiento, código y SEO, desde el servidor hasta el sitio publicado.",
+            "El resultado descrito por la persona responsable del caso es la mejora del SEO y del rendimiento. No se publican métricas comparativas, como valores de velocidad, posiciones en buscadores, visitas o conversiones, ni una serie temporal que permita cuantificar el cambio. Por eso, presento la evolución de manera cualitativa y no atribuyo porcentajes ni impacto comercial a este trabajo."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Qué muestran las evidencias",
+          "paragraphs": [
+            "El sitio público de Neon Aprenda puede ilustrar el producto editorial actual: sus páginas muestran categorías de contenido y artículos con títulos, fechas y navegación entre materiales. Estas capturas pueden ayudar a comprender el tipo de experiencia que ofrece el portal hoy. No demuestran qué cambios realicé entre 2022 y 2024, ya que la versión actual puede haber cambiado desde entonces.",
+            "Este caso registra un trabajo de principio a fin en SEO, rendimiento y código para un portal financiero en funcionamiento. Más allá de esas áreas y del alcance desde el servidor hasta la publicación, las fuentes disponibles no confirman la plataforma, entregas técnicas concretas ni resultados numéricos. Mantener claro ese límite describe mi contribución sin convertir el caso en una lista de tareas supuestas."
           ]
         }
       ],
@@ -2485,23 +2762,41 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Conteúdo técnico com uma operação editorial ativa",
           "paragraphs": [
-            "Quando atuei no projeto, o blog tinha mais de 100 mil acessos mensais e uma base de newsletter próxima de 40 mil leads, segundo o registro do LinkedIn."
+            "O Blog da Qualidade é a publicação da ForLogic dedicada à gestão da qualidade, processos, normas, auditoria e melhoria contínua. Seu arquivo público reúne conteúdos de diferentes épocas; a própria empresa situa o início do blog em 2012. Essa trajetória ajuda a entender o trabalho: não era uma página recém-lançada, mas um canal editorial com acervo, categorias e leitores que buscavam conhecimento prático.",
+            "Minha atuação ocorreu de maio de 2016 a agosto de 2017, segundo meu registro profissional. Naquele contexto, o blog recebia pouco mais de 100 mil acessos mensais e tinha uma base de newsletter próxima de 40 mil leads. Esses números dimensionam a operação, mas não são resultados atribuíveis às mudanças que fiz. Meu trabalho combinou evolução visual, apoio à comunicação e sustentação técnica da publicação."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Evolução em meio à publicação contínua",
           "paragraphs": [
-            "Atualizei o layout ao longo do tempo, criei landing pages no RD Station, integrei o Qualicast e cuidei do servidor. Também apoiei marketing e SEO. As páginas de campanha distribuíam e-books e infográficos da equipe; a integração aproximava o blog do podcast. O portal permaneceu em operação durante essa evolução."
+            "Os ajustes de layout eram frequentes, de pequena ou maior escala, e tinham um objetivo concreto registrado: melhorar a leitura do conteúdo. Isso exigia pensar em como os artigos se apresentavam ao visitante, além de manter úteis os percursos pelo acervo. A pessoa podia chegar por uma busca a um texto específico, percorrer uma categoria ou encontrar outro conteúdo da publicação. Em um blog ativo, essas mudanças convivem com novas publicações e materiais existentes; a evolução visual fazia parte da operação do canal, sem substituir a rotina editorial.",
+            "O portal permaneceu em funcionamento durante essa evolução. Também administrei o servidor que hospedava o blog e outros sites da empresa; esse trabalho se conectava ao ciclo que, na minha atuação em projetos web, vai do servidor à publicação. Enquanto isso, apoiei a divulgação dos conteúdos. No SEO, fiz ajustes orientados a melhorar o posicionamento dos artigos no Google; essa era a finalidade do trabalho, mas não há série comparativa que permita quantificar o resultado. O registro não informa os componentes alterados, a hospedagem ou os procedimentos de manutenção, então não atribuo uma arquitetura ou decisões técnicas específicas."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado e alcance",
+          "title": "Landing pages para os materiais da equipe",
           "paragraphs": [
-            "As cifras de audiência descrevem o contexto do blog quando trabalhei nele; não são resultado atribuível a uma mudança específica. Minha contribuição cruzava produto editorial e operação: melhorar leitura, preparar páginas de campanha, manter servidor e integrações e apoiar a distribuição de conteúdo. Essa combinação exigia preservar a publicação enquanto o site evoluía."
+            "Uma frente concreta foi a criação de landing pages no RD Station. A maioria era voltada ao download de e-books e infográficos produzidos pela equipe. As páginas ofereciam aos materiais um espaço próprio de apresentação e distribuição dentro das campanhas do blog. Esse trabalho conectava o conteúdo editorial a recursos que aprofundavam temas de qualidade e apoiavam a comunicação da equipe com seus leitores. Também participei da formulação e execução de estratégias de marketing digital para promover o blog e seus conteúdos, sem atribuir a mim a responsabilidade exclusiva por essas iniciativas.",
+            "O vínculo com a newsletter ajuda a situar a iniciativa: o projeto já tinha uma base expressiva de leads durante o período. Ainda assim, não há dados que indiquem quantos contatos vieram de cada landing page, a conversão das campanhas ou a evolução da base por causa dessas páginas. O que posso afirmar é que implementei páginas para distribuir os materiais e apoiei as frentes de marketing e SEO relacionadas ao canal. Não transformo a audiência existente em uma promessa de crescimento atribuída a uma entrega individual."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "A conexão com o Qualicast",
+          "paragraphs": [
+            "O trabalho também incluiu a integração do Qualicast ao blog. O podcast oferecia outro formato para abordar temas de qualidade, em conversas que podiam complementar os artigos. A própria ForLogic registra que o primeiro episódio foi publicado em 29 de dezembro de 2016, dentro do período associado ao case. Essa data ajuda a situar a convivência dos dois canais; não significa que eu tenha criado ou conduzido o podcast.",
+            "A integração aproximava conteúdo escrito e áudio no mesmo universo editorial. Para quem chegava ao blog, o Qualicast ampliava as formas de encontrar assuntos relacionados; para o projeto, essa conexão fazia parte de uma publicação que distribuía artigos, e-books, infográficos e episódios. O registro disponível não especifica os pontos exatos da interface ou os detalhes técnicos da integração, então o case apresenta o papel da conexão sem inventar como ela foi implementada."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "O alcance e os limites do case",
+          "paragraphs": [
+            "Este projeto mostra uma atuação distribuída entre apresentação, operação e comunicação: atualização de layout, cuidado com o servidor, apoio a SEO e marketing, landing pages no RD Station e integração do Qualicast. A escala da audiência ajuda a compreender o ambiente em que esse trabalho ocorreu, mas não mede o efeito de nenhuma dessas frentes. Não há séries de tráfego ou conversão antes e depois que permitam atribuir crescimento, melhora de velocidade ou aumento de leads a uma mudança específica."
           ]
         }
       ],
@@ -2517,7 +2812,8 @@
         "url": "/projetos/grupo-forlogic/"
       },
       "image": "/assets/images/cases/blog-da-qualidade.jpg",
-      "image_alt": "Ilustração editorial do contexto de Blog da Qualidade."
+      "image_alt": "Ilustração editorial do contexto de Blog da Qualidade.",
+      "project_url": "https://blogdaqualidade.com.br/"
     },
     "en-US": {
       "title": "Blog da Qualidade",
@@ -2545,28 +2841,46 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context",
+          "title": "Technical content within an active editorial operation",
           "paragraphs": [
-            "The publication covers quality-management practices and tools. Its readers need clear articles and paths to related content, while the organization also uses digital channels to build relationships."
+            "Blog da Qualidade is ForLogic’s publication dedicated to quality management, processes, standards, auditing, and continuous improvement. Its public archive brings together content from different periods; the company dates the blog’s beginning to 2012. This history helps explain the work: it was not a newly launched page, but an editorial channel with an archive, categories, and readers looking for practical knowledge.",
+            "My work took place from May 2016 to August 2017, according to my professional profile. At the time, the blog received a little over 100,000 visits per month and had a newsletter database of nearly 40,000 leads. These figures describe the scale of the operation, but they are not results attributable to the changes I made. My work combined visual updates, communications support, and technical support for the publication."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribution",
+          "title": "Evolving the site while publication continued",
           "paragraphs": [
-            "I updated the layout over time, built RD Station landing pages, integrated Qualicast, and maintained the server. I also supported marketing and SEO. Campaign pages distributed the team’s e-books and infographics, while the integration connected the blog with the podcast. The portal remained in operation throughout this work."
+            "Layout updates were frequent, both small and large, and had a clear recorded objective: to improve the readability of the content. This meant considering how articles appeared to visitors while keeping paths through the archive useful. A visitor could arrive through search at a specific article, browse a category, or find another item in the publication. On an active blog, these changes coexist with new posts and existing materials; visual evolution was part of operating the channel, not a replacement for editorial work.",
+            "The site remained in operation as it evolved. I also managed the server hosting the blog and other company websites; this work connected to the broader web-project cycle I handle, from server operations through publication. At the same time, I supported content promotion. My SEO work aimed to improve the articles’ visibility in Google, but no comparative series is available to quantify the result. The record does not identify the components changed, the hosting setup, or maintenance procedures, so I do not assign a specific architecture or technical decision."
           ],
           "points": []
         },
         {
           "id": "section-3",
-          "title": "Outcome and scope",
+          "title": "Landing pages for the team’s materials",
           "paragraphs": [
-            "The audience figures describe the blog’s context while I worked on it; they are not outcomes attributable to a single change. My contribution crossed editorial product and operations: improving reading, building campaign pages, maintaining the server and integrations, and supporting content distribution. This required keeping publication running while the site evolved."
+            "One concrete area of work was creating landing pages in RD Station. Most were used to offer e-books and infographics produced by the team for download. The pages gave these resources a dedicated place for presentation and distribution within the blog’s campaigns. This connected editorial content with resources that explored quality topics in greater depth and supported the team’s communication with readers. I also participated in formulating and carrying out digital marketing strategies to promote the blog and its content, without claiming sole responsibility for those initiatives.",
+            "The newsletter helps put this work in context: the project already had a sizable lead database during that period. Still, there are no data showing how many contacts came from each landing page, the campaign conversion rates, or how the database changed because of those pages. What I can confirm is that I implemented pages to distribute the resources and supported the marketing and SEO work related to the channel. I do not turn the existing audience into a growth claim attributed to one individual contribution."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Connecting the blog with Qualicast",
+          "paragraphs": [
+            "The work also included integrating Qualicast with the blog. The podcast offered another format for discussing quality topics, through conversations that could complement the articles. ForLogic records that the first episode was published on December 29, 2016, within the period associated with this case. This date places the two channels in the same period; it does not mean that I created or ran the podcast.",
+            "The integration brought written content and audio closer within the same editorial sphere. For people arriving at the blog, Qualicast expanded the ways to find related topics; for the project, the connection was part of a publication distributing articles, e-books, infographics, and episodes. The available record does not specify the exact points in the interface or the technical details of the integration, so this case describes the role of the connection without inventing how it was implemented."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "The scope and limits of the case",
+          "paragraphs": [
+            "This project shows work across presentation, operations, and communications: layout updates, server management, SEO and marketing support, landing pages in RD Station, and integration with Qualicast. The audience figures help explain the environment in which this work took place, but they do not measure the effect of any of these efforts. There are no before-and-after traffic or conversion series that would support attributing growth, faster loading, or more leads to a specific change."
           ]
         }
       ],
-      "project_url": null,
+      "project_url": "https://blogdaqualidade.com.br/",
       "repo_url": null,
       "catalog_url": "/en/projects/",
       "catalog_label": "All projects",
@@ -2605,28 +2919,46 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contenido técnico dentro de una operación editorial activa",
           "paragraphs": [
-            "La publicación trata prácticas y herramientas de gestión de calidad. Sus lectores necesitan artículos claros y recorridos a contenidos relacionados, y la organización usa canales digitales para relacionarse."
+            "El Blog da Qualidade es la publicación de ForLogic dedicada a la gestión de la calidad, los procesos, las normas, las auditorías y la mejora continua. Su archivo público reúne contenidos de distintas épocas; la propia empresa sitúa el inicio del blog en 2012. Esta trayectoria ayuda a entender el trabajo: no era una página recién lanzada, sino un canal editorial con un archivo, categorías y lectores que buscaban conocimiento práctico.",
+            "Mi participación tuvo lugar de mayo de 2016 a agosto de 2017, según consta en mi perfil profesional. En ese período, el blog recibía algo más de 100.000 visitas al mes y tenía una base de newsletter cercana a los 40.000 leads. Estas cifras dimensionan la operación, pero no son resultados atribuibles a los cambios que realicé. Mi trabajo combinó la evolución visual, el apoyo a la comunicación y el soporte técnico de la publicación."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribución",
+          "title": "Evolucionar el sitio mientras seguía la publicación",
           "paragraphs": [
-            "Actualicé el diseño a lo largo del tiempo, creé landing pages en RD Station, integré Qualicast y gestioné el servidor. También apoyé marketing y SEO. Las páginas de campaña distribuían ebooks e infografías del equipo, y la integración acercaba el blog al podcast. El portal siguió activo durante esta evolución."
+            "Las actualizaciones de diseño eran frecuentes, tanto pequeñas como de mayor alcance, y tenían un objetivo concreto registrado: mejorar la lectura del contenido. Esto implicaba considerar cómo se presentaban los artículos a quienes visitaban el sitio y, al mismo tiempo, mantener útiles los recorridos por el archivo. Una persona podía llegar desde una búsqueda a un artículo específico, explorar una categoría o encontrar otro contenido de la publicación. En un blog activo, estos cambios conviven con nuevas publicaciones y materiales existentes; la evolución visual formaba parte de la operación del canal, sin sustituir el trabajo editorial.",
+            "El sitio siguió en funcionamiento durante esta evolución. También administré el servidor que alojaba el blog y otros sitios de la empresa; ese trabajo formaba parte del ciclo que suelo cubrir en proyectos web, desde el servidor hasta la publicación. Al mismo tiempo, apoyé la difusión de los contenidos. En SEO, realicé ajustes orientados a mejorar la posición de los artículos en Google, pero no hay una serie comparativa que permita cuantificar el resultado. El registro no detalla los componentes modificados, el alojamiento ni los procedimientos de mantenimiento, por lo que no atribuyo una arquitectura o decisión técnica específica."
           ],
           "points": []
         },
         {
           "id": "section-3",
-          "title": "Resultado y alcance",
+          "title": "Landing pages para los materiales del equipo",
           "paragraphs": [
-            "Las cifras de audiencia describen el contexto del blog durante mi trabajo; no son resultados atribuibles a un cambio específico. Mi contribución combinaba producto editorial y operación: mejorar la lectura, preparar páginas de campaña, mantener el servidor y las integraciones y apoyar la distribución de contenido. Esto exigía mantener la publicación mientras el sitio evolucionaba."
+            "Una parte concreta del trabajo fue crear landing pages en RD Station. La mayoría servía para descargar e-books e infografías preparados por el equipo. Las páginas daban a esos recursos un espacio propio de presentación y distribución dentro de las campañas del blog. Así, el contenido editorial se conectaba con materiales que profundizaban en temas de calidad y apoyaban la comunicación del equipo con sus lectores. También participé en la formulación y ejecución de estrategias de marketing digital para promocionar el blog y sus contenidos, sin atribuirme la responsabilidad exclusiva de esas iniciativas.",
+            "La newsletter ayuda a situar esta iniciativa: el proyecto ya contaba con una base considerable de leads durante ese período. Aun así, no hay datos que indiquen cuántos contactos llegaron desde cada landing page, las tasas de conversión de las campañas o cómo cambió la base a causa de esas páginas. Lo que puedo confirmar es que implementé páginas para distribuir los materiales y apoyé las acciones de marketing y SEO relacionadas con el canal. No convierto la audiencia existente en una promesa de crecimiento atribuida a una contribución individual."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "La conexión con Qualicast",
+          "paragraphs": [
+            "El trabajo también incluyó la integración de Qualicast con el blog. El podcast ofrecía otro formato para abordar temas de calidad, mediante conversaciones que podían complementar los artículos. ForLogic registra que el primer episodio se publicó el 29 de diciembre de 2016, dentro del período asociado a este caso. Esa fecha sitúa la convivencia de los dos canales; no significa que yo haya creado o dirigido el podcast.",
+            "La integración acercaba el contenido escrito y el audio dentro de un mismo entorno editorial. Para quienes llegaban al blog, Qualicast ampliaba las formas de encontrar temas relacionados; para el proyecto, esa conexión formaba parte de una publicación que distribuía artículos, e-books, infografías y episodios. El registro disponible no especifica los puntos exactos de la interfaz ni los detalles técnicos de la integración, así que el caso describe el papel de esa conexión sin inventar cómo se implementó."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "El alcance y los límites del caso",
+          "paragraphs": [
+            "Este proyecto muestra un trabajo repartido entre presentación, operación y comunicación: actualizaciones de diseño, gestión del servidor, apoyo a SEO y marketing, landing pages en RD Station e integración con Qualicast. Las cifras de audiencia ayudan a comprender el entorno en el que se desarrolló este trabajo, pero no miden el efecto de ninguna de estas acciones. No hay series de tráfico o conversión antes y después que permitan atribuir el crecimiento, una mejora de velocidad o el aumento de leads a un cambio específico."
           ]
         }
       ],
-      "project_url": null,
+      "project_url": "https://blogdaqualidade.com.br/",
       "repo_url": null,
       "catalog_url": "/es/proyectos/",
       "catalog_label": "Todos los proyectos",
