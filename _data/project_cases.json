@@ -875,7 +875,7 @@
           "id": "section-5",
           "title": "Coordenação técnica e continuidade",
           "paragraphs": [
-            "Na minha forma de atuar em projetos web, acompanho o ciclo do servidor à publicação. No Inteli, o escopo confirmado é a coordenação técnica do site institucional como conjunto — páginas e blog —, com alinhamento de prioridades e foco em evolução, desempenho, SEO e sustentação. Não há informação suficiente para atribuir a este projeto uma ferramenta, intervenção de infraestrutura, alteração de código ou decisão de arquitetura específica. Em um site que reúne páginas permanentes e conteúdo editorial, essas frentes precisam coexistir: quem busca informações institucionais e quem chega por um artigo devem encontrar uma plataforma que continue operando. A descrição não presume um processo interno que não esteja documentado."
+            "Na minha forma de atuar em projetos web, acompanho o ciclo do servidor à publicação. No Inteli, o escopo confirmado é a coordenação técnica do site institucional como conjunto — páginas e blog —, com alinhamento de prioridades e atuação para melhorar o desempenho e o SEO, além da sustentação contínua. Não há informação suficiente para atribuir a este projeto uma ferramenta, intervenção de infraestrutura, alteração de código ou decisão de arquitetura específica. Em um site que reúne páginas permanentes e conteúdo editorial, essas frentes precisam coexistir: quem busca informações institucionais e quem chega por um artigo devem encontrar uma plataforma que continue operando. A descrição não presume um processo interno que não esteja documentado."
           ]
         },
         {
@@ -966,7 +966,7 @@
           "id": "section-5",
           "title": "Technical coordination and continuity",
           "paragraphs": [
-            "In my web projects, I follow the work from server operations through publication. For Inteli, the confirmed scope is technical coordination of the institutional website as a whole—its pages and blog—along with priority setting and a focus on evolution, performance, SEO, and maintenance. The available information does not support attributing a specific tool, infrastructure intervention, code change, or architectural decision to this project. On a site with both permanent pages and editorial content, these areas need to work together: people looking for institutional information and readers arriving through an article both rely on a platform that remains available. This description does not presume an undocumented internal process."
+            "In my web projects, I follow the work from server operations through publication. For Inteli, the confirmed scope is technical coordination of the institutional website as a whole—its pages and blog—along with priority setting and work to improve performance and SEO, as well as ongoing maintenance. The available information does not support attributing a specific tool, infrastructure intervention, code change, or architectural decision to this project. On a site with both permanent pages and editorial content, these areas need to work together: people looking for institutional information and readers arriving through an article both rely on a platform that remains available. This description does not presume an undocumented internal process."
           ]
         },
         {
@@ -1050,7 +1050,7 @@
           "id": "section-5",
           "title": "Coordinación técnica y continuidad",
           "paragraphs": [
-            "En mis proyectos web, acompaño el trabajo desde el servidor hasta la publicación. En Inteli, el alcance confirmado es la coordinación técnica del sitio institucional en su conjunto —sus páginas y el blog—, además de la priorización y el foco en evolución, rendimiento, SEO y mantenimiento. La información disponible no permite atribuir a este proyecto una herramienta, intervención de infraestructura, cambio de código o decisión de arquitectura específicos. En un sitio con páginas permanentes y contenido editorial, estas áreas deben funcionar en conjunto: tanto quienes buscan información institucional como quienes llegan a un artículo dependen de una plataforma que siga disponible. Esta descripción no presupone un proceso interno que no esté documentado."
+            "En mis proyectos web, acompaño el trabajo desde el servidor hasta la publicación. En Inteli, el alcance confirmado es la coordinación técnica del sitio institucional en su conjunto —sus páginas y el blog—, además de la priorización y el trabajo para mejorar el rendimiento y el SEO, junto con el mantenimiento continuo. La información disponible no permite atribuir a este proyecto una herramienta, intervención de infraestructura, cambio de código o decisión de arquitectura específicos. En un sitio con páginas permanentes y contenido editorial, estas áreas deben funcionar en conjunto: tanto quienes buscan información institucional como quienes llegan a un artículo dependen de una plataforma que siga disponible. Esta descripción no presupone un proceso interno que no esté documentado."
           ]
         },
         {
@@ -1134,7 +1134,7 @@
           "id": "section-4",
           "title": "Critérios técnicos e resultado verificável",
           "paragraphs": [
-            "Desempenho, SEO e segurança fizeram parte dos critérios de escopo informados para a entrega. No contexto de um portal público, esses pontos se relacionam com tornar o conteúdo localizável, manter as páginas utilizáveis e tratar com cuidado as integrações e informações associadas aos serviços. O trabalho foi realizado sobre WordPress, mas a plataforma era apenas uma parte da solução: o portal também dependia de requisitos próprios e de conexões com sistemas internos.",
+            "Trabalhei para melhorar o desempenho e o SEO do portal, dentro de um escopo técnico que também incluía segurança. No contexto de um portal público, esses pontos se relacionam com tornar o conteúdo localizável, manter as páginas utilizáveis e tratar com cuidado as integrações e informações associadas aos serviços. O trabalho foi realizado sobre WordPress, mas a plataforma era apenas uma parte da solução: o portal também dependia de requisitos próprios e de conexões com sistemas internos.",
             "O resultado verificável é a entrega de um novo portal institucional em WordPress, concluída após um trabalho de liderança e implementação em equipe. Não há métricas públicas de velocidade, posições em buscas, acessos ou indicadores de segurança que permitam quantificar o impacto ou atribuir melhorias a uma mudança específica. Por isso, o case descreve os critérios e a complexidade da entrega sem transformar objetivos em resultados numéricos. A participação que posso afirmar é a liderança da equipe e a coordenação de escopo, implementação e dependências; a contribuição foi coletiva."
           ]
         }
@@ -1216,7 +1216,7 @@
           "id": "section-4",
           "title": "Technical criteria and verifiable outcome",
           "paragraphs": [
-            "Performance, SEO, and security were part of the scope criteria reported for the delivery. In the context of a public portal, these areas relate to making information findable, keeping pages usable, and handling integrations and information connected to services with care. The work used WordPress, but the platform was only one part of the solution: the portal also depended on project-specific requirements and connections to internal systems.",
+            "I worked to improve the portal’s performance and SEO within a technical scope that also included security. In the context of a public portal, these areas relate to making information findable, keeping pages usable, and handling integrations and information connected to services with care. The work used WordPress, but the platform was only one part of the solution: the portal also depended on project-specific requirements and connections to internal systems.",
             "The verifiable outcome is the delivery of a new institutional portal on WordPress, completed through team leadership and implementation. No public metrics for speed, search rankings, visits, or security indicators are available to quantify the impact or attribute improvements to a specific change. For that reason, this case describes the requirements and complexity of the delivery without turning objectives into numerical results. What I can confirm about my contribution is that I led the team and coordinated scope, implementation, and dependencies; the work was collaborative."
           ]
         }
@@ -1291,7 +1291,7 @@
           "id": "section-4",
           "title": "Criterios técnicos y resultado verificable",
           "paragraphs": [
-            "El rendimiento, el SEO y la seguridad formaron parte de los criterios de alcance informados para la entrega. En el contexto de un portal público, estos aspectos se relacionan con facilitar que se encuentre la información, mantener las páginas utilizables y tratar con cuidado las integraciones y la información asociada a los servicios. El trabajo se realizó sobre WordPress, pero la plataforma era solo una parte de la solución: el portal también dependía de requisitos específicos y de conexiones con sistemas internos.",
+            "Trabajé para mejorar el rendimiento y el SEO del portal, dentro de un alcance técnico que también incluía la seguridad. En el contexto de un portal público, estos aspectos se relacionan con facilitar que se encuentre la información, mantener las páginas utilizables y tratar con cuidado las integraciones y la información asociada a los servicios. El trabajo se realizó sobre WordPress, pero la plataforma era solo una parte de la solución: el portal también dependía de requisitos específicos y de conexiones con sistemas internos.",
             "El resultado verificable es la entrega de un nuevo portal institucional en WordPress, completada mediante el liderazgo y la implementación de un equipo. No hay métricas públicas de velocidad, posiciones en buscadores, visitas o indicadores de seguridad que permitan cuantificar el impacto o atribuir mejoras a un cambio específico. Por eso, este caso describe los criterios y la complejidad de la entrega sin convertir objetivos en resultados numéricos. Lo que puedo confirmar sobre mi participación es el liderazgo del equipo y la coordinación del alcance, la implementación y las dependencias; el trabajo fue colaborativo."
           ]
         }
@@ -1604,23 +1604,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e público",
           "paragraphs": [
-            "O MEI Fácil mantinha um blog dedicado a ajudar microempreendedores no Brasil, com informações e dicas práticas para apoiar seus negócios."
+            "O blog MEI Fácil reunia informações e dicas práticas para microempreendedores individuais no Brasil. Seu tema central era a rotina de quem conduz um pequeno negócio: encontrar orientação para organizar a atividade, entender obrigações e pensar em formas de vender. O acervo público hoje disponível no Neon Aprenda mostra essa variedade editorial em artigos sobre formalização, documentos, gestão e vendas. Este case trata do blog e do trabalho sobre seu conteúdo; não descreve o desenvolvimento do aplicativo MEI Fácil nem as funções financeiras do produto.",
+            "Entre dezembro de 2022 e outubro de 2024, trabalhei no projeto em um período de publicação e manutenção contínuas. Um exemplo do acervo é o artigo “Como vender mais”, publicado em janeiro de 2023 e atualizado em setembro de 2024. Ele aborda diferentes questões de vendas para pequenos negócios e segue acessível na categoria de conteúdos para MEI. Esse registro ajuda a situar a atividade editorial no período da minha participação, sem presumir que eu tenha escrito o artigo ou definido seu conteúdo.",
+            "A proposta de um blog desse tipo é oferecer informação prática a pessoas que administram o próprio negócio. Quem chega por uma dúvida específica pode precisar ler apenas uma parte do artigo; outra pessoa pode explorar temas relacionados. Por isso, a apresentação das matérias e a possibilidade de encontrá-las por busca fazem parte da experiência do conteúdo. Essa é uma leitura do propósito editorial e das páginas públicas, não uma afirmação sobre requisitos internos que não foram documentados."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "SEO, manutenção e leitura",
           "paragraphs": [
-            "Fui responsável pelo SEO e pela manutenção técnica e participei do redesenho do layout para facilitar a leitura dos artigos. O relato profissional associa esse trabalho a maior visibilidade no Google; depois, o conteúdo foi incorporado ao Neon Aprenda. Sem período comparativo, posição ou visitas, não quantifico o efeito."
+            "Minha atuação no MEI Fácil incluiu SEO, melhoria do desempenho e manutenção técnica. Como nos demais projetos web, acompanhei o ciclo do servidor até a publicação do site. As informações disponíveis não identificam uma plataforma, ferramentas ou intervenções específicas de infraestrutura; por isso, não atribuo ao projeto uma stack ou procedimentos que não estejam documentados.",
+            "No contexto de um acervo editorial, o trabalho de SEO precisa considerar que diferentes artigos podem ser encontrados separadamente, a partir de perguntas distintas. A manutenção técnica acompanha essa operação para que as páginas continuem disponíveis enquanto o conteúdo é publicado e atualizado. O registro profissional associa meu trabalho a ajustes de SEO e a maior visibilidade no Google. Como não apresenta palavras-chave, posições, volume de acessos nem um período comparativo, o efeito deve ser descrito como uma avaliação qualitativa, sem transformar a associação em um resultado mensurado.",
+            "Também participei do redesenho do layout para facilitar a leitura dos artigos. Esse ponto é importante porque a matéria é a principal unidade de consumo do blog: a pessoa precisa reconhecer o assunto, percorrer o texto e localizar as partes que respondem à sua dúvida. Minha participação foi no trabalho de redesign; não há documentação pública suficiente para atribuir a mim sozinho a direção visual, a autoria do conteúdo ou cada decisão de interface. O relato preserva, portanto, o caráter compartilhado do projeto."
           ]
         },
         {
           "id": "section-3",
-          "title": "Continuidade do conteúdo",
+          "title": "Continuidade do conteúdo e evidências",
           "paragraphs": [
-            "O relato profissional associa os ajustes de SEO e o redesenho a um aumento de visibilidade no Google. Como não informa datas de comparação, posições ou volume de acessos, apresento esse resultado como uma avaliação qualitativa do projeto, sem transformá-lo em uma promessa de crescimento ou em um número de impacto."
+            "Depois, o conteúdo do blog foi integrado ao Neon Aprenda. Hoje, a categoria MEI reúne artigos sobre temas como formalização, documentos, vendas e gestão, e mantém páginas do antigo Blog MEI Fácil por Neon. Essa presença permite acompanhar a continuidade editorial depois do período registrado no case. Ela não demonstra, por si só, como foi feita a migração técnica, quais decisões foram tomadas no processo ou quais páginas foram alteradas pela minha equipe.",
+            "As páginas públicas atuais também mostram como uma pessoa pode chegar ao conteúdo: pela listagem de artigos da categoria ou diretamente por uma matéria. No exemplo “Como vender mais”, há uma apresentação inicial, uma lista dos assuntos abordados e seções ao longo do artigo. Esses elementos são observáveis na versão publicada hoje e ajudam a ilustrar o material que o blog oferece. Como as páginas podem ter recebido atualizações depois de outubro de 2024, as capturas devem ser identificadas como imagens atuais, não como registros fiéis do layout no encerramento do meu trabalho.",
+            "O resultado que posso afirmar é a atuação em SEO, manutenção técnica e participação no redesenho, seguida pela integração do conteúdo ao Neon Aprenda. O perfil profissional associa os ajustes a um aumento de visibilidade no Google, mas não fornece indicadores para quantificar esse aumento nem isolar o efeito de cada atividade. Também não há informação publicada sobre a plataforma do blog ou sobre o detalhe das mudanças técnicas. O case deve destacar as responsabilidades e a continuidade do acervo, sem acrescentar métricas, tecnologias ou atribuições que não estejam documentadas."
           ]
         }
       ],
@@ -1636,7 +1642,7 @@
           "external": false
         }
       ],
-      "project_url": "https://neon.com.br/aprenda/",
+      "project_url": "https://produtos.neon.com.br/aprenda",
       "next_case": {
         "title": "Dootax · site institucional",
         "url": "/projetos/dootax/"
@@ -1674,27 +1680,33 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context",
+          "title": "Context and audience",
           "paragraphs": [
-            "MEI Fácil published practical guidance for individual micro-entrepreneurs. The blog needed to stay discoverable and technically reliable while serving readers running small businesses."
+            "The MEI Fácil blog brought together information and practical tips for people running individual microbusinesses (MEIs) in Brazil. Its central subject was the day-to-day work of running a small business: finding guidance to organize an activity, understanding obligations, and thinking about ways to sell. The public archive now available on Neon Aprenda shows this editorial range through articles about formalization, documents, management, and sales. This case covers the blog and the work on its content; it does not describe development of the MEI Fácil app or the product’s financial features.",
+            "I worked on the project from December 2022 to October 2024, during a period of ongoing publication and maintenance. One example in the archive is an article about how to sell more, published in January 2023 and updated in September 2024. It discusses different sales questions for small businesses and remains available in the MEI content category. This record helps place the editorial activity within my project period without implying that I wrote the article or defined its content.",
+            "A blog like this aims to provide practical information to people who run their own businesses. Someone arriving with a specific question may need to read only part of an article; another person may explore related topics. For that reason, how articles are presented and whether readers can find them through search are part of the content experience. This is an interpretation of the editorial purpose and public pages, not a claim about undocumented internal requirements."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "SEO, maintenance, and reading experience",
           "paragraphs": [
-            "I was responsible for SEO and technical maintenance and contributed to a layout redesign that made articles easier to read. The professional record associates this work with increased visibility on Google; the content later became part of Neon Aprenda. Without a comparison period, ranking, or visit data, I do not quantify the effect."
+            "My work on MEI Fácil included SEO, performance improvements, and technical maintenance. As in my other web projects, I followed the work from server operations through publication. The available information does not identify a platform, tools, or specific infrastructure interventions, so I do not assign the project a technology stack or procedures that are not documented.",
+            "For an editorial archive, SEO work needs to account for the fact that different articles may be discovered separately through different questions. Technical maintenance supports that operation so pages remain available as content is published and updated. My professional profile associates my work with SEO adjustments and greater visibility on Google. Since it does not provide keywords, rankings, visit totals, or a comparison period, the effect should be described as a qualitative assessment, not as a measured result.",
+            "I also participated in the layout redesign to make the articles easier to read. This matters because an article is the blog’s main unit of use: readers need to recognize the subject, move through the text, and find the parts that answer their question. My role was to participate in the redesign; there is not enough public documentation to credit me alone with the visual direction, content authorship, or every interface decision. The account therefore preserves the collaborative nature of the project."
           ]
         },
         {
           "id": "section-3",
-          "title": "Continuity",
+          "title": "Content continuity and evidence",
           "paragraphs": [
-            "The professional account links the SEO adjustments and redesign to increased visibility on Google. Since it provides no comparison dates, rankings, or traffic figures, I present this as a qualitative project outcome rather than a growth promise or a quantified impact claim."
+            "The blog’s content was later integrated into Neon Aprenda. Today, the MEI category brings together articles on topics such as formalization, documents, sales, and management, and retains pages branded as Blog MEI Fácil por Neon. This presence makes it possible to follow the editorial content after the period recorded in the case. On its own, it does not show how the technical migration was done, which decisions were made, or which pages were changed by my team.",
+            "The current public pages also show how someone can reach the content: through the category’s article listing or directly through an article. In the current example article about sales, there is an introduction, a list of topics covered, and sections throughout the article. These elements are visible in the version published today and help illustrate the material the blog provides. Since pages may have been updated after October 2024, screenshots should be identified as current images, not as faithful records of the layout when my work ended.",
+            "The outcome I can confirm is my work on SEO and technical maintenance, my participation in the redesign, and the later integration of the content into Neon Aprenda. My professional profile associates the adjustments with increased visibility on Google, but provides no indicators to quantify that increase or isolate the effect of each activity. There is also no published information about the blog’s platform or the details of its technical changes. The case should focus on the responsibilities and continuity of the archive without adding undocumented metrics, technologies, or claims about individual ownership."
           ]
         }
       ],
-      "project_url": "https://neon.com.br/aprenda/",
+      "project_url": "https://produtos.neon.com.br/aprenda",
       "repo_url": null,
       "catalog_url": "/en/projects/",
       "catalog_label": "All projects",
@@ -1737,27 +1749,33 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto y público",
           "paragraphs": [
-            "MEI Fácil publicaba orientación práctica para microemprendedores. El blog debía seguir siendo fácil de encontrar y confiable desde el punto de vista técnico para quienes gestionan pequeños negocios."
+            "El blog MEI Fácil reunía información y consejos prácticos para microempresarios individuales de Brasil. Su tema central era el día a día de quienes gestionan un pequeño negocio: encontrar orientación para organizar la actividad, entender las obligaciones y pensar en formas de vender. El archivo público disponible hoy en Neon Aprenda muestra esta variedad editorial en artículos sobre formalización, documentos, gestión y ventas. Este caso trata del blog y del trabajo sobre su contenido; no describe el desarrollo de la aplicación MEI Fácil ni las funciones financieras del producto.",
+            "Trabajé en el proyecto desde diciembre de 2022 hasta octubre de 2024, durante un período de publicación y mantenimiento continuos. Un ejemplo del archivo es un artículo sobre cómo vender más, publicado en enero de 2023 y actualizado en septiembre de 2024. El artículo aborda distintas cuestiones de ventas para pequeños negocios y sigue disponible en la categoría de contenidos para MEI. Este registro ayuda a situar la actividad editorial dentro de mi período en el proyecto, sin dar por hecho que escribí el artículo o definí su contenido.",
+            "Un blog de este tipo busca ofrecer información práctica a quienes gestionan su propio negocio. Una persona que llega con una duda específica puede necesitar leer solo una parte del artículo; otra puede explorar temas relacionados. Por eso, la forma de presentar los artículos y la posibilidad de encontrarlos mediante búsquedas forman parte de la experiencia del contenido. Esta es una interpretación del propósito editorial y de las páginas públicas, no una afirmación sobre requisitos internos que no estén documentados."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "SEO, mantenimiento y lectura",
           "paragraphs": [
-            "Me encargué del SEO y del mantenimiento técnico, y participé en un rediseño para facilitar la lectura de los artículos. El registro profesional relaciona este trabajo con una mayor visibilidad en Google; más tarde, el contenido se integró en Neon Aprenda. Sin período comparativo, posiciones ni visitas, no cuantifico el efecto."
+            "Mi trabajo en MEI Fácil incluyó SEO, mejoras de rendimiento y mantenimiento técnico. Como en los demás proyectos web, acompañé el ciclo desde la operación del servidor hasta la publicación del sitio. La información disponible no identifica una plataforma, herramientas ni intervenciones específicas de infraestructura; por eso, no atribuyo al proyecto una tecnología o procedimientos que no estén documentados.",
+            "En un archivo editorial, el trabajo de SEO debe tener en cuenta que cada artículo puede encontrarse por separado a partir de preguntas distintas. El mantenimiento técnico acompaña esa operación para que las páginas sigan disponibles mientras se publica y actualiza el contenido. Mi perfil profesional relaciona mi trabajo con ajustes de SEO y una mayor visibilidad en Google. Como no incluye palabras clave, posiciones, volumen de visitas ni un período de comparación, el efecto debe describirse como una valoración cualitativa, no como un resultado medido.",
+            "También participé en el rediseño del sitio para facilitar la lectura de los artículos. Esto es importante porque el artículo es la unidad principal de uso del blog: las personas necesitan reconocer el tema, recorrer el texto y localizar las partes que responden a su duda. Mi papel fue participar en el rediseño; no hay documentación pública suficiente para atribuirme en exclusiva la dirección visual, la autoría del contenido o cada decisión de interfaz. El relato preserva así el carácter compartido del proyecto."
           ]
         },
         {
           "id": "section-3",
-          "title": "Continuidad",
+          "title": "Continuidad del contenido y evidencias",
           "paragraphs": [
-            "El relato profesional relaciona los ajustes de SEO y el rediseño con un aumento de visibilidad en Google. Como no indica fechas de comparación, posiciones ni volumen de visitas, presento ese resultado como una evaluación cualitativa del proyecto, sin convertirlo en una promesa de crecimiento o en una cifra de impacto."
+            "Más adelante, el contenido del blog se integró en Neon Aprenda. Hoy, la categoría MEI reúne artículos sobre temas como formalización, documentos, ventas y gestión, y conserva páginas con la marca Blog MEI Fácil por Neon. Esta presencia permite seguir la continuidad editorial después del período que registra el caso. Por sí sola, no demuestra cómo se realizó la migración técnica, qué decisiones se tomaron ni qué páginas modificó mi equipo.",
+            "Las páginas públicas actuales también muestran cómo una persona puede llegar al contenido: desde el listado de artículos de la categoría o directamente desde un artículo. En el artículo actual sobre ventas, hay una introducción, una lista de los temas que aborda y distintas secciones a lo largo del texto. Estos elementos se pueden observar en la versión publicada hoy y ayudan a ilustrar el material que ofrece el blog. Como las páginas pueden haberse actualizado después de octubre de 2024, las capturas deben identificarse como imágenes actuales, no como registros fieles del diseño al terminar mi trabajo.",
+            "El resultado que puedo confirmar es mi trabajo en SEO y mantenimiento técnico, mi participación en el rediseño y la posterior integración del contenido en Neon Aprenda. Mi perfil profesional relaciona los ajustes con un aumento de visibilidad en Google, pero no proporciona indicadores para cuantificar ese aumento ni aislar el efecto de cada actividad. Tampoco hay información publicada sobre la plataforma del blog o los detalles de sus cambios técnicos. El caso debe destacar las responsabilidades y la continuidad del archivo, sin añadir métricas, tecnologías ni atribuciones individuales que no estén documentadas."
           ]
         }
       ],
-      "project_url": "https://neon.com.br/aprenda/",
+      "project_url": "https://produtos.neon.com.br/aprenda",
       "repo_url": null,
       "catalog_url": "/es/proyectos/",
       "catalog_label": "Todos los proyectos",
@@ -1803,23 +1821,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "O escopo do projeto",
           "paragraphs": [
-            "Quando começou o planejamento de renovação do site da Dootax, a empresa precisava aplicar uma nova identidade visual e rever a forma como os visitantes chegavam aos canais de contato."
+            "Este case registra a atualização do site institucional da Dootax e das landing pages entre 2021 e 2022. O contexto confirmado era a aplicação de uma nova identidade visual e a revisão de como as pessoas que visitavam o site chegavam aos canais de contato. O trabalho não era apenas a substituição de uma imagem de capa ou a construção de uma página isolada: abrangia o site institucional e páginas de destino relacionadas à captação. A descrição preserva esse escopo sem acrescentar uma lista de páginas ou campanhas que não aparece no registro."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribuição e fluxo",
+          "title": "Implementação em equipe",
           "paragraphs": [
-            "Implementei o site e as landing pages a partir da nova identidade definida pelo time de design. Também trabalhei o SEO e revisei o caminho entre a informação institucional e os pontos de captação. Design, conteúdo e desenvolvimento foram tratados em equipe; o case não atribui a mim a concepção visual."
+            "Minha contribuição foi implementar o site e as landing pages com base na identidade definida pela equipe de design. A definição visual foi feita pelo time, e o trabalho envolveu design, conteúdo e desenvolvimento em conjunto. Essa distinção é importante para descrever a participação corretamente: o case documenta a implementação da presença digital e não reivindica a autoria do conceito visual. Também não detalha componentes, modelos de página, ferramentas, plataforma de publicação ou mudanças de código, por isso não atribuo ao projeto decisões técnicas específicas além do que está confirmado."
           ]
         },
         {
           "id": "section-3",
-          "title": "Continuidade",
+          "title": "Site institucional e landing pages",
           "paragraphs": [
-            "A mudança procurava tornar a identidade visual aplicável em páginas reais e conduzir a pessoa visitante da informação institucional até um contato comercial. O trabalho incluiu o site e as landing pages, além de SEO. O endereço atual pode ter evoluído depois do projeto; não há dados publicados para comparar conversões antes e depois."
+            "O site institucional e as landing pages faziam parte do mesmo escopo. O site apresentava informações institucionais; as páginas de destino participavam do caminho que levava a pessoa interessada a um ponto de captação. O trabalho descrito revisou a relação entre essas informações e os canais de contato. Esse percurso é o centro funcional do case: a identidade precisava ser aplicada em páginas reais e o conteúdo institucional precisava conviver com oportunidades de contato comercial. Não há documentação que identifique formulários, botões, páginas ou uma sequência exata de navegação; por isso, o texto descreve o objetivo e o escopo confirmados, não elementos de interface específicos."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "A revisão do caminho de contato",
+          "paragraphs": [
+            "A captação de leads depende de mais do que a existência de um formulário em algum lugar do site. Quem chega precisa encontrar informação suficiente para compreender a empresa e, quando deseja conversar, localizar um canal de contato. O case registra que esse caminho foi revisto tanto no site quanto nas landing pages, aproximando a informação institucional dos pontos de captação. Essa explicação trata da finalidade da revisão, não de uma afirmação sobre taxa de conversão ou sobre a configuração exata das páginas. O material disponível não identifica ferramentas de marketing, integrações, campos, chamadas para ação ou testes realizados."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO como parte do trabalho",
+          "paragraphs": [
+            "Além da implementação e da revisão do fluxo de contato, trabalhei para melhorar o SEO e o desempenho do site. O registro não especifica quais atividades foram realizadas, então o case não atribui mudanças a palavras-chave, metadados, conteúdo, velocidade ou estrutura técnica em particular. É possível afirmar que a otimização para mecanismos de busca fazia parte do trabalho junto ao site e às landing pages. Isso situa o SEO como uma frente do projeto, sem transformar sua presença no escopo em uma promessa de posições, tráfego ou geração de leads. Nenhuma comparação de desempenho ou resultado de busca foi publicada no material consultado. Na minha atuação geral em projetos web, o escopo vai das operações do servidor à publicação, com atenção a SEO e desempenho. Para Dootax, o case confirma a implementação do site e das landing pages, o trabalho de SEO e desempenho e a revisão do caminho de captação. Não detalha tarefas de servidor, etapas de publicação nem técnicas específicas, por isso não atribuo procedimentos ou métricas que não estejam documentados."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "O site atual e a versão do projeto",
+          "paragraphs": [
+            "O endereço oficial da Dootax continua acessível, mas a versão pública consultada hoje é posterior ao projeto. Atualmente, a página inicial apresenta a empresa por meio de soluções de automação fiscal e leva a páginas de produtos e contato. Essa estrutura serve como referência para conhecer a presença digital contemporânea da Dootax; não comprova como o site estava organizado em 2021–2022 nem permite atribuir páginas atuais ao meu trabalho daquele período. Uma captura feita agora precisa ser identificada como imagem do site atual. Para mostrar a entrega histórica com precisão, o ideal é localizar capturas arquivadas ou imagens da versão produzida durante o projeto."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "O que é possível afirmar",
+          "paragraphs": [
+            "O case demonstra uma atuação de desenvolvimento em um projeto colaborativo que cobriu o site institucional, landing pages, SEO e a revisão do caminho de captação. O resultado pretendido era aplicar a nova identidade visual e aproximar a informação institucional do contato comercial. As fontes disponíveis não apresentam números de conversão, tráfego, posições orgânicas nem comparação entre versões. Também não identificam a plataforma utilizada ou as tarefas específicas de SEO. Por isso, a descrição se concentra no trabalho registrado e deixa os resultados quantitativos fora do relato. Assim, quem lê consegue entender meu papel e o limite das evidências, sem confundir o objetivo do projeto com um impacto que não foi medido publicamente."
           ]
         }
       ],
@@ -1873,23 +1919,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context",
+          "title": "Project scope",
           "paragraphs": [
-            "Dootax needed its institutional site to reflect an updated visual identity and make its services easier to understand, while improving the path for interested visitors to get in touch."
+            "This case documents the update of Dootax’s institutional website and landing pages between 2021 and 2022. The confirmed context was the application of a new visual identity and a review of how people visiting the site reached contact channels. The work was not limited to replacing a cover image or building one isolated page: it covered the institutional website and destination pages connected with lead capture. This description keeps to that documented scope and does not add a list of pages or campaigns that does not appear in the record."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribution",
+          "title": "Implementation as a team effort",
           "paragraphs": [
-            "I implemented the website and landing pages based on the new identity defined by the design team. I also worked on SEO and reviewed the path from institutional information to lead-capture points. Design, content, and development were handled collaboratively; this case does not claim visual authorship."
+            "My contribution was implementing the website and landing pages based on the identity defined by the design team. The visual direction came from that team, and design, content, and development were handled collaboratively. This distinction matters when describing the work accurately: the case documents implementation of the digital presence and does not claim authorship of its visual concept. The available record also does not detail components, page templates, tools, publishing platform, or code changes, so I do not assign specific technical decisions to the project beyond what is confirmed."
           ]
         },
         {
           "id": "section-3",
-          "title": "Continuity",
+          "title": "Institutional website and landing pages",
           "paragraphs": [
-            "The redesign aimed to apply the new visual identity to working pages and guide visitors from institutional information toward a business contact. The work covered the main site and landing pages, as well as SEO. The current website may have changed since the project; no published data compares conversions before and after."
+            "The institutional website and landing pages belonged to the same scope. The main site presented institutional information, while destination pages formed part of the path that brought an interested visitor to a lead-capture point. The work description says that the relationship between this information and contact channels was reviewed. That journey is the functional center of the case: the new identity had to be applied to working pages, and institutional information had to sit alongside opportunities to make a business contact. No documentation identifies particular forms, buttons, pages, or an exact navigation sequence, so this account describes the confirmed purpose and scope rather than specific interface elements."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Reviewing the route to contact",
+          "paragraphs": [
+            "Lead capture involves more than placing a form somewhere on a website. Visitors need enough information to understand the company and, when they want to speak with someone, a clear route to a contact channel. The case records a review of that route across both the main site and the landing pages, bringing institutional information closer to the points where visitors could make contact. This explains the purpose of the review; it does not claim a conversion rate or an exact configuration of those pages. The available material does not name marketing tools, integrations, form fields, calls to action, or tests that were carried out."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO as part of the work",
+          "paragraphs": [
+            "Alongside implementation and the review of the contact flow, I worked to improve the website’s SEO and performance. The record does not specify the activities involved, so this case does not attribute changes to keywords, metadata, content, speed, or a particular technical structure. It is possible to state that search optimization was part of the work on the website and landing pages. This identifies SEO as a project workstream without turning its presence in the scope into a claim about rankings, traffic, or lead generation. No comparative performance figures or search results were published in the material reviewed. Across my web work, scope spans server operations through publication, with attention to SEO and performance. For Dootax, the case confirms implementation of the website and landing pages, SEO and performance work, and review of the lead-capture path. It does not detail server tasks, publication steps, or specific techniques, so I do not attribute undocumented procedures or metrics."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "The current website and the project version",
+          "paragraphs": [
+            "Dootax’s official website remains accessible, but the public version reviewed today is later than the project. The current homepage presents the company through tax automation solutions and links to product and contact pages. This is a reference for understanding Dootax’s present-day digital presence; it does not establish how the site was organized in 2021–2022 or show that current pages were part of my work at the time. A screenshot taken now should be labeled as an image of the current site. To represent the historical delivery accurately, the best evidence would be archived captures or images of the version produced during the project."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "What the evidence supports",
+          "paragraphs": [
+            "This case shows a development contribution to a collaborative project covering the institutional website, landing pages, SEO, and a review of the lead-capture path. The intended result was to apply the new visual identity and bring institutional information closer to business contact. The available sources do not provide conversion, traffic, or organic-search figures, or a comparison between site versions. They also do not identify the publishing platform or the specific SEO tasks. For that reason, the account stays with the recorded work and leaves quantitative outcomes out. Readers can understand my role and the limits of the evidence without mistaking the project’s goal for an impact that was never publicly measured."
           ]
         }
       ],
@@ -1936,23 +2010,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Alcance del proyecto",
           "paragraphs": [
-            "Dootax necesitaba reflejar una identidad visual actualizada y explicar mejor sus servicios, además de mejorar el recorrido de contacto para las personas interesadas."
+            "Este caso documenta la actualización del sitio institucional de Dootax y de sus landing pages entre 2021 y 2022. El contexto confirmado era aplicar una nueva identidad visual y revisar cómo las personas que visitaban el sitio llegaban a los canales de contacto. El trabajo no se limitó a sustituir una imagen de portada o construir una página aislada: abarcó el sitio institucional y las páginas de destino relacionadas con la captación de contactos. Esta descripción mantiene el alcance documentado y no añade una lista de páginas o campañas que no aparece en el registro."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribución",
+          "title": "Implementación en equipo",
           "paragraphs": [
-            "Implementé el sitio y las landing pages a partir de la nueva identidad definida por el equipo de diseño. También trabajé en SEO y revisé el recorrido entre la información institucional y los puntos de captación. Diseño, contenido y desarrollo se trabajaron en equipo; el caso no me atribuye la autoría visual."
+            "Mi contribución consistió en implementar el sitio y las landing pages a partir de la identidad definida por el equipo de diseño. La dirección visual fue establecida por ese equipo, y diseño, contenido y desarrollo se trabajaron en colaboración. Esta distinción es importante para describir correctamente el trabajo: el caso documenta la implementación de la presencia digital, pero no reclama la autoría del concepto visual. El material disponible tampoco detalla componentes, plantillas, herramientas, plataforma de publicación o cambios de código, por lo que no atribuyo al proyecto decisiones técnicas específicas más allá de lo confirmado."
           ]
         },
         {
           "id": "section-3",
-          "title": "Continuidad",
+          "title": "Sitio institucional y landing pages",
           "paragraphs": [
-            "El cambio buscaba aplicar la nueva identidad visual en páginas funcionales y guiar a las personas desde la información institucional hasta el contacto comercial. El trabajo incluyó el sitio y las landing pages, además del SEO. El sitio actual pudo cambiar después del proyecto; no hay datos publicados para comparar conversiones antes y después."
+            "El sitio institucional y las landing pages formaban parte del mismo alcance. El sitio principal presentaba información institucional, mientras que las páginas de destino participaban del recorrido que llevaba a la persona interesada a un punto de captación. La descripción del trabajo indica que se revisó la relación entre esa información y los canales de contacto. Ese recorrido es el centro funcional del caso: había que aplicar la nueva identidad en páginas reales y hacer convivir la información institucional con las oportunidades de contacto comercial. No hay documentación que identifique formularios, botones, páginas o una secuencia exacta de navegación; por eso, el texto describe el propósito y el alcance confirmados, no elementos concretos de la interfaz."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Revisión del recorrido de contacto",
+          "paragraphs": [
+            "La captación de contactos implica más que colocar un formulario en algún lugar del sitio. Quien llega necesita encontrar información suficiente para comprender la empresa y, cuando desea conversar, localizar un canal de contacto. El caso registra una revisión de ese recorrido tanto en el sitio principal como en las landing pages, acercando la información institucional a los puntos de captación. Esta explicación describe la finalidad de la revisión; no afirma una tasa de conversión ni una configuración exacta de las páginas. El material disponible no identifica herramientas de marketing, integraciones, campos de formularios, llamadas a la acción o pruebas realizadas."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO como parte del trabajo",
+          "paragraphs": [
+            "Además de la implementación y la revisión del flujo de contacto, trabajé para mejorar el SEO y el rendimiento del sitio. El registro no especifica las actividades realizadas, por lo que este caso no atribuye cambios a palabras clave, metadatos, contenido, velocidad o una estructura técnica en particular. Sí es posible afirmar que la optimización para buscadores formó parte del trabajo con el sitio y las landing pages. Esto sitúa el SEO como una línea de trabajo del proyecto, sin convertir su presencia en el alcance en una promesa de posiciones, tráfico o generación de contactos. El material consultado no publica cifras comparativas de rendimiento ni resultados de búsqueda. En mi trabajo general en proyectos web, el alcance abarca desde las operaciones del servidor hasta la publicación, con atención al SEO y al rendimiento. Para Dootax, el caso confirma la implementación del sitio y de las landing pages, el trabajo de SEO y rendimiento, y la revisión del recorrido de captación. No detalla tareas de servidor, etapas de publicación ni técnicas específicas, por lo que no atribuyo procedimientos o métricas que no estén documentados."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "El sitio actual y la versión del proyecto",
+          "paragraphs": [
+            "El sitio oficial de Dootax sigue accesible, pero la versión pública consultada hoy es posterior al proyecto. Actualmente, la página de inicio presenta a la empresa mediante soluciones de automatización fiscal y enlaza con páginas de productos y contacto. Esta estructura sirve como referencia para conocer la presencia digital actual de Dootax; no demuestra cómo estaba organizado el sitio entre 2021 y 2022 ni permite atribuir las páginas actuales a mi trabajo de ese período. Una captura tomada ahora debe identificarse como una imagen del sitio actual. Para representar con precisión la entrega histórica, lo más adecuado sería localizar capturas archivadas o imágenes de la versión producida durante el proyecto."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Qué permite afirmar la evidencia",
+          "paragraphs": [
+            "Este caso muestra una contribución de desarrollo a un proyecto colaborativo que abarcó el sitio institucional, las landing pages, SEO y la revisión del recorrido de captación. El resultado esperado era aplicar la nueva identidad visual y acercar la información institucional al contacto comercial. Las fuentes disponibles no presentan cifras de conversión, tráfico o búsqueda orgánica ni una comparación entre versiones. Tampoco identifican la plataforma de publicación o las tareas concretas de SEO. Por eso, el relato se limita al trabajo registrado y no incluye resultados cuantitativos. Así, quien lee puede entender mi papel y los límites de la evidencia, sin confundir el objetivo del proyecto con un impacto que nunca se midió públicamente."
           ]
         }
       ],
@@ -2182,23 +2284,45 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Separar o blog do site",
+          "title": "Uma frente editorial própria",
           "paragraphs": [
-            "O primeiro passo foi separar o blog em uma base e um subdomínio próprios, independentes do site institucional. Essa estrutura permitiu tratar a publicação como uma frente editorial distinta."
+            "Entre fevereiro e outubro de 2022, trabalhei no Blog Dootax, uma frente de publicação associada à empresa. O primeiro passo registrado foi separar o blog do site institucional, usando uma base própria e um subdomínio próprio. A mudança permitiu tratar a publicação editorial como uma frente distinta do site corporativo, conforme descrito no registro do projeto.",
+            "A separação e o redesign foram etapas diferentes do trabalho. Primeiro, o blog ganhou uma base editorial independente; depois, a entrada editorial foi redesenhada e a parte técnica passou por revisão. Essa sequência é o que está documentado. As fontes não explicam a razão de negócio que levou à separação, a arquitetura anterior, o método de migração ou a tecnologia usada, então não atribuo essas decisões ao case."
           ]
         },
         {
           "id": "section-2",
-          "title": "Redesign e otimização",
+          "title": "Do servidor até a publicação",
           "paragraphs": [
-            "Depois da separação, redesenhei a entrada editorial e revisei código, scripts, imagens e bibliotecas externas. Também trabalhei SEO e desempenho para facilitar a leitura e reduzir o peso técnico do blog; o relato aponta melhora, sem publicar métricas comparativas."
+            "Minha atuação cobria o ciclo completo, do servidor até o site publicado. Esse escopo de ponta a ponta é uma característica que também se repete nos outros projetos em que trabalho. No Blog Dootax, ele contextualiza a participação em SEO, redesign e manutenção: o trabalho acompanhava a publicação como produto no ar, e não apenas uma tela ou uma tarefa isolada.",
+            "Descrever o ciclo completo ajuda a distinguir o alcance da responsabilidade sem inventar procedimentos internos. O registro do case não identifica provedor, sistema operacional, linguagem de programação, processo de deploy, etapas de aprovação ou composição da equipe. Por isso, o texto não lista ferramentas ou fases que não estão documentadas. Ele registra o fato informado: minha atuação ia do servidor ao site que chegava ao público.",
+            "Esse limite também preserva o caráter colaborativo do projeto. O fato de eu ter trabalhado no ciclo completo não significa que tenha sido o único responsável pelo blog ou que todas as decisões editoriais e visuais tenham sido minhas. O case identifica as frentes da minha contribuição e descreve o trabalho como uma evolução técnica e editorial realizada em um produto da Dootax."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Redesign e revisão técnica",
           "paragraphs": [
-            "O relato profissional aponta desempenho melhor que o blog anterior e uma estrutura mais favorável à descoberta orgânica. Como não foram publicados valores de carregamento ou busca, esse resultado permanece qualitativo."
+            "Depois da separação, redesenhei a entrada editorial do blog. A descrição do projeto aponta que a nova página inicial ficou mais simples e que os artigos passaram a apresentar o conteúdo de forma mais direta no texto. O registro confirma essas direções gerais, mas não traz arquivos de layout, imagens da versão de 2022 ou uma lista completa de mudanças visuais. Por isso, não descrevo componentes específicos nem afirmo que determinada organização, navegação ou formato de artigo tenha surgido nessa etapa.",
+            "Também revisei código, scripts, imagens e bibliotecas externas. Esses são os grupos técnicos que aparecem no relato do projeto. A descrição não informa quais arquivos foram alterados, que bibliotecas foram mantidas ou removidas, nem que método foi usado para avaliar o peso técnico. O que posso afirmar é que a revisão desses elementos fez parte do trabalho de manutenção e otimização do blog."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "SEO, desempenho e resultado",
+          "paragraphs": [
+            "SEO e desempenho foram tratados como frentes de evolução do blog. Segundo o relato profissional, o trabalho buscava facilitar a leitura e reduzir o peso técnico, além de deixar a estrutura mais favorável à descoberta orgânica. Isso descreve os objetivos qualitativos registrados para o trabalho, sem associá-los a uma campanha específica ou a uma métrica publicada.",
+            "O registro também relata desempenho melhor que o do blog anterior. Não há números de carregamento, indicadores de busca, volume de visitas, conversões ou um período de comparação que permita medir a diferença. Por isso, apresento o resultado como uma avaliação qualitativa relatada pelo responsável pelo case. Não atribuo percentuais, posições no Google ou impacto comercial à separação, ao redesign ou à revisão de código.",
+            "A publicação continuava sendo tratada como um blog da empresa durante a evolução. Essa continuidade ajuda a explicar por que o escopo incluía tanto a base editorial quanto a manutenção do site publicado. No entanto, não há documentação sobre frequência de publicação, calendário editorial, tráfego durante o período ou integrações com marketing. Esses elementos ficam fora da descrição para que o relato não transforme o contexto provável de um blog em fatos específicos deste projeto."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "O que é possível observar hoje",
+          "paragraphs": [
+            "A página pública consultada atualmente apresenta o Blog Dootax com conteúdos sobre rotinas fiscais, categorias temáticas, publicações recentes e navegação paginada. As páginas de artigos atuais também mostram informações editoriais, como título, autoria, data e ligações para outros conteúdos. Essas características podem ajudar a pessoa visitante a entender o tipo de produto que o blog é hoje.",
+            "O endereço antigo cadastrado no projeto, com “Blog” em maiúscula, continua respondendo, mas a página declara como endereço canônico a versão em minúsculas, “/blog/”. Para o case, esse endereço atual é útil como ponto de observação e para capturar imagens. Ele não demonstra que a página atual seja igual à versão redesenhada entre fevereiro e outubro de 2022.",
+            "Este trabalho reúne uma separação de base editorial, um redesign da entrada do blog, revisão de código, scripts, imagens e bibliotecas externas, além de SEO, desempenho e manutenção no ciclo que ia do servidor ao site publicado. O resultado de desempenho está registrado apenas em termos qualitativos. A plataforma, as mudanças pontuais e os indicadores não estão especificados; manter isso claro permite mostrar o escopo real sem completar as lacunas com suposições."
           ]
         }
       ],
@@ -2214,7 +2338,7 @@
           "external": false
         }
       ],
-      "project_url": "https://dootax.com.br/Blog/",
+      "project_url": "https://dootax.com.br/blog/",
       "next_case": {
         "title": "Enciclopédia Teológica · Teológico",
         "url": "/projetos/teologico/"
@@ -2252,27 +2376,49 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context",
+          "title": "An independent editorial presence",
           "paragraphs": [
-            "The blog had different publishing needs from the institutional website. Moving it to its own base made it possible to shape the reading experience around editorial content."
+            "From February to October 2022, I worked on the Dootax blog, a publishing initiative associated with the company. The first documented step was to separate the blog from the institutional website, giving it its own publishing base and subdomain. As recorded in the project account, this made it possible to treat editorial publishing as a distinct area from the corporate website.",
+            "The separation and redesign were different stages of the work. First, the blog received an independent editorial base; next, its editorial entry point was redesigned and its technical layer reviewed. That sequence is what the record supports. The sources do not explain the business reason for the separation, the previous architecture, the migration method, or the technology used, so I do not assign those decisions to this case."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribution",
+          "title": "From server to publication",
           "paragraphs": [
-            "After the separation, I redesigned the editorial entry point and reviewed code, scripts, images, and external libraries. I also worked on SEO and performance to improve reading and reduce technical weight; the record reports an improvement but publishes no comparative metrics."
+            "My work covered the complete cycle, from the server through to the published website. This end-to-end scope is also a recurring feature of my work on other projects. For the Dootax blog, it provides context for my contribution to SEO, redesign, and maintenance: I followed the work as a live product, rather than limiting it to one screen or isolated task.",
+            "Describing the full cycle clarifies the scope of responsibility without inventing internal procedures. The case record does not identify the hosting provider, operating system, programming language, deployment process, approval steps, or team composition. For that reason, this account does not list tools or stages that are not documented. It records the fact provided: my work extended from the server to the website made available to the public.",
+            "This boundary also preserves the collaborative nature of the project. Working across the full cycle does not mean I was the blog’s sole contributor or that I made every editorial and visual decision. The case identifies the areas I worked on and describes the work as the technical and editorial evolution of a Dootax product."
           ]
         },
         {
           "id": "section-3",
-          "title": "Evidence",
+          "title": "Redesign and technical review",
           "paragraphs": [
-            "The professional account reports better performance than the previous blog and a structure more favorable to organic discovery. Since no load-time or search values were published, the outcome remains qualitative."
+            "After the separation, I redesigned the blog’s editorial entry point. The project description says the new homepage was simpler and that article text presented its content more directly. The record supports these general directions, but it does not include layout files, images from the 2022 version, or a complete list of visual changes. I therefore do not describe specific components or claim that a particular organization, navigation pattern, or article format originated in that phase.",
+            "I also reviewed code, scripts, images, and external libraries. These are the technical areas named in the project account. It does not say which files changed, which libraries were kept or removed, or what method was used to assess technical weight. What I can state is that reviewing these elements was part of the blog’s maintenance and optimization work."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "SEO, performance, and outcome",
+          "paragraphs": [
+            "SEO and performance were areas of improvement for the blog. According to the professional account, the work aimed to make reading easier and reduce technical weight, while making the structure more favorable to organic discovery. These are the qualitative aims recorded for the work; they are not tied to a specific campaign or published metric.",
+            "The account also reports better performance than the previous blog. There are no load-time figures, search indicators, visit or conversion counts, or comparison period that would let us measure the difference. I therefore present the outcome as a qualitative assessment reported by the case owner. I do not assign percentages, Google rankings, or commercial impact to the separation, redesign, or code review.",
+            "The publication continued to be treated as a company blog during its evolution. That continuity helps explain why the scope included both the editorial base and maintenance of the published website. However, there is no documentation about publishing frequency, an editorial calendar, traffic during the period, or marketing integrations. I leave those details out rather than turning the general context of a blog into project-specific facts."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "What can be observed today",
+          "paragraphs": [
+            "The public page consulted today presents the Dootax blog with content about tax routines, thematic categories, recent posts, and paginated navigation. Current article pages also show editorial information such as title, author, date, and links to other content. These elements can help visitors understand the kind of product the blog is today.",
+            "The older address recorded in the project, with a capital “B” in “Blog,” still responds, but the page declares the lowercase “/blog/” address as canonical. That current address is useful for observing and capturing the site. It does not show that the current page is identical to the version redesigned between February and October 2022.",
+            "This work brought together a separate editorial base, a redesign of the blog’s entry point, reviews of code, scripts, images, and external libraries, as well as SEO, performance, and maintenance across the cycle from server to published website. The performance outcome is documented only in qualitative terms. The platform, specific changes, and indicators are not specified; stating those limits lets the case show the real scope without filling gaps with assumptions."
           ]
         }
       ],
-      "project_url": "https://dootax.com.br/Blog/",
+      "project_url": "https://dootax.com.br/blog/",
       "repo_url": null,
       "catalog_url": "/en/projects/",
       "catalog_label": "All projects",
@@ -2315,27 +2461,49 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Una presencia editorial independiente",
           "paragraphs": [
-            "El blog tenía necesidades editoriales distintas al sitio institucional. Llevarlo a una base propia permitió organizar la lectura alrededor de los contenidos."
+            "Entre febrero y octubre de 2022 trabajé en el Blog Dootax, una iniciativa de publicación asociada a la empresa. El primer paso documentado fue separar el blog del sitio institucional, con una base editorial propia y un subdominio propio. Según el registro del proyecto, esto permitió tratar la publicación editorial como una frente distinta del sitio corporativo.",
+            "La separación y el rediseño fueron etapas diferentes del trabajo. Primero, el blog obtuvo una base editorial independiente; después se rediseñó su entrada editorial y se revisó su parte técnica. Esa secuencia es lo que consta en el registro. Las fuentes no explican la razón de negocio de la separación, la arquitectura anterior, el método de migración ni la tecnología usada, así que no atribuyo esas decisiones al caso."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribución",
+          "title": "Del servidor a la publicación",
           "paragraphs": [
-            "Después de la separación, rediseñé la portada editorial y revisé código, scripts, imágenes y bibliotecas externas. También trabajé el SEO y el rendimiento para facilitar la lectura y reducir el peso técnico; el registro señala una mejora, sin métricas comparativas."
+            "Mi trabajo cubría el ciclo completo, desde el servidor hasta el sitio publicado. Este alcance de principio a fin también se repite en los demás proyectos en los que trabajo. En el Blog Dootax, aporta contexto a mi participación en SEO, rediseño y mantenimiento: seguía el trabajo como un producto publicado, en vez de limitarme a una pantalla o tarea aislada.",
+            "Describir el ciclo completo aclara el alcance de mi responsabilidad sin inventar procedimientos internos. El registro del caso no identifica el proveedor de alojamiento, el sistema operativo, el lenguaje de programación, el proceso de despliegue, las etapas de aprobación ni la composición del equipo. Por eso, este relato no enumera herramientas o fases que no estén documentadas. Registra el dato informado: mi trabajo iba desde el servidor hasta el sitio disponible para el público.",
+            "Este límite también conserva el carácter colaborativo del proyecto. Trabajar en todo el ciclo no significa que fuera la única persona responsable del blog ni que tomara todas las decisiones editoriales y visuales. El caso identifica las áreas de mi contribución y describe el trabajo como una evolución técnica y editorial de un producto de Dootax."
           ]
         },
         {
           "id": "section-3",
-          "title": "Evidencias",
+          "title": "Rediseño y revisión técnica",
           "paragraphs": [
-            "El relato profesional señala un rendimiento mejor que el del blog anterior y una estructura más favorable al descubrimiento orgánico. Como no se publicaron valores de carga o búsqueda, el resultado sigue siendo cualitativo."
+            "Después de la separación, rediseñé la entrada editorial del blog. La descripción del proyecto indica que la nueva página de inicio era más sencilla y que los artículos presentaban el contenido de forma más directa en el texto. El registro respalda estas orientaciones generales, pero no incluye archivos de diseño, imágenes de la versión de 2022 ni una lista completa de cambios visuales. Por eso, no describo componentes concretos ni afirmo que una organización, navegación o formato de artículo específico surgiera en esa etapa.",
+            "También revisé código, scripts, imágenes y bibliotecas externas. Estas son las áreas técnicas que aparecen en el relato del proyecto. No se especifica qué archivos cambiaron, qué bibliotecas se conservaron o eliminaron ni qué método se usó para evaluar el peso técnico. Lo que sí puedo afirmar es que la revisión de estos elementos formó parte del mantenimiento y la optimización del blog."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "SEO, rendimiento y resultado",
+          "paragraphs": [
+            "SEO y rendimiento fueron áreas de evolución del blog. Según el relato profesional, el trabajo buscaba facilitar la lectura y reducir el peso técnico, además de dejar la estructura más favorable al descubrimiento orgánico. Esto describe los objetivos cualitativos registrados para el trabajo, sin asociarlos a una campaña concreta ni a una métrica publicada.",
+            "El relato también indica que el rendimiento mejoró respecto al blog anterior. No hay valores de carga, indicadores de búsqueda, cantidad de visitas o conversiones, ni un período de comparación que permita medir la diferencia. Por eso, presento el resultado como una valoración cualitativa informada por la persona responsable del caso. No atribuyo porcentajes, posiciones en Google ni impacto comercial a la separación, el rediseño o la revisión del código.",
+            "La publicación continuó tratándose como un blog de la empresa durante su evolución. Esa continuidad ayuda a explicar por qué el alcance incluía tanto la base editorial como el mantenimiento del sitio publicado. Sin embargo, no hay documentación sobre la frecuencia de publicación, el calendario editorial, el tráfico durante ese período ni las integraciones con marketing. Dejo esos detalles fuera para no convertir el contexto general de un blog en hechos específicos del proyecto."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Qué se puede observar hoy",
+          "paragraphs": [
+            "La página pública consultada hoy presenta el Blog Dootax con contenidos sobre rutinas fiscales, categorías temáticas, publicaciones recientes y navegación paginada. Las páginas actuales de artículos también muestran información editorial como título, autoría, fecha y enlaces a otros contenidos. Estos elementos pueden ayudar a quien visita el caso a entender qué tipo de producto es el blog hoy.",
+            "La dirección antigua registrada en el proyecto, con la “B” mayúscula en “Blog”, sigue respondiendo, pero la página declara como canónica la dirección en minúsculas, “/blog/”. Esa dirección actual sirve para observar el sitio y capturar imágenes. No demuestra que la página presente sea igual a la versión rediseñada entre febrero y octubre de 2022.",
+            "Este trabajo reunió una base editorial separada, el rediseño de la entrada del blog, la revisión de código, scripts, imágenes y bibliotecas externas, además de SEO, rendimiento y mantenimiento en el ciclo desde el servidor hasta el sitio publicado. El resultado de rendimiento está documentado solo en términos cualitativos. La plataforma, los cambios concretos y los indicadores no se especifican; aclararlo permite mostrar el alcance real sin completar las lagunas con suposiciones."
           ]
         }
       ],
-      "project_url": "https://dootax.com.br/Blog/",
+      "project_url": "https://dootax.com.br/blog/",
       "repo_url": null,
       "catalog_url": "/es/proyectos/",
       "catalog_label": "Todos los proyectos",
@@ -2381,24 +2549,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Propósito",
+          "title": "Um portal independente de Bíblia e teologia",
           "paragraphs": [
-            "O Teológico é um projeto pessoal de enciclopédia online. A proposta é disseminar conteúdo teológico de compreensão acessível para estudantes de seminário e para quem deseja aprofundar conhecimentos bíblicos."
+            "O Teológico começou em 2023 como um projeto pessoal e independente para tornar o estudo da Bíblia e da teologia mais acessível. A página institucional apresenta essa proposta como um espaço para estudantes de seminário e leitores interessados em aprofundar conhecimentos bíblicos. O próprio portal declara uma perspectiva cristã protestante e afirma que procura manter os conteúdos acessíveis sem abrir mão da fidelidade às Escrituras. Esse contexto situa o projeto: trata-se de uma publicação de estudo e consulta, não de uma instituição acadêmica.",
+            "A versão atual apresenta o Teológico como um portal com mais de um formato de aprendizagem. Na página inicial, o visitante encontra caminhos para Bíblia e Teologia, Vida Cristã, Teocast, Devocionais, Sermões e Notícias. O conjunto amplia a função de uma enciclopédia tradicional: além de procurar um termo ou personagem, a pessoa pode escolher artigos, reflexões, mensagens ou áudio conforme o assunto e o modo de estudo que procura."
           ]
         },
         {
           "id": "section-2",
-          "title": "Desenvolvimento",
+          "title": "Conteúdo em formatos diferentes",
           "paragraphs": [
-            "Desenvolvi o site em WordPress e mantenho o projeto como publicação própria. Meu trabalho inclui organizar temas para consulta, construir páginas e dar continuidade aos materiais; o SEO ajuda leitores a encontrar conteúdos, mas o projeto não representa uma instituição acadêmica.",
-            "A organização em WordPress favorece a consulta por assunto e a publicação gradual de novos verbetes. O cuidado editorial está em explicar termos sem presumir que cada visitante já conhece a linguagem da teologia. Essa escolha orienta a navegação e a escrita do projeto, sem substituir a leitura de obras ou fontes especializadas."
+            "A organização pública do site torna visíveis diferentes percursos. A área de estudos bíblicos reúne páginas sobre personagens, lugares, termos e outros temas; o blog e os devocionais oferecem conteúdos de leitura com propostas distintas; Sermões e Teocast incluem formatos em texto ou áudio; e a área de Notícias acompanha assuntos do universo cristão. Essas áreas são características observáveis do portal hoje, sem pressupor que todas tenham sido lançadas ao mesmo tempo ou que cada uma corresponda a uma entrega específica da minha atuação.",
+            "A página institucional explica também como o projeto apresenta suas referências: a Bíblia tem prioridade, acompanhada por documentos históricos ligados a concílios e sínodos, pelo Credo Apostólico, por escritos dos Pais Apostólicos e por registros históricos seculares. O site declara que os artigos são escritos e revisados por teólogos formados. Essas informações descrevem os princípios publicados pelo projeto e o trabalho editorial creditado no portal; não significam que eu tenha redigido ou traduzido todo o acervo."
           ]
         },
         {
           "id": "section-3",
-          "title": "Acompanhar o projeto",
+          "title": "Encontrar um assunto dentro do acervo",
           "paragraphs": [
-            "O trabalho combina organização editorial e desenvolvimento: cada verbete precisa ser encontrável e compreensível para quem não chega com formação teológica avançada. Como projeto pessoal em andamento, a enciclopédia cresce conforme novos materiais são preparados. O objetivo é facilitar a consulta, não se apresentar como publicação acadêmica ou substituir fontes especializadas."
+            "A consulta por tema é uma parte importante da experiência visível. A seção Termos Teológicos organiza vocabulário de áreas como cristologia, soteriologia, eclesiologia e bibliologia. Estudos Bíblicos apresenta uma lista de publicações recentes, enquanto o Mapa do Site expõe uma visão extensa do acervo, com agrupamentos como personagens bíblicos, geografia, doutrinas, sermões e devocionais. A página inicial também oferece pesquisa, e as páginas de categoria mostram títulos e datas de publicação.",
+            "Esses elementos permitem observar como o portal apoia a descoberta de conteúdo: por busca, por assunto e por navegação do acervo. O mapa não substitui a leitura de cada artigo; ele revela a amplitude e as relações temáticas que o site disponibiliza para consulta. As categorias e os exemplos citados aqui correspondem à versão pública consultada em dezembro de 2026 e podem mudar conforme o projeto continua."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "O que desenvolvi e mantenho",
+          "paragraphs": [
+            "O escopo documentado para minha atuação inclui a concepção e o desenvolvimento do site em WordPress e a manutenção do projeto como publicação independente. O case também registra a organização de temas para consulta, a construção de páginas e a continuidade dos materiais. De forma geral, meu trabalho em projetos web cobre a operação do site desde o servidor até a publicação, além de SEO e desempenho. Uma página pública de políticas descreve o layout como uma adaptação leve do tema Hello, da Elementor; essa é uma informação declarada no site, não um registro completo da implementação. O case não detalha hospedagem, lista de plugins, rotinas técnicas ou mudanças específicas de desempenho; por isso, não atribuo técnicas que não estejam documentadas.",
+            "A diferença entre a plataforma e o conteúdo importa neste relato. O desenvolvimento e a manutenção do portal estão identificados como parte da minha contribuição. Já a página do projeto descreve conteúdos produzidos e revisados por uma equipe de teólogos e prevê contribuições de leitores. Algumas páginas trazem créditos autorais, mas isso não autoriza atribuir a mim a redação ou tradução de todos os artigos. O case mantém essa distinção e não transforma o conjunto editorial em uma entrega individual."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Um projeto em andamento",
+          "paragraphs": [
+            "O Teológico é apresentado como uma publicação que continua recebendo materiais. A lista pública de Estudos Bíblicos consultada durante este levantamento exibia entradas datadas até novembro de 2026; o mapa do site reúne páginas de diferentes anos. Essa atividade mostra um portal em evolução, no qual a estrutura técnica precisa permanecer útil conforme o acervo cresce. O case registra a manutenção e a continuidade do projeto, sem presumir uma frequência fixa de publicação ou atribuir a mim a produção de cada novo conteúdo.",
+            "O resultado verificável é um site público em WordPress, com várias áreas de conteúdo, ferramentas de busca e páginas que organizam materiais por tema. Não foram encontrados números públicos de tráfego, crescimento de audiência, conversão, velocidade ou desempenho orgânico que permitam quantificar o impacto do trabalho. Assim, o relato descreve a plataforma, os percursos de consulta e o escopo documentado de desenvolvimento e manutenção, sem prometer resultados que não foram medidos."
           ]
         }
       ],
@@ -2452,24 +2638,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Purpose",
+          "title": "An independent portal for Bible and theology",
           "paragraphs": [
-            "Teológico organizes references and articles related to theology in a public online library, with navigation designed to help readers find connected subjects."
+            "Teológico began in 2023 as a personal, independent project to make the study of the Bible and theology more accessible. Its institutional page presents it as a place for seminary students and readers interested in deepening their biblical knowledge. The site describes its perspective as Christian Protestant and says it aims to make content accessible while remaining faithful to Scripture. This context helps define the project: it is a publication for study and reference, not an academic institution.",
+            "The current version presents Teológico as a portal with more than one way to learn. On the homepage, visitors can choose Bible and Theology, Christian Life, Teocast, Devotionals, Sermons, or News. This range extends the role of a traditional encyclopedia: instead of only looking up a term or a person, visitors can choose articles, reflections, messages, or audio according to the topic and format they are seeking."
           ]
         },
         {
           "id": "section-2",
-          "title": "Development",
+          "title": "Content in different formats",
           "paragraphs": [
-            "I built the WordPress website and maintain it as an independent publication. My work includes organizing topics for reference, building pages, and continuing the content; SEO helps readers discover material, but the project does not represent an academic institution.",
-            "The WordPress structure supports topic-based reference and gradual publication of new entries. The editorial challenge is to explain terms without assuming every visitor already knows theological language. This choice guides navigation and writing without replacing specialist works or sources."
+            "The public structure of the site makes several paths visible. The Bible studies area brings together pages about people, places, terms, and other topics; the blog and devotionals offer reading material with different purposes; Sermons and Teocast include text or audio formats; and News covers subjects related to the Christian world. These are observable features of the portal today. They do not imply that every area launched at the same time or that each one corresponds to a specific contribution I made.",
+            "The institutional page also explains how the project describes its references: the Bible takes priority, alongside historical documents connected with councils and synods, the Apostles’ Creed, writings of the Apostolic Fathers, and secular historical records. The site states that its articles are written and reviewed by trained theologians. These details describe the principles published by the project and the editorial work credited on the site; they do not mean that I wrote or translated the entire archive."
           ]
         },
         {
           "id": "section-3",
-          "title": "Project status",
+          "title": "Finding a topic in the archive",
           "paragraphs": [
-            "The work combines editorial organization and development: each entry should be easy to find and understand for readers without advanced theological training. As an ongoing personal project, the encyclopedia grows as new material is prepared. Its purpose is accessible reference, not to present itself as an academic publication or replace specialist sources."
+            "Topic-based discovery is an important part of the visible experience. The Theological Terms section organizes vocabulary from fields such as Christology, soteriology, ecclesiology, and bibliology. Bible Studies presents a list of recent publications, while the Site Map offers a broad view of the archive, grouped under areas such as biblical figures, geography, doctrine, sermons, and devotionals. The homepage also provides search, and category pages show article titles and publication dates.",
+            "These elements show how the portal supports discovery: through search, subject areas, and navigation across the archive. The site map does not replace reading each article; it reveals the breadth of content and the thematic relationships the site makes available for reference. The categories and examples described here reflect the public version viewed in December 2026 and may change as the project continues."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "What I developed and maintain",
+          "paragraphs": [
+            "My documented contribution includes the concept and development of the WordPress website and maintaining the project as an independent publication. The case also records organizing topics for reference, building pages, and continuing the materials. More generally, my work on web projects covers site operations from server management through publication, as well as SEO and performance. A public policy page describes the layout as a light adaptation of Elementor’s Hello theme; this is a statement published by the site, not a complete implementation record. The case does not detail hosting, a plugin list, technical routines, or specific performance changes, so I do not attribute undocumented techniques to the project.",
+            "The distinction between the platform and its content matters here. The development and maintenance of the portal are identified as part of my contribution. The project’s own page describes content produced and reviewed by a team of theologians and allows for reader contributions. Some pages carry bylines, but that does not support attributing the writing or translation of every article to me. This case keeps those parts separate and does not present the entire editorial archive as an individual deliverable."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "An ongoing project",
+          "paragraphs": [
+            "Teológico is presented as a publication that continues to receive new materials. The public Bible Studies list viewed during this review showed entries dated through November 2026; the site map brings together pages from different years. This activity shows a portal in development, where the technical structure needs to remain useful as the archive grows. The case records maintenance and continuity of the project without assuming a fixed publishing schedule or attributing every new piece of content to me.",
+            "The observable result is a public WordPress site with several content areas, search, and pages that organize materials by topic. No public figures were found for traffic, audience growth, conversion, speed, or organic search performance that would quantify the impact of the work. This account therefore describes the platform, its reference paths, and the documented scope of development and maintenance without promising unmeasured results."
           ]
         }
       ],
@@ -2516,24 +2720,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Propósito",
+          "title": "Un portal independiente sobre Biblia y teología",
           "paragraphs": [
-            "Teológico organiza referencias y artículos de teología en una biblioteca pública, con navegación que ayuda a encontrar temas relacionados."
+            "Teológico comenzó en 2023 como un proyecto personal e independiente para hacer más accesible el estudio de la Biblia y la teología. Su página institucional lo presenta como un espacio para estudiantes de seminario y lectores interesados en profundizar sus conocimientos bíblicos. El sitio declara una perspectiva cristiana protestante y afirma que busca ofrecer contenidos accesibles sin dejar de ser fiel a las Escrituras. Este contexto ayuda a definir el proyecto: es una publicación para el estudio y la consulta, no una institución académica.",
+            "La versión actual presenta Teológico como un portal con más de una forma de aprender. En la página de inicio, los visitantes pueden elegir entre Biblia y Teología, Vida Cristiana, Teocast, Devocionales, Sermones y Noticias. Esta variedad amplía la función de una enciclopedia tradicional: además de consultar un término o personaje, las personas pueden elegir artículos, reflexiones, mensajes o audio según el tema y el formato que buscan."
           ]
         },
         {
           "id": "section-2",
-          "title": "Desarrollo",
+          "title": "Contenidos en distintos formatos",
           "paragraphs": [
-            "Desarrollé el sitio en WordPress y lo mantengo como una publicación propia. Mi trabajo incluye organizar temas de consulta, construir páginas y dar continuidad al contenido; el SEO ayuda a encontrar los materiales, pero el proyecto no representa a una institución académica.",
-            "La organización en WordPress facilita la consulta por tema y la publicación gradual de nuevas entradas. El cuidado editorial consiste en explicar términos sin suponer que cada visitante conoce el lenguaje teológico. Esta decisión orienta la navegación y la escritura del proyecto, sin sustituir obras o fuentes especializadas."
+            "La estructura pública del sitio muestra varios recorridos. El área de estudios bíblicos reúne páginas sobre personajes, lugares, términos y otros temas; el blog y los devocionales ofrecen lecturas con propósitos diferentes; Sermones y Teocast incluyen formatos de texto o audio; y Noticias presenta temas relacionados con el mundo cristiano. Estas son características observables del portal hoy. No implican que todas las áreas se hayan lanzado al mismo tiempo ni que cada una corresponda a una contribución específica de mi parte.",
+            "La página institucional también explica cómo el proyecto presenta sus referencias: la Biblia tiene prioridad, junto con documentos históricos relacionados con concilios y sínodos, el Credo Apostólico, escritos de los Padres Apostólicos y registros históricos seculares. El sitio declara que sus artículos son escritos y revisados por teólogos formados. Esta información describe los principios publicados por el proyecto y el trabajo editorial acreditado en el sitio; no significa que yo haya redactado o traducido todo el archivo."
           ]
         },
         {
           "id": "section-3",
-          "title": "Estado del proyecto",
+          "title": "Encontrar un tema en el archivo",
           "paragraphs": [
-            "El trabajo combina organización editorial y desarrollo: cada entrada debe ser fácil de encontrar y comprender para quien no tiene formación teológica avanzada. Como proyecto personal en curso, la enciclopedia crece a medida que se preparan nuevos materiales. Su objetivo es facilitar la consulta, no presentarse como publicación académica ni sustituir fuentes especializadas."
+            "La búsqueda por temas es una parte importante de la experiencia visible. La sección Términos Teológicos organiza vocabulario de campos como cristología, soteriología, eclesiología y bibliología. Estudios Bíblicos presenta una lista de publicaciones recientes, mientras que el Mapa del Sitio ofrece una visión amplia del archivo, agrupado en áreas como personajes bíblicos, geografía, doctrinas, sermones y devocionales. La página de inicio también ofrece una búsqueda, y las páginas de categorías muestran títulos y fechas de publicación.",
+            "Estos elementos permiten observar cómo el portal facilita el descubrimiento: mediante búsquedas, temas y la navegación por el archivo. El mapa del sitio no sustituye la lectura de cada artículo; muestra la amplitud del contenido y las relaciones temáticas que la plataforma pone a disposición para consulta. Las categorías y los ejemplos descritos aquí corresponden a la versión pública consultada en diciembre de 2026 y pueden cambiar a medida que el proyecto continúa."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Qué desarrollé y mantengo",
+          "paragraphs": [
+            "El alcance documentado de mi trabajo incluye la concepción y el desarrollo del sitio en WordPress, así como el mantenimiento del proyecto como publicación independiente. El caso también registra la organización de temas de consulta, la creación de páginas y la continuidad de los materiales. En términos generales, mi trabajo en proyectos web abarca la operación del sitio desde el servidor hasta la publicación, además de SEO y rendimiento. Una página pública de políticas describe el diseño como una adaptación ligera del tema Hello de Elementor; es una información publicada por el sitio, no un registro completo de la implementación. El caso no detalla el alojamiento, la lista de plugins, las rutinas técnicas ni cambios específicos de rendimiento, así que no atribuyo al proyecto técnicas que no estén documentadas.",
+            "La diferencia entre la plataforma y sus contenidos es importante en este relato. El desarrollo y el mantenimiento del portal figuran como parte de mi contribución. La propia página del proyecto describe contenidos elaborados y revisados por un equipo de teólogos y contempla las contribuciones de los lectores. Algunas páginas tienen créditos de autoría, pero eso no permite atribuirme la redacción o traducción de todos los artículos. El caso mantiene esa distinción y no presenta todo el archivo editorial como un trabajo individual."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Un proyecto en curso",
+          "paragraphs": [
+            "Teológico se presenta como una publicación que sigue recibiendo nuevos materiales. La lista pública de Estudios Bíblicos consultada durante esta revisión mostraba entradas fechadas hasta noviembre de 2026; el mapa del sitio reúne páginas de distintos años. Esta actividad muestra un portal en evolución, cuya estructura técnica debe seguir siendo útil a medida que crece el archivo. El caso registra el mantenimiento y la continuidad del proyecto, sin suponer una frecuencia fija de publicación ni atribuirme cada nuevo contenido.",
+            "El resultado observable es un sitio público en WordPress con varias áreas de contenido, búsqueda y páginas que organizan los materiales por tema. No encontramos cifras públicas de tráfico, crecimiento de audiencia, conversión, velocidad o rendimiento orgánico que permitan cuantificar el impacto del trabajo. Por eso, este relato describe la plataforma, sus recorridos de consulta y el alcance documentado del desarrollo y el mantenimiento, sin prometer resultados que no se han medido."
           ]
         }
       ],
@@ -2773,7 +2995,7 @@
           "title": "Evolução em meio à publicação contínua",
           "paragraphs": [
             "Os ajustes de layout eram frequentes, de pequena ou maior escala, e tinham um objetivo concreto registrado: melhorar a leitura do conteúdo. Isso exigia pensar em como os artigos se apresentavam ao visitante, além de manter úteis os percursos pelo acervo. A pessoa podia chegar por uma busca a um texto específico, percorrer uma categoria ou encontrar outro conteúdo da publicação. Em um blog ativo, essas mudanças convivem com novas publicações e materiais existentes; a evolução visual fazia parte da operação do canal, sem substituir a rotina editorial.",
-            "O portal permaneceu em funcionamento durante essa evolução. Também administrei o servidor que hospedava o blog e outros sites da empresa; esse trabalho se conectava ao ciclo que, na minha atuação em projetos web, vai do servidor à publicação. Enquanto isso, apoiei a divulgação dos conteúdos. No SEO, fiz ajustes orientados a melhorar o posicionamento dos artigos no Google; essa era a finalidade do trabalho, mas não há série comparativa que permita quantificar o resultado. O registro não informa os componentes alterados, a hospedagem ou os procedimentos de manutenção, então não atribuo uma arquitetura ou decisões técnicas específicas."
+            "O portal permaneceu em funcionamento durante essa evolução. Também administrei o servidor que hospedava o blog e outros sites da empresa; esse trabalho se conectava ao ciclo que, na minha atuação em projetos web, vai do servidor à publicação. Enquanto isso, apoiei a divulgação dos conteúdos. No SEO, fiz ajustes orientados a melhorar o posicionamento dos artigos no Google; também trabalhei no desempenho do blog. Essas frentes faziam parte da evolução do site, mas não há série comparativa que permita quantificar o resultado. O registro não informa os componentes alterados, a hospedagem ou os procedimentos de manutenção, então não atribuo uma arquitetura ou decisões técnicas específicas."
           ]
         },
         {
@@ -2852,7 +3074,7 @@
           "title": "Evolving the site while publication continued",
           "paragraphs": [
             "Layout updates were frequent, both small and large, and had a clear recorded objective: to improve the readability of the content. This meant considering how articles appeared to visitors while keeping paths through the archive useful. A visitor could arrive through search at a specific article, browse a category, or find another item in the publication. On an active blog, these changes coexist with new posts and existing materials; visual evolution was part of operating the channel, not a replacement for editorial work.",
-            "The site remained in operation as it evolved. I also managed the server hosting the blog and other company websites; this work connected to the broader web-project cycle I handle, from server operations through publication. At the same time, I supported content promotion. My SEO work aimed to improve the articles’ visibility in Google, but no comparative series is available to quantify the result. The record does not identify the components changed, the hosting setup, or maintenance procedures, so I do not assign a specific architecture or technical decision."
+            "The site remained in operation as it evolved. I also managed the server hosting the blog and other company websites; this work connected to the broader web-project cycle I handle, from server operations through publication. At the same time, I supported content promotion. My SEO work aimed to improve the articles’ visibility in Google, and I also worked on the blog’s performance. These were part of the site’s ongoing development, but no comparative series is available to quantify the result. The record does not identify the components changed, the hosting setup, or maintenance procedures, so I do not assign a specific architecture or technical decision."
           ],
           "points": []
         },
@@ -2930,7 +3152,7 @@
           "title": "Evolucionar el sitio mientras seguía la publicación",
           "paragraphs": [
             "Las actualizaciones de diseño eran frecuentes, tanto pequeñas como de mayor alcance, y tenían un objetivo concreto registrado: mejorar la lectura del contenido. Esto implicaba considerar cómo se presentaban los artículos a quienes visitaban el sitio y, al mismo tiempo, mantener útiles los recorridos por el archivo. Una persona podía llegar desde una búsqueda a un artículo específico, explorar una categoría o encontrar otro contenido de la publicación. En un blog activo, estos cambios conviven con nuevas publicaciones y materiales existentes; la evolución visual formaba parte de la operación del canal, sin sustituir el trabajo editorial.",
-            "El sitio siguió en funcionamiento durante esta evolución. También administré el servidor que alojaba el blog y otros sitios de la empresa; ese trabajo formaba parte del ciclo que suelo cubrir en proyectos web, desde el servidor hasta la publicación. Al mismo tiempo, apoyé la difusión de los contenidos. En SEO, realicé ajustes orientados a mejorar la posición de los artículos en Google, pero no hay una serie comparativa que permita cuantificar el resultado. El registro no detalla los componentes modificados, el alojamiento ni los procedimientos de mantenimiento, por lo que no atribuyo una arquitectura o decisión técnica específica."
+            "El sitio siguió en funcionamiento durante esta evolución. También administré el servidor que alojaba el blog y otros sitios de la empresa; ese trabajo formaba parte del ciclo que suelo cubrir en proyectos web, desde el servidor hasta la publicación. Al mismo tiempo, apoyé la difusión de los contenidos. En SEO, realicé ajustes orientados a mejorar la posición de los artículos en Google y también trabajé en el rendimiento del blog. Estas áreas formaban parte de la evolución del sitio, pero no hay una serie comparativa que permita cuantificar el resultado. El registro no detalla los componentes modificados, el alojamiento ni los procedimientos de mantenimiento, por lo que no atribuyo una arquitectura o decisión técnica específica."
           ],
           "points": []
         },
@@ -6740,7 +6962,6 @@
       "title": "Jogo do tempo desperdiçado · Dootax",
       "kicker": "Experiência interativa · Fórum SPED 2021 · 2021",
       "lead": "Uma experiência interativa perguntava quanto tempo levaria para emitir uma quantidade aleatória de notas em tributos federais, estaduais e municipais.",
-      "project_link_label": "Ver registro no LinkedIn",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -6767,23 +6988,50 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "A dinâmica",
+          "title": "O projeto e o Fórum SPED 2021",
           "paragraphs": [
-            "Criado inicialmente para o Fórum SPED 2021, o jogo sorteava lotes de notas de tributos federais, estaduais e municipais e pedia que a pessoa estimasse o tempo de emissão. A mecânica transformava um custo tributário abstrato em uma experiência interativa."
+            "O Jogo do tempo desperdiçado foi um projeto da Dootax realizado entre outubro e novembro de 2021. O registro profissional diz que a experiência foi criada inicialmente para o Fórum SPED 2021. O tema era o tempo gasto para emitir notas fiscais associadas a tributos federais, estaduais e municipais. Essa descrição situa a experiência no contexto de um evento sobre o universo fiscal, sem detalhar em que espaço ou formato o público a encontrou.",
+            "O projeto apresentava um problema operacional como uma pergunta que a pessoa podia responder por estimativa. A ficha disponível não informa a duração da ação, quantos participantes interagiram com o jogo ou se ele permaneceu publicado após o Fórum. Por isso, o case descreve a proposta e os objetivos registrados sem afirmar alcance do evento ou continuidade da experiência."
           ]
         },
         {
           "id": "section-2",
-          "title": "Objetivo e resultado",
+          "title": "A mecânica documentada",
           "paragraphs": [
-            "A experiência apresentava o tempo desperdiçado na emissão de notas e, segundo o registro profissional, gerava leads e ajudava a educar usuários sobre o problema. O perfil não detalha minha divisão de tarefas nem a implementação técnica."
+            "A dinâmica conhecida é específica: o jogo exibia lotes aleatórios de notas relacionados às três esferas tributárias e pedia que a pessoa estimasse quanto tempo levaria para emitir aquela quantidade. A unidade do desafio era o volume apresentado; a resposta esperada era uma estimativa de tempo. Esses são os elementos confirmados na descrição do projeto.",
+            "A variação dos lotes dava à pergunta uma escala que mudava de uma rodada para outra, segundo o registro. Isso permitia formular a questão em torno de diferentes quantidades, mas não sabemos como funcionava o sorteio nem quais eram os limites. Também não há indicação de cronômetro, pontuação, resposta correta, comparação com outras pessoas ou explicação depois da estimativa. O case não acrescenta esses recursos à mecânica."
           ]
         },
         {
           "id": "section-3",
-          "title": "O que não está documentado",
+          "title": "Uma proposta educativa",
           "paragraphs": [
-            "O perfil descreve a geração de uma boa quantidade de leads, mas não publica a contagem de partidas ou contatos. Por isso, o resultado é apresentado como registro qualitativo, sem estimar conversões ou alcance total."
+            "O perfil profissional associa a experiência à educação de usuários sobre o tempo desperdiçado na emissão de notas no Brasil. A mecânica põe esse tema em forma de pergunta: diante de um lote de notas, quanto tempo seria necessário para emiti-lo? É possível interpretar a estimativa como um recurso para tornar a rotina mais concreta, mas essa leitura não equivale a uma avaliação de aprendizagem.",
+            "Não há registro do conteúdo mostrado antes ou depois da resposta, nem evidência pública de que o jogo ensinasse regras fiscais ou calculasse tributos. O que está confirmado é a intenção educativa declarada e o convite para pensar sobre tempo de emissão. O case preserva esse escopo: não afirma que participantes tenham mudado processos, aprendido um conceito específico ou adotado uma solução depois de interagir."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Escopo web e participação",
+          "paragraphs": [
+            "Como projeto web, a experiência também se inseria no meu escopo geral de trabalho: acompanhar o ciclo do servidor até o site publicado, além de trabalhar SEO e desempenho. Essa é a contribuição que posso descrever com base na confirmação sobre meus projetos web. Ela situa meu papel no ciclo de publicação e na qualidade do site, sem atribuir ao jogo uma stack ou configuração técnica não documentada.",
+            "O registro público do projeto não separa tarefas específicas de interface, desenvolvimento, conteúdo, regras da mecânica ou configuração de servidor. Por isso, este case não afirma qual linguagem, plataforma ou serviço foi usado, nem descreve técnicas de otimização ou decisões de implementação. Posso registrar o trabalho com SEO, desempenho e acompanhamento até a publicação como parte do escopo web, mantendo os detalhes técnicos em aberto."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Objetivo e resultado registrado",
+          "paragraphs": [
+            "O perfil relaciona o jogo a dois objetivos: educar usuários sobre o tempo dedicado à emissão de notas e gerar leads para a Dootax. Também registra que a experiência gerou uma boa quantidade de leads. Esse resultado deve permanecer qualitativo, pois não há contagem publicada, taxa de conversão, valor comercial ou período de acompanhamento.",
+            "Não há dados públicos sobre número de partidas, respostas ou contatos, nem sobre a origem dos leads. Assim, não é possível separar o papel do jogo do Fórum SPED ou de outras ações da empresa. A experiência pode ser descrita como uma iniciativa que o perfil associa à geração de leads e à educação de usuários, mas não como um canal com desempenho quantificado."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Evidências e limites",
+          "paragraphs": [
+            "O repositório atual do site não contém capturas da interface original, e não há uma URL ativa conhecida para o jogo. A imagem que aparece hoje no case é uma ilustração editorial, não um print da experiência. Também não encontrei uma captura histórica que mostre as telas ou o fluxo. Sem esse material, não é possível apresentar a aparência do jogo como evidência visual.",
+            "Não há URL ativa conhecida nem captura histórica da interface do jogo. A imagem principal é uma ilustração editorial, não um print da experiência. O case apresenta a mecânica documentada, o escopo web confirmado, a intenção educativa e o resultado qualitativo de leads, sem completar as lacunas com telas ou detalhes de implementação presumidos."
           ]
         }
       ],
@@ -6794,7 +7042,6 @@
           "external": false
         }
       ],
-      "project_url": "https://www.linkedin.com/in/diegopn/details/projects/",
       "next_case": {
         "title": "Potoo IDE",
         "url": "/projetos/potoo/"
@@ -6831,23 +7078,50 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "The project and the 2021 SPED Forum",
           "paragraphs": [
-            "Initially created for the 2021 SPED Forum, the game presented random batches of federal, state, and municipal tax invoices and asked players to estimate the time needed to issue them. The mechanic turned an abstract tax burden into an interactive experience."
+            "The Time Lost Game was a Dootax project carried out from October to November 2021. The professional record says the experience was initially created for the 2021 SPED Forum. Its subject was the time spent issuing invoices associated with federal, state, and municipal taxes. This places the experience in the context of a fiscal-industry event without specifying where or in what format attendees encountered it.",
+            "The project presented an operational problem as a question people could answer with an estimate. The available record does not say how long the activity ran, how many people interacted with the game, or whether it stayed online after the forum. This case therefore describes the recorded proposal and goals without claiming event reach or continued availability."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "The documented mechanic",
           "paragraphs": [
-            "The experience illustrated time wasted issuing invoices and, according to the professional record, generated leads and helped educate users about the issue. The profile does not detail my division of tasks or the technical implementation."
+            "The known interaction is specific: the game displayed random batches of invoices related to the three tax jurisdictions and asked the player to estimate how long that quantity would take to issue. The challenge was the volume shown; the requested response was a time estimate. These are the elements confirmed in the project description.",
+            "The varying batches gave the question a scale that changed from one round to another, according to the record. This allowed the question to be framed around different quantities, but we do not know how the random selection worked or what its limits were. There is also no mention of a timer, score, correct answer, comparison with other players, or explanation after the estimate. The case does not add those features to the mechanic."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "An educational goal",
           "paragraphs": [
-            "The profile describes a good number of leads but publishes no count of plays or contacts. The outcome is therefore presented qualitatively, without estimating conversions or total reach."
+            "The professional profile links the experience to educating users about time wasted issuing invoices in Brazil. The mechanic frames the subject as a question: given a batch of invoices, how long would it take to issue it? The estimate can be interpreted as a way to make the routine more concrete, but that interpretation is not a learning assessment.",
+            "There is no record of what appeared before or after the answer, or public evidence that the game taught tax rules or calculated taxes. What is confirmed is the stated educational goal and the invitation to think about issuance time. This case stays within that scope: it does not claim participants changed their processes, learned a specific concept, or adopted a product after taking part."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Web scope and contribution",
+          "paragraphs": [
+            "As a web project, the experience also fell within my general work scope: following the project from server operations through to the published website, as well as working on SEO and performance. This describes the contribution I can confirm across my web projects. It places my role in the publication cycle and site quality without assigning an undocumented technology stack or configuration to this game.",
+            "The public project record does not separate specific tasks for interface, development, content, game rules, or server setup. For that reason, this case does not state which language, platform, or service was used, nor does it describe optimization techniques or implementation decisions. I can record the work on SEO, performance, and the path to publication as part of my web scope while leaving the technical details open."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Stated goal and recorded outcome",
+          "paragraphs": [
+            "The profile links the game to two goals: educating users about time spent issuing invoices and generating leads for Dootax. It also records that the experience generated a good number of leads. This outcome must remain qualitative because there is no published count, conversion rate, commercial value, or follow-up period.",
+            "There are no public data on the number of plays, answers, or contacts, nor on where the leads came from. It is therefore not possible to separate the game’s role from the SPED Forum or other company activities. The experience can be described as an initiative that the profile associates with lead generation and user education, but not as a channel with quantified performance."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Evidence and limits",
+          "paragraphs": [
+            "The current site repository contains no screenshots of the original interface, and there is no known active URL for the game. The image currently shown in the case is an editorial illustration, not a screenshot of the experience. I also did not find a historical capture showing its screens or flow. Without that material, the appearance of the game cannot be presented as visual evidence.",
+            "There is no known active URL or historical screenshot of the game interface. The lead image is an editorial illustration, not a screenshot of the experience. This case presents the documented mechanic, confirmed web scope, educational goal, and qualitative lead outcome without filling gaps with assumed screens or implementation details."
           ]
         }
       ],
@@ -6888,23 +7162,50 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "El proyecto y el Foro SPED 2021",
           "paragraphs": [
-            "Creado inicialmente para el Foro SPED 2021, el juego presentaba lotes aleatorios de facturas de tributos federales, estatales y municipales y pedía estimar el tiempo de emisión. La mecánica convertía un costo tributario abstracto en una experiencia interactiva."
+            "El juego del tiempo perdido fue un proyecto de Dootax realizado entre octubre y noviembre de 2021. El registro profesional indica que la experiencia se creó inicialmente para el Foro SPED 2021. Su tema era el tiempo dedicado a emitir facturas asociadas a tributos federales, estatales y municipales. Esto sitúa la experiencia en el contexto de un evento del sector fiscal, sin especificar dónde ni en qué formato la encontró el público.",
+            "El proyecto presentaba un problema operativo como una pregunta que las personas podían responder mediante una estimación. El registro disponible no informa cuánto duró la actividad, cuántas personas interactuaron con el juego ni si siguió en línea después del foro. Por eso, el caso describe la propuesta y los objetivos registrados sin afirmar el alcance del evento ni la continuidad de la experiencia."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "La mecánica documentada",
           "paragraphs": [
-            "La experiencia mostraba el tiempo perdido en la emisión de facturas y, según el registro profesional, generaba contactos y ayudaba a informar a las personas sobre el problema. El perfil no detalla mi división de tareas ni la implementación técnica."
+            "La interacción conocida es concreta: el juego mostraba lotes aleatorios de facturas relacionados con los tres niveles tributarios y pedía estimar cuánto tiempo llevaría emitir esa cantidad. El desafío era el volumen mostrado; la respuesta solicitada, una estimación de tiempo. Estos son los elementos confirmados en la descripción del proyecto.",
+            "Según el registro, la variación de los lotes cambiaba la escala de la pregunta entre una ronda y otra. Esto permitía plantear la pregunta con cantidades diferentes, pero no sabemos cómo funcionaba el sorteo ni cuáles eran sus límites. Tampoco se menciona un cronómetro, una puntuación, una respuesta correcta, una comparación con otras personas o una explicación después de la estimación. El caso no añade esas funciones a la mecánica."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Un propósito educativo",
           "paragraphs": [
-            "El perfil describe una buena cantidad de contactos, pero no publica el número de partidas o registros. Por eso, el resultado se presenta de forma cualitativa, sin estimar conversiones ni alcance total."
+            "El perfil profesional relaciona la experiencia con educar a las personas sobre el tiempo desperdiciado al emitir facturas en Brasil. La mecánica plantea el tema como una pregunta: ante un lote de facturas, ¿cuánto tiempo llevaría emitirlo? Se puede interpretar la estimación como un recurso para hacer más concreta esa rutina, pero esta interpretación no equivale a una evaluación del aprendizaje.",
+            "No hay registro del contenido mostrado antes o después de responder ni evidencia pública de que el juego enseñara normas tributarias o calculara impuestos. Lo confirmado es el propósito educativo declarado y la invitación a pensar en el tiempo de emisión. El caso respeta ese alcance: no afirma que las personas participantes cambiaran procesos, aprendieran un concepto específico o adoptaran una solución después de participar."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Alcance web y contribución",
+          "paragraphs": [
+            "Como proyecto web, la experiencia también formaba parte de mi ámbito general de trabajo: acompañar el ciclo desde las operaciones del servidor hasta la publicación del sitio, además de trabajar SEO y rendimiento. Esta es la contribución que puedo confirmar para mis proyectos web. Sitúa mi papel en el ciclo de publicación y en la calidad del sitio, sin atribuir al juego una tecnología o configuración no documentada.",
+            "El registro público del proyecto no separa tareas específicas de interfaz, desarrollo, contenido, reglas del juego o configuración del servidor. Por eso, este caso no indica qué lenguaje, plataforma o servicio se utilizó ni describe técnicas de optimización o decisiones de implementación. Puedo registrar el trabajo de SEO, rendimiento y acompañamiento hasta la publicación como parte de mi ámbito web, dejando abiertos los detalles técnicos."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Objetivo declarado y resultado registrado",
+          "paragraphs": [
+            "El perfil relaciona el juego con dos objetivos: educar sobre el tiempo dedicado a emitir facturas y generar leads para Dootax. También registra que la experiencia generó una buena cantidad de leads. El resultado debe mantenerse cualitativo, ya que no hay cifras publicadas, tasa de conversión, valor comercial ni período de seguimiento.",
+            "No hay datos públicos sobre el número de partidas, respuestas o contactos, ni sobre el origen de los leads. Por lo tanto, no es posible separar el papel del juego del Foro SPED u otras acciones de la empresa. La experiencia puede describirse como una iniciativa que el perfil relaciona con la generación de leads y la educación de usuarios, pero no como un canal con rendimiento cuantificado."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Evidencias y límites",
+          "paragraphs": [
+            "El repositorio actual del sitio no contiene capturas de la interfaz original y no se conoce una URL activa del juego. La imagen que aparece ahora en el caso es una ilustración editorial, no una captura de la experiencia. Tampoco encontré una captura histórica que muestre sus pantallas o su flujo. Sin ese material, no es posible presentar la apariencia del juego como evidencia visual.",
+            "No se conoce una URL activa ni una captura histórica de la interfaz del juego. La imagen principal es una ilustración editorial, no una captura de la experiencia. Este caso presenta la mecánica documentada, el alcance web confirmado, el propósito educativo y el resultado cualitativo de leads, sin completar las lagunas con pantallas o detalles de implementación supuestos."
           ]
         }
       ],
@@ -10087,7 +10388,6 @@
       "title": "TicTax",
       "kicker": "Portal de notícias · Tributos e tecnologia · 2022",
       "lead": "O TicTax foi um portal de notícias sobre tributos e tecnologia. O registro no LinkedIn associa o projeto à Dootax, mas não informa um endereço público atual.",
-      "project_link_label": "Ver registro no LinkedIn",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -10114,23 +10414,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "O projeto",
+          "title": "O portal e seu propósito",
           "paragraphs": [
-            "O TicTax foi um portal de notícias dedicado a temas de tributos e tecnologia, associado à Dootax."
+            "O TicTax foi um portal de notícias sobre tributos e tecnologia associado à Dootax. O registro profissional situa o projeto entre março e abril de 2022 e descreve seu propósito como ajudar leitores a acompanhar esses temas de maneira acessível. Esse é o ponto de partida confirmado para o case: um projeto editorial voltado a tornar assuntos fiscais e tecnológicos mais fáceis de acompanhar.",
+            "Tributos e tecnologia reúnem conceitos e vocabulários que podem ser difíceis para quem não trabalha diretamente com esses temas. A descrição do TicTax aponta para uma comunicação descomplicada, mas não identifica pautas, editorias, frequência de publicação ou formatos. Por isso, o texto apresenta a intenção editorial registrada sem inventar uma estrutura de conteúdo."
           ]
         },
         {
           "id": "section-2",
-          "title": "O que o registro permite afirmar",
+          "title": "Acompanhamento do ciclo web",
           "paragraphs": [
-            "A única contribuição que posso descrever com segurança é o contexto editorial registrado no perfil e a associação do portal à Dootax. Não há detalhes suficientes para atribuir layout, desenvolvimento, SEO, plataforma ou métricas a mim. O conteúdo desta página preserva esse limite até que exista documentação de escopo mais completa."
+            "Minha participação em projetos web acompanha o ciclo desde o servidor até o site publicado. Essa confirmação se aplica ao TicTax: meu escopo não fica restrito à etapa de conteúdo, pois abrange o percurso que leva um projeto web à publicação. O registro disponível não descreve tarefas técnicas específicas nem informa quais decisões ou ferramentas foram usadas em cada etapa do portal.",
+            "O case pode afirmar o acompanhamento do ciclo de servidor a publicação, mas não deve nomear tecnologias, componentes ou procedimentos que não foram confirmados. Também não há material que detalhe como as responsabilidades foram distribuídas entre as pessoas envolvidas. A descrição mantém minha contribuição dentro do escopo web confirmado, sem atribuir decisões coletivas ou tarefas individuais que não constam no registro."
           ]
         },
         {
           "id": "section-3",
-          "title": "Material disponível",
+          "title": "SEO e desempenho",
           "paragraphs": [
-            "O registro permite afirmar o propósito editorial —explicar tributos e tecnologia de forma acessível— e a associação do portal à Dootax. Não descreve a plataforma, as tarefas individuais nem indicadores de audiência; por isso, este case não inventa uma stack ou resultados. O endereço público não está disponível entre as referências atuais."
+            "Em todos os projetos web, minha atuação inclui melhorias de SEO e desempenho. Essa confirmação também se aplica ao TicTax, embora o material não detalhe quais ajustes foram feitos neste caso. O texto registra essas frentes como parte do escopo, sem afirmar quais elementos foram alterados ou quais ferramentas foram usadas.",
+            "SEO e desempenho são relevantes para um site de conteúdo porque se relacionam com a possibilidade de encontrar informações e acessá-las com uma experiência adequada. No TicTax, essas áreas acompanhavam a publicação de notícias sobre tributos e tecnologia para leitores interessados em compreender esses temas. Essa relação ajuda a explicar por que fazem parte do trabalho, mas não comprova posições em buscadores, tempos de carregamento ou crescimento de audiência."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Do conteúdo à publicação",
+          "paragraphs": [
+            "A proposta editorial do TicTax e o acompanhamento do ciclo web se encontram na publicação: o projeto pretendia oferecer notícias sobre tributos e tecnologia de forma acessível, enquanto minha atuação cobria o caminho do servidor ao site publicado e incluía SEO e desempenho. Esse recorte conecta o propósito conhecido do portal às frentes de trabalho confirmadas, sem presumir como a Dootax organizava as matérias ou o processo editorial.",
+            "As fontes não descrevem páginas, menus, categorias, autoria das matérias ou rotinas de atualização. Não é possível afirmar como os leitores navegavam nem quais recursos estavam disponíveis. O período registrado, março a abril de 2022, situa o projeto no tempo, mas não informa a data exata de lançamento, encerramento ou mudanças posteriores."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Evidências e limites",
+          "paragraphs": [
+            "O registro profissional confirma que o TicTax era um portal de notícias sobre tributos e tecnologia associado à Dootax, com o propósito de explicar esses temas de forma acessível e período indicado entre março e abril de 2022. A confirmação direta de escopo acrescenta que minha atuação em projetos web inclui SEO, desempenho e acompanhamento do ciclo do servidor ao site publicado. Não foram fornecidas métricas específicas do TicTax.",
+            "Não foi apresentada uma URL ou captura histórica do portal. A ilustração editorial atualmente usada no case não substitui uma imagem da interface real. A página atual da Dootax para o webinar TicTax Ep. 01 não deve ser apresentada como captura ou continuação do portal antigo: não há confirmação de relação entre as iniciativas. Para representar o TicTax de 2022 com precisão, seria necessária uma URL histórica, uma captura arquivada ou material visual original."
           ]
         }
       ],
@@ -10141,7 +10460,6 @@
           "external": false
         }
       ],
-      "project_url": "https://www.linkedin.com/in/diegopn/details/projects/",
       "next_case": {
         "title": "Jogo do tempo desperdiçado · Dootax",
         "url": "/projetos/jogo-tempo-dootax/"
@@ -10178,23 +10496,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "The portal and its purpose",
           "paragraphs": [
-            "TicTax was a news portal about tax and technology associated with Dootax."
+            "TicTax was a news portal about tax and technology associated with Dootax. The professional record places the project between March and April 2022 and describes its purpose as helping readers follow these subjects accessibly. This is the confirmed starting point for the case: an editorial project intended to make tax and technology topics easier to follow.",
+            "Tax and technology bring together concepts and terminology that can be difficult for people who do not work directly with these subjects. TicTax’s description points to clear communication, but it does not identify topics, editorial sections, publication frequency, or formats. This account therefore presents the recorded editorial intent without inventing a content structure. That description establishes the subject and communication intent, not a detailed editorial plan."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "Following the web project lifecycle",
           "paragraphs": [
-            "The contribution I can safely describe is the editorial context recorded on the profile and the portal’s association with Dootax. There is not enough detail to attribute layout, development, SEO, a platform, or metrics to me. This page preserves that limit until fuller scope documentation is available."
+            "My work on web projects follows the lifecycle from the server through to the published website. This confirmation applies to TicTax: my scope is not limited to the content stage, but includes the path that brings a web project to publication. The available record does not describe specific technical tasks or identify the decisions or tools used at each stage of the portal.",
+            "The case can state that I followed the lifecycle from server to publication, but it should not name technologies, components, or procedures that have not been confirmed. No material describes how responsibilities were divided among the people involved. The account keeps my contribution within the confirmed web scope without assigning collective decisions or individual tasks that do not appear in the record."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "SEO and performance",
           "paragraphs": [
-            "The record establishes the editorial purpose—explaining tax and technology topics accessibly—and the portal’s association with Dootax. It does not describe the platform, individual tasks, or audience metrics, so this case does not invent a stack or outcomes. No current public address is available among the references."
+            "My work on every web project includes SEO and performance improvements. This confirmation also applies to TicTax, although the material does not detail which adjustments were made in this case. The account records these areas as part of the scope without claiming which elements changed or which tools were used.",
+            "SEO and performance matter to a content website because they relate to finding information and accessing it through a suitable experience. For TicTax, these areas accompanied the publication of news about tax and technology for readers interested in understanding those subjects. This connection explains why they belong to the work, but it does not establish search rankings, load times, or audience growth."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "From content to publication",
+          "paragraphs": [
+            "TicTax’s editorial purpose and the web project lifecycle meet at publication: the project aimed to offer accessible news about tax and technology, while my work covered the path from server to published website and included SEO and performance. This account connects the portal’s known purpose to the confirmed areas of work without assuming how Dootax organized its articles or editorial process.",
+            "The sources do not describe pages, menus, categories, article authorship, or update routines. It is not possible to state how readers navigated or which features were available. The recorded period, March to April 2022, places the project in time but does not identify its exact launch date, closure, or later changes."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Evidence and limits",
+          "paragraphs": [
+            "The professional record confirms that TicTax was a news portal about tax and technology associated with Dootax, intended to explain these subjects accessibly, with a period listed as March to April 2022. The direct scope confirmation adds that my web work includes SEO, performance, and following the lifecycle from server to published website. No TicTax-specific metrics were provided.",
+            "No URL or historical screenshot of the portal has been provided. The editorial illustration currently used in the case is not a substitute for an image of the real interface. The current Dootax page for TicTax Ep. 01 should not be presented as a screenshot or continuation of the former portal; no relationship between the initiatives has been confirmed. To represent TicTax as it appeared in 2022, a historical URL, an archived capture, or original visual material would be needed."
           ]
         }
       ],
@@ -10235,23 +10572,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "El portal y su propósito",
           "paragraphs": [
-            "TicTax era un portal de noticias sobre impuestos y tecnología asociado a Dootax."
+            "TicTax fue un portal de noticias sobre impuestos y tecnología asociado a Dootax. El registro profesional sitúa el proyecto entre marzo y abril de 2022 y describe su propósito como ayudar a los lectores a seguir estos temas de forma accesible. Este es el punto de partida confirmado del caso: un proyecto editorial que buscaba hacer más comprensibles los asuntos fiscales y tecnológicos.",
+            "Los impuestos y la tecnología reúnen conceptos y vocabulario que pueden resultar difíciles para quienes no trabajan directamente con estos temas. La descripción de TicTax apunta a una comunicación clara, pero no identifica temas, secciones editoriales, frecuencia de publicación ni formatos. Por eso, el texto presenta la intención editorial registrada sin inventar una estructura de contenidos."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Seguimiento del ciclo web",
           "paragraphs": [
-            "La contribución que puedo describir con seguridad es el contexto editorial registrado en el perfil y la relación del portal con Dootax. No hay suficiente detalle para atribuirme diseño, desarrollo, SEO, plataforma o métricas. Esta página conserva ese límite hasta que exista documentación de alcance más completa."
+            "Mi trabajo en proyectos web acompaña el ciclo desde el servidor hasta la publicación del sitio. Esta confirmación se aplica a TicTax: mi alcance no se limita a la etapa de contenido, sino que incluye el recorrido que lleva un proyecto web hasta su publicación. El registro disponible no describe tareas técnicas específicas ni identifica las decisiones o herramientas utilizadas en cada etapa del portal.",
+            "El caso puede afirmar que acompañé el ciclo desde el servidor hasta la publicación, pero no debe nombrar tecnologías, componentes o procedimientos que no estén confirmados. Ningún material describe cómo se distribuyeron las responsabilidades entre las personas involucradas. El relato mantiene mi contribución dentro del alcance web confirmado, sin atribuir decisiones colectivas ni tareas individuales que no aparecen en el registro."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "SEO y rendimiento",
           "paragraphs": [
-            "El registro permite afirmar el propósito editorial —explicar tributos y tecnología de forma accesible— y la relación del portal con Dootax. No describe la plataforma, las tareas individuales ni métricas de audiencia, por lo que este caso no inventa tecnologías ni resultados. No hay una dirección pública actual entre las referencias disponibles."
+            "En todos los proyectos web, mi trabajo incluye mejoras de SEO y rendimiento. Esta confirmación también se aplica a TicTax, aunque el material no detalla qué ajustes se realizaron en este caso. El texto registra estas áreas como parte del alcance, sin afirmar qué elementos cambiaron ni qué herramientas se utilizaron.",
+            "El SEO y el rendimiento son relevantes para un sitio de contenidos porque se relacionan con la posibilidad de encontrar información y acceder a ella mediante una experiencia adecuada. En TicTax, estas áreas acompañaban la publicación de noticias sobre impuestos y tecnología para lectores interesados en comprender esos temas. Esta relación explica por qué forman parte del trabajo, pero no demuestra posiciones en buscadores, tiempos de carga ni crecimiento de audiencia."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Del contenido a la publicación",
+          "paragraphs": [
+            "El propósito editorial de TicTax y el ciclo web se encuentran en la publicación: el proyecto buscaba ofrecer noticias accesibles sobre impuestos y tecnología, mientras que mi trabajo cubría el recorrido desde el servidor hasta el sitio publicado e incluía SEO y rendimiento. Este enfoque conecta el propósito conocido del portal con las áreas de trabajo confirmadas, sin suponer cómo Dootax organizaba los artículos o el proceso editorial.",
+            "Las fuentes no describen páginas, menús, categorías, autoría de los artículos ni rutinas de actualización. No es posible afirmar cómo navegaban los lectores ni qué funciones estaban disponibles. El periodo registrado, marzo y abril de 2022, sitúa el proyecto en el tiempo, pero no indica la fecha exacta de lanzamiento, cierre ni cambios posteriores."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Evidencias y límites",
+          "paragraphs": [
+            "El registro profesional confirma que TicTax era un portal de noticias sobre impuestos y tecnología asociado a Dootax, cuyo propósito era explicar estos temas de forma accesible y cuyo periodo figura entre marzo y abril de 2022. La confirmación directa sobre el alcance añade que mi trabajo web incluye SEO, rendimiento y seguimiento del ciclo desde el servidor hasta el sitio publicado. No se proporcionaron métricas específicas de TicTax.",
+            "No se ha proporcionado una URL ni una captura histórica del portal. La ilustración editorial que se utiliza actualmente en el caso no sustituye una imagen de la interfaz real. La página actual de Dootax para TicTax Ep. 01 no debe presentarse como captura ni continuación del portal anterior; no se ha confirmado una relación entre las iniciativas. Para representar TicTax tal como era en 2022, sería necesaria una URL histórica, una captura archivada o material visual original."
           ]
         }
       ],
