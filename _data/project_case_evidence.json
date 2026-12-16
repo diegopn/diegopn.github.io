@@ -191,7 +191,25 @@
       "en": "WordPress supported the new institutional site, while collaboration with the designer shaped how products and information were presented. Content in Portuguese, Spanish, and English supported communication across different markets.",
       "es": "WordPress sostuvo el nuevo sitio institucional, mientras el trabajo junto al diseñador definió la presentación de productos y contenidos. Los textos en portugués, español e inglés apoyaron la comunicación de la empresa en distintos mercados."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/garen-institucional-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página inicial atual da Garen, com navegação institucional e apresentação das soluções por ambiente.",
+          "en": "Current Garen homepage, with institutional navigation and solutions presented by setting.",
+          "es": "Página de inicio actual de Garen, con navegación institucional y soluciones presentadas por entorno."
+        },
+        "caption": {
+          "pt": "Captura do site atual consultado em 15/12/2026. A versão pública pode diferir do site desenvolvido em 2020.",
+          "en": "Current website captured on 15 Dec 2026. The public version may differ from the website developed in 2020.",
+          "es": "Sitio actual capturado el 15/12/2026. La versión pública puede diferir del sitio desarrollado en 2020."
+        }
+      }
+    ]
   },
   "grupo-forlogic": {
     "technologies": [
@@ -792,7 +810,25 @@
     "technology_status": "not_documented"
   },
   "acquamedic": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/acquamedic-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página inicial atual da Acquamedic, com apresentação de osmose reversa, navegação de serviços e sistemas e chamada para orçamento.",
+          "en": "Current Acquamedic homepage, showing reverse osmosis, service and system navigation, and a request for a quote.",
+          "es": "Página de inicio actual de Acquamedic, con presentación de ósmosis inversa, navegación de servicios y sistemas y una invitación a solicitar presupuesto."
+        },
+        "caption": {
+          "pt": "Captura do site atual, consultado em 15/12/2026. A presença digital de hoje pode diferir da versão do projeto de 2021.",
+          "en": "Current website captured on 15 Dec 2026. Today’s digital presence may differ from the version delivered in 2021.",
+          "es": "Sitio actual capturado el 15/12/2026. La presencia digital de hoy puede diferir de la versión del proyecto de 2021."
+        }
+      }
+    ]
   },
   "agro-sampaio": {
     "technology_status": "not_documented"
@@ -810,7 +846,25 @@
     "technology_status": "not_documented"
   },
   "blog-garen": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/blog-garen-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-5",
+        "alt": {
+          "pt": "Página atual do Blog Garen, com cabeçalho de navegação, título do blog, artigo em destaque e lista de artigos recomendados.",
+          "en": "Current Garen Blog page, showing its navigation header, blog title, featured post, and recommended articles.",
+          "es": "Página actual del Blog Garen, con navegación, título del blog, artículo destacado y lista de artículos recomendados."
+        },
+        "caption": {
+          "pt": "Captura da página atual em 15/12/2026. Registra o blog público hoje e não comprova o layout entregue no projeto de 2019.",
+          "en": "Current page captured on 15 Dec 2026. It documents the public blog today and does not prove the layout delivered in the 2019 project.",
+          "es": "Página actual capturada el 15/12/2026. Registra el blog público de hoy y no demuestra el diseño entregado en el proyecto de 2019."
+        }
+      }
+    ]
   },
   "empreiteira-rsoares": {
     "technology_status": "not_documented"

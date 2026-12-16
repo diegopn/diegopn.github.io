@@ -3561,7 +3561,7 @@
       "title": "Acquamedic",
       "kicker": "Site institucional · Saúde · Innsite Agência Web",
       "lead": "Atualização de um site antigo para melhorar apresentação, estrutura e posicionamento em buscas.",
-      "project_link_label": "Visitar o site do projeto",
+      "project_link_label": "Visitar o site atual",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -3578,29 +3578,39 @@
         },
         {
           "label": "Área",
-          "value": "Saúde"
+          "value": "Tratamento de água · osmose reversa"
+        },
+        {
+          "label": "Período",
+          "value": "jul. 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e desafio",
           "paragraphs": [
-            "O site anterior precisava de atualização visual e estrutural. A área de atuação da clínica era bastante específica, o que também tornava a produção de conteúdo um desafio."
+            "A Acquamedic é uma empresa especializada em tratamento de água por osmose reversa, com atuação ligada também ao setor hospitalar e a sistemas utilizados em clínicas de hemodiálise. Essa descrição aparece no site oficial arquivado em 2021 e é coerente com a apresentação atual da empresa. O cliente é uma empresa cujos serviços se conectam a clínicas e a outros ambientes que dependem desses sistemas. Esse recorte ajuda a descrever o projeto com precisão.",
+            "O registro profissional situa o trabalho em julho de 2021, no contexto da Innsite Agência Web. O site anterior precisava de uma atualização de layout e estrutura para melhorar sua presença nas buscas. O mesmo registro aponta uma dificuldade editorial: a área atendida pelo cliente era bastante específica, e produzir conteúdo para o novo site era um desafio. Uma captura arquivada de maio de 2021 mostra a versão anterior e permite observar o tipo de informação institucional e de serviços que já estava disponível antes da reformulação.",
+            "Em um site de serviços especializados, a apresentação precisa ajudar o visitante a entender o que a empresa faz e em quais situações seus serviços podem ser relevantes. No caso da Acquamedic, os materiais públicos tratam de tratamento de água, osmose reversa, suporte técnico e atividades ligadas ao contexto hospitalar. O limite editorial era trabalhar com o conteúdo que o cliente podia fornecer, sem completar lacunas com afirmações médicas genéricas. Essa restrição é parte importante do desafio, pois preserva a precisão numa área em que a linguagem pode sugerir capacidades técnicas ou clínicas que não foram confirmadas."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Atualizei o layout e construí o novo site a partir do conteúdo que o cliente podia fornecer. Organizei a apresentação dos serviços e trabalhei o SEO, sem preencher lacunas com informação clínica genérica."
+            "Atualizei o layout e construí o novo site a partir do conteúdo disponibilizado pelo cliente. Organizei a apresentação dos serviços e trabalhei o SEO. O objetivo registrado era substituir uma presença digital antiga por uma apresentação mais clara e melhorar a possibilidade de o site ser encontrado no Google. Minha participação foi de desenvolvimento e organização do material existente; as fontes não atribuem a mim a produção de conteúdo clínico ou a definição técnica dos serviços de tratamento de água.",
+            "A versão do site arquivada em janeiro de 2022, depois do período do projeto informado no perfil, oferece uma referência concreta da estrutura publicada. Ela apresenta a empresa, agrupa serviços como tratamento de água, assistência técnica, projetos e treinamentos, e organiza informações sobre áreas de atuação e equipamentos. Essa captura mostra o conteúdo e a navegação daquele registro posterior; não permite afirmar que cada bloco, texto ou decisão visual tenha sido criado individualmente por mim. Ela é útil para visualizar o resultado no período próximo ao trabalho, desde que seja identificada pela data da captura.",
+            "Meu escopo geral em projetos web pode acompanhar o ciclo desde a operação do servidor até a publicação, além de incluir SEO e desempenho. Para este case, os registros disponíveis confirmam a atualização do site, a organização dos serviços e o trabalho de SEO, mas não especificam plataforma, ferramentas, arquitetura, tarefas de servidor ou ajustes de desempenho. Por isso, não atribuo ao projeto uma stack nem descrevo procedimentos técnicos que não constam nas fontes."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Resultado registrado e limites",
           "paragraphs": [
-            "O perfil descreve o resultado como um site agradável e funcional para uma área de atuação específica. Não há dados publicados de tráfego, posicionamento ou agendamentos que permitam medir o efeito da reformulação."
+            "O perfil profissional descreve o resultado como um site satisfatório, agradável e funcional. Essa avaliação qualitativa é o resultado que pode ser registrado com segurança. Não encontrei métricas públicas de tráfego, posições no Google, solicitações de orçamento ou outros dados que permitam quantificar a mudança ou atribuir um efeito comercial à reformulação. O case pode explicar o objetivo de melhorar a presença nas buscas, mas não deve apresentar esse objetivo como um ganho mensurado.",
+            "O domínio da Acquamedic continua ativo, mas o site disponível hoje contém uma apresentação atualizada da empresa e pode ter mudado desde 2021. Ele é adequado para mostrar a presença digital atual do cliente, não para provar a aparência exata do site que desenvolvi. Para uma comparação visual mais fiel ao projeto, existem registros do Internet Archive: a captura de maio de 2021 documenta uma versão anterior, e a de janeiro de 2022 mostra uma versão posterior à janela do projeto. A diferença entre essas datas deve ficar explícita nas legendas.",
+            "O relato final precisa manter separados três tipos de evidência: a descrição profissional do meu escopo, o conteúdo observável nos registros arquivados e o site atual da empresa. Em conjunto, eles sustentam um case sobre atualização de layout e estrutura, organização dos serviços a partir do conteúdo fornecido e trabalho de SEO para uma área especializada. Não sustentam afirmações sobre tecnologia, resultados numéricos ou autoria individual de toda a comunicação visual e editorial."
           ]
         }
       ],
@@ -3609,6 +3619,16 @@
           "label": "BioIn Biotecnologia · Controle biológico de pragas",
           "url": "/projetos/bioin/",
           "external": false
+        },
+        {
+          "label": "Site anterior · captura arquivada · mai. 2021",
+          "url": "https://web.archive.org/web/20210505134815/https://www.acquamedic.com.br/",
+          "external": true
+        },
+        {
+          "label": "Versão posterior · captura arquivada · jan. 2022",
+          "url": "https://web.archive.org/web/20220128014939/https://www.acquamedic.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -3616,7 +3636,8 @@
         "url": "/projetos/bioin/"
       },
       "image": "/assets/images/cases/acquamedic.jpg",
-      "image_alt": "Ilustração editorial do contexto de Acquamedic."
+      "image_alt": "Ilustração editorial do contexto de Acquamedic.",
+      "project_url": "https://acquamedic.com.br/"
     },
     "en-US": {
       "title": "Acquamedic",
@@ -3637,29 +3658,39 @@
         },
         {
           "label": "Area",
-          "value": "Healthcare"
+          "value": "Water treatment · reverse osmosis"
+        },
+        {
+          "label": "Period",
+          "value": "Jul 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Context and challenge",
           "paragraphs": [
-            "The previous site needed a visual and structural update. The clinic worked in a highly specialized field, which made content production challenging."
+            "Acquamedic is a company specializing in reverse osmosis water treatment, with work also connected to the healthcare sector and systems used by hemodialysis clinics. This description appears on the company’s official website as archived in 2021 and is consistent with its current presentation. The client is a company whose services support clinics and other settings that depend on these systems. That distinction helps describe the project accurately.",
+            "The professional record places the work in July 2021, in the context of Innsite Web Agency. The previous website needed a layout and structural update to improve its visibility in search. The same record identifies an editorial challenge: the client served a highly specialized field, which made producing content for the new site difficult. An archived capture from May 2021 shows the previous version and makes it possible to see the kinds of institutional and service information that were available before the redesign.",
+            "On a specialized services website, the presentation needs to help visitors understand what the company does and in which situations its services may be relevant. In Acquamedic’s case, public materials concern water treatment, reverse osmosis, technical support, and activities connected to healthcare settings. The editorial limit was to work with the content the client could provide, without filling gaps with generic medical claims. This constraint matters because wording in a specialized field can imply technical or clinical capabilities that have not been confirmed."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I updated the layout and built the new site from the material the client could provide. I organized the service information and worked on SEO without filling gaps with generic clinical claims."
+            "I updated the layout and built the new website from material supplied by the client. I organized how its services were presented and worked on SEO. The documented goal was to replace an old digital presence with a clearer presentation and improve the site’s chances of being found through Google search. My contribution involved development and organizing the available material; the sources do not credit me with producing clinical content or defining the technical aspects of water-treatment services.",
+            "The website version archived in January 2022, after the project period reported in my profile, provides a concrete reference for the published structure. It presents the company, groups services such as water treatment, technical support, projects, and training, and organizes information about areas of work and equipment. This capture shows the content and navigation in that later record; it does not establish that I individually created each section, text, or visual decision. It can help show the result near the project period if the capture date is made clear.",
+            "My general scope on web projects can cover the cycle from server operations through publication, as well as SEO and performance. For this case, the available records confirm the website update, service organization, and SEO work, but do not specify a platform, tools, architecture, server tasks, or performance adjustments. I therefore do not assign a technology stack to the project or describe technical procedures that are not in the sources."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "Recorded outcome and limits",
           "paragraphs": [
-            "The profile describes the result as a pleasant, functional site for a specialized field. No traffic, ranking, or appointment data was published to measure the effect of the redesign."
+            "My professional profile describes the outcome as a satisfactory, pleasant, and functional website. That qualitative assessment is the result that can be reported with confidence. I found no public metrics for traffic, Google rankings, quote requests, or other data that would quantify the change or attribute a commercial effect to the redesign. The case can explain the goal of improving search visibility, but should not present that goal as a measured gain.",
+            "Acquamedic’s domain remains active, but the website available today contains an updated presentation of the company and may have changed since 2021. It is suitable for showing the client’s current digital presence, not for proving the exact appearance of the website I built. For a more faithful visual comparison, Internet Archive records are available: the May 2021 capture documents an earlier version, and the January 2022 capture shows a version from after the project window. Captions should make the difference between those dates explicit.",
+            "The final account should keep three kinds of evidence separate: the professional description of my scope, the content visible in archived records, and the company’s current website. Together, they support a case about updating layout and structure, organizing services from client-provided content, and working on SEO for a specialized field. They do not support claims about technology, numerical results, or my individual authorship of all visual and editorial communication."
           ]
         }
       ],
@@ -3669,7 +3700,21 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/acquamedic.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://acquamedic.com.br/",
+      "project_link_label": "Visit the current website",
+      "resources": [
+        {
+          "label": "Earlier website · archived capture · May 2021",
+          "url": "https://web.archive.org/web/20210505134815/https://www.acquamedic.com.br/",
+          "external": true
+        },
+        {
+          "label": "Later version · archived capture · Jan 2022",
+          "url": "https://web.archive.org/web/20220128014939/https://www.acquamedic.com.br/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Acquamedic",
@@ -3690,29 +3735,39 @@
         },
         {
           "label": "Área",
-          "value": "Salud"
+          "value": "Tratamiento de agua · ósmosis inversa"
+        },
+        {
+          "label": "Periodo",
+          "value": "jul. 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto y desafío",
           "paragraphs": [
-            "El sitio anterior necesitaba una actualización visual y estructural. La clínica trabajaba en un área muy especializada, lo que dificultaba producir contenido."
+            "Acquamedic es una empresa especializada en el tratamiento de agua por ósmosis inversa, con actividad también relacionada con el sector sanitario y con sistemas utilizados por clínicas de hemodiálisis. Esta descripción aparece en el sitio oficial de la empresa archivado en 2021 y es coherente con su presentación actual. El cliente es una empresa cuyos servicios se dirigen a clínicas y otros entornos que dependen de estos sistemas. Esta distinción ayuda a describir el proyecto con precisión.",
+            "El registro profesional sitúa el trabajo en julio de 2021, en el contexto de la agencia web Innsite. El sitio anterior necesitaba una actualización del diseño y de la estructura para mejorar su visibilidad en las búsquedas. El mismo registro señala un desafío editorial: el cliente trabajaba en un ámbito muy especializado, lo que dificultaba producir contenido para el nuevo sitio. Una captura archivada de mayo de 2021 muestra la versión anterior y permite observar el tipo de información institucional y de servicios disponible antes del rediseño.",
+            "En un sitio de servicios especializados, la presentación debe ayudar a las personas a entender qué hace la empresa y en qué situaciones pueden ser relevantes sus servicios. En el caso de Acquamedic, los materiales públicos tratan del tratamiento de agua, la ósmosis inversa, el soporte técnico y actividades relacionadas con el ámbito sanitario. El límite editorial era trabajar con el contenido que podía proporcionar el cliente, sin completar vacíos con afirmaciones médicas genéricas. Esta restricción importa porque, en un área especializada, la redacción puede sugerir capacidades técnicas o clínicas que no se han confirmado."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Actualicé el diseño y construí el nuevo sitio a partir del contenido que el cliente podía proporcionar. Organicé la presentación de los servicios y trabajé el SEO, sin completar vacíos con información clínica genérica."
+            "Actualicé el diseño y construí el nuevo sitio a partir del material proporcionado por el cliente. Organicé la presentación de los servicios y trabajé el SEO. El objetivo registrado era sustituir una presencia digital antigua por una presentación más clara y mejorar las posibilidades de que el sitio se encontrara mediante Google. Mi contribución fue de desarrollo y organización del material disponible; las fuentes no me atribuyen la producción de contenido clínico ni la definición técnica de los servicios de tratamiento de agua.",
+            "La versión del sitio archivada en enero de 2022, después del período del proyecto indicado en mi perfil, ofrece una referencia concreta de la estructura publicada. Presenta la empresa, agrupa servicios como tratamiento de agua, asistencia técnica, proyectos y formación, y organiza la información sobre áreas de actividad y equipos. Esta captura muestra el contenido y la navegación de ese registro posterior; no permite afirmar que yo creara individualmente cada sección, texto o decisión visual. Es útil para mostrar el resultado en una fecha cercana al proyecto, siempre que se indique la fecha de la captura.",
+            "Mi alcance general en proyectos web puede cubrir el ciclo desde la operación del servidor hasta la publicación, además de SEO y rendimiento. Para este caso, los registros disponibles confirman la actualización del sitio, la organización de los servicios y el trabajo de SEO, pero no especifican plataforma, herramientas, arquitectura, tareas de servidor ni ajustes de rendimiento. Por eso, no atribuyo al proyecto una tecnología determinada ni describo procedimientos técnicos que no figuren en las fuentes."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Resultado registrado y límites",
           "paragraphs": [
-            "El perfil describe el resultado como un sitio agradable y funcional para una especialidad concreta. No se publicaron datos de tráfico, posiciones o citas para medir el efecto del rediseño."
+            "Mi perfil profesional describe el resultado como un sitio satisfactorio, agradable y funcional. Esa valoración cualitativa es el resultado que puede registrarse con seguridad. No encontré métricas públicas de tráfico, posiciones en Google, solicitudes de presupuesto ni otros datos que permitan cuantificar el cambio o atribuir un efecto comercial al rediseño. El caso puede explicar el objetivo de mejorar la visibilidad en las búsquedas, pero no debe presentarlo como una mejora medida.",
+            "El dominio de Acquamedic sigue activo, pero el sitio disponible hoy presenta una versión actualizada de la empresa y puede haber cambiado desde 2021. Sirve para mostrar la presencia digital actual del cliente, no para demostrar el aspecto exacto del sitio que desarrollé. Para una comparación visual más fiel, hay registros en Internet Archive: la captura de mayo de 2021 documenta una versión anterior y la de enero de 2022 muestra una versión posterior al período del proyecto. Los pies de imagen deben dejar clara la diferencia entre esas fechas.",
+            "El relato final debe mantener separados tres tipos de evidencia: la descripción profesional de mi alcance, el contenido observable en los registros archivados y el sitio actual de la empresa. En conjunto, permiten presentar un caso sobre la actualización del diseño y la estructura, la organización de los servicios a partir del contenido del cliente y el trabajo de SEO para un ámbito especializado. No permiten afirmar qué tecnología se utilizó, presentar resultados numéricos ni atribuirme la autoría individual de toda la comunicación visual y editorial."
           ]
         }
       ],
@@ -3722,7 +3777,21 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/acquamedic.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://acquamedic.com.br/",
+      "project_link_label": "Visitar el sitio actual",
+      "resources": [
+        {
+          "label": "Sitio anterior · captura archivada · may. 2021",
+          "url": "https://web.archive.org/web/20210505134815/https://www.acquamedic.com.br/",
+          "external": true
+        },
+        {
+          "label": "Versión posterior · captura archivada · ene. 2022",
+          "url": "https://web.archive.org/web/20220128014939/https://www.acquamedic.com.br/",
+          "external": true
+        }
+      ]
     }
   },
   "agro-sampaio": {
@@ -4744,7 +4813,7 @@
       "title": "BioIn Biotecnologia · Controle biológico de pragas",
       "kicker": "Site institucional · Biotecnologia · Innsite Agência Web",
       "lead": "Site para uma startup de biotecnologia organizar e apresentar seus trabalhos com mais clareza.",
-      "project_link_label": "Visitar o site do projeto",
+      "project_link_label": "Site arquivado · set. 2023",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -4767,23 +4836,41 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto: uma empresa de biotecnologia no agronegócio",
           "paragraphs": [
-            "A BioIn precisava reunir de forma atraente o conteúdo dos trabalhos já realizados e facilitar a compreensão do que a startup faz."
+            "A BioIn precisava apresentar com clareza o que fazia e reunir os trabalhos da startup em um novo site. O registro do projeto descreve uma empresa de biotecnologia ligada ao controle biológico de pragas. O perfil oficial da BioIn no LinkedIn e o diretório do Feevale Techpark também apresentam seu foco como monitoramento e controle biológico de pragas agrícolas. Esse contexto importa para entender o desafio de comunicação: o site precisava explicar uma atividade especializada a produtores rurais e outros visitantes sem transformar o conteúdo em uma descrição genérica.",
+            "A versão arquivada do site mostra a própria BioIn apresentando o controle biológico como alternativa voltada a uma produção eficiente e sustentável. Essa é a forma como a empresa comunicava sua proposta; o case não mede ou valida os efeitos agronômicos de seus produtos. A informação disponível permite falar do trabalho digital — organizar a apresentação da startup — sem fazer afirmações técnicas sobre a eficácia do controle ou os resultados de uma lavoura."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Organizar diferentes frentes da BioIn",
           "paragraphs": [
-            "Desenvolvi o layout e o site para organizar os trabalhos da startup de biotecnologia em uma apresentação mais atraente e fácil de percorrer. A estrutura precisava dar contexto a projetos diferentes sem reduzi-los a uma descrição genérica. O registro profissional aponta que o conteúdo do cliente passou a estar organizado no novo site."
+            "O projeto não era apenas uma página para apresentar o nome da empresa. A necessidade registrada era reunir trabalhos já realizados e facilitar a compreensão do que a startup fazia. Para isso, era importante dar contexto a assuntos diferentes, em vez de exibir descrições soltas ou repetir uma apresentação genérica em todas as páginas. O novo site deveria funcionar como uma entrada para conhecer a BioIn e percorrer suas soluções e materiais.",
+            "A captura arquivada de setembro de 2023 mostra uma navegação com páginas de início, sobre, soluções, BioIn-Tricho-P, blog e contato. Ela evidencia como o site apresentava a empresa em mais de uma frente: explicava sua atuação, separava informações de soluções, oferecia conteúdo relacionado ao setor e mantinha um caminho para contato. A página inicial ainda incluía uma área de artigos e uma seção para parceiros e depoimentos. Esses elementos são características observáveis daquela versão do site; não afirmam que cada seção tenha sido criada individualmente por mim."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Explicar a proposta em termos concretos",
           "paragraphs": [
-            "O registro descreve como resultado a organização dos trabalhos da BioIn no novo site. Não publica métricas de visitas, contatos ou conversão; o efeito documentado é a apresentação mais clara do conteúdo da startup."
+            "Na página inicial arquivada, a BioIn apresentava três componentes de sua oferta: monitoramento de pragas, insumos biológicos e acompanhamento técnico. O texto sobre monitoramento mencionava armadilhas para captura e observação; a área de insumos mostrava o controle biológico como alternativa para o cultivo; e o acompanhamento destacava o apoio da equipe técnica. Essa divisão traduzia a atividade da startup em frentes que um visitante podia reconhecer, sem exigir que começasse por uma descrição técnica extensa.",
+            "O restante da página completava a apresentação com informações sobre as soluções, artigos, depoimentos e parceiros. Também havia botões para conhecer as soluções, falar com um especialista e solicitar um orçamento, além de um formulário de contato. O case não afirma que esses itens aumentaram pedidos ou vendas; eles mostram os caminhos que a página disponibilizava para quem quisesse conhecer melhor a proposta ou entrar em contato. A captura de 2023 torna essa estrutura verificável, em vez de depender apenas de uma descrição retrospectiva."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Minha contribuição documentada",
+          "paragraphs": [
+            "No registro do projeto, minha contribuição foi desenvolver o layout e o site. O objetivo era tornar a apresentação dos trabalhos da BioIn mais atraente e fácil de percorrer, dando contexto a projetos diferentes sem reduzi-los a uma descrição genérica. O resultado descrito no registro profissional é que o material do cliente ficou organizado no novo site. O catálogo associa o projeto à Innsite Agência Web, e o rodapé da versão arquivada também identifica a agência como responsável pelo desenvolvimento do site.",
+            "O código-fonte da captura arquivada de 2023 aponta para WordPress e Elementor nessa versão do site, mas não identifica quem configurou essas ferramentas nem se elas correspondem à versão entregue originalmente. Também não há registro do servidor ou de etapas específicas de implementação. Em projetos web, meu escopo pode incluir o ciclo do servidor à publicação e trabalho de SEO e desempenho; para a BioIn, porém, não há descrição de tarefas específicas dessas frentes nem métricas. Por isso, mantenho a contribuição no escopo confirmado: layout, desenvolvimento do site e organização da apresentação."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Resultado observável e limites",
+          "paragraphs": [
+            "O domínio oficial bioinagro.com.br não resolveu na verificação de dezembro de 2026. O link arquivado permite consultar o site de setembro de 2023, mas a captura não prova que aquela versão corresponda exatamente à entrega do projeto. Não foram localizados dados públicos de visitas, solicitações, conversões, posições de busca ou velocidade que permitam medir o impacto do trabalho. O case não atribui resultados comerciais nem agronômicos ao site."
           ]
         }
       ],
@@ -4792,6 +4879,11 @@
           "label": "Empreiteira R'Soares",
           "url": "/projetos/empreiteira-rsoares/",
           "external": false
+        },
+        {
+          "label": "Site da BioIn · captura arquivada · set. 2023",
+          "url": "https://web.archive.org/web/20230902043555/https://bioinagro.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -4799,7 +4891,8 @@
         "url": "/projetos/empreiteira-rsoares/"
       },
       "image": "/assets/images/cases/bioin.jpg",
-      "image_alt": "Ilustração editorial do contexto de BioIn Biotecnologia · Controle biológico de pragas."
+      "image_alt": "Ilustração editorial do contexto de BioIn Biotecnologia · Controle biológico de pragas.",
+      "project_url": "https://web.archive.org/web/20230902043555/https://bioinagro.com.br/"
     },
     "en-US": {
       "title": "BioIn Biotechnology · Biological pest control",
@@ -4826,23 +4919,41 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Context: a biotechnology company in agriculture",
           "paragraphs": [
-            "BioIn needed an engaging way to gather completed work and help visitors understand what the biotechnology startup does."
+            "BioIn needed to explain what it did and bring the startup’s work together on a new website. The project record describes a biotechnology company working with biological pest control. BioIn’s official LinkedIn profile and the Feevale Techpark directory also describe its focus as monitoring and biologically controlling agricultural pests. This context matters to the communication task: the site had to explain a specialized activity to farmers and other visitors without turning the material into a generic company description.",
+            "The archived website shows BioIn presenting biological pest control as an approach aimed at efficient and sustainable production. That is how the company communicated its proposition; this case does not measure or validate the agronomic effects of its products. The available information supports describing the digital work—organizing the startup’s presentation—without making claims about control efficacy or crop outcomes."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "Organizing BioIn’s different areas of work",
           "paragraphs": [
-            "I developed the layout and site to present the biotechnology startup’s work in a more appealing, navigable way. The structure needed to give context to distinct projects without reducing them to a generic description. The professional record states that the client’s material was organized on the new site."
+            "The project was more than a page displaying the company name. The recorded need was to bring together completed work and make it easier to understand what the startup did. This called for giving different topics their own context instead of showing disconnected descriptions or repeating generic copy across pages. The new website needed to serve as an entry point for learning about BioIn and exploring its solutions and materials.",
+            "The archived capture from September 2023 shows navigation for Home, About, Solutions, BioIn-Tricho-P, Blog, and Contact. It shows how the site presented the company across several areas: it explained what the business did, separated solution information, offered content related to the sector, and provided a way to contact the company. The homepage also included articles, partners, and testimonials. These are observable features of that version of the site; they do not claim that I personally created each section."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "Explaining the offer in concrete terms",
           "paragraphs": [
-            "The record describes the organization of BioIn’s work on the new site as the outcome. It publishes no visit, inquiry, or conversion metrics; the documented effect is clearer presentation of the startup’s material."
+            "On the archived homepage, BioIn presented three parts of its offer: pest monitoring, biological inputs, and technical follow-up. The monitoring section referred to traps for capturing and observing pests; the biological-inputs section presented biological control as an option for cultivation; and the follow-up section highlighted support from the technical team. This division translated the startup’s work into areas visitors could recognize, without requiring them to begin with a long technical description.",
+            "The rest of the page completed the presentation with information about solutions, articles, testimonials, and partners. It also included buttons to explore the solutions, speak with a specialist, and request a quote, along with a contact form. This case does not claim that these elements increased inquiries or sales; they show the paths the page made available to people who wanted to learn more or get in touch. The 2023 capture makes that structure verifiable instead of relying only on a retrospective description."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "My documented contribution",
+          "paragraphs": [
+            "The project record says that I developed the layout and website. The goal was to present BioIn’s work in a more appealing and navigable way, giving different projects context without reducing them to generic descriptions. The outcome described in the professional record is that the client’s material was organized on the new site. The catalog associates the project with Innsite Web Agency, and the footer of the archived version also credits the agency with developing the website.",
+            "The source of the 2023 archived capture points to WordPress and Elementor for that version of the site, but it does not identify who configured those tools or whether they were part of the original handoff. The record also does not specify server configuration, implementation steps, or which components were developed by each team member. My web-project scope can include the cycle from server operations through publication, as well as SEO and performance work. For BioIn, however, there is no description of specific tasks in those areas or metrics, so this account stays with the confirmed scope: layout, website development, and organizing the presentation."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Observable outcome and limits",
+          "paragraphs": [
+            "The official bioinagro.com.br domain did not resolve in the December 2026 check. The archive link opens the September 2023 site, but that capture does not prove that this version exactly matches the project delivery. No public data was found for visits, inquiries, conversions, search rankings, or speed that would measure the project’s impact. This case does not attribute commercial or agronomic results to the website."
           ]
         }
       ],
@@ -4852,7 +4963,16 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/bioin.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://web.archive.org/web/20230902043555/https://bioinagro.com.br/",
+      "project_link_label": "Archived website · Sep 2023",
+      "resources": [
+        {
+          "label": "BioIn website · archived capture · Sep 2023",
+          "url": "https://web.archive.org/web/20230902043555/https://bioinagro.com.br/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "BioIn Biotecnología · Control biológico de plagas",
@@ -4879,23 +4999,41 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto: una empresa de biotecnología en el agronegocio",
           "paragraphs": [
-            "BioIn necesitaba reunir de forma atractiva los trabajos realizados y explicar qué hace la startup de biotecnología."
+            "BioIn necesitaba explicar con claridad qué hacía y reunir el trabajo de la startup en un nuevo sitio web. El registro del proyecto describe una empresa de biotecnología vinculada al control biológico de plagas. El perfil oficial de BioIn en LinkedIn y el directorio de Feevale Techpark también presentan su enfoque como el monitoreo y el control biológico de plagas agrícolas. Este contexto ayuda a entender el reto de comunicación: el sitio debía explicar una actividad especializada a productores rurales y otros visitantes sin convertir el material en una descripción genérica de la empresa.",
+            "El sitio archivado muestra a BioIn presentando el control biológico de plagas como una alternativa orientada a una producción eficiente y sostenible. Esa era la forma en que la empresa comunicaba su propuesta; este caso no mide ni valida los efectos agronómicos de sus productos. La información disponible permite describir el trabajo digital —organizar la presentación de la startup— sin hacer afirmaciones sobre la eficacia del control ni sobre los resultados de un cultivo."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Organizar las distintas áreas de trabajo de BioIn",
           "paragraphs": [
-            "Desarrollé el diseño y el sitio para presentar el trabajo de la startup de biotecnología de forma más atractiva y fácil de recorrer. La estructura debía dar contexto a proyectos distintos sin reducirlos a una descripción genérica. El registro profesional indica que el material del cliente quedó organizado en el nuevo sitio."
+            "El proyecto no consistía solo en una página para mostrar el nombre de la empresa. La necesidad registrada era reunir los trabajos realizados y facilitar la comprensión de lo que hacía la startup. Para ello, era importante dar contexto a temas diferentes, en lugar de mostrar descripciones sueltas o repetir un texto genérico en todas las páginas. El nuevo sitio debía servir como punto de entrada para conocer BioIn y recorrer sus soluciones y materiales.",
+            "La captura archivada de septiembre de 2023 muestra una navegación con páginas de Inicio, Quiénes somos, Soluciones, BioIn-Tricho-P, Blog y Contacto. Muestra cómo el sitio presentaba la empresa desde varios frentes: explicaba su actividad, separaba la información de las soluciones, ofrecía contenidos relacionados con el sector y mantenía un camino de contacto. La página de inicio también incluía artículos, socios y testimonios. Estos son elementos observables de esa versión del sitio; no afirman que yo haya creado personalmente cada sección."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Explicar la propuesta con elementos concretos",
           "paragraphs": [
-            "El registro describe como resultado la organización del trabajo de BioIn en el nuevo sitio. No publica métricas de visitas, contactos o conversiones; el efecto documentado es una presentación más clara del material de la startup."
+            "En la página de inicio archivada, BioIn presentaba tres componentes de su oferta: monitoreo de plagas, insumos biológicos y acompañamiento técnico. La sección de monitoreo mencionaba trampas para capturar y observar las plagas; la de insumos biológicos presentaba el control biológico como una alternativa para el cultivo; y la de acompañamiento destacaba el apoyo del equipo técnico. Esta división traducía la actividad de la startup en áreas reconocibles para los visitantes, sin exigirles que empezaran por una descripción técnica extensa.",
+            "El resto de la página completaba la presentación con información sobre soluciones, artículos, testimonios y socios. También incluía botones para conocer las soluciones, hablar con un especialista y solicitar un presupuesto, además de un formulario de contacto. Este caso no afirma que esos elementos aumentaran las consultas o las ventas; muestra los recorridos disponibles para quienes quisieran conocer mejor la propuesta o ponerse en contacto. La captura de 2023 permite comprobar esa estructura, en lugar de depender solo de una descripción retrospectiva."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Mi contribución documentada",
+          "paragraphs": [
+            "El registro del proyecto indica que desarrollé el diseño y el sitio web. El objetivo era presentar el trabajo de BioIn de una forma más atractiva y fácil de recorrer, dando contexto a proyectos diferentes sin reducirlos a descripciones genéricas. El resultado indicado en el registro profesional es que el material del cliente quedó organizado en el nuevo sitio. El catálogo vincula el proyecto con la Agencia Web Innsite, y el pie de página de la versión archivada también atribuye a la agencia el desarrollo del sitio.",
+            "El código fuente de la captura archivada de 2023 apunta a WordPress y Elementor para esa versión del sitio, pero no identifica quién configuró esas herramientas ni si formaban parte de la entrega original. El registro tampoco especifica la configuración del servidor, las etapas de implementación ni qué componentes desarrolló cada integrante del equipo. Mi alcance en proyectos web puede incluir el ciclo desde las operaciones del servidor hasta la publicación, además del trabajo de SEO y rendimiento. Sin embargo, para BioIn no hay una descripción de tareas específicas en esas áreas ni métricas, así que este relato se limita al alcance confirmado: diseño, desarrollo del sitio y organización de la presentación."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Resultado observable y límites",
+          "paragraphs": [
+            "El dominio oficial bioinagro.com.br no resolvió en la verificación de diciembre de 2026. El enlace archivado permite consultar el sitio de septiembre de 2023, pero esa captura no demuestra que la versión coincida exactamente con la entrega del proyecto. No se encontraron datos públicos de visitas, consultas, conversiones, posiciones en buscadores o velocidad que permitan medir el impacto del trabajo. El caso no atribuye resultados comerciales ni agronómicos al sitio web."
           ]
         }
       ],
@@ -4905,7 +5043,16 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/bioin.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://web.archive.org/web/20230902043555/https://bioinagro.com.br/",
+      "project_link_label": "Sitio archivado · sep. 2023",
+      "resources": [
+        {
+          "label": "Sitio de BioIn · captura archivada · sep. 2023",
+          "url": "https://web.archive.org/web/20230902043555/https://bioinagro.com.br/",
+          "external": true
+        }
+      ]
     }
   },
   "blog-garen": {
@@ -4913,7 +5060,7 @@
       "title": "Blog da Garen",
       "kicker": "Blog · Indústria · NovaMCP",
       "lead": "Redesenho do blog com melhorias de SEO e leitura dos artigos.",
-      "project_link_label": "Visitar o site do projeto",
+      "project_link_label": "Visitar o blog atual",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -4931,28 +5078,52 @@
         {
           "label": "Área",
           "value": "Indústria"
+        },
+        {
+          "label": "Período",
+          "value": "nov.–dez. 2019"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e objetivo",
           "paragraphs": [
-            "O projeto buscava atualizar o layout do blog e melhorar a estrutura de conteúdo para visitantes e mecanismos de busca."
+            "O Blog da Garen é um projeto editorial ligado à empresa industrial Garen. O registro profissional situa o trabalho entre novembro e dezembro de 2019, no contexto da NovaMCP. O objetivo descrito era criar um novo layout e melhorar o SEO do blog. O escopo não se limitava à aparência: a experiência de leitura dos artigos e a forma como as páginas apresentavam seus assuntos também faziam parte do trabalho.",
+            "A intenção era tornar o blog mais simples e intuitivo para quem o visitava. Esse objetivo foi desenvolvido em colaboração com o designer, sem atribuir a mim a autoria exclusiva da direção visual. A participação descrita no registro abrange o layout, a estrutura dos artigos, SEO e desempenho. Isso permite explicar as frentes de trabalho, embora as fontes não preservem um inventário de cada alteração feita nas páginas."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Layout e colaboração",
           "paragraphs": [
-            "Trabalhei com o designer no layout do blog, reorganizei artigos e revisei títulos, subtítulos e metadados. Também cuidei de SEO e desempenho. A combinação de hierarquia editorial e estrutura técnica ajudava cada publicação a ser mais legível e descritiva para leitores e buscadores."
+            "Trabalhei com o designer no desenvolvimento de um layout mais simples e intuitivo. A colaboração fazia parte da entrega: o projeto combinava decisões visuais com ajustes que ajudavam visitantes a encontrar e ler os artigos. O registro não nomeia componentes específicos do layout nem descreve um sistema de design. Por isso, o case deve apresentar a colaboração e o objetivo, sem atribuir escolhas visuais que não estejam documentadas.",
+            "Uma página de blog precisa apresentar várias publicações sem perder clareza sobre o assunto de cada uma. No caso da Garen, a meta registrada era melhorar a estrutura de conteúdo para visitantes e mecanismos de busca. A reformulação do layout foi uma parte desse trabalho, mas não há uma descrição detalhada da navegação, de filtros ou de outras funções. O relato se concentra no resultado buscado: uma apresentação mais simples e artigos mais fáceis de acompanhar."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado e alcance",
+          "title": "Estrutura dos artigos, SEO e desempenho",
           "paragraphs": [
-            "A revisão combinou hierarquia editorial e ajustes técnicos: títulos, subtítulos e metadados davam contexto às páginas, enquanto desempenho e estrutura dos artigos apoiavam leitura e indexação. O projeto tratou o blog como uma experiência de conteúdo, não apenas como uma troca de cores. O registro não traz resultados quantitativos de busca."
+            "O trabalho incluiu a reorganização de artigos e a revisão de títulos, subtítulos e metadados. Esses elementos davam contexto às páginas e ajudavam a tornar a hierarquia do conteúdo mais clara. O objetivo registrado era facilitar a leitura para visitantes e tornar as publicações mais descritivas para mecanismos de busca. O case pode identificar essas alterações sem afirmar quais palavras-chave ou configurações específicas foram escolhidas.",
+            "Também cuidei de SEO e desempenho. O registro profissional descreve ajustes em títulos, subtítulos, metatags e desempenho do site, com a intenção de melhorar o posicionamento no Google e em outros mecanismos de busca. A descrição do propósito não equivale a um resultado medido: não temos dados de posições, tráfego, velocidade ou conversões. Assim, o texto trata SEO e desempenho como frentes do trabalho e mantém os resultados no nível qualitativo documentado.",
+            "A revisão da estrutura dos artigos complementava esses ajustes. Um texto com títulos e subtítulos organizados oferece pontos de referência durante a leitura; metadados também descrevem a página para além do corpo do artigo. No case, essa relação explica por que a hierarquia editorial e a otimização técnica foram abordadas em conjunto. Ela não autoriza afirmar que cada artigo alcançou um resultado específico nas buscas nem que o layout, sozinho, causou mudanças de audiência."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Do servidor à publicação",
+          "paragraphs": [
+            "Nos projetos web, acompanho o ciclo desde o servidor até o site publicado, e minha atuação inclui melhorias de SEO e desempenho. Essa confirmação geral aplica-se ao Blog da Garen. Ela situa meu trabalho ao longo do percurso da entrega web, sem detalhar neste case quais tecnologias, serviços ou procedimentos foram usados. As fontes disponíveis não identificam a plataforma ou a configuração técnica do blog durante o projeto.",
+            "Esse limite é importante para manter o relato fiel. É possível dizer que o escopo envolveu acompanhar o ciclo do servidor à publicação e trabalhar SEO e desempenho, mas não especificar hospedagem, linguagem, plugins, ferramentas de análise ou alterações de infraestrutura. O projeto é descrito pelo que está confirmado: colaboração de layout, organização dos artigos, revisão de metadados e trabalho de otimização. Detalhes técnicos adicionais precisariam de documentação ou confirmação."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Resultado e evidências",
+          "paragraphs": [
+            "O resultado pretendido era um blog mais simples de usar, com artigos mais legíveis e uma estrutura mais descritiva para mecanismos de busca. O registro disponível confirma o redesenho, a reorganização dos artigos, as revisões de títulos, subtítulos e metadados, e o trabalho de SEO e desempenho. Ele não informa números de busca ou audiência nem permite atribuir um ganho quantitativo a uma alteração específica. Por isso, o case apresenta objetivos e entregas, sem prometer impacto mensurável.",
+            "A URL canônica atual do Blog da Garen é https://garen.com.br/blog/, mas o site de hoje pode refletir mudanças posteriores ao projeto de 2019. Uma captura atual dessa página pode mostrar a experiência pública presente; não deve ser tratada como registro exato do layout produzido naquele período. Há também uma captura arquivada da página inicial datada de agosto de 2020, que serve como evidência histórica próxima, embora não prove que aquela versão corresponda exatamente à entrega final de 2019."
           ]
         }
       ],
@@ -4961,6 +5132,11 @@
           "label": "Garen · Site institucional",
           "url": "/projetos/garen-institucional/",
           "external": false
+        },
+        {
+          "label": "Captura arquivada do blog · ago. 2020",
+          "url": "https://web.archive.org/web/20200807155420/https://www.garen.com.br/blog/",
+          "external": true
         }
       ],
       "next_case": {
@@ -4968,7 +5144,8 @@
         "url": "/projetos/garen-institucional/"
       },
       "image": "/assets/images/cases/blog-garen.jpg",
-      "image_alt": "Ilustração editorial do contexto de Blog da Garen."
+      "image_alt": "Ilustração editorial do contexto de Blog da Garen.",
+      "project_url": "https://garen.com.br/blog/"
     },
     "en-US": {
       "title": "Garen Blog",
@@ -4990,6 +5167,10 @@
         {
           "label": "Area",
           "value": "Industry"
+        },
+        {
+          "label": "Period",
+          "value": "Nov–Dec 2019"
         }
       ],
       "sections": [
@@ -4997,21 +5178,41 @@
           "id": "section-1",
           "title": "Context and goal",
           "paragraphs": [
-            "The project aimed to update the blog’s design and improve its content structure for readers and search engines."
+            "Garen Blog is an editorial project connected to the industrial company Garen. The professional record places the work between November and December 2019, in the NovaMCP context. The stated goal was to create a new layout and improve the blog’s SEO. The scope was not limited to appearance: the reading experience for articles and the way pages presented their subjects were also part of the work.",
+            "The intention was to make the blog simpler and more intuitive for visitors. This goal was developed in collaboration with the designer, without claiming sole authorship of the visual direction. The contribution described in the record covers layout, article structure, SEO, and performance. This makes it possible to explain the work areas, although the sources do not preserve an inventory of every page change."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "Layout and collaboration",
           "paragraphs": [
-            "I worked with the designer on the blog layout, reorganized articles, and reviewed titles, headings, and metadata. I also handled SEO and performance. Editorial hierarchy and technical structure helped make each post more readable and descriptive for readers and search engines."
+            "I worked with the designer on a simpler and more intuitive layout. Collaboration was part of the delivery: the project combined visual decisions with adjustments intended to help visitors find and read articles. The record does not name specific layout components or describe a design system. The case should therefore describe the collaboration and its goal without assigning undocumented visual choices.",
+            "A blog page needs to present multiple publications while keeping each article’s subject clear. For Garen, the recorded goal was to improve the content structure for visitors and search engines. The layout redesign was one part of this work, but there is no detailed description of navigation, filters, or other features. This account focuses on the intended result: a simpler presentation and articles that are easier to follow."
           ]
         },
         {
           "id": "section-3",
-          "title": "Outcome and scope",
+          "title": "Article structure, SEO, and performance",
           "paragraphs": [
-            "The revision combined editorial hierarchy with technical work: titles, subheadings, and metadata gave pages context, while performance and article structure supported reading and indexing. The project treated the blog as a content experience, not merely a color refresh. The record provides no quantitative search results."
+            "The work included reorganizing articles and reviewing titles, subheadings, and metadata. These elements gave pages context and helped make the content hierarchy clearer. The recorded goal was to make reading easier for visitors and make posts more descriptive for search engines. The case can identify these changes without claiming which specific keywords or settings were chosen.",
+            "I also worked on SEO and performance. The professional record describes adjustments to titles, subheadings, meta tags, and site performance, intended to improve ranking on Google and other search engines. A stated objective is not the same as a measured result: no data on rankings, traffic, speed, or conversions is available. The case therefore presents SEO and performance as work areas and keeps outcomes at the documented qualitative level.",
+            "Reviewing article structure complemented those adjustments. Organized headings and subheadings give readers landmarks while reading; metadata also describes a page beyond the article body. This explains why editorial hierarchy and technical optimization were addressed together. It does not support claims that each article achieved a particular search result or that the layout alone changed the audience."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "From server to publication",
+          "paragraphs": [
+            "On web projects, I follow the lifecycle from the server through to the published website, and my work includes SEO and performance improvements. This general confirmation applies to Garen Blog. It places my work across the web delivery process without specifying which technologies, services, or procedures were used in this case. The available sources do not identify the blog’s platform or technical configuration during the project.",
+            "This limit matters for an accurate account. We can say the scope included following the lifecycle from server to publication and working on SEO and performance, but we should not specify hosting, language, plugins, analytics tools, or infrastructure changes. The project is described through what is confirmed: layout collaboration, article organization, metadata review, and optimization work. Further technical details would need documentation or confirmation."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Outcome and evidence",
+          "paragraphs": [
+            "The intended outcome was a blog that was simpler to use, with more readable articles and a more descriptive structure for search engines. The available record confirms the redesign, article reorganization, title, subheading, and metadata reviews, and work on SEO and performance. It does not provide search or audience figures or allow a quantitative gain to be attributed to a specific change. The case therefore presents goals and work delivered without promising measurable impact.",
+            "The current canonical URL for Garen Blog is https://garen.com.br/blog/, but today’s site may reflect changes made after the 2019 project. A current screenshot of that page can show the present public experience; it should not be treated as an exact record of the layout delivered at the time. An archived capture of the homepage from August 2020 is also available as nearby historical evidence, although it does not prove that the archived version exactly matches the final 2019 delivery."
           ]
         }
       ],
@@ -5021,7 +5222,16 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/blog-garen.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://garen.com.br/blog/",
+      "project_link_label": "Visit the current blog",
+      "resources": [
+        {
+          "label": "Archived blog capture · Aug 2020",
+          "url": "https://web.archive.org/web/20200807155420/https://www.garen.com.br/blog/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Blog de Garen",
@@ -5043,6 +5253,10 @@
         {
           "label": "Área",
           "value": "Industria"
+        },
+        {
+          "label": "Periodo",
+          "value": "nov.–dic. 2019"
         }
       ],
       "sections": [
@@ -5050,21 +5264,41 @@
           "id": "section-1",
           "title": "Contexto y objetivo",
           "paragraphs": [
-            "El proyecto buscaba actualizar el diseño del blog y mejorar su estructura de contenido para quienes lo leían y para los buscadores."
+            "Blog de Garen es un proyecto editorial vinculado a la empresa industrial Garen. El registro profesional sitúa el trabajo entre noviembre y diciembre de 2019, en el contexto de NovaMCP. El objetivo descrito era crear un diseño nuevo y mejorar el SEO del blog. El alcance no se limitaba a la apariencia: también formaban parte del trabajo la experiencia de lectura de los artículos y la forma en que las páginas presentaban sus temas.",
+            "La intención era que el blog resultara más sencillo e intuitivo para quienes lo visitaban. Este objetivo se desarrolló junto con el diseñador, sin atribuirme la autoría exclusiva de la dirección visual. La contribución descrita en el registro abarca el diseño, la estructura de los artículos, el SEO y el rendimiento. Esto permite explicar las áreas de trabajo, aunque las fuentes no conservan una lista de cada cambio realizado en las páginas."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Diseño y colaboración",
           "paragraphs": [
-            "Trabajé con el diseñador en el diseño del blog, reorganizé artículos y revisé títulos, subtítulos y metadatos. También me ocupé del SEO y el rendimiento. La jerarquía editorial y la estructura técnica ayudaban a que cada publicación fuera más legible y descriptiva."
+            "Trabajé con el diseñador en un diseño más sencillo e intuitivo. La colaboración formó parte de la entrega: el proyecto combinó decisiones visuales con ajustes destinados a facilitar que los visitantes encontraran y leyeran los artículos. El registro no identifica componentes específicos del diseño ni describe un sistema visual. Por eso, el caso debe explicar la colaboración y su objetivo sin atribuir decisiones visuales que no estén documentadas.",
+            "Una página de blog debe presentar varias publicaciones y mantener claro el tema de cada artículo. En Garen, el objetivo registrado era mejorar la estructura de contenido para visitantes y buscadores. El rediseño fue una parte de este trabajo, pero no hay una descripción detallada de la navegación, los filtros u otras funciones. Este relato se centra en el resultado buscado: una presentación más sencilla y artículos más fáciles de seguir."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado y alcance",
+          "title": "Estructura de artículos, SEO y rendimiento",
           "paragraphs": [
-            "La revisión combinó jerarquía editorial y ajustes técnicos: títulos, subtítulos y metadatos daban contexto a las páginas, mientras que el rendimiento y la estructura de los artículos apoyaban la lectura y la indexación. El proyecto trató el blog como una experiencia de contenido, no como un simple cambio de colores. El registro no ofrece resultados cuantitativos de búsqueda."
+            "El trabajo incluyó reorganizar artículos y revisar títulos, subtítulos y metadatos. Estos elementos daban contexto a las páginas y ayudaban a que la jerarquía del contenido fuera más clara. El objetivo registrado era facilitar la lectura y hacer que las publicaciones fueran más descriptivas para los buscadores. El caso puede identificar estos cambios sin afirmar qué palabras clave o configuraciones específicas se eligieron.",
+            "También trabajé en SEO y rendimiento. El registro profesional describe ajustes en títulos, subtítulos, metatags y rendimiento del sitio, con el objetivo de mejorar el posicionamiento en Google y otros buscadores. Un propósito declarado no equivale a un resultado medido: no hay datos sobre posiciones, tráfico, velocidad o conversiones. Por eso, el caso presenta el SEO y el rendimiento como áreas de trabajo y mantiene los resultados en el nivel cualitativo documentado.",
+            "La revisión de la estructura de los artículos complementaba esos ajustes. Los títulos y subtítulos organizados ofrecen referencias durante la lectura; los metadatos también describen la página más allá del cuerpo del artículo. Esta relación explica por qué se abordaron conjuntamente la jerarquía editorial y la optimización técnica. No permite afirmar que cada artículo alcanzara un resultado concreto en las búsquedas ni que el diseño, por sí solo, modificara la audiencia."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Del servidor a la publicación",
+          "paragraphs": [
+            "En los proyectos web, acompaño el ciclo desde el servidor hasta el sitio publicado, y mi trabajo incluye mejoras de SEO y rendimiento. Esta confirmación general se aplica a Blog de Garen. Sitúa mi trabajo a lo largo del proceso de entrega web, sin especificar qué tecnologías, servicios o procedimientos se utilizaron en este caso. Las fuentes disponibles no identifican la plataforma ni la configuración técnica del blog durante el proyecto.",
+            "Este límite es importante para mantener un relato fiel. Se puede afirmar que el alcance incluyó acompañar el ciclo desde el servidor hasta la publicación y trabajar en SEO y rendimiento, pero no especificar alojamiento, lenguaje, plugins, herramientas de análisis ni cambios de infraestructura. El proyecto se describe mediante lo confirmado: colaboración en el diseño, organización de artículos, revisión de metadatos y trabajo de optimización. Los detalles técnicos adicionales requieren documentación o confirmación."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Resultado y evidencias",
+          "paragraphs": [
+            "El resultado buscado era un blog más sencillo de usar, con artículos más legibles y una estructura más descriptiva para los buscadores. El registro disponible confirma el rediseño, la reorganización de artículos, la revisión de títulos, subtítulos y metadatos, y el trabajo de SEO y rendimiento. No ofrece cifras de búsqueda o audiencia ni permite atribuir una mejora cuantitativa a un cambio específico. Por eso, el caso presenta los objetivos y el trabajo realizado sin prometer un impacto medible.",
+            "La URL canónica actual de Blog de Garen es https://garen.com.br/blog/, pero el sitio de hoy puede reflejar cambios posteriores al proyecto de 2019. Una captura actual de esa página puede mostrar la experiencia pública presente; no debe tratarse como un registro exacto del diseño entregado en aquel periodo. También hay una captura archivada de la página inicial de agosto de 2020, que sirve como evidencia histórica cercana, aunque no demuestra que esa versión corresponda exactamente a la entrega final de 2019."
           ]
         }
       ],
@@ -5074,7 +5308,16 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/blog-garen.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://garen.com.br/blog/",
+      "project_link_label": "Visitar el blog actual",
+      "resources": [
+        {
+          "label": "Captura archivada del blog · ago. 2020",
+          "url": "https://web.archive.org/web/20200807155420/https://www.garen.com.br/blog/",
+          "external": true
+        }
+      ]
     }
   },
   "casa-bella": {
@@ -6096,7 +6339,7 @@
       "title": "Garen · Site institucional",
       "kicker": "Site institucional · Indústria · NovaMCP",
       "lead": "Novo site institucional em WordPress para apresentar melhor os produtos da empresa.",
-      "project_link_label": "Visitar o site do projeto",
+      "project_link_label": "Visitar o site atual",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -6114,6 +6357,10 @@
         {
           "label": "Área",
           "value": "Indústria"
+        },
+        {
+          "label": "Período",
+          "value": "jul.–ago. 2020"
         }
       ],
       "sections": [
@@ -6121,21 +6368,30 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "A Garen precisava de uma nova presença institucional que tornasse seus produtos e informações mais fáceis de encontrar."
+            "Entre julho e agosto de 2020, participei de um novo site institucional para a Garen, no contexto da NovaMCP. O registro identifica o WordPress e descreve a necessidade de apresentar melhor os produtos. O objetivo era tornar o site mais simples e intuitivo para visitantes. Não há briefing completo nem dados que descrevam o uso da versão anterior.",
+            "Esse objetivo dá ao case um foco concreto: organizar a presença institucional para comunicar a oferta da empresa com mais clareza. O material disponível não caracteriza o projeto como campanha de vendas nem como resposta a métricas específicas. Também não há números de tráfego, pesquisa com usuários ou metas de conversão que permitam acrescentar esses resultados ao relato.",
+            "Uma captura arquivada da página inicial, de agosto de 2020, mostra parte da experiência pública do período. Ela apresenta caminhos para linhas de produtos, e há páginas de catálogo arquivadas para categorias residenciais, comerciais e industriais. Essas imagens ajudam a explicar a estrutura visível, mas não substituem o briefing nem revelam quem definiu cada texto, rótulo ou item do catálogo.",
+            "O site tinha de apresentar uma empresa e seus produtos, não apenas exibir um contato. Essa leitura decorre do objetivo documentado e das páginas preservadas no arquivo. As fontes não identificam públicos prioritários, jornadas de navegação ou necessidades por segmento. Por isso, descrevo a intenção de melhorar a apresentação dos produtos sem atribuir ao projeto requisitos que não foram registrados."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "O site foi desenvolvido em WordPress com o designer, a partir da necessidade de apresentar os produtos de forma mais clara. Também cuidei do SEO e da tradução integral para espanhol e inglês. A arquitetura das páginas precisava preservar a função institucional em cada idioma, em vez de criar versões com conteúdos ou caminhos diferentes."
+            "O site foi desenvolvido em WordPress em colaboração com o designer. Meu trabalho de layout buscou uma experiência mais simples e intuitiva, voltada a apresentar melhor os produtos da Garen. O registro confirma essa colaboração e essa intenção, mas não descreve um tema, um sistema visual ou componentes específicos. O texto mantém o foco no objetivo documentado, sem atribuir decisões de interface que não estão nas fontes.",
+            "Também fiz ajustes de SEO com o objetivo de melhorar o posicionamento no Google. Essa frente complementava a apresentação do conteúdo: além de facilitar a compreensão do site, buscava tornar suas páginas mais encontráveis. Não há lista de palavras-chave, alterações técnicas detalhadas ou posições alcançadas. Posso registrar o trabalho e sua finalidade, sem afirmar crescimento de tráfego ou melhora mensurada no ranking.",
+            "Minha atuação em projetos web inclui também desempenho e acompanhamento do ciclo do servidor até a publicação. Esse escopo geral se aplica ao trabalho; a documentação específica da Garen, porém, não informa quais alterações de desempenho foram feitas, qual hospedagem foi usada ou quais etapas técnicas ocorreram. Por isso, o case não atribui ao projeto infraestrutura, plugins, ferramentas, testes ou resultados não comprovados.",
+            "O conteúdo integral do site foi traduzido para inglês e espanhol, além do português. Essa entrega ampliava a apresentação institucional para outros idiomas. O registro confirma que todo o conteúdo foi traduzido, mas não explica quem traduziu cada página, como a revisão foi feita ou se houve adaptação por mercado. Descrevo, portanto, uma tradução integral, sem inventar um processo de localização."
           ]
         },
         {
           "id": "section-3",
           "title": "Escopo e resultado esperado",
           "paragraphs": [
-            "O conteúdo também foi traduzido integralmente para inglês e espanhol, mantendo a finalidade institucional da página. O registro não traz audiência nem conversões por idioma, e o site atual pode ter recebido mudanças depois da entrega."
+            "O resultado documentado é um novo site institucional em WordPress, desenvolvido com o designer para apresentar os produtos com mais clareza, com ajustes de SEO e conteúdo em inglês e espanhol. A intenção era oferecer navegação simples e intuitiva e comunicar a oferta da empresa. Essa descrição se mantém próxima ao registro do projeto e não transforma um objetivo em resultado comercial comprovado.",
+            "Há telas históricas reais que podem ilustrar o case. A página inicial arquivada em agosto de 2020 é a referência mais próxima do período do projeto. Também há páginas em inglês e espanhol arquivadas em setembro, além de catálogos do mesmo período. Elas mostram partes da experiência pública disponível, mas não documentam todas as etapas de produção nem provam que cada captura coincide com a publicação.",
+            "O domínio oficial segue ativo, mas o site atual pode ter mudado desde 2020. Uma captura atual representa a presença digital de hoje; para retratar o trabalho histórico, use uma imagem do arquivo com a data visível. A ilustração editorial que acompanha o case no portfólio não é uma captura do site. Essa diferença evita apresentar uma imagem ilustrativa como registro da interface entregue.",
+            "Não há dados antes e depois sobre tráfego orgânico, posições no Google, desempenho, contatos, conversões ou vendas. Também faltam detalhes de hospedagem, configuração do servidor e técnicas de otimização. Sem essas evidências, o case não promete aumento de visibilidade ou impacto comercial. Ele registra objetivo, colaboração com o designer, desenvolvimento em WordPress, SEO, escopo geral de desempenho e publicação e tradução integral para dois idiomas."
           ]
         }
       ],
@@ -6144,6 +6400,11 @@
           "label": "Loja Café Jaguari",
           "url": "/projetos/loja-cafe-jaguari/",
           "external": false
+        },
+        {
+          "label": "Site institucional · captura arquivada · ago. 2020",
+          "url": "https://web.archive.org/web/20200807154158/https://www.garen.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -6151,7 +6412,8 @@
         "url": "/projetos/loja-cafe-jaguari/"
       },
       "image": "/assets/images/cases/garen-institucional.jpg",
-      "image_alt": "Ilustração editorial do contexto de Garen · Site institucional."
+      "image_alt": "Ilustração editorial do contexto de Garen · Site institucional.",
+      "project_url": "https://garen.com.br/"
     },
     "en-US": {
       "title": "Garen · Institutional website",
@@ -6173,6 +6435,10 @@
         {
           "label": "Area",
           "value": "Industry"
+        },
+        {
+          "label": "Period",
+          "value": "Jul–Aug 2020"
         }
       ],
       "sections": [
@@ -6180,21 +6446,30 @@
           "id": "section-1",
           "title": "Context and goal",
           "paragraphs": [
-            "Garen needed a new institutional presence that made products and information easier to find."
+            "From July to August 2020, I worked on a new institutional website for Garen in the NovaMCP context. The record identifies WordPress and describes the need to present the products better. The goal was to make the site simpler and more intuitive for visitors. There is no complete brief or data describing how people used the previous version.",
+            "That goal gives the case a clear focus: organizing the institutional presence to communicate the company’s offering more clearly. The available material does not frame the project as a sales campaign or a response to specific metrics. There are also no traffic figures, user research findings, or conversion targets that would support adding those outcomes to the account.",
+            "An archived capture of the homepage from August 2020 shows part of the public experience at the time. It includes paths to product lines, and archived catalog pages are available for residential, commercial, and industrial categories. These images help explain the visible structure, but they do not replace a brief or show who chose each text, label, or catalog item.",
+            "The site had to present a company and its products, rather than simply display contact information. That reading follows from the documented goal and the pages preserved in the archive. The sources do not identify priority audiences, navigation journeys, or needs by segment. I therefore describe the aim of presenting the products better without assigning unrecorded requirements to the project."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "The WordPress site was developed with the designer to present products more clearly. I also handled SEO and full English and Spanish translations. Page structure had to preserve the institutional purpose in every language rather than create versions with different content or paths."
+            "The site was developed in WordPress in collaboration with the designer. My layout work aimed for a simpler, more intuitive experience focused on presenting Garen’s products more clearly. The record confirms the collaboration and this intent, but it does not describe a theme, visual system, or specific components. The account stays with the documented goal instead of assigning undocumented interface decisions.",
+            "I also made SEO adjustments intended to improve the site’s Google ranking. This work supported the content presentation: alongside making the site easier to understand, the aim was to make its pages easier to find. There is no list of keywords, detailed technical changes, or ranking data. I can record the work and its purpose without claiming traffic growth or a measured improvement in position.",
+            "My web work also includes performance and following the cycle from the server through publication. That general scope applies to my work; the Garen-specific documentation, however, does not say which performance changes were made, which hosting provider was used, or which technical steps took place. The case therefore does not assign unverified infrastructure, plugins, tools, tests, or outcomes to the project.",
+            "The full website content was translated into English and Spanish, in addition to Portuguese. This extended the institutional presentation into other languages. The record confirms that all content was translated, but does not explain who translated each page, how review worked, or whether the material was adapted for different markets. I describe a full translation without inventing a localization process."
           ]
         },
         {
           "id": "section-3",
           "title": "Scope and intended outcome",
           "paragraphs": [
-            "The content was also translated in full into English and Spanish while keeping the site’s institutional purpose. The record includes no audience or conversion data by language, and the current site may have changed since delivery."
+            "The documented outcome is a new institutional website in WordPress, developed with the designer to present the products more clearly, with SEO adjustments and content in English and Spanish. The intent was to provide simple, intuitive navigation and communicate the company’s offering. This description stays close to the project record and does not turn a goal into a proven business result.",
+            "Real historical screens are available to illustrate the case. The homepage archived in August 2020 is the closest reference to the project period. English and Spanish pages archived in September are also available, along with catalogs from the same period. They show parts of the public experience, but do not document every production step or prove that each capture matches the publication date.",
+            "The official domain is still active, but the current site may have changed since 2020. A current capture represents today’s digital presence; to show the historical work, use an archived image with its date visible. The editorial illustration accompanying the portfolio case is not a website capture. This distinction prevents an illustrative image from being presented as a record of the delivered interface.",
+            "There are no before-and-after figures for organic traffic, Google rankings, performance, contacts, conversions, or sales. Details about hosting, server configuration, and optimization techniques are also unavailable. Without that evidence, the case does not promise increased visibility or commercial impact. It records the goal, designer collaboration, WordPress development, SEO, general performance and publication scope, and full translation into two languages."
           ]
         }
       ],
@@ -6204,7 +6479,21 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/garen-institucional.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://garen.com.br/",
+      "project_link_label": "Visit the current website",
+      "resources": [
+        {
+          "label": "Institutional website · archived capture · Aug 2020",
+          "url": "https://web.archive.org/web/20200807154158/https://www.garen.com.br/",
+          "external": true
+        },
+        {
+          "label": "English site · archived capture · Sep 2020",
+          "url": "https://web.archive.org/web/20200919020222/https://www.garen.com.br/en/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Garen · Sitio institucional",
@@ -6226,6 +6515,10 @@
         {
           "label": "Área",
           "value": "Industria"
+        },
+        {
+          "label": "Periodo",
+          "value": "jul.–ago. 2020"
         }
       ],
       "sections": [
@@ -6233,21 +6526,30 @@
           "id": "section-1",
           "title": "Contexto y objetivo",
           "paragraphs": [
-            "Garen necesitaba una nueva presencia institucional que facilitara encontrar sus productos e información."
+            "Entre julio y agosto de 2020, trabajé en un nuevo sitio institucional para Garen, en el contexto de NovaMCP. El registro identifica WordPress y describe la necesidad de presentar mejor los productos. El objetivo era que el sitio resultara más sencillo e intuitivo para los visitantes. No hay un briefing completo ni datos sobre el uso de la versión anterior.",
+            "Ese objetivo da al caso un enfoque claro: organizar la presencia institucional para comunicar mejor la oferta de la empresa. El material disponible no presenta el proyecto como una campaña de ventas ni como respuesta a métricas concretas. Tampoco hay cifras de tráfico, investigación con usuarios u objetivos de conversión que permitan añadir esos resultados al relato.",
+            "Una captura archivada de la página de inicio, de agosto de 2020, muestra parte de la experiencia pública de entonces. Incluye rutas hacia líneas de productos y hay páginas de catálogo archivadas para categorías residenciales, comerciales e industriales. Estas imágenes ayudan a explicar la estructura visible, pero no sustituyen un briefing ni muestran quién eligió cada texto, etiqueta o artículo del catálogo.",
+            "El sitio debía presentar una empresa y sus productos, y no limitarse a mostrar información de contacto. Esta lectura se desprende del objetivo documentado y de las páginas conservadas en el archivo. Las fuentes no identifican públicos prioritarios, recorridos de navegación ni necesidades por segmento. Por eso, describo el propósito de presentar mejor los productos sin atribuir requisitos que no se registraron."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "El sitio se desarrolló en WordPress junto con el diseñador para presentar los productos con mayor claridad. También trabajé el SEO y la traducción integral al español y al inglés. La estructura debía conservar la función institucional en cada idioma, sin crear versiones con contenidos o recorridos distintos."
+            "El sitio se desarrolló en WordPress en colaboración con el diseñador. Mi trabajo de maquetación buscó una experiencia más sencilla e intuitiva, centrada en presentar mejor los productos de Garen. El registro confirma esta colaboración y esa intención, pero no describe un tema, un sistema visual ni componentes específicos. El relato se mantiene en el objetivo documentado y no atribuye decisiones de interfaz que no constan en las fuentes.",
+            "También hice ajustes de SEO con el objetivo de mejorar el posicionamiento del sitio en Google. Este trabajo apoyaba la presentación del contenido: además de facilitar la comprensión del sitio, se buscaba que sus páginas fueran más fáciles de encontrar. No hay una lista de palabras clave, cambios técnicos detallados ni datos de posicionamiento. Puedo registrar el trabajo y su finalidad sin afirmar un aumento del tráfico ni una mejora medida.",
+            "Mi trabajo web también incluye el rendimiento y el seguimiento del ciclo desde el servidor hasta la publicación. Ese alcance general se aplica a mi trabajo; sin embargo, la documentación específica de Garen no indica qué cambios de rendimiento se hicieron, qué alojamiento se utilizó ni qué pasos técnicos se llevaron a cabo. Por eso, el caso no atribuye al proyecto infraestructura, plugins, herramientas, pruebas o resultados sin verificar.",
+            "El contenido completo del sitio se tradujo al inglés y al español, además de estar en portugués. Esto amplió la presentación institucional a otros idiomas. El registro confirma que se tradujo todo el contenido, pero no explica quién tradujo cada página, cómo se revisó ni si se adaptó a distintos mercados. Describo una traducción integral, sin inventar un proceso de localización."
           ]
         },
         {
           "id": "section-3",
           "title": "Alcance y resultado esperado",
           "paragraphs": [
-            "El contenido también se tradujo íntegramente al inglés y al español, manteniendo la finalidad institucional. El registro no incluye audiencia ni conversiones por idioma, y el sitio actual puede haber cambiado desde la entrega."
+            "El resultado documentado es un nuevo sitio institucional en WordPress, desarrollado junto con el diseñador para presentar mejor los productos, con ajustes de SEO y contenido en inglés y español. La intención era ofrecer una navegación sencilla e intuitiva y comunicar la oferta de la empresa. Esta descripción se mantiene cerca del registro del proyecto y no convierte un objetivo en un resultado comercial demostrado.",
+            "Hay pantallas históricas reales para ilustrar el caso. La página de inicio archivada en agosto de 2020 es la referencia más cercana al periodo del proyecto. También hay páginas en inglés y español archivadas en septiembre, además de catálogos del mismo periodo. Muestran partes de la experiencia pública, pero no documentan todas las etapas de producción ni prueban que cada captura coincida con la publicación.",
+            "El dominio oficial sigue activo, pero el sitio actual puede haber cambiado desde 2020. Una captura actual representa la presencia digital de hoy; para mostrar el trabajo histórico, usa una imagen del archivo con la fecha visible. La ilustración editorial que acompaña el caso en el portafolio no es una captura del sitio. Esta diferencia evita presentar una imagen ilustrativa como registro de la interfaz entregada.",
+            "No hay datos comparativos de tráfico orgánico, posiciones en Google, rendimiento, contactos, conversiones o ventas. También faltan detalles del alojamiento, la configuración del servidor y las técnicas de optimización. Sin esas pruebas, el caso no promete más visibilidad ni impacto comercial. Registra el objetivo, la colaboración con el diseñador, el desarrollo en WordPress, el SEO, el alcance general de rendimiento y publicación y la traducción integral a dos idiomas."
           ]
         }
       ],
@@ -6257,7 +6559,21 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/garen-institucional.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://garen.com.br/",
+      "project_link_label": "Visitar el sitio actual",
+      "resources": [
+        {
+          "label": "Sitio institucional · captura archivada · ago. 2020",
+          "url": "https://web.archive.org/web/20200807154158/https://www.garen.com.br/",
+          "external": true
+        },
+        {
+          "label": "Sitio en español · captura archivada · sep. 2020",
+          "url": "https://web.archive.org/web/20200920043648/https://www.garen.com.br/es/",
+          "external": true
+        }
+      ]
     }
   },
   "gente-forlogic": {
@@ -8447,8 +8763,8 @@
     "pt-BR": {
       "title": "Peregrinos Moda Cristã",
       "kicker": "Loja virtual · Moda cristã · 2023—2024",
-      "lead": "Projeto concebido por Karina. O registro associa minha participação a temas de e-commerce, SEO e operações de vendas.",
-      "project_link_label": "Visitar a loja",
+      "lead": "Projeto concebido por Karina; o registro associa a participação de Diego a e-commerce, SEO e operações de vendas.",
+      "project_link_label": "Loja arquivada · set. 2024",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -8460,8 +8776,8 @@
           "value": "Projeto de Karina"
         },
         {
-          "label": "Competências associadas",
-          "value": "E-commerce · SEO · vendas"
+          "label": "Participação registrada",
+          "value": "E-commerce · SEO · operações de vendas"
         },
         {
           "label": "Período",
@@ -8475,23 +8791,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "A iniciativa",
+          "title": "Um projeto concebido por Karina",
           "paragraphs": [
-            "Peregrinos Moda Cristã é uma loja virtual concebida por Karina com o objetivo de promover a moda cristã no Brasil."
+            "Peregrinos Moda Cristã foi concebida por Karina para promover moda cristã no Brasil. Essa autoria precisa ficar clara desde o início: a ideia e o conceito da loja são de Karina. O registro disponível associa a participação de Diego a e-commerce, SEO e operações de vendas, sem atribuir a ele a criação do negócio, da marca ou da proposta.",
+            "Uma página “Quem Somos” preservada no arquivo da web em setembro de 2024 descrevia a loja como moda evangélica e apresentava a intenção de unir identidade cristã, elegância e modéstia. A página também situava o início do negócio em 2022 e identificava Karina como fundadora. Esse material registra como a própria loja se apresentava naquele momento; não transforma as escolhas da marca em decisões de Diego."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha participação",
+          "title": "A loja nas capturas históricas",
           "paragraphs": [
-            "O escopo que consigo afirmar é mais limitado do que a concepção da loja: o perfil associa minha participação a SEO, e-commerce e operação de vendas, sem detalhar páginas ou integrações específicas. Por isso, não atribuo a mim o layout ou a construção integral. O case preserva essa distinção e aponta para a loja pública."
+            "Páginas preservadas em 2024 mostram categorias de camisetas e blusas, uma área de produtos mais vendidos, filtros de cor e tamanho e opções para ordenar itens. Páginas de produto mostram peças com nomes ligados à proposta cristã da marca, opções de tamanho e cor, preços e comandos de compra. Esses elementos ajudam a visualizar a experiência pública da loja naquela captura, mas não identificam quem criou, implementou ou configurou cada parte.",
+            "A captura de “Quem Somos” também preserva links para dúvidas frequentes, contato e políticas de privacidade, entrega e trocas. Esses pontos ajudam a contextualizar a experiência de uma loja virtual junto ao catálogo. As fontes não dizem quem escreveu essas informações, quem as organizou ou quais delas fizeram parte da contribuição de Diego. Por isso, descrevo o que as páginas arquivadas mostram sem atribuir cada elemento a ele."
           ]
         },
         {
           "id": "section-3",
-          "title": "Continuidade",
+          "title": "O escopo de participação registrado",
           "paragraphs": [
-            "A loja pública pode ter mudado desde o período do projeto. O registro disponível não descreve entregas individuais, plataforma ou resultados; por isso, esta página delimita a participação e não atribui mudanças atuais ao trabalho daquela época."
+            "O perfil profissional e o case associam a participação de Diego a e-commerce, SEO e operações de vendas. Esse é o escopo específico que pode ser afirmado com segurança. Os registros não enumeram tarefas ou entregas individuais, então não digo que ele configurou checkout, pagamentos, estoque, frete, campanhas, canais sociais ou outros recursos específicos da loja.",
+            "Para projetos web, Diego informou que seu trabalho em geral acompanha o ciclo do servidor ao site publicado e inclui melhorias de SEO e desempenho. Esse contexto ajuda a explicar a amplitude da atuação técnica, mas não detalha a infraestrutura, a plataforma ou o processo de publicação da Peregrinos. Sem documentação do projeto, esses aspectos permanecem sem especificação."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "E-commerce, SEO e operação",
+          "paragraphs": [
+            "As áreas registradas se relacionam ao funcionamento comercial da loja, mas não permitem deduzir responsabilidades mais específicas. O case pode afirmar que a participação esteve ligada a e-commerce, SEO e operações de vendas; não deve transformar cada item visível nas capturas em uma entrega de Diego. A concepção e a proposta da marca continuam identificadas como trabalho de Karina.",
+            "Também não há uma lista de ações de SEO, páginas trabalhadas, palavras-chave, ferramentas ou mudanças técnicas específicas. O relato geral de Diego informa que ele busca melhorar SEO e desempenho em projetos web, mas não registra quais intervenções ocorreram nesta loja. Não há dados publicados de visitas, conversões, vendas, receita, velocidade ou posições de busca; portanto, não atribuo resultados numéricos nem crescimento comercial."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Estado atual e limites das evidências",
+          "paragraphs": [
+            "Na verificação de dezembro de 2026, useperegrinos.com.br exibia uma página genérica de erro, apesar de responder com status HTTP 200. A página não apresentou um link canônico verificável. Assim, não é possível confirmar uma URL canônica atual nem capturar a loja em funcionamento. O endereço conhecido permanece como referência histórica, mas não deve ser apresentado como uma loja ativa hoje.",
+            "Os links de arquivo permitem consultar imagens reais da loja numa versão histórica. Como o período do case termina em junho de 2024, as capturas de setembro são posteriores e não provam por si só quais mudanças Diego acompanhou. O case mantém essa distinção e a autoria de Karina."
           ]
         }
       ],
@@ -8505,9 +8840,19 @@
           "label": "TicTax",
           "url": "/projetos/tictax/",
           "external": false
+        },
+        {
+          "label": "Quem Somos · captura arquivada · set. 2024",
+          "url": "https://web.archive.org/web/20240901191905/https://useperegrinos.com.br/quem-somos/",
+          "external": true
+        },
+        {
+          "label": "Mais vendidas · captura arquivada · set. 2024",
+          "url": "https://web.archive.org/web/20240901191911/https://useperegrinos.com.br/mais-vendidas/",
+          "external": true
         }
       ],
-      "project_url": "https://useperegrinos.com.br/",
+      "project_url": "https://web.archive.org/web/20240901191911/https://useperegrinos.com.br/mais-vendidas/",
       "next_case": {
         "title": "TicTax",
         "url": "/projetos/tictax/"
@@ -8517,8 +8862,8 @@
     },
     "en-US": {
       "title": "Peregrinos Christian Fashion",
-      "kicker": "Online store · Christian fashion · 2023—2024",
-      "lead": "An online store conceived by Karina; the project record associates my participation with e-commerce, SEO, and sales operations.",
+      "kicker": "Online store · Christian fashion · 2023–2024",
+      "lead": "A store conceived by Karina; the project record associates Diego’s involvement with e-commerce, SEO, and sales operations.",
       "visual_label": "Online store",
       "visual_title": "Peregrinos Christian Fashion",
       "visual_note": "An online store conceived by Karina; the project record associates my participation with e-commerce, SEO, and sales operations.",
@@ -8529,8 +8874,8 @@
           "value": "Karina’s project"
         },
         {
-          "label": "Related skills",
-          "value": "E-commerce · SEO · sales"
+          "label": "Recorded involvement",
+          "value": "E-commerce · SEO · sales operations"
         },
         {
           "label": "Period",
@@ -8544,23 +8889,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "A project conceived by Karina",
           "paragraphs": [
-            "Peregrinos Moda Cristã is an online store conceived by Karina to promote Christian fashion in Brazil."
+            "Peregrinos Christian Fashion was conceived by Karina to promote Christian fashion in Brazil. That authorship needs to be clear from the start: the idea and concept of the store belong to Karina. The available record associates Diego’s involvement with e-commerce, SEO, and sales operations; it does not attribute the creation of the business, brand, or proposition to him.",
+            "A “Who We Are” page preserved by the web archive in September 2024 described the store as evangelical fashion and presented an intention to bring Christian identity together with elegance and modesty. The page also placed the business’s start in 2022 and identified Karina as its founder. This material records how the store presented itself at that time; it does not turn the brand’s choices into decisions made by Diego."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "The store in historical captures",
           "paragraphs": [
-            "The scope I can confirm is narrower than the conception of the store: the profile associates my involvement with SEO, e-commerce, and sales operations, without detailing specific pages or integrations. I therefore do not claim its layout or full implementation. This case preserves that distinction and links to the public store."
+            "Pages preserved from 2024 show T-shirt and blouse categories, a best-sellers area, color and size filters, and options for sorting items. Product pages show garments with names tied to the brand’s Christian proposition, size and color options, prices, and purchase controls. These details help show the store’s public experience in that capture, but they do not identify who created, implemented, or configured each part.",
+            "The “Who We Are” capture also preserves links to frequently asked questions, contact, privacy, delivery, and returns policies. These touchpoints help put the online-store experience in context alongside its catalog. The sources do not say who wrote this information, organized it, or which parts fell within Diego’s contribution. I therefore describe what the archived pages show without attributing every element to him."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "The recorded scope of involvement",
           "paragraphs": [
-            "The public store may have changed since the project period. The available record does not describe individual deliverables, a platform, or outcomes, so this page defines the scope of my involvement without attributing current changes to that earlier work."
+            "The professional profile and case associate Diego’s involvement with e-commerce, SEO, and sales operations. That is the specific scope that can be stated with confidence. The records do not enumerate individual tasks or deliverables, so I do not say that he configured checkout, payments, inventory, shipping, campaigns, social channels, or other specific store features.",
+            "For web projects, Diego has said that his work generally follows the cycle from server to published website and includes SEO and performance improvements. This context helps explain the breadth of his technical scope, but it does not detail Peregrinos’ infrastructure, platform, or publishing process. Without project documentation, those aspects remain unspecified."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "E-commerce, SEO, and operations",
+          "paragraphs": [
+            "The recorded areas relate to how the store operates commercially, but they do not let us infer more specific responsibilities. The case can say that Diego’s involvement was connected to e-commerce, SEO, and sales operations; it should not turn every visible item in the captures into one of his deliverables. Karina remains identified as the person behind the store’s conception and proposition.",
+            "There is also no list of SEO actions, pages worked on, keywords, tools, or specific technical changes. Diego’s general account says he works to improve SEO and performance on web projects, but it does not record which interventions occurred on this store. No figures are published for visits, conversions, sales, revenue, speed, or search positions, so I do not assign numeric outcomes or commercial growth."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Current status and evidence limits",
+          "paragraphs": [
+            "When checked in December 2026, useperegrinos.com.br displayed a generic error page despite returning HTTP status 200. The page did not provide a verifiable canonical link. It is therefore not possible to confirm a current canonical URL or capture the store in operation. The known address remains a historical reference, but it should not be presented as an active store today.",
+            "The archive links allow readers to view the store as it appeared in a historical version. Because the case period ends in June 2024, the September captures are later and do not by themselves prove which changes Diego handled. The case preserves that distinction and Karina’s authorship."
           ]
         }
       ],
@@ -8570,12 +8934,26 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/peregrinos.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://web.archive.org/web/20240901191911/https://useperegrinos.com.br/mais-vendidas/",
+      "project_link_label": "Archived store · Sep 2024",
+      "resources": [
+        {
+          "label": "About · archived capture · Sep 2024",
+          "url": "https://web.archive.org/web/20240901191905/https://useperegrinos.com.br/quem-somos/",
+          "external": true
+        },
+        {
+          "label": "Best sellers · archived capture · Sep 2024",
+          "url": "https://web.archive.org/web/20240901191911/https://useperegrinos.com.br/mais-vendidas/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Peregrinos Moda Cristã",
-      "kicker": "Tienda en línea · Moda cristiana · 2023—2024",
-      "lead": "Tienda en línea concebida por Karina; el registro asocia mi participación con comercio electrónico, SEO y operaciones de venta.",
+      "kicker": "Tienda en línea · Moda cristiana · 2023–2024",
+      "lead": "Tienda concebida por Karina; el registro del proyecto relaciona la participación de Diego con comercio electrónico, SEO y operaciones de venta.",
       "visual_label": "Tienda en línea",
       "visual_title": "Peregrinos Moda Cristã",
       "visual_note": "Tienda en línea concebida por Karina; el registro asocia mi participación con comercio electrónico, SEO y operaciones de venta.",
@@ -8586,8 +8964,8 @@
           "value": "Proyecto de Karina"
         },
         {
-          "label": "Competencias relacionadas",
-          "value": "Comercio electrónico · SEO · ventas"
+          "label": "Participación registrada",
+          "value": "Comercio electrónico · SEO · operaciones de venta"
         },
         {
           "label": "Periodo",
@@ -8601,23 +8979,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Un proyecto concebido por Karina",
           "paragraphs": [
-            "Peregrinos Moda Cristã es una tienda en línea concebida por Karina para promover la moda cristiana en Brasil."
+            "Peregrinos Moda Cristã fue concebida por Karina para promover la moda cristiana en Brasil. Esta autoría debe quedar clara desde el inicio: la idea y el concepto de la tienda son de Karina. El registro disponible relaciona la participación de Diego con comercio electrónico, SEO y operaciones de venta; no le atribuye la creación del negocio, la marca ni la propuesta.",
+            "Una página «Quiénes somos» preservada en el archivo web en septiembre de 2024 describía la tienda como moda evangélica y presentaba la intención de unir identidad cristiana, elegancia y modestia. La página también situaba el inicio del negocio en 2022 e identificaba a Karina como fundadora. Este material registra cómo se presentaba la tienda en ese momento; no convierte las decisiones de la marca en decisiones de Diego."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "La tienda en las capturas históricas",
           "paragraphs": [
-            "El alcance que puedo confirmar es más limitado que la concepción de la tienda: el perfil relaciona mi participación con SEO, comercio electrónico y operación de ventas, sin detallar páginas o integraciones concretas. Por eso, no me atribuyo el diseño ni la construcción integral. El caso mantiene esa distinción y enlaza la tienda pública."
+            "Las páginas preservadas de 2024 muestran categorías de camisetas y blusas, una sección de productos más vendidos, filtros de color y talla y opciones para ordenar los artículos. Las páginas de productos muestran prendas con nombres vinculados a la propuesta cristiana de la marca, opciones de talla y color, precios y controles de compra. Estos elementos ayudan a visualizar la experiencia pública de la tienda en esa captura, pero no identifican quién creó, implementó o configuró cada parte.",
+            "La captura de «Quiénes somos» también conserva enlaces a preguntas frecuentes, contacto y políticas de privacidad, entrega y cambios. Estos puntos ayudan a contextualizar la experiencia de la tienda en línea junto con el catálogo. Las fuentes no indican quién redactó esta información, quién la organizó ni qué elementos formaron parte de la contribución de Diego. Por eso, describo lo que muestran las páginas archivadas sin atribuirle cada elemento."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "El alcance de participación registrado",
           "paragraphs": [
-            "La tienda pública puede haber cambiado desde el período del proyecto. El registro disponible no describe entregas individuales, plataforma ni resultados; por eso, esta página delimita mi participación sin atribuir los cambios actuales al trabajo de aquella etapa."
+            "El perfil profesional y el caso relacionan la participación de Diego con comercio electrónico, SEO y operaciones de venta. Ese es el alcance específico que puede afirmarse con seguridad. Los registros no enumeran tareas ni entregas individuales, así que no digo que configurara el proceso de compra, los pagos, el inventario, los envíos, las campañas, los canales sociales u otras funciones concretas de la tienda.",
+            "Para los proyectos web, Diego ha indicado que su trabajo suele abarcar el ciclo desde el servidor hasta el sitio publicado e incluir mejoras de SEO y rendimiento. Este contexto ayuda a explicar la amplitud de su trabajo técnico, pero no detalla la infraestructura, la plataforma ni el proceso de publicación de Peregrinos. Sin documentación del proyecto, esos aspectos quedan sin especificar."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Comercio electrónico, SEO y operaciones",
+          "paragraphs": [
+            "Las áreas registradas se relacionan con el funcionamiento comercial de la tienda, pero no permiten deducir responsabilidades más concretas. El caso puede afirmar que la participación de Diego estuvo vinculada con comercio electrónico, SEO y operaciones de venta; no debe convertir cada elemento visible en las capturas en una entrega suya. La concepción y la propuesta de la marca siguen identificadas como trabajo de Karina.",
+            "Tampoco hay una lista de acciones de SEO, páginas trabajadas, palabras clave, herramientas ni cambios técnicos específicos. El relato general de Diego indica que busca mejorar el SEO y el rendimiento en proyectos web, pero no registra qué intervenciones se realizaron en esta tienda. No se publican datos de visitas, conversiones, ventas, ingresos, velocidad o posiciones en buscadores; por tanto, no atribuyo resultados numéricos ni crecimiento comercial."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Estado actual y límites de las evidencias",
+          "paragraphs": [
+            "En la comprobación de diciembre de 2026, useperegrinos.com.br mostraba una página genérica de error, aunque respondía con estado HTTP 200. La página no ofrecía un enlace canónico verificable. Por eso, no es posible confirmar una URL canónica actual ni capturar la tienda en funcionamiento. La dirección conocida sigue siendo una referencia histórica, pero no debe presentarse como una tienda activa hoy.",
+            "Los enlaces al archivo permiten consultar la tienda en una versión histórica. Como el período del caso termina en junio de 2024, las capturas de septiembre son posteriores y no prueban por sí solas qué cambios gestionó Diego. El caso mantiene esa distinción y la autoría de Karina."
           ]
         }
       ],
@@ -8627,7 +9024,21 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/peregrinos.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://web.archive.org/web/20240901191911/https://useperegrinos.com.br/mais-vendidas/",
+      "project_link_label": "Tienda archivada · sep. 2024",
+      "resources": [
+        {
+          "label": "Quiénes somos · captura archivada · sep. 2024",
+          "url": "https://web.archive.org/web/20240901191905/https://useperegrinos.com.br/quem-somos/",
+          "external": true
+        },
+        {
+          "label": "Más vendidos · captura archivada · sep. 2024",
+          "url": "https://web.archive.org/web/20240901191911/https://useperegrinos.com.br/mais-vendidas/",
+          "external": true
+        }
+      ]
     }
   },
   "placas-autos-blog": {
@@ -10010,8 +10421,8 @@
     "pt-BR": {
       "title": "Somos Leve",
       "kicker": "Site de produto · Adequação de padrões · 2023",
-      "lead": "Fiz ajustes no site Somos Leve para adequá-lo aos padrões da Neon, incluindo trabalho em WordPress e segurança.",
-      "project_link_label": "Visitar o site",
+      "lead": "Ajustei o site Somos Leve em WordPress para aproximá-lo dos padrões da Neon, com trabalho em segurança e SEO. O escopo foi uma adequação técnica de uma plataforma em operação, não um redesign integral.",
+      "project_link_label": "Site arquivado · fev. 2023",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -10038,30 +10449,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Um site em operação e um escopo definido",
           "paragraphs": [
-            "O Somos Leve passou por ajustes para se adequar aos padrões da Neon. A descrição do projeto é breve, então este estudo de caso mantém o foco no escopo que está documentado."
+            "Este case documenta ajustes no site Somos Leve durante junho e julho de 2023. O objetivo registrado foi adequar o site aos padrões da Neon. A atuação envolveu WordPress, segurança e SEO, segundo a descrição profissional disponível. O projeto não é apresentado como uma reconstrução completa nem como a criação do produto: tratava-se de um site existente que precisava se aproximar dos padrões definidos pela organização. Essa fronteira é importante para entender a participação. O trabalho foi de adequação técnica em uma plataforma já em uso, com escopo mais restrito do que uma nova identidade, uma nova experiência de produto ou um relançamento integral."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha participação",
+          "title": "Ajustes em WordPress e segurança",
           "paragraphs": [
-            "Minha participação foi de adequação técnica: ajustes em WordPress, segurança e SEO para aproximar um site em operação dos padrões definidos pela Neon. Esse escopo não corresponde a um redesign integral ou à autoria do produto. A descrição profissional é breve, então não amplio as tarefas além dessas frentes."
+            "O material identifica WordPress como a plataforma e segurança como uma das frentes de trabalho. Isso permite afirmar que houve ajustes técnicos no site dentro dessas áreas, mas não permite nomear plugins, controles, hospedagem, arquitetura ou mudanças de código. Também não há registro de auditoria, vulnerabilidades encontradas, incidentes corrigidos ou requisitos específicos da Neon. Por isso, o case não transforma a palavra segurança em uma lista de controles que não está documentada. Ele descreve o escopo conhecido e deixa claro que detalhes de implementação precisam de confirmação antes de serem apresentados como decisões do projeto."
           ]
         },
         {
           "id": "section-3",
-          "title": "Site atual",
+          "title": "Alinhamento com os padrões da Neon",
           "paragraphs": [
-            "O link abre o endereço público do Somos Leve. A página atual pode ter mudado desde o período em que os ajustes foram realizados."
+            "A expressão confirmada para o objetivo do trabalho é adequação aos padrões da Neon. O registro não explica quais eram esses padrões nem se eles se referiam a identidade visual, requisitos de segurança, práticas técnicas, conteúdo ou governança. Assim, o case preserva a formulação sem atribuir a ela regras específicas. O que se pode afirmar é que o site precisava funcionar dentro do contexto de uma organização maior e que os ajustes descritos aproximavam a plataforma dos padrões pedidos. Não se afirma que o Diego definiu esses padrões, que redesenhou o produto ou que alterou todas as páginas. Essas decisões e esse escopo não estão nos documentos disponíveis."
           ]
         },
         {
           "id": "section-4",
-          "title": "Escopo e resultado esperado",
+          "title": "SEO, desempenho e ciclo de publicação",
           "paragraphs": [
-            "O case descreve ajustes técnicos e de segurança em um site existente para alinhá-lo aos padrões da Neon; não atribui a mim a concepção do produto nem uma reconstrução completa. O endereço público pode ter mudado desde 2023. Sem métricas ou detalhes adicionais no registro, o resultado deve ser entendido como adequação de uma plataforma em operação."
+            "SEO aparece no registro como parte do trabalho no Somos Leve. A documentação não informa quais tarefas foram executadas, então não atribuo mudanças a metadados, conteúdo, estrutura de URLs, dados estruturados ou posição nos resultados. O escopo geral do Diego em projetos web pode percorrer as operações do servidor até a publicação e inclui atenção a SEO e desempenho. Para este case, porém, só estão confirmados os ajustes em WordPress, segurança e SEO; não há detalhe de tarefas de servidor, etapas de publicação ou intervenções específicas de desempenho. Essa distinção permite apresentar a experiência mais ampla sem fazer parecer que cada etapa foi executada neste projeto."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "O que o registro histórico permite ver",
+          "paragraphs": [
+            "Uma captura preservada pelo Internet Archive em fevereiro de 2023 apresenta o site Somos Leve como uma proposta de benefícios e apoio financeiro ao colaborador. Essa referência antecede o período documentado do trabalho, que começa em junho daquele ano. Ela ajuda a situar o produto e pode ser consultada pelos links históricos deste case. Como antecede o período de trabalho, não comprova que o conteúdo ou a aparência permaneceram iguais até o início dos ajustes nem mostra o resultado final da adequação à Neon. Para representar visualmente a entrega, seria necessário localizar uma captura posterior ao trabalho, um backup ou arquivos do site que o Diego possa compartilhar."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "O endereço atual e os limites da evidência",
+          "paragraphs": [
+            "O domínio usado pelo projeto já não oferece o site original de forma direta. Na verificação atual, o endereço com `www` redireciona para uma página de empréstimos da Neon; o domínio sem `www` não resolveu por DNS. A Neon mantém uma página pública que informa a transição da marca Leve, mas ela não é a versão do Somos Leve trabalhada em 2023. Por isso, prints atuais desse destino devem ser identificados apenas como contexto posterior. A ilustração que acompanha hoje o case também não é uma captura de tela."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "O que este case demonstra",
+          "paragraphs": [
+            "O projeto mostra uma atuação de adequação técnica em WordPress, com foco documentado em segurança e SEO, para alinhar um site existente aos padrões da Neon. A participação não corresponde a um redesign integral nem à autoria do produto. Não há métricas publicadas sobre segurança, desempenho, tráfego, posicionamento orgânico ou conversão, e não há descrição detalhada das mudanças realizadas. O valor deste relato está em explicar o escopo e o tipo de responsabilidade assumida sem prometer um impacto que não foi medido. Se surgirem capturas da versão posterior aos ajustes ou registros adicionais das tarefas, o case poderá mostrar com mais precisão o que mudou entre a referência histórica e o estado entregue."
           ]
         }
       ],
@@ -10075,9 +10507,19 @@
           "label": "Peregrinos Moda Cristã",
           "url": "/projetos/peregrinos/",
           "external": false
+        },
+        {
+          "label": "Captura arquivada anterior ao projeto · fev. 2023",
+          "url": "https://web.archive.org/web/20230214033039/https://somosleve.com.br/",
+          "external": true
+        },
+        {
+          "label": "Transição da marca Leve para a Neon",
+          "url": "https://site.neon.com.br/biorc-consiga-leve-neon",
+          "external": true
         }
       ],
-      "project_url": "https://somosleve.com.br/",
+      "project_url": "https://web.archive.org/web/20230214033039/https://somosleve.com.br/",
       "next_case": {
         "title": "Peregrinos Moda Cristã",
         "url": "/projetos/peregrinos/"
@@ -10088,7 +10530,7 @@
     "en-US": {
       "title": "Somos Leve",
       "kicker": "Product website · Adequação de padrões · 2023",
-      "lead": "Updates to align the Somos Leve website with Neon standards, including WordPress and security work.",
+      "lead": "I adjusted the Somos Leve WordPress site to bring it closer to Neon’s standards, with work on security and SEO. The scope was technical alignment of a site in operation, not a complete redesign.",
       "visual_label": "Product website",
       "visual_title": "Somos Leve",
       "visual_note": "Updates to align the Somos Leve website with Neon standards, including WordPress and security work.",
@@ -10114,30 +10556,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "An operating website and a defined scope",
           "paragraphs": [
-            "Somos Leve’s site was adjusted to align with Neon’s standards. The project description is brief, so this case stays within its documented scope."
+            "This case documents adjustments to the Somos Leve website during June and July 2023. The recorded objective was to align the site with Neon’s standards. The available professional description identifies WordPress, security, and SEO as areas of work. This is not presented as a full rebuild or as the creation of the product: it was an existing website that needed to move closer to standards set by the organization. That boundary matters when describing my contribution. The work was technical alignment on a platform already in use, with a narrower scope than a new identity, a new product experience, or a complete relaunch."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "WordPress and security adjustments",
           "paragraphs": [
-            "My involvement focused on technical alignment: WordPress, security, and SEO adjustments to bring an operating site closer to Neon’s standards. This was not a full redesign or product authorship. The professional description is brief, so I do not expand the scope beyond these workstreams."
+            "The project record identifies WordPress as the platform and security as one area of work. This supports saying that technical adjustments were made within those areas, but it does not identify plugins, controls, hosting, architecture, or code changes. There is also no record of an audit, vulnerabilities found, incidents fixed, or specific Neon requirements. For that reason, this case does not turn the word security into a list of controls that the documentation does not provide. It describes the known scope and makes clear that implementation details need confirmation before they are presented as project decisions."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "Alignment with Neon’s standards",
           "paragraphs": [
-            "The current public site may differ from the version in the project record."
+            "The confirmed description of the project’s purpose is alignment with Neon’s standards. The record does not explain what those standards covered or whether they concerned visual identity, security requirements, technical practices, content, or governance. The case therefore keeps the original description without assigning specific rules to it. What can be stated is that the website needed to operate within the context of a larger organization and that the documented adjustments brought the platform closer to its requested standards. There is no claim that Diego defined those standards, redesigned the product, or changed every page. The available documents do not establish those decisions or that level of scope."
           ]
         },
         {
           "id": "section-4",
-          "title": "Scope and intended outcome",
+          "title": "SEO, performance, and the publishing cycle",
           "paragraphs": [
-            "This case covers technical and security adjustments to an existing site to align it with Neon’s standards; it does not claim product conception or a full rebuild. The public website may have changed since 2023. With no metrics or further detail in the record, the outcome should be understood as adapting a platform already in operation."
+            "SEO is listed in the record as part of the work on Somos Leve. The documentation does not say which tasks were performed, so I do not attribute changes to metadata, content, URL structure, structured data, or search rankings. Diego’s general scope on web projects can span server operations through publication and includes attention to SEO and performance. For this case, however, the confirmed work is limited to WordPress, security, and SEO adjustments; there are no details about server tasks, publication steps, or specific performance interventions. This distinction lets the case describe broader experience without implying that every part of that cycle was carried out on this project."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "What the historical record shows",
+          "paragraphs": [
+            "A capture preserved by the Internet Archive in February 2023 presents the Somos Leve site as a benefits proposal and financial support for employees. That reference predates the documented work period, which begins in June of that year. It helps place the product in context and can be viewed through the historical links in this case. Because it predates the work, it does not prove that the content or appearance remained unchanged until the adjustments began, nor does it show the final result of alignment with Neon. To represent the delivered version visually, a later capture, backup, or site files would be needed."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "The current address and limits of the evidence",
+          "paragraphs": [
+            "The domain used by the project no longer serves the original site directly. In the current check, the address with `www` redirects to a Neon loan page, while the bare domain failed to resolve through DNS. Neon maintains a public page announcing the transition of the Leve brand, but that page is not the Somos Leve version worked on in 2023. Current screenshots of the redirect destination should therefore be labeled only as later context. The illustration currently attached to this case is also not a website screenshot."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "What this case demonstrates",
+          "paragraphs": [
+            "The project shows technical alignment work in WordPress, with documented attention to security and SEO, to bring an existing site closer to Neon’s standards. The contribution was not a full redesign or product authorship. No published metrics describe security, performance, traffic, organic visibility, or conversions, and the specific changes are not detailed. The value of this account is to explain the scope and type of responsibility without promising an impact that was never measured. If post-adjustment screenshots or additional task records become available, the case can show more precisely what changed between the historical reference and the delivered state."
           ]
         }
       ],
@@ -10147,12 +10610,26 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/somos-leve.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://web.archive.org/web/20230214033039/https://somosleve.com.br/",
+      "project_link_label": "Archived site · Feb 2023",
+      "resources": [
+        {
+          "label": "Archived capture before the project · Feb 2023",
+          "url": "https://web.archive.org/web/20230214033039/https://somosleve.com.br/",
+          "external": true
+        },
+        {
+          "label": "Leve brand transition to Neon",
+          "url": "https://site.neon.com.br/biorc-consiga-leve-neon",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Somos Leve",
       "kicker": "Sitio de producto · Adequação de padrões · 2023",
-      "lead": "Ajustes en el sitio de Somos Leve para adecuarlo a los estándares de Neon, incluidos aspectos de WordPress y seguridad.",
+      "lead": "Ajusté el sitio Somos Leve en WordPress para acercarlo a los estándares de Neon, con trabajo en seguridad y SEO. El alcance fue la adecuación técnica de una plataforma en funcionamiento, no un rediseño integral.",
       "visual_label": "Sitio de producto",
       "visual_title": "Somos Leve",
       "visual_note": "Ajustes en el sitio de Somos Leve para adecuarlo a los estándares de Neon, incluidos aspectos de WordPress y seguridad.",
@@ -10178,30 +10655,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Un sitio en funcionamiento y un alcance definido",
           "paragraphs": [
-            "El sitio de Somos Leve se ajustó para adecuarse a los estándares de Neon. Como la descripción es breve, este caso se limita al alcance documentado."
+            "Este caso documenta ajustes en el sitio de Somos Leve durante junio y julio de 2023. El objetivo registrado era adecuar el sitio a los estándares de Neon. La descripción profesional disponible identifica WordPress, seguridad y SEO como áreas de trabajo. No se presenta como una reconstrucción completa ni como la creación del producto: era un sitio existente que debía acercarse a los estándares definidos por la organización. Este límite es importante para entender mi participación. El trabajo consistió en una adecuación técnica de una plataforma que ya estaba en uso, con un alcance más acotado que una nueva identidad, una nueva experiencia de producto o un relanzamiento integral."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Ajustes en WordPress y seguridad",
           "paragraphs": [
-            "Mi participación se centró en la adecuación técnica: ajustes de WordPress, seguridad y SEO para acercar un sitio en funcionamiento a los estándares de Neon. No fue un rediseño integral ni la autoría del producto. La descripción profesional es breve y no amplío el alcance más allá de esas frentes."
+            "El registro del proyecto identifica WordPress como plataforma y la seguridad como una de las áreas de trabajo. Esto permite afirmar que se hicieron ajustes técnicos dentro de esos ámbitos, pero no permite nombrar plugins, controles, alojamiento, arquitectura o cambios de código. Tampoco hay registro de auditorías, vulnerabilidades encontradas, incidentes corregidos o requisitos específicos de Neon. Por eso, este caso no convierte la palabra seguridad en una lista de controles que la documentación no proporciona. Describe el alcance conocido y deja claro que los detalles de implementación deben confirmarse antes de presentarlos como decisiones del proyecto."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Alineación con los estándares de Neon",
           "paragraphs": [
-            "El sitio público actual puede diferir de la versión incluida en el registro."
+            "La descripción confirmada del objetivo del proyecto es la adecuación a los estándares de Neon. El registro no explica qué abarcaban esos estándares ni si se referían a identidad visual, requisitos de seguridad, prácticas técnicas, contenido o gobernanza. Por eso, el caso conserva la formulación original sin asignarle reglas concretas. Lo que sí se puede afirmar es que el sitio debía funcionar dentro del contexto de una organización mayor y que los ajustes descritos acercaban la plataforma a los estándares solicitados. No se afirma que Diego definiera esos estándares, rediseñara el producto o modificara todas las páginas. Los documentos disponibles no establecen esas decisiones ni ese nivel de alcance."
           ]
         },
         {
           "id": "section-4",
-          "title": "Alcance y resultado esperado",
+          "title": "SEO, rendimiento y ciclo de publicación",
           "paragraphs": [
-            "El caso describe ajustes técnicos y de seguridad en un sitio existente para alinearlo con los estándares de Neon; no me atribuye la concepción del producto ni una reconstrucción completa. El sitio público pudo cambiar desde 2023. Sin métricas ni más detalles, el resultado debe entenderse como la adaptación de una plataforma en funcionamiento."
+            "El SEO aparece en el registro como parte del trabajo en Somos Leve. La documentación no indica qué tareas se realizaron, así que no atribuyo cambios a metadatos, contenido, estructura de URL, datos estructurados o posiciones en buscadores. El alcance general de Diego en proyectos web puede abarcar desde las operaciones del servidor hasta la publicación e incluye atención al SEO y al rendimiento. Para este caso, sin embargo, solo están confirmados los ajustes en WordPress, seguridad y SEO; no hay detalles sobre tareas de servidor, etapas de publicación o intervenciones específicas de rendimiento. Esta distinción permite presentar una experiencia más amplia sin insinuar que cada parte de ese ciclo se realizó en este proyecto."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Lo que muestra el registro histórico",
+          "paragraphs": [
+            "Una captura conservada por Internet Archive en febrero de 2023 presenta el sitio de Somos Leve como una propuesta de beneficios y apoyo financiero para los empleados. Esa referencia es anterior al período de trabajo documentado, que comienza en junio de ese año. Ayuda a situar el producto y puede consultarse mediante los enlaces históricos de este caso. Como es anterior al trabajo, no demuestra que el contenido o la apariencia se mantuvieran sin cambios hasta el inicio de los ajustes ni muestra el resultado final de la adecuación a Neon. Para representar visualmente la versión entregada, haría falta una captura posterior, una copia de seguridad o archivos del sitio."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "La dirección actual y los límites de la evidencia",
+          "paragraphs": [
+            "El dominio utilizado por el proyecto ya no muestra directamente el sitio original. En la comprobación actual, la dirección con `www` redirige a una página de préstamos de Neon, mientras que el dominio sin `www` no se pudo resolver por DNS. Neon mantiene una página pública que anuncia la transición de la marca Leve, pero esa página no es la versión de Somos Leve en la que se trabajó en 2023. Por eso, las capturas actuales del destino de la redirección deben identificarse solo como contexto posterior. La ilustración que acompaña hoy al caso tampoco es una captura del sitio."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Qué demuestra este caso",
+          "paragraphs": [
+            "El proyecto muestra un trabajo de adecuación técnica en WordPress, con atención documentada a seguridad y SEO, para acercar un sitio existente a los estándares de Neon. La participación no fue un rediseño integral ni la autoría del producto. No hay métricas publicadas sobre seguridad, rendimiento, tráfico, visibilidad orgánica o conversiones, y los cambios concretos no están detallados. El valor de este relato está en explicar el alcance y el tipo de responsabilidad asumida sin prometer un impacto que no se midió. Si aparecen capturas posteriores a los ajustes o registros adicionales de las tareas, el caso podrá mostrar con más precisión qué cambió entre la referencia histórica y la versión entregada."
           ]
         }
       ],
@@ -10211,7 +10709,21 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/somos-leve.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://web.archive.org/web/20230214033039/https://somosleve.com.br/",
+      "project_link_label": "Sitio archivado · feb. 2023",
+      "resources": [
+        {
+          "label": "Captura archivada anterior al proyecto · feb. 2023",
+          "url": "https://web.archive.org/web/20230214033039/https://somosleve.com.br/",
+          "external": true
+        },
+        {
+          "label": "Transición de la marca Leve a Neon",
+          "url": "https://site.neon.com.br/biorc-consiga-leve-neon",
+          "external": true
+        }
+      ]
     }
   },
   "temperos-tentacoes": {
