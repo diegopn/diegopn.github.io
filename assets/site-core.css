@@ -1139,3 +1139,20 @@ html[data-theme="dark"] .interior-page {
 @media (prefers-reduced-motion: reduce) {
   .projects-page .project-index-row { transition: none; }
 }
+
+/* Horizontal scrolling for the page section navigation. */
+.page-context-inner { min-width: 0; }
+.context-nav {
+  flex: 1 1 auto; flex-wrap: nowrap; justify-content: flex-start;
+  min-width: 0; overflow-x: auto; overflow-y: hidden; scrollbar-width: none;
+}
+.context-nav a:first-child { margin-left: auto; }
+.context-nav a:focus-visible { outline: 2px solid var(--riso-cobalt); outline-offset: -2px; }
+.context-nav.is-draggable { cursor: grab; }
+.context-nav.is-dragging, .context-nav.is-dragging a { cursor: grabbing; user-select: none; }
+@media (max-width: 959px) {
+  .page-context-row { max-height: none; }
+  .page-context-inner { grid-template-columns: minmax(0, 1fr); }
+  .context-nav { width: 100%; gap: 16px; }
+  .context-nav a:first-child { margin-left: 0; }
+}
