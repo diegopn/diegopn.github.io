@@ -4168,8 +4168,8 @@
     "pt-BR": {
       "title": "AIMES",
       "kicker": "Site institucional · Educação · Projeto institucional",
-      "lead": "Site enxuto para dar visibilidade à instituição e publicar notícias.",
-      "project_link_label": "Visitar o site do projeto",
+      "lead": "A AIMES precisava de uma presença digital simples, fácil de encontrar no Google e capaz de publicar notícias institucionais. O projeto reuniu poucas páginas, uma área de notícias, layout e SEO ajustados ao material disponível.",
+      "project_link_label": "Site institucional atual",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -4192,23 +4192,58 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Uma necessidade de presença institucional",
           "paragraphs": [
-            "A AIMES precisava ser encontrada nas buscas e divulgar notícias institucionais sem uma estrutura extensa."
+            "O registro profissional situa o projeto entre dezembro de 2020 e março de 2021. A necessidade descrita era direta: a AIMES precisava de um site simples para que as pessoas pudessem encontrá-la no Google e para divulgar notícias da instituição. Esse pedido definia duas funções para a presença digital: explicar quem era a organização e oferecer um espaço onde atualizações pudessem ser publicadas. O case não descreve uma reformulação de marca, uma campanha ou uma plataforma de serviços. A solução registrada foi menor e mais objetiva: um conjunto curto de páginas institucionais, uma área de notícias, layout e SEO pensados para o conteúdo disponível."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Uma estrutura dimensionada ao conteúdo",
           "paragraphs": [
-            "O desenvolvimento reuniu poucas páginas institucionais e uma área para notícias, com layout e SEO ajustados ao material disponível. Essa escala fazia parte da solução: permitia publicar informações sem criar seções que a equipe não teria conteúdo para manter. A plataforma específica não aparece no registro profissional."
+            "O projeto optou por poucas páginas em vez de criar uma estrutura extensa. O registro explica que essa escala fazia parte da solução: ela permitia divulgar as informações existentes sem abrir seções que a equipe não teria material para manter. Isso é relevante em um site institucional porque cada seção pública cria uma expectativa de atualização. Uma página vazia ou sem continuidade pode dificultar a compreensão da organização; uma estrutura compacta deixa mais claro onde encontrar a apresentação institucional e onde acompanhar novidades. O caso documenta essa escolha de escopo, mas não informa o número exato de páginas na versão lançada, os nomes de todas as seções ou quem publicava cada notícia."
           ]
         },
         {
           "id": "section-3",
-          "title": "Escopo e resultado esperado",
+          "title": "Notícias como parte central do site",
           "paragraphs": [
-            "A solução concentrou a presença institucional e as notícias em um site pequeno o bastante para a equipe manter. O objetivo era permitir que a instituição fosse encontrada e pudesse publicar novidades sem depender de uma estrutura extensa. O registro confirma essa finalidade, mas não traz dados de tráfego ou frequência editorial."
+            "A área de notícias não aparece como um acréscimo decorativo; ela respondia a uma necessidade explícita de comunicação da AIMES. Uma cópia arquivada do site, capturada em dezembro de 2021, mostra uma página de notícias com publicações sobre instituições associadas e temas acadêmicos. Entre os assuntos que apareciam estavam iniciativas de universidades, informações educacionais e conteúdos voltados à comunidade acadêmica. A captura veio meses depois do período de trabalho indicado no perfil, então serve para ilustrar uma versão pública posterior, não para provar o conteúdo que existia no lançamento. Ainda assim, ela ajuda a visualizar como a função editorial mencionada no case ganhou forma no site."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Navegação e informação disponível",
+          "paragraphs": [
+            "Na cópia histórica de dezembro de 2021, o menu levava a páginas de apresentação, instituições afiliadas, notícias e contato. Esse conjunto é compatível com o escopo enxuto descrito no registro: apresentar a organização, mostrar a relação com suas instituições e tornar acessíveis as atualizações e formas de contato. A página institucional podia oferecer contexto para quem encontrasse a AIMES pela busca; a área de notícias permitia publicar informações sem transformar cada atualização em uma nova página permanente no menu. A estrutura do arquivo não comprova que o menu ou cada página já tinham exatamente essa forma em março de 2021. Para mostrar o lançamento com precisão, seriam necessárias capturas feitas durante o projeto."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Busca orgânica e SEO",
+          "paragraphs": [
+            "Ser encontrada no Google fazia parte da necessidade relatada. O registro do site confirma que o layout e o SEO foram ajustados ao material disponível, mas não descreve palavras-chave, metadados, conteúdo otimizado, ligações internas, ferramentas ou ações técnicas específicas. Por isso, o case apresenta SEO como parte do trabalho e como resposta ao objetivo de visibilidade, sem afirmar que a AIMES alcançou determinada posição ou ganhou tráfego. Também não há série histórica de visitas, consultas ou frequência de publicação que permita avaliar o desempenho. Em projetos web de modo geral, meu escopo pode acompanhar etapas do servidor à publicação e incluir SEO e desempenho; para a AIMES, as fontes específicas confirmam o site compacto, as notícias, o layout e o SEO, mas não tarefas individuais de servidor ou performance."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "O site atual e o contexto da AIMES",
+          "paragraphs": [
+            "Hoje, o domínio aimessp.com.br apresenta a AIMES-SP como associação de instituições municipais de ensino superior do Estado de São Paulo. O site atual possui páginas de apresentação, instituições associadas, notícias, contato e transparência, além de publicações recentes. Esse contexto ajuda a identificar a organização e mostra que a publicação de notícias continua presente na sua comunicação digital. No entanto, a versão aberta hoje é posterior ao projeto de 2020–2021 e tem conteúdo e navegação próprios. Uma captura atual pode contextualizar a instituição, mas não deve ser apresentada como a tela feita naquele projeto. Para ilustrar a entrega, as cópias arquivadas e capturas originais de 2021 são mais apropriadas."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "O que as fontes confirmam",
+          "paragraphs": [
+            "As fontes sustentam uma descrição concreta, mas delimitada: a AIMES precisava ser encontrada na busca, queria publicar notícias e recebeu um site institucional pequeno, com layout e SEO adaptados ao material existente. A escolha de não ampliar a estrutura também considerava a capacidade de manter as seções abastecidas. O perfil profissional registra o período entre dezembro de 2020 e março de 2021; a cópia arquivada do site aparece em novembro e dezembro de 2021. O repositório não indica o CMS, o conjunto exato de páginas na data de entrega, resultados de busca ou volume de notícias. Esses limites deixam claro o que foi realizado e o que ainda precisaria ser confirmado."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Capturas e próximos dados",
+          "paragraphs": [
+            "Para deixar o case mais visual, as melhores capturas históricas possíveis são a página inicial, a área de notícias, a apresentação da AIMES, a relação de instituições afiliadas e o contato. Todas devem ser legendadas como páginas arquivadas em dezembro de 2021, pois são posteriores ao período indicado no perfil. O domínio atual continua acessível, então também é possível usar imagens do site de hoje como referência contemporânea, em um bloco visual separado. Antes de identificar o arquivo como reprodução da entrega, vale confirmar com Diego se aimessp.com.br foi o domínio usado no projeto e se a versão arquivada corresponde ao site que ele implementou. Uma captura original de 2021 resolveria essa lacuna."
           ]
         }
       ],
@@ -4224,12 +4259,13 @@
         "url": "/projetos/bazar-sao-judas-tadeu/"
       },
       "image": "/assets/images/cases/aimes.jpg",
-      "image_alt": "Ilustração editorial do contexto de AIMES."
+      "image_alt": "Ilustração editorial do contexto de AIMES.",
+      "project_url": "https://aimessp.com.br/"
     },
     "en-US": {
       "title": "AIMES",
       "kicker": "Institutional website · Education · Institutional project",
-      "lead": "A concise website to increase the institution’s visibility and publish news.",
+      "lead": "AIMES needed a simple online presence that could be found through Google and used to publish institutional news. The project brought together a small set of pages, a news area, layout, and SEO shaped around the available content.",
       "visual_label": "Institutional website",
       "visual_title": "AIMES",
       "visual_note": "A concise website to increase the institution’s visibility and publish news.",
@@ -4251,23 +4287,58 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "An institutional presence to establish",
           "paragraphs": [
-            "AIMES needed to be easier to find in search and to publish institutional news without a large site structure."
+            "The professional profile dates this project from December 2020 to March 2021. The need described there was direct: AIMES needed a simple website so people could find the institution on Google and read its news. That request gave the online presence two roles: explain what the organization was and provide a place for updates. The case does not describe a brand redesign, a campaign, or a service platform. The recorded solution was smaller and more focused: a short set of institutional pages, a news area, layout, and SEO shaped around the content available."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "A structure sized to the content",
           "paragraphs": [
-            "Implementation brought a small set of institutional pages together with a news area, with layout and SEO shaped around the available material. This scale was part of the solution: it enabled updates without creating sections the team could not maintain. The professional record does not identify the platform."
+            "The project used a small number of pages instead of a large site structure. The record says this scale was part of the solution: it made room for the information that existed without adding sections the team would not have enough material to maintain. That matters on an institutional website because every public section creates an expectation that it will be updated. An empty page or one without follow-up can make an organization harder to understand; a compact structure makes it clearer where to find institutional information and where to follow updates. The case documents the scope decision, but it does not give the exact page count, the names of every launch section, or who published each news item."
           ]
         },
         {
           "id": "section-3",
-          "title": "Scope and intended outcome",
+          "title": "News as a central site function",
           "paragraphs": [
-            "The solution brought the institution’s public information and news together in a site small enough for the team to maintain. The goal was to make the institution easier to find and let it publish updates without an extensive structure. The record confirms this purpose but provides no traffic data or publishing frequency."
+            "The news area was not described as a decorative addition; it answered an explicit communication need for AIMES. An archived copy of the site, captured in December 2021, shows a News page with posts about member institutions and academic subjects. The topics included university initiatives, education updates, and information for the academic community. This capture came months after the project period listed on the profile, so it illustrates a later public version rather than proving what appeared at launch. It still helps show how the publishing function named in the case took shape on the site."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Navigation and available information",
+          "paragraphs": [
+            "The December 2021 archived copy has navigation to pages about the organization, affiliated institutions, news, and contact. That group fits the concise scope described in the project record: introduce the organization, show its relationship with member institutions, and make updates and contact details accessible. The institutional page could give context to people who found AIMES through search; the news area could publish updates without turning every post into a permanent top-level page. The archived structure does not prove that the menu or each page had exactly this form in March 2021. Screenshots from the project itself would be needed to show the launch version precisely."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Search visibility and SEO",
+          "paragraphs": [
+            "Being found through Google was part of the stated need. The website record confirms that layout and SEO were adjusted to the available material, but it does not name keywords, metadata, optimized copy, internal links, tools, or specific technical work. This case therefore presents SEO as part of the work and as a response to the visibility goal, without claiming that AIMES reached a particular position or gained traffic. There is also no historical series of visits, inquiries, or publishing frequency with which to assess performance. Across web projects generally, my scope can span server operations through publication and include SEO and performance; for AIMES, the project-specific sources confirm the compact website, news area, layout, and SEO, but not individual server or performance tasks."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "The current website and AIMES today",
+          "paragraphs": [
+            "Today, aimessp.com.br presents AIMES-SP as an association of municipal higher-education institutions in the State of São Paulo. The current site includes pages for the organization, member institutions, news, contact, and transparency, along with recent posts. That context helps identify the organization and shows that news publishing remains part of its online communication. The version available today, however, is later than the 2020–2021 project and has its own content and navigation. A current screenshot can provide contemporary context, but it should not be shown as a screen from the work delivered then. Archived copies and original screenshots from 2021 are better for illustrating the project."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "What the sources support",
+          "paragraphs": [
+            "The sources support a concrete but bounded account: AIMES needed to be found in search, wanted to publish news, and received a small institutional website with layout and SEO adapted to the existing material. The decision to keep the structure small also considered whether its sections could be maintained. The professional profile lists the period as December 2020 to March 2021; archived copies of the site appear in November and December 2021. The repository does not identify the CMS, the exact pages at launch, search results, or the volume of published news. These boundaries make clear what the project record says and what still requires confirmation."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Captures and next evidence",
+          "paragraphs": [
+            "The strongest possible historical captures are the homepage, News area, About page, affiliated-institutions page, and Contact page. Each should be captioned as an archived page from December 2021 because it postdates the period listed on the profile. The current domain remains accessible, so current screenshots can also be used as contemporary references in a separate visual block. Before describing the archive as a reproduction of the delivered site, it would be useful to confirm with Diego that aimessp.com.br was the domain used for the project and that the archived version corresponds to the website he implemented. An original screenshot from 2021 would close that gap."
           ]
         }
       ],
@@ -4277,12 +4348,14 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/aimes.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://aimessp.com.br/",
+      "project_link_label": "Current institutional website"
     },
     "es-ES": {
       "title": "AIMES",
       "kicker": "Sitio institucional · Educación · Proyecto institucional",
-      "lead": "Un sitio sencillo para dar visibilidad a la institución y publicar noticias.",
+      "lead": "AIMES necesitaba una presencia digital sencilla que se pudiera encontrar en Google y permitiera publicar noticias institucionales. El proyecto reunió pocas páginas, un espacio de noticias, diseño y SEO adaptados al material disponible.",
       "visual_label": "Sitio institucional",
       "visual_title": "AIMES",
       "visual_note": "Un sitio sencillo para dar visibilidad a la institución y publicar noticias.",
@@ -4304,23 +4377,58 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Una presencia institucional por establecer",
           "paragraphs": [
-            "AIMES necesitaba mejorar su visibilidad en búsquedas y publicar noticias institucionales sin una estructura extensa."
+            "El perfil profesional sitúa este proyecto entre diciembre de 2020 y marzo de 2021. La necesidad descrita era directa: AIMES necesitaba un sitio sencillo para que las personas la encontraran en Google y pudieran consultar noticias de la institución. Esa petición daba dos funciones a la presencia digital: explicar qué era la organización y ofrecer un lugar para publicar novedades. El caso no describe un rediseño de marca, una campaña ni una plataforma de servicios. La solución registrada fue más acotada: pocas páginas institucionales, un espacio de noticias, diseño y SEO ajustados al contenido disponible."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Una estructura dimensionada al contenido",
           "paragraphs": [
-            "El desarrollo reunió pocas páginas institucionales y un espacio de noticias, con diseño y SEO ajustados al material disponible. Esa escala formaba parte de la solución: permitía publicar información sin crear secciones que el equipo no pudiera mantener. El registro profesional no identifica la plataforma."
+            "El proyecto optó por pocas páginas en lugar de una estructura extensa. El registro indica que esa escala formaba parte de la solución: permitía publicar la información existente sin crear secciones para las que el equipo no tendría suficiente material. Esto importa en un sitio institucional porque cada sección pública crea una expectativa de actualización. Una página vacía o sin continuidad puede dificultar la comprensión de la organización; una estructura compacta aclara dónde consultar la información institucional y dónde seguir las novedades. El caso documenta la decisión de alcance, pero no indica el número exacto de páginas, los nombres de todas las secciones al lanzamiento ni quién publicaba cada noticia."
           ]
         },
         {
           "id": "section-3",
-          "title": "Alcance y resultado esperado",
+          "title": "Las noticias como función central",
           "paragraphs": [
-            "La solución reunió la información institucional y las noticias en un sitio que el equipo pudiera mantener. El objetivo era facilitar que la institución fuera encontrada y pudiera publicar novedades sin depender de una estructura extensa. El registro confirma ese propósito, pero no ofrece datos de tráfico ni frecuencia editorial."
+            "El espacio de noticias no aparece como un añadido decorativo; respondía a una necesidad de comunicación explícita de AIMES. Una copia archivada del sitio, capturada en diciembre de 2021, muestra una página de noticias con publicaciones sobre instituciones asociadas y temas académicos. Entre los asuntos aparecían iniciativas universitarias, novedades educativas e información dirigida a la comunidad académica. La captura se realizó meses después del periodo de trabajo indicado en el perfil, por lo que ilustra una versión pública posterior y no demuestra el contenido del lanzamiento. Aun así, ayuda a visualizar cómo tomó forma en el sitio la función editorial mencionada en el caso."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Navegación e información disponible",
+          "paragraphs": [
+            "La copia archivada de diciembre de 2021 muestra enlaces a páginas sobre la organización, las instituciones afiliadas, las noticias y el contacto. Ese conjunto coincide con el alcance breve descrito en el registro: presentar la organización, mostrar su relación con las instituciones asociadas y facilitar el acceso a novedades y formas de contacto. La página institucional podía dar contexto a quienes encontraran AIMES mediante una búsqueda; el espacio de noticias permitía publicar actualizaciones sin convertir cada entrada en una sección permanente del menú. La estructura archivada no demuestra que el menú o cada página tuviera exactamente esa forma en marzo de 2021. Para mostrar con precisión la versión del lanzamiento harían falta capturas realizadas durante el proyecto."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Visibilidad en buscadores y SEO",
+          "paragraphs": [
+            "Ser encontrada en Google formaba parte de la necesidad expresada. El registro del sitio confirma que el diseño y el SEO se ajustaron al material disponible, pero no indica palabras clave, metadatos, textos optimizados, enlaces internos, herramientas ni tareas técnicas concretas. Por eso, el caso presenta el SEO como parte del trabajo y como respuesta al objetivo de visibilidad, sin afirmar que AIMES alcanzara una posición determinada o ganara tráfico. Tampoco hay una serie histórica de visitas, consultas o frecuencia de publicación para evaluar el rendimiento. En mis proyectos web en general, el alcance puede abarcar desde las operaciones del servidor hasta la publicación e incluir SEO y rendimiento; para AIMES, las fuentes específicas confirman el sitio compacto, las noticias, el diseño y el SEO, pero no tareas individuales de servidor o rendimiento."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "El sitio actual y el contexto de AIMES",
+          "paragraphs": [
+            "Hoy, aimessp.com.br presenta AIMES-SP como una asociación de instituciones municipales de educación superior del Estado de São Paulo. El sitio actual incluye páginas sobre la organización, las instituciones asociadas, noticias, contacto y transparencia, además de publicaciones recientes. Este contexto ayuda a identificar la organización y muestra que la publicación de noticias sigue presente en su comunicación digital. Sin embargo, la versión disponible hoy es posterior al proyecto de 2020–2021 y tiene contenido y navegación propios. Una captura actual puede servir como contexto contemporáneo, pero no debe presentarse como una pantalla del trabajo entregado entonces. Para ilustrar el proyecto son más apropiadas las copias archivadas y las capturas originales de 2021."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Qué respaldan las fuentes",
+          "paragraphs": [
+            "Las fuentes permiten describir un alcance concreto, aunque limitado: AIMES necesitaba aparecer en las búsquedas, quería publicar noticias y recibió un sitio institucional pequeño, con diseño y SEO adaptados al material existente. La decisión de mantener una estructura compacta también consideraba la capacidad de actualizar sus secciones. El perfil profesional indica el periodo entre diciembre de 2020 y marzo de 2021; las copias archivadas del sitio aparecen en noviembre y diciembre de 2021. El repositorio no identifica el CMS, las páginas exactas al lanzamiento, resultados de búsqueda ni el volumen de noticias publicadas. Estos límites dejan claro qué afirma el registro y qué todavía debe confirmarse."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Capturas y próximas evidencias",
+          "paragraphs": [
+            "Las mejores capturas históricas posibles son la página inicial, el espacio de noticias, Sobre nosotros, Instituciones afiliadas y Contacto. Todas deben llevar un pie que las identifique como páginas archivadas en diciembre de 2021, porque son posteriores al periodo indicado en el perfil. El dominio actual sigue accesible, así que también se pueden usar capturas actuales como referencia contemporánea en un bloque visual separado. Antes de describir el archivo como reproducción del sitio entregado, conviene confirmar con Diego que aimessp.com.br fue el dominio del proyecto y que la versión archivada corresponde al sitio que implementó. Una captura original de 2021 resolvería esa duda."
           ]
         }
       ],
@@ -4330,7 +4438,9 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/aimes.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://aimessp.com.br/",
+      "project_link_label": "Sitio institucional actual"
     }
   },
   "alpha-convites": {
@@ -4710,8 +4820,8 @@
     "pt-BR": {
       "title": "Bazar São Judas Tadeu",
       "kicker": "Loja virtual · Varejo · Innsite Agência Web",
-      "lead": "Migração da loja para facilitar gestão e integração com o catálogo das redes sociais.",
-      "project_link_label": "Visitar o site do projeto",
+      "lead": "Migração de OpenCart para Tray para facilitar a administração e conectar a loja aos catálogos do Facebook e do Instagram.",
+      "project_link_label": "Loja atual",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -4734,23 +4844,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "A migração de uma loja já em operação",
           "paragraphs": [
-            "A loja antiga, em OpenCart, dificultava a administração e a integração com os catálogos do Facebook e do Instagram."
+            "Entre fevereiro e março de 2021, trabalhei na migração da loja virtual do Bazar São Judas Tadeu. O registro do projeto descreve uma operação que já vendia pela internet, mas dependia de uma loja construída em OpenCart. A plataforma dificultava a administração da loja e a integração com os catálogos do Facebook e do Instagram. A necessidade era reorganizar essa base para facilitar a gestão e conectar o catálogo aos canais sociais que o cliente queria utilizar. O objetivo deste case é explicar essa mudança dentro do que está documentado: uma migração de plataforma, acompanhada de ajustes de layout, SEO e conexões de catálogo. Não há informação disponível para acrescentar volumes de pedidos, receita ou redução de tempo operacional."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "A dificuldade que motivou a mudança",
           "paragraphs": [
-            "Configurei a loja na Tray, reconstruí o layout e conectei os catálogos do Facebook e Instagram. Também trabalhei o SEO. A configuração reuniu a gestão do catálogo e sua divulgação nos canais sociais."
+            "O problema apontado não era a ausência de venda digital, e sim a dificuldade de manter e integrar a estrutura existente. Segundo o perfil do projeto, a loja antiga havia sido desenvolvida em OpenCart e apresentava dificuldades de administração e de integração com a plataforma de catálogos do Facebook e do Instagram. Esse contexto importa porque a escolha de uma nova base precisava responder a necessidades práticas da operação, não apenas a uma mudança visual. O registro não detalha quais tarefas administrativas consumiam mais tempo, quantos produtos existiam nem quais erros ocorriam na publicação dos catálogos. Portanto, o case trata as dificuldades como o motivo registrado para a migração, sem tentar diagnosticar além das evidências disponíveis."
           ]
         },
         {
           "id": "section-3",
-          "title": "Escopo e resultado esperado",
+          "title": "Tray e conexão dos catálogos sociais",
           "paragraphs": [
-            "A migração e as integrações compõem o resultado descrito no perfil. Não há dados publicados de vendas ou tempo de administração para quantificar a diferença após a mudança."
+            "A nova loja foi configurada na Tray, que, de acordo com o registro profissional, foi escolhida para facilitar as integrações solicitadas pelo cliente. Também reconstruí o layout e conectei os catálogos do Facebook e do Instagram. A descrição local resume o propósito da configuração como aproximar o cadastro e a gestão do catálogo dos canais sociais usados pela empresa. Essa integração podia apoiar a publicação do catálogo nas plataformas, mas os materiais não dizem se estoque, preços, disponibilidade, pedidos ou mensagens eram sincronizados. Por isso, “conectar os catálogos” permanece a formulação factual do trabalho; não transformo essa informação em uma descrição de automações ou de um fluxo de venda que não foi documentado."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Layout e SEO na nova loja",
+          "paragraphs": [
+            "O layout e o SEO fizeram parte da contribuição registrada. A migração, assim, abrangeu a configuração da nova loja, sua apresentação visual e o trabalho de otimização para buscas, além das integrações com os catálogos sociais. Não há uma lista de páginas que receberam ajustes de SEO, nem de palavras-chave, metadados, redirecionamentos, dados estruturados ou testes de usabilidade. Também não há registro de que o desempenho tenha sido medido antes e depois. Diego confirmou que, de forma geral, acompanha projetos web desde as operações do servidor até a publicação e trabalha SEO e desempenho. Esse escopo amplo pode contextualizar a atuação, mas não prova uma técnica ou melhoria específica nesta loja."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "O que está documentado sobre a execução",
+          "paragraphs": [
+            "Uma migração de plataforma envolve uma transição de uma ferramenta de gestão para outra, mas o perfil disponível não descreve como os dados foram transferidos nem se houve importação de cadastro, histórico de pedidos ou configurações de pagamento. Da mesma forma, a informação sobre os catálogos do Facebook e Instagram não confirma sincronização de estoque ou publicação automática. Neste case, posso afirmar o destino técnico documentado — Tray no lugar de OpenCart — e os canais mencionados — catálogos do Facebook e do Instagram. A documentação também registra trabalho de layout e SEO. Essa delimitação evita prometer uma automação ou mudança operacional específica sem evidência, ao mesmo tempo que deixa claro que a migração respondeu a uma dificuldade concreta de administração e integração."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Resultado descrito, sem métricas",
+          "paragraphs": [
+            "O resultado descrito no perfil é a mudança para uma loja construída em Tray, com foco em facilitar a administração e as integrações com Facebook e Instagram. O registro do case também aponta que a migração e as conexões compõem o resultado, mas não há números publicados de vendas, economia, tráfego, tempo de administração ou redução de erros depois da mudança. Por isso, a narrativa apresenta o objetivo e o escopo entregue sem afirmar um ganho quantitativo. Para medir a diferença com precisão, seria necessário comparar registros da loja antiga e da nova, definir quais tarefas de gestão seriam avaliadas e reunir dados de venda e publicação dos catálogos. Sem essa base, a conclusão permanece qualitativa e alinhada ao que foi descrito."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Loja atual e referências históricas",
+          "paragraphs": [
+            "O domínio oficial do Bazar São Judas Tadeu está ativo hoje e a página inicial apresenta categorias como papelaria, escritório, utilidades e limpeza. A página atual também traz uma seção de produtos em destaque e links de compra, e o rodapé informa o uso da tecnologia Tray. O HTML da página inicial declara como canônica a URL bazarsaojudastadeu.commercesuite.com.br. Essas páginas servem para capturas da loja atual, mas não provam a aparência da versão criada em 2021. O Internet Archive registra capturas do domínio já em março e abril de 2021, período próximo ao projeto; a reprodução histórica não carregou durante esta verificação, então convém testar o arquivo no navegador antes de usar. Há ainda resultados com o mesmo nome ligados a um bazar beneficente de outro local; o case deve usar apenas o Bazar de Iperó associado ao domínio oficial."
           ]
         }
       ],
@@ -4766,12 +4904,13 @@
         "url": "/projetos/simone-silva-personal-trainer/"
       },
       "image": "/assets/images/cases/bazar-sao-judas-tadeu.jpg",
-      "image_alt": "Ilustração editorial do contexto de Bazar São Judas Tadeu."
+      "image_alt": "Ilustração editorial do contexto de Bazar São Judas Tadeu.",
+      "project_url": "https://www.bazarsaojudastadeu.com.br/"
     },
     "en-US": {
       "title": "Bazar São Judas Tadeu",
       "kicker": "Online store · Retail · Innsite Web Agency",
-      "lead": "Migrated the online store to simplify management and connect it with social media product catalogs.",
+      "lead": "Migration from OpenCart to Tray to simplify management and connect the store to Facebook and Instagram product catalogs.",
       "visual_label": "Online store",
       "visual_title": "Bazar São Judas Tadeu",
       "visual_note": "Migrated the online store to simplify management and connect it with social media product catalogs.",
@@ -4793,23 +4932,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Migrating a store that was already operating",
           "paragraphs": [
-            "The old OpenCart store made administration and integration with Facebook and Instagram catalogs difficult."
+            "From February to March 2021, I worked on the migration of Bazar São Judas Tadeu’s online store. The project record describes a business that was already selling online but depended on a store built with OpenCart. That platform made store administration and integration with Facebook and Instagram product catalogs difficult. The need was to reorganize the store foundation so management would be simpler and the catalog could connect to the social channels the client wanted to use. This case explains the change within the documented scope: a platform migration alongside layout and SEO work and catalog connections. The available records do not provide order volume, revenue, or a reduction in operating time."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "The difficulty behind the change",
           "paragraphs": [
-            "I configured the Tray store, rebuilt its layout, and connected the Facebook and Instagram catalogs. I also worked on SEO. The setup brought catalog management and promotion across social channels together."
+            "The stated problem was not a lack of online sales, but difficulty maintaining and integrating the existing setup. According to the project profile, the old store had been developed in OpenCart and presented administrative challenges as well as difficulties integrating with Facebook and Instagram’s catalog platform. This context matters because the new foundation needed to address practical operating needs, not only a visual update. The record does not specify which administrative tasks took the most time, how many products were in the catalog, or what errors occurred when publishing the catalogs. The case therefore treats those difficulties as the recorded reason for the migration, without adding a diagnosis beyond the available evidence."
           ]
         },
         {
           "id": "section-3",
-          "title": "Scope and intended outcome",
+          "title": "Tray and social catalog connections",
           "paragraphs": [
-            "The migration and integrations make up the outcome described in the profile. No sales or administration-time data was published to quantify the difference after the change."
+            "The new store was configured on Tray, which the professional profile says was selected to facilitate the integrations requested by the client. I also rebuilt the layout and connected the Facebook and Instagram catalogs. The local case record summarizes the purpose as bringing product catalog management closer to the social channels used by the business. This integration could support catalog publishing on those platforms, but the materials do not say whether inventory, prices, availability, orders, or messages were synchronized. “Connecting the catalogs” therefore remains the factual description of the work; I do not turn it into claims about automation or a sales flow that has not been documented."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Layout and SEO in the new store",
+          "paragraphs": [
+            "Layout and SEO are also part of the recorded contribution. The migration covered the new store setup, its visual presentation, and search optimization, alongside the social catalog connections. There is no list of pages that received SEO adjustments, nor of keywords, metadata, redirects, structured data, or usability tests. There is also no record of before-and-after performance measurements. Diego has confirmed that, across his web projects generally, he follows the work from server operations through publication and works on SEO and performance. That broad scope can help contextualize his role, but it does not prove a specific technique or improvement for this store."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "What the project record confirms",
+          "paragraphs": [
+            "A platform migration means moving from one management tool to another, but the available profile does not describe how data was transferred or whether product records, order history, or payment settings were imported. Likewise, the information about Facebook and Instagram catalogs does not confirm inventory synchronization or automatic publishing. For this case, I can state the documented technical destination—Tray replacing OpenCart—and the channels named in the records—Facebook and Instagram catalogs. The documentation also records layout and SEO work. This boundary avoids promising a particular automation or operational change without evidence, while making clear that the migration addressed a concrete difficulty with administration and integration."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "A documented outcome without metrics",
+          "paragraphs": [
+            "The outcome described in the profile is a move to a Tray-built store, with the aim of making administration and Facebook and Instagram integrations easier. The local case record likewise identifies the migration and connections as the outcome, but no sales, savings, traffic, administration-time, or error-reduction figures were published for after the change. The narrative therefore presents the objective and delivered scope without claiming a quantified gain. Measuring the difference would require comparing records from the old and new stores, defining which management tasks to evaluate, and gathering sales and catalog-publishing data. Without that evidence, the conclusion remains qualitative and limited to what the project record describes."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Current store and historical references",
+          "paragraphs": [
+            "The official Bazar São Judas Tadeu domain is active today, and the homepage shows categories such as stationery, office supplies, household goods, and cleaning products. The current page also has featured-product sections and shopping links, and its footer identifies Tray technology. The homepage HTML declares bazarsaojudastadeu.commercesuite.com.br as its canonical URL. These pages are useful for capturing the present-day store, but they do not prove what the version built in 2021 looked like. The Internet Archive lists domain captures from March and April 2021, close to the project period; historical replay did not load during this check, so it should be tested in a browser before use. Search also returns a similarly named charity bazaar elsewhere; this case should use only the Iperó store associated with the official domain."
           ]
         }
       ],
@@ -4819,12 +4986,14 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/bazar-sao-judas-tadeu.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://www.bazarsaojudastadeu.com.br/",
+      "project_link_label": "Current store"
     },
     "es-ES": {
       "title": "Bazar São Judas Tadeu",
       "kicker": "Tienda en línea · Comercio minorista · Agencia Web Innsite",
-      "lead": "Migración de la tienda en línea para simplificar su gestión e integrarla con los catálogos de productos en redes sociales.",
+      "lead": "Migración de OpenCart a Tray para simplificar la gestión y conectar la tienda con los catálogos de productos de Facebook e Instagram.",
       "visual_label": "Tienda en línea",
       "visual_title": "Bazar São Judas Tadeu",
       "visual_note": "Migración de la tienda en línea para simplificar su gestión e integrarla con los catálogos de productos en redes sociales.",
@@ -4846,23 +5015,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Migrar una tienda que ya estaba en funcionamiento",
           "paragraphs": [
-            "La tienda anterior, en OpenCart, dificultaba la administración y la integración con los catálogos de Facebook e Instagram."
+            "Entre febrero y marzo de 2021, trabajé en la migración de la tienda en línea de Bazar São Judas Tadeu. El registro del proyecto describe una empresa que ya vendía por internet, pero dependía de una tienda creada en OpenCart. La plataforma dificultaba la administración de la tienda y la integración con los catálogos de Facebook e Instagram. La necesidad era reorganizar la base de la tienda para facilitar la gestión y conectar el catálogo con los canales sociales que el cliente quería utilizar. Este caso explica el cambio dentro del alcance documentado: una migración de plataforma, junto con ajustes de diseño, SEO y conexiones de catálogo. Los materiales disponibles no ofrecen volumen de pedidos, ingresos ni una reducción del tiempo operativo."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "La dificultad que motivó el cambio",
           "paragraphs": [
-            "Configuré la tienda en Tray, reconstruí el diseño y conecté los catálogos de Facebook e Instagram. También trabajé el SEO. La configuración reunió la gestión del catálogo y su difusión en los canales sociales."
+            "El problema señalado no era la ausencia de ventas digitales, sino la dificultad para gestionar e integrar la estructura existente. Según el perfil del proyecto, la tienda anterior se había desarrollado en OpenCart y presentaba dificultades de administración y de integración con la plataforma de catálogos de Facebook e Instagram. Este contexto importa porque la nueva base debía responder a necesidades prácticas de la operación, no limitarse a un cambio visual. El registro no detalla qué tareas administrativas consumían más tiempo, cuántos productos había ni qué errores aparecían al publicar los catálogos. Por ello, el caso considera esas dificultades como el motivo documentado para la migración, sin añadir un diagnóstico que las fuentes no permiten confirmar."
           ]
         },
         {
           "id": "section-3",
-          "title": "Alcance y resultado esperado",
+          "title": "Tray y conexión con los catálogos sociales",
           "paragraphs": [
-            "La migración y las integraciones forman parte del resultado descrito en el perfil. No se publicaron datos de ventas ni de tiempo de gestión para cuantificar la diferencia tras el cambio."
+            "La nueva tienda se configuró en Tray, plataforma que, según el perfil profesional, se eligió para facilitar las integraciones solicitadas por el cliente. También reconstruí el diseño y conecté los catálogos de Facebook e Instagram. El registro local resume el propósito de la configuración como acercar la gestión del catálogo a los canales sociales utilizados por la empresa. Esta integración podía facilitar la publicación de productos en esas plataformas, pero los materiales no indican si se sincronizaban el inventario, los precios, la disponibilidad, los pedidos o los mensajes. Por eso, “conectar los catálogos” sigue siendo la descripción factual del trabajo; no la convierto en una afirmación sobre automatizaciones o un recorrido de compra que no esté documentado."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Diseño y SEO en la nueva tienda",
+          "paragraphs": [
+            "El diseño y el SEO también forman parte de la contribución registrada. La migración abarcó la configuración de la nueva tienda, su presentación visual y el trabajo de optimización para búsquedas, además de las conexiones con los catálogos sociales. No hay una lista de páginas con ajustes de SEO ni datos sobre palabras clave, metadatos, redirecciones, datos estructurados o pruebas de usabilidad. Tampoco consta que se midiera el rendimiento antes y después. Diego ha confirmado que, en sus proyectos web en general, acompaña el trabajo desde las operaciones del servidor hasta la publicación y trabaja el SEO y el rendimiento. Ese alcance amplio puede contextualizar su función, pero no demuestra una técnica o mejora concreta para esta tienda."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Qué confirma el registro del proyecto",
+          "paragraphs": [
+            "Una migración de plataforma supone pasar de una herramienta de gestión a otra, pero el perfil disponible no explica cómo se transfirieron los datos ni si se importaron fichas de productos, historial de pedidos o ajustes de pago. Del mismo modo, la información sobre los catálogos de Facebook e Instagram no confirma que hubiera sincronización de inventario o publicación automática. En este caso, puedo indicar el destino técnico documentado —Tray en lugar de OpenCart— y los canales mencionados en los registros —los catálogos de Facebook e Instagram—. La documentación también confirma el trabajo de diseño y SEO. Esta delimitación evita prometer una automatización o un cambio operativo sin pruebas, a la vez que deja claro que la migración respondió a una dificultad concreta de administración e integración."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Resultado descrito, sin métricas",
+          "paragraphs": [
+            "El resultado descrito en el perfil es el paso a una tienda en Tray, con el objetivo de facilitar la administración y las integraciones con Facebook e Instagram. El registro local del caso también identifica la migración y las conexiones como resultado, pero no se publicaron cifras de ventas, ahorro, tráfico, tiempo de gestión ni reducción de errores posteriores al cambio. Por eso, el relato presenta el objetivo y el alcance entregado sin afirmar una mejora cuantificada. Para medir la diferencia habría que comparar los registros de la tienda antigua y la nueva, definir qué tareas de gestión se evaluarían y reunir datos de ventas y publicación de los catálogos. Sin esa base, la conclusión se mantiene cualitativa y ajustada a lo que describe el registro del proyecto."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Tienda actual y referencias históricas",
+          "paragraphs": [
+            "El dominio oficial de Bazar São Judas Tadeu está activo hoy y la página de inicio presenta categorías como papelería, oficina, utilidades y limpieza. La página actual también incluye secciones de productos destacados y enlaces de compra, y el pie de página indica que utiliza la tecnología Tray. El HTML de la página inicial declara bazarsaojudastadeu.commercesuite.com.br como URL canónica. Estas páginas sirven para capturar la tienda actual, pero no demuestran cómo era la versión creada en 2021. Internet Archive registra capturas del dominio de marzo y abril de 2021, cerca del periodo del proyecto; la reproducción histórica no cargó durante esta comprobación, así que conviene probarla en el navegador antes de utilizarla. También aparecen en las búsquedas bazares benéficos con un nombre parecido, en otra localidad; este caso debe usar solo la tienda de Iperó asociada al dominio oficial."
           ]
         }
       ],
@@ -4872,7 +5069,9 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/bazar-sao-judas-tadeu.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://www.bazarsaojudastadeu.com.br/",
+      "project_link_label": "Tienda actual"
     }
   },
   "bebidas-conquistas": {
@@ -5586,21 +5785,27 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "A loja em OpenCart tinha limitações que dificultavam sua operação e evolução."
+            "Casa Bella aparece no registro como uma loja virtual de decoração desenvolvida no contexto da Innsite Agência Web. A loja anterior usava OpenCart e tinha limitações que, segundo o histórico do projeto, dificultavam a operação e a evolução. O material não especifica cada dificuldade; o ponto confirmado é a necessidade de reconstruir a loja em outra plataforma, com uma apresentação simples e visualmente atraente.",
+            "Uma loja virtual precisa equilibrar o que a pessoa vê com o trabalho necessário para manter a operação. A vitrine deve apresentar os produtos de forma clara, enquanto a plataforma precisa permitir que a loja siga funcionando e conectada aos canais usados para vender. Esse é o desafio que se pode ler no registro da Casa Bella: substituir uma base considerada limitada e reconstruir a experiência sem perder o apelo visual pretendido.",
+            "A descrição pública situa o projeto em fevereiro de 2021. Ela registra o segmento de decoração, o contexto da agência e a mudança de OpenCart para Tray, mas não apresenta métricas, detalhes sobre o catálogo ou uma URL atual confirmada para a loja. A narrativa, portanto, parte do escopo que está documentado: migração da plataforma, reconstrução do layout e configuração do catálogo do Facebook."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Migrei a loja de OpenCart para Tray, reconstruí o layout e configurei o catálogo do Facebook. A escolha respondia às limitações de administração da plataforma anterior e precisava manter a apresentação dos produtos simples e atraente. O perfil registra que a nova loja permitiu vender e integrar o catálogo a outros serviços necessários."
+            "O trabalho registrado reuniu três frentes: migrei a loja de OpenCart para Tray, reconstruí o layout e configurei o catálogo do Facebook. A mudança de plataforma respondia às limitações da loja anterior. O layout deveria ser simples e, ao mesmo tempo, chamar a atenção. O catálogo conectava a apresentação dos produtos a um canal externo mencionado no histórico. O registro não detalha como as tarefas foram divididas nem quanto tempo cada etapa levou.",
+            "A migração foi o eixo da mudança: a loja passou a operar na Tray, em vez de OpenCart. Para o projeto, a escolha estava ligada à necessidade de superar os limites da plataforma anterior e tornar a operação mais simples. Reconstruir uma loja em outro ambiente também exige preparar novamente sua apresentação nesse contexto. O material da Casa Bella, porém, não descreve a transferência de dados, os meios de pagamento, as regras de frete ou qualquer sistema adicional; por isso, esses pontos não fazem parte do escopo narrado aqui.",
+            "A reconstrução visual respondia a um objetivo explícito: apresentar os produtos de um jeito simples, mas marcante. Em um e-commerce, o layout organiza a vitrine e ajuda a pessoa a percorrer a oferta; no caso da Casa Bella, a evidência disponível confirma a intenção e a reconstrução, sem detalhar cores, páginas ou componentes específicos. A configuração do catálogo do Facebook completa as frentes registradas. O perfil associa esse catálogo aos serviços necessários para vender e atender entregas, mas não lista cada integração nem descreve suas regras técnicas."
           ]
         },
         {
           "id": "section-3",
           "title": "Resultado registrado",
           "paragraphs": [
-            "O resultado descrito foi uma loja pronta para vender e atender entregas, com o catálogo conectado aos canais necessários. O perfil não informa volume de pedidos nem compara custos entre plataformas, então o efeito registrado é operacional."
+            "O resultado descrito no perfil é uma loja nova pela qual a Casa Bella podia realizar vendas e atender entregas, com o catálogo do Facebook e outros serviços necessários. A fonte apresenta isso como uma condição operacional alcançada após a mudança de plataforma, a reconstrução do layout e a configuração do catálogo. É o resultado que o histórico permite afirmar, sem ampliar a entrega para funcionalidades que não foram registradas.",
+            "O material não informa faturamento, quantidade de pedidos, conversão, tráfego ou comparação de custos entre OpenCart e Tray. Também não permite atribuir crescimento de vendas ao novo layout nem afirmar ganhos mensurados de SEO, velocidade ou desempenho. Assim, o case distingue a loja preparada para operar de resultados comerciais que exigiriam dados adicionais. A ausência dessas métricas não apaga a entrega documentada; apenas define o limite do que pode ser dito sobre seu impacto.",
+            "A sequência do projeto é clara: havia uma loja em OpenCart descrita como limitada; a resposta foi migrá-la para Tray, renovar sua apresentação e preparar o catálogo do Facebook. Isso mostra como uma necessidade prática orientou uma entrega com escopo identificável, sem depender de promessas numéricas ou de uma cronologia mais detalhada do que a fonte oferece. O registro não informa por quanto tempo a loja permaneceu ativa nem qual é seu domínio atual. Uma captura histórica ou a confirmação do endereço pelo cliente permitiria apresentar a interface da época. A imagem atual do portfólio é uma ilustração editorial e não deve ser tratada como screenshot da loja."
           ]
         }
       ],
@@ -5643,23 +5848,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Context",
           "paragraphs": [
-            "The OpenCart store had limitations that made daily operations and future improvements difficult."
+            "Casa Bella is recorded as a home décor online store developed in the context of Innsite Web Agency. The previous store used OpenCart and, according to the project history, had limitations that made operation and future development difficult. The material does not specify each difficulty; what it confirms is the need to rebuild the store on another platform, with a simple and visually engaging presentation.",
+            "An online store must balance what shoppers see with the work needed to keep the operation running. The storefront should present products clearly, while the platform must allow the store to operate and connect with the channels used to sell. That is the challenge reflected in the Casa Bella record: replace a foundation considered limited and rebuild the experience without losing the intended visual appeal.",
+            "The public description dates the project to February 2021. It records the home décor area, the agency context, and the move from OpenCart to Tray, but gives no metrics, catalog details, or confirmed current URL for the store. This account therefore starts with the documented scope: platform migration, layout rebuild, and Facebook catalog configuration."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I migrated the store from OpenCart to Tray, rebuilt its layout, and configured the Facebook catalog. The change addressed management limits in the previous platform while keeping product presentation simple and appealing. The profile records that the new store enabled sales and catalog integration with other required services."
+            "The recorded work brought together three parts: I migrated the store from OpenCart to Tray, rebuilt the layout, and configured the Facebook catalog. The platform change addressed limits in the previous store. The layout needed to be simple while still drawing attention. The catalog connected product presentation to an external channel named in the history. The record does not explain how the work was divided or how much time each stage took.",
+            "The migration was the center of the change: the store moved to Tray instead of remaining on OpenCart. For this project, the choice was linked to the need to move beyond limitations in the previous platform and make operations simpler. Rebuilding a store in another environment also means preparing its presentation there again. The Casa Bella material does not describe data transfer, payment methods, shipping rules, or additional systems, so those points are not included in this account.",
+            "The visual rebuild answered an explicit goal: present products in a way that was simple but memorable. In e-commerce, layout organizes the storefront and helps shoppers browse the offer; for Casa Bella, the available evidence confirms the intention and the rebuild without identifying specific colors, pages, or components. Configuring the Facebook catalog completed the documented work. The profile connects that catalog with the services needed to sell and fulfill deliveries, but it does not list every integration or explain its technical rules."
           ]
         },
         {
           "id": "section-3",
           "title": "Recorded outcome",
           "paragraphs": [
-            "The recorded outcome was a store prepared to sell and fulfill deliveries, with its catalog connected to the required channels. The profile gives no order volume or platform cost comparison, so the documented effect is operational."
+            "The outcome described in the profile is a new store through which Casa Bella could make sales and fulfill deliveries, using the Facebook catalog and other required services. The source presents this as an operational condition reached after the platform change, layout rebuild, and catalog configuration. That is what the history supports, without expanding the delivery to features that were not recorded.",
+            "The material gives no revenue, order, conversion, traffic, or platform cost figures. It also does not support attributing sales growth to the new layout or claiming measured gains in SEO, speed, or performance. This case therefore distinguishes a store prepared to operate from commercial results that would require additional data. The missing metrics do not erase the documented delivery; they define the limit of what can be said about its impact.",
+            "The project sequence is clear: there was an OpenCart store described as limited; the response was to move it to Tray, renew its presentation, and prepare the Facebook catalog. This shows how a practical need guided a delivery with identifiable scope, without relying on numerical promises or a more detailed timeline than the source provides. The record does not say how long the store remained active or what its current domain is. A historical capture or client confirmation of the address would make it possible to show the interface from that period. The portfolio’s current image is an editorial illustration and should not be presented as a screenshot of the store."
           ]
         }
       ],
@@ -5696,23 +5907,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto",
           "paragraphs": [
-            "La tienda en OpenCart tenía limitaciones que dificultaban la operación y su evolución."
+            "Casa Bella figura en el registro como una tienda en línea de decoración desarrollada en el contexto de Innsite Agencia Web. La tienda anterior utilizaba OpenCart y, según el historial del proyecto, tenía limitaciones que dificultaban la operación y su evolución. El material no especifica cada dificultad; lo que confirma es la necesidad de reconstruir la tienda en otra plataforma, con una presentación sencilla y visualmente atractiva.",
+            "Una tienda en línea debe equilibrar lo que ve quien compra con el trabajo necesario para mantener la operación. El escaparate debe presentar los productos con claridad, mientras que la plataforma debe permitir que la tienda funcione y se conecte con los canales de venta. Ese es el reto que se desprende del registro de Casa Bella: sustituir una base considerada limitada y reconstruir la experiencia sin perder el atractivo visual buscado.",
+            "La descripción pública sitúa el proyecto en febrero de 2021. Registra el sector de decoración, el contexto de la agencia y el paso de OpenCart a Tray, pero no ofrece métricas, detalles del catálogo ni una URL actual confirmada de la tienda. Por eso, este relato parte del alcance documentado: migración de plataforma, reconstrucción del diseño y configuración del catálogo de Facebook."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Migré la tienda de OpenCart a Tray, reconstruí el diseño y configuré el catálogo de Facebook. El cambio respondió a límites de gestión de la plataforma anterior y debía mantener una presentación sencilla y atractiva de los productos. El perfil registra que la nueva tienda permitió vender e integrar el catálogo con otros servicios necesarios."
+            "El trabajo registrado reunió tres frentes: migré la tienda de OpenCart a Tray, reconstruí el diseño y configuré el catálogo de Facebook. El cambio de plataforma respondía a las limitaciones de la tienda anterior. El diseño debía ser sencillo y, a la vez, llamar la atención. El catálogo conectaba la presentación de los productos con un canal externo mencionado en el historial. El registro no explica cómo se repartió el trabajo ni cuánto tiempo llevó cada etapa.",
+            "La migración fue el eje del cambio: la tienda pasó a funcionar en Tray en lugar de OpenCart. En este proyecto, la elección estaba vinculada a la necesidad de superar las limitaciones de la plataforma anterior y facilitar la operación. Reconstruir una tienda en otro entorno también implica preparar de nuevo su presentación allí. El material de Casa Bella no describe la transferencia de datos, los medios de pago, las reglas de envío ni otros sistemas, así que esos puntos no se incluyen en este relato.",
+            "La reconstrucción visual respondía a un objetivo explícito: presentar los productos de forma sencilla, pero llamativa. En el comercio electrónico, el diseño organiza el escaparate y ayuda a recorrer la oferta; en Casa Bella, las evidencias disponibles confirman la intención y la reconstrucción, pero no identifican colores, páginas ni componentes concretos. La configuración del catálogo de Facebook completa el trabajo documentado. El perfil relaciona ese catálogo con los servicios necesarios para vender y atender entregas, pero no enumera cada integración ni explica sus reglas técnicas."
           ]
         },
         {
           "id": "section-3",
           "title": "Resultado registrado",
           "paragraphs": [
-            "El resultado registrado fue una tienda preparada para vender y realizar entregas, con el catálogo conectado a los canales necesarios. El perfil no informa el volumen de pedidos ni compara costes entre plataformas, así que el efecto documentado es operativo."
+            "El resultado descrito en el perfil es una nueva tienda con la que Casa Bella podía realizar ventas y atender entregas, utilizando el catálogo de Facebook y otros servicios necesarios. La fuente lo presenta como una condición operativa alcanzada después del cambio de plataforma, la reconstrucción del diseño y la configuración del catálogo. Eso es lo que permite afirmar el historial, sin ampliar la entrega con funcionalidades que no se registraron.",
+            "El material no informa de ingresos, cantidad de pedidos, conversión, tráfico ni comparación de costes entre OpenCart y Tray. Tampoco permite atribuir un aumento de ventas al nuevo diseño ni afirmar mejoras medidas de SEO, velocidad o rendimiento. Por eso, el caso distingue entre una tienda preparada para operar y resultados comerciales que requerirían datos adicionales. La falta de métricas no elimina la entrega documentada; define el límite de lo que se puede decir sobre su impacto.",
+            "La secuencia del proyecto está clara: había una tienda en OpenCart descrita como limitada; la respuesta fue migrarla a Tray, renovar su presentación y preparar el catálogo de Facebook. Esto muestra cómo una necesidad práctica orientó una entrega con un alcance identificable, sin depender de promesas numéricas ni de una cronología más detallada que la fuente. El registro no indica cuánto tiempo siguió activa la tienda ni cuál es su dominio actual. Una captura histórica o la confirmación de la dirección por parte del cliente permitirían mostrar la interfaz de aquella época. La imagen actual del portfolio es una ilustración editorial y no debe presentarse como una captura de la tienda."
           ]
         }
       ],
@@ -7303,28 +7520,35 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "O site usava tecnologias sem suporte e tinha um layout pouco responsivo e difícil de usar."
+            "Em fevereiro de 2021, trabalhei na atualização do site da Imobiliária Domingues, no contexto da Innsite Agência Web. A versão anterior utilizava tecnologias que já não tinham suporte e apresentava um layout pouco responsivo e difícil de usar. O registro profissional destaca especialmente a necessidade de melhorar o uso em dispositivos móveis.",
+            "A ficha do portfólio também apresenta a descoberta local como parte do objetivo do projeto. Esse ponto ajuda a entender a função do site: além de apresentar a imobiliária, sua presença digital precisava ser útil a pessoas que a encontrassem em buscas da região. Não há, porém, uma definição de bairros, imóveis prioritários ou palavras-chave que permita descrever uma estratégia local mais específica.",
+            "O caso documenta o problema como uma combinação de tecnologia antiga sem suporte e experiência móvel pouco prática. Não há informações sobre erros específicos, modelos de celular testados, navegação medida ou reclamações de usuários. Assim, relato a necessidade de modernizar a base e facilitar o uso em telas menores sem afirmar uma auditoria ou testes que não foram registrados."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Implementei em WordPress um tema pronto adaptado pelo designer para substituir tecnologias antigas sem suporte e melhorar o uso em celulares. A construção do site levou cerca de uma semana. O prazo curto veio da combinação entre uma base pronta e ajustes de layout, sem sacrificar a apresentação responsiva."
+            "Implementei o novo site em WordPress usando um tema pronto. O designer adaptou o layout, e minha contribuição foi desenvolver o site a partir dessa base. A escolha de um tema existente ajudou a acelerar o trabalho; o registro não informa o nome do tema nem lista extensões, componentes ou outros recursos usados na implementação.",
+            "O trabalho levou cerca de uma semana, incluindo as adaptações visuais do designer e o desenvolvimento do site. Esse prazo descreve o ciclo de construção documentado, não somente o tempo de programação. A combinação de uma base pronta com os ajustes visuais permitiu substituir a estrutura antiga e entregar o site dentro do período registrado, sem atribuir o resultado a automações ou ferramentas não mencionadas.",
+            "A descrição local do projeto inclui descoberta em buscas locais entre os objetivos. Na minha atuação geral em projetos web também entram SEO, desempenho e acompanhamento do ciclo do servidor até a publicação. Para este case, não há uma lista de alterações de SEO, palavras-chave, configurações de hospedagem ou medidas de desempenho. Por isso, menciono essas frentes sem inventar técnicas ou ganhos específicos."
           ]
         },
         {
           "id": "section-3",
           "title": "Resultado registrado",
           "paragraphs": [
-            "O projeto levou cerca de uma semana entre adaptações visuais e desenvolvimento."
+            "O resultado que as fontes sustentam é a substituição do site antigo por uma nova versão em WordPress, com layout adaptado pelo designer e foco em melhorar o uso em dispositivos móveis. O registro informa que a construção levou cerca de uma semana. Esses fatos descrevem o que foi desenvolvido e o prazo de entrega, sem afirmar um efeito comercial posterior.",
+            "Não há números de tráfego, conversões, contatos, imóveis anunciados, posições no Google ou comparação de desempenho entre as versões. Também não há avaliação quantitativa da experiência em celulares. Portanto, o case não transforma o objetivo de melhorar o uso móvel ou a descoberta local em uma promessa de mais visitas, leads ou vendas."
           ]
         },
         {
           "id": "section-4",
           "title": "Escopo e resultado esperado",
           "paragraphs": [
-            "O tema WordPress pronto foi escolhido para acelerar uma entrega que precisava corrigir problemas de suporte e uso em telas móveis. O trabalho terminou em cerca de uma semana, incluindo adaptação visual feita pelo designer e implementação. Esse prazo é o resultado documentado; não há comparação de conversão ou experiência antes e depois."
+            "A estrutura WordPress com tema pronto foi a solução documentada para substituir tecnologias sem suporte e acelerar a reconstrução. O layout recebeu adaptações do designer, e o trabalho de desenvolvimento foi feito por mim. Não atribuo ao projeto um tema específico, integrações imobiliárias, cadastro de imóveis, filtros, formulários ou recursos que as fontes não descrevem.",
+            "A agência Innsite aponta hoje o domínio dominguesadm.com.br ao divulgar um novo site da Domingues Imobiliária. Esse endereço está ativo, mas a publicação é posterior ao trabalho de 2021; uma captura dele representa a presença atual associada à marca, não prova que a interface seja a versão entregue naquele projeto. Não encontrei uma captura histórica verificável da versão de 2021.",
+            "Sobre as imagens, a ilustração editorial do portfólio não é uma captura do site. As páginas em dominguesadm.com.br podem ser capturadas hoje, mas a própria agência as apresenta como um novo site posterior. Se forem usadas, devem ser identificadas como presença atual da marca. Para representar a versão de fevereiro de 2021, seria preciso localizar uma captura daquela época ou obter uma imagem aprovada pelo cliente, sem tratar a versão atual como prova do design antigo."
           ]
         }
       ],
@@ -7369,28 +7593,35 @@
           "id": "section-1",
           "title": "Context and goal",
           "paragraphs": [
-            "The site relied on unsupported technologies and had a layout that was difficult to use on mobile devices."
+            "In February 2021, I worked on an update to the Imobiliária Domingues website in the context of Innsite Web Agency. The previous version relied on technologies that were no longer supported and had a layout that was not very responsive or easy to use. The project record highlights the need to improve use on mobile devices.",
+            "The portfolio entry also names local discovery as part of the project goal. This helps explain the website’s role: beyond introducing the real estate agency, its digital presence needed to be useful to people finding it through local searches. However, there is no definition of target neighborhoods, priority listings, or keywords that would support a more specific account of local search strategy.",
+            "The case documents a combination of unsupported legacy technology and an impractical mobile experience. There is no information about specific errors, tested phone models, measured navigation, or user complaints. I therefore describe the need to modernize the foundation and make smaller screens easier to use without claiming an audit or testing that was not recorded."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I implemented a ready-made WordPress theme adapted by the designer to replace unsupported legacy technology and improve mobile use. The site build took about one week. The short timeline came from combining an existing base with layout adjustments while preserving responsive presentation."
+            "I implemented the new site in WordPress using a ready-made theme. The designer adapted the layout, and my contribution was building the site on that foundation. Choosing an existing theme helped speed up the work; the record does not name the theme or list extensions, components, or other implementation features.",
+            "The work took about one week, including the designer’s visual adaptations and the website development. That timeline describes the documented build cycle, not just the time spent coding. Combining an existing base with visual adjustments made it possible to replace the old structure and deliver the site within the recorded period, without attributing the outcome to unmentioned automation or tools.",
+            "The local project description includes discovery in local searches among the goals. My general work on web projects also includes SEO, performance, and following the cycle from the server through publication. For this case, there is no list of SEO changes, keywords, hosting configuration, or performance measurements. I therefore mention these areas without inventing specific techniques or gains."
           ]
         },
         {
           "id": "section-3",
           "title": "Recorded outcome",
           "paragraphs": [
-            "The recorded work took about one week across visual adaptation and development."
+            "The outcome supported by the sources is the replacement of the old website with a new WordPress version, with a layout adapted by the designer and an emphasis on improving mobile use. The record says the build took about one week. These facts describe what was developed and the delivery timeline without claiming a later commercial effect.",
+            "There are no figures for traffic, conversions, inquiries, listed properties, Google rankings, or a before-and-after performance comparison. There is also no quantitative assessment of the mobile experience. The case therefore does not turn the goals of better mobile use or local discovery into a promise of more visits, leads, or sales."
           ]
         },
         {
           "id": "section-4",
           "title": "Scope and intended outcome",
           "paragraphs": [
-            "A ready-made WordPress theme was chosen to speed up delivery while addressing support and mobile usability problems. The work took about a week, including the designer’s visual adaptations and implementation. That timeline is the documented outcome; no before-and-after conversion or usability comparison is available."
+            "The documented solution was a WordPress site using a ready-made theme to replace unsupported technology and speed up the rebuild. The designer adapted the layout, and I handled the development. I do not assign a specific theme, real estate integrations, property listings, filters, forms, or features that the sources do not describe.",
+            "Innsite currently points to dominguesadm.com.br when announcing a new website for Domingues Imobiliária. That address is active, but the announcement is later than the 2021 work; a capture of it represents the brand’s current associated presence and does not prove it is the interface delivered in that project. I could not find a verifiable historical capture of the 2021 version.",
+            "For visuals, the portfolio’s editorial illustration is not a website screenshot. Pages on dominguesadm.com.br can be captured today, but the agency presents that site as a newer project. If used, those images should be identified as the brand’s current presence. To represent the February 2021 version, an image from that period or a client-approved capture would be needed; the current site should not stand in as proof of the older design."
           ]
         }
       ],
@@ -7429,28 +7660,35 @@
           "id": "section-1",
           "title": "Contexto y objetivo",
           "paragraphs": [
-            "El sitio utilizaba tecnologías sin soporte y tenía un diseño poco adaptable y difícil de usar."
+            "En febrero de 2021, trabajé en la actualización del sitio de Imobiliária Domingues, en el contexto de la Agencia Web Innsite. La versión anterior utilizaba tecnologías que ya no tenían soporte y presentaba un diseño poco adaptable y difícil de usar. El registro del proyecto destaca especialmente la necesidad de mejorar el uso en dispositivos móviles.",
+            "La ficha del portafolio también incluye la búsqueda local entre los objetivos del proyecto. Esto ayuda a entender la función del sitio: además de presentar la inmobiliaria, su presencia digital debía ser útil para quienes la encontraran mediante búsquedas de la zona. Sin embargo, no hay una definición de barrios, propiedades prioritarias o palabras clave que permita describir una estrategia local más concreta.",
+            "El caso documenta una combinación de tecnología antigua sin soporte y una experiencia móvil poco práctica. No hay información sobre errores específicos, modelos de teléfono probados, navegación medida ni quejas de usuarios. Por eso, describo la necesidad de modernizar la base y facilitar el uso en pantallas pequeñas sin afirmar una auditoría o pruebas que no se registraron."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Implementé un tema WordPress ya preparado y adaptado por el diseñador para sustituir tecnologías antiguas sin soporte y mejorar el uso en móviles. La construcción del sitio llevó cerca de una semana. El plazo breve combinó una base existente con ajustes de diseño, manteniendo una presentación adaptable."
+            "Implementé el nuevo sitio en WordPress con un tema ya preparado. El diseñador adaptó el diseño, y mi contribución fue desarrollar el sitio a partir de esa base. La elección de un tema existente ayudó a agilizar el trabajo; el registro no indica el nombre del tema ni enumera extensiones, componentes u otras funciones de la implementación.",
+            "El trabajo duró cerca de una semana, incluidas las adaptaciones visuales del diseñador y el desarrollo del sitio. Ese plazo describe el ciclo de construcción documentado, no solo el tiempo de programación. La combinación de una base existente con ajustes visuales permitió sustituir la estructura antigua y entregar el sitio en el periodo registrado, sin atribuir el resultado a automatizaciones o herramientas no mencionadas.",
+            "La descripción local del proyecto incluye la búsqueda local entre sus objetivos. Mi trabajo general en proyectos web también incluye SEO, rendimiento y seguimiento del ciclo desde el servidor hasta la publicación. Para este caso, no hay una lista de cambios de SEO, palabras clave, configuración del alojamiento ni mediciones de rendimiento. Por eso, menciono estas áreas sin inventar técnicas o mejoras concretas."
           ]
         },
         {
           "id": "section-3",
           "title": "Resultado registrado",
           "paragraphs": [
-            "El trabajo tomó cerca de una semana entre los ajustes visuales y el desarrollo."
+            "El resultado respaldado por las fuentes es la sustitución del sitio antiguo por una nueva versión en WordPress, con un diseño adaptado por el diseñador y el objetivo de mejorar el uso en móviles. El registro indica que la construcción duró cerca de una semana. Estos datos describen lo desarrollado y el plazo de entrega, sin afirmar un efecto comercial posterior.",
+            "No hay cifras de tráfico, conversiones, consultas, inmuebles publicados, posiciones en Google ni comparación de rendimiento antes y después. Tampoco hay una evaluación cuantitativa de la experiencia móvil. Por eso, el caso no convierte los objetivos de mejorar el uso en móviles o la búsqueda local en una promesa de más visitas, contactos o ventas."
           ]
         },
         {
           "id": "section-4",
           "title": "Alcance y resultado esperado",
           "paragraphs": [
-            "Se eligió un tema WordPress ya preparado para acelerar la entrega y corregir problemas de soporte y uso en móviles. El trabajo tomó cerca de una semana, incluidas las adaptaciones visuales del diseñador y la implementación. Ese plazo es el resultado documentado; no hay una comparación de conversiones o usabilidad antes y después."
+            "La solución documentada fue un sitio WordPress con un tema ya preparado para sustituir tecnología sin soporte y acelerar la reconstrucción. El diseñador adaptó el diseño y yo realicé el desarrollo. No atribuyo al proyecto un tema concreto, integraciones inmobiliarias, anuncios de propiedades, filtros, formularios ni funciones que las fuentes no describen.",
+            "Innsite apunta hoy a dominguesadm.com.br al anunciar un nuevo sitio de Domingues Imobiliária. La dirección está activa, pero el anuncio es posterior al trabajo de 2021; una captura de esa web representa la presencia actual asociada a la marca y no demuestra que sea la interfaz entregada en aquel proyecto. No encontré una captura histórica verificable de la versión de 2021.",
+            "Sobre las imágenes, la ilustración editorial del portafolio no es una captura del sitio. Hoy se pueden capturar páginas de dominguesadm.com.br, pero la propia agencia presenta ese sitio como un proyecto posterior. Si se utilizan, deben identificarse como la presencia actual de la marca. Para representar la versión de febrero de 2021, habría que localizar una captura de aquel periodo u obtener una imagen aprobada por el cliente, sin presentar el sitio actual como prueba del diseño antiguo."
           ]
         }
       ],
@@ -8462,7 +8700,7 @@
       "title": "MB Transportes",
       "kicker": "Site institucional · Logística · Innsite Agência Web",
       "lead": "Site responsivo para apresentar os serviços e facilitar a descoberta da transportadora na região.",
-      "project_link_label": "Visitar o site do projeto",
+      "project_link_label": "Site atual da empresa",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -8485,23 +8723,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e objetivo",
           "paragraphs": [
-            "A empresa precisava de um site mais atual, adaptado a telas móveis e com melhor presença nas buscas locais."
+            "Em fevereiro de 2021, a MB Transportes precisava de um site mais atual, adaptado a telas móveis e com melhor capacidade de ser encontrada no Google. O desafio registrado combina apresentação institucional com descoberta local: além de expor a empresa e seus serviços, o site deveria facilitar que potenciais clientes da região atendida chegassem até a transportadora pelas buscas. O perfil profissional descreve esse trabalho como uma entrega específica naquele mês; o relato não informa em detalhe como era a versão anterior nem quais limitações técnicas ela apresentava.",
+            "Essa necessidade orientou a construção sem exigir que o case invente um retrato do site antigo. O ponto comprovado é o objetivo de tornar a presença online mais atual e adequada a dispositivos móveis, junto à intenção de melhorar a visibilidade nas pesquisas locais. Isso ajuda a explicar por que a solução precisava cuidar ao mesmo tempo de apresentação e localização: um visitante deveria encontrar informações sobre a transportadora e reconhecer os serviços e áreas atendidas. Não estão documentados objetivos numéricos, cidades específicas, perfis de clientes ou metas de conversão."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Construção do site",
           "paragraphs": [
-            "Com WordPress e o tema Astra, construí uma versão responsiva e trabalhei o SEO página a página. Defini palavras-chave com Semrush e Ubersuggest, em diálogo com quem cuidava das campanhas de Google Ads. A estrutura deu destaque aos serviços e às áreas de atendimento, preparando o site para buscas locais."
+            "Construí a nova versão em WordPress, baseada no tema Astra. O perfil profissional registra que essa escolha acelerou a construção tanto para a pessoa responsável pelo layout quanto para mim, que desenvolvi o site. Essa informação é parte concreta da decisão de implementação: o projeto precisava avançar com um caminho de construção compatível com o prazo, mantendo o foco na atualização da presença institucional e na adaptação a telas móveis.",
+            "O registro também diz que a estrutura destacou os serviços e as áreas de atendimento. Esse direcionamento conecta o conteúdo ao problema local: a empresa precisava apresentar o que fazia e deixar mais claro onde atendia. O case não especifica a quantidade de páginas, a ordem dos elementos, os nomes dos menus, os formulários, as integrações ou as decisões visuais. Assim, é possível relatar o uso de WordPress e Astra, a adaptação responsiva e a ênfase nos serviços e nas regiões sem atribuir à entrega recursos que não estão documentados."
           ]
         },
         {
           "id": "section-3",
+          "title": "SEO local e pesquisa de palavras-chave",
+          "paragraphs": [
+            "O trabalho de SEO foi realizado página a página. Para definir palavras-chave, usei Semrush e Ubersuggest e trabalhei em diálogo com a pessoa responsável pelas campanhas de Google Ads. Essa colaboração está registrada como uma forma de alinhar a pesquisa de termos com a divulgação paga da empresa; ela não significa, por si só, que a mesma estratégia, orçamento ou conjunto de palavras tenha sido usado nos anúncios. O perfil associa essas atividades ao objetivo de melhorar a possibilidade de encontrar a MB Transportes na região atendida.",
+            "A ênfase em buscas locais fazia parte da finalidade do site, mas os registros não identificam termos de pesquisa específicos, páginas que receberam cada termo, títulos, metadados, conteúdo otimizado ou configurações técnicas. Não há evidência de instalação de ferramentas analíticas, pixels de anúncios, criação de campanhas ou acompanhamento de conversões nesse projeto. Por isso, a descrição mantém o nível comprovado: pesquisa de palavras-chave com duas ferramentas, SEO em cada página e colaboração com quem cuidava de Google Ads, com atenção à localização do público."
+          ]
+        },
+        {
+          "id": "section-4",
           "title": "Resultado registrado",
           "paragraphs": [
-            "O perfil relata que a empresa passou a ser encontrada com mais facilidade na região atendida. Não publica posições, período de comparação ou volume de visitas para quantificar esse resultado."
+            "O resultado relatado no perfil é que a empresa passou a ser encontrada com mais facilidade pelo Google na região atendida, em função do trabalho de SEO realizado nas páginas. Essa observação fecha a relação entre objetivo e entrega: a estrutura apresentou serviços e áreas atendidas, e o trabalho de busca foi planejado para apoiar a descoberta regional. O dado disponível é qualitativo e deve permanecer descrito como tal, sem transformar a avaliação do perfil em uma medida de desempenho.",
+            "Não há posições no Google, termos acompanhados, período de comparação, volume de impressões, cliques, acessos ou solicitações de cotação atribuíveis ao projeto. Também não há uma linha de base que permita calcular quanto a visibilidade mudou. O case não afirma aumento de vendas, contatos, tráfego ou receita, nem atribui a mudança a campanhas de anúncios. Ao preservar o resultado nos termos documentados e explicitar o que não foi medido, o texto reconhece a contribuição sem prometer um efeito quantitativo que a fonte não apresenta."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Capturas atuais e evidência histórica",
+          "paragraphs": [
+            "O endereço mbtransportes.com.br é indicado como site pela página institucional da própria MB Transportes no LinkedIn e está acessível atualmente. A página pública de hoje mostra serviços, informações institucionais e contato, mas seu rodapé registra direitos autorais de 2026 e credita a Agência Kombi. Esses sinais indicam que a versão visível hoje não deve ser tratada automaticamente como a entrega de fevereiro de 2021, construída em WordPress com Astra para a Innsite. A relação entre o domínio atual e o endereço usado naquela entrega não está documentada no case local.",
+            "É possível capturar a página inicial, a seção “Quem somos”, uma página de serviço e a página de cotação do site atual para mostrar a presença digital contemporânea da empresa. As legendas devem dizer que são telas atuais, sem apresentá-las como reproduções do layout do projeto de 2021. Para documentar aquela versão, ainda faltam capturas de arquivo, arquivos de design ou uma confirmação de Diego sobre o endereço histórico. O registro também não oferece imagens reais da entrega: o visual associado ao case no repositório está descrito como ilustração editorial."
           ]
         }
       ],
@@ -8517,7 +8774,8 @@
         "url": "/projetos/placas-autos/"
       },
       "image": "/assets/images/cases/mb-transportes.jpg",
-      "image_alt": "Ilustração editorial do contexto de MB Transportes."
+      "image_alt": "Ilustração editorial do contexto de MB Transportes.",
+      "project_url": "https://mbtransportes.com.br/"
     },
     "en-US": {
       "title": "MB Transportes",
@@ -8546,21 +8804,40 @@
           "id": "section-1",
           "title": "Context and goal",
           "paragraphs": [
-            "The company needed a more current website, adapted to mobile screens and easier to find through local search."
+            "In February 2021, MB Transportes needed a more current website, adapted for mobile screens, and better able to be found on Google. The recorded challenge combines an institutional presentation with local discovery: alongside introducing the company and its services, the site needed to help prospective customers in the service area find the carrier through search. The professional profile describes this as a project delivered that month; it does not detail the previous version or the technical limitations it had.",
+            "That need shaped the build without requiring the case to invent a picture of the old website. What is confirmed is the goal of making the online presence more current and suitable for mobile devices, together with the intention of improving visibility in local searches. This explains why the solution had to address presentation and location at the same time: visitors needed to find information about the carrier and understand its services and service areas. The record does not specify numerical targets, particular cities, customer profiles, or conversion goals."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "Building the website",
           "paragraphs": [
-            "Using WordPress and the Astra theme, I built a responsive site and worked on SEO page by page. I selected keywords with Semrush and Ubersuggest, in coordination with the person managing Google Ads campaigns. The structure highlighted services and service areas, preparing the site for local searches."
+            "I built the new version in WordPress, based on the Astra theme. The professional profile records that this choice accelerated construction for both the person responsible for the layout and me as the developer. This is a concrete implementation decision: the project needed a workable path to build the site while keeping attention on updating the company’s institutional presence and adapting it to mobile screens.",
+            "The record also says the structure highlighted services and service areas. That direction connected the content to the local problem: the company needed to present what it did and make clear where it served customers. The case does not specify the number of pages, the order of elements, menu labels, forms, integrations, or visual decisions. It can therefore describe WordPress and Astra, responsive adaptation, and the emphasis on services and service areas without assigning features to the delivery that have not been documented."
           ]
         },
         {
           "id": "section-3",
+          "title": "Local SEO and keyword research",
+          "paragraphs": [
+            "SEO work was carried out page by page. I used Semrush and Ubersuggest to define keywords and coordinated with the person responsible for Google Ads campaigns. The record describes this collaboration as a way to align keyword research with the company’s paid outreach; it does not mean the same strategy, budget, or keyword set was used in the ads. The profile connects these activities to the goal of making MB Transportes easier to find in its service area.",
+            "Local search was part of the website’s purpose, but the records do not identify specific search terms, which page received each term, titles, metadata, optimized copy, or technical settings. There is no evidence of analytics tools, advertising pixels, campaign creation, or conversion tracking for this project. The account therefore stays at the confirmed level: keyword research with two named tools, SEO on each page, and coordination with the person managing Google Ads, with attention to the target location."
+          ]
+        },
+        {
+          "id": "section-4",
           "title": "Recorded outcome",
           "paragraphs": [
-            "The profile reports that the company became easier to find in its service area. It does not publish rankings, a comparison period, or visit volume to quantify the outcome."
+            "The outcome reported in the profile is that Google made the company easier to find in its service area because of the SEO work carried out across the website’s pages. This connects the objective to the delivery: the structure presented services and service areas, while the search work was intended to support regional discovery. The available result is qualitative and should remain described as such, without turning a statement in the profile into a performance measurement.",
+            "The record provides no Google rankings, tracked terms, comparison period, impressions, clicks, visits, or quote requests attributable to the project. There is also no baseline from which to calculate how much visibility changed. The case does not claim an increase in sales, inquiries, traffic, or revenue, and it does not attribute the change to advertising campaigns. Preserving the result in the documented terms and stating what was not measured recognizes the contribution without promising a quantitative effect the source does not show."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Current captures and historical evidence",
+          "paragraphs": [
+            "The MB Transportes LinkedIn company page identifies mbtransportes.com.br as its website, and the domain is accessible today. The current public website presents services, company information, and contact details, but its footer carries a 2026 copyright and credits Agência Kombi. These clues mean the visible version should not automatically be treated as the February 2021 delivery, which was built in WordPress with Astra for Innsite. The local case record does not document the relationship between the current domain and the address used for that delivery.",
+            "The current homepage, the “Quem somos” page, a service page, and the quote page can be captured to show the company’s present-day digital presence. Their captions should identify them as current screens, not reproductions of the 2021 project layout. To document that version, archived captures, design files, or confirmation from Diego about the historical address are still missing. The case image in the repository is also identified as an editorial illustration, not an actual screenshot of the delivered site."
           ]
         }
       ],
@@ -8570,7 +8847,9 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/mb-transportes.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://mbtransportes.com.br/",
+      "project_link_label": "Current company website"
     },
     "es-ES": {
       "title": "MB Transportes",
@@ -8599,21 +8878,40 @@
           "id": "section-1",
           "title": "Contexto y objetivo",
           "paragraphs": [
-            "La empresa necesitaba un sitio más actual, adaptado a móviles y más fácil de encontrar en búsquedas locales."
+            "En febrero de 2021, MB Transportes necesitaba un sitio más actual, adaptado a pantallas móviles y con más posibilidades de aparecer en Google. El reto documentado combinaba presentación institucional y descubrimiento local: además de presentar la empresa y sus servicios, el sitio debía ayudar a que posibles clientes de la zona atendida encontraran la transportista mediante búsquedas. El perfil profesional describe un trabajo realizado ese mes, pero no detalla la versión anterior ni sus limitaciones técnicas.",
+            "Esa necesidad orientó el desarrollo sin exigir que el caso invente cómo era el sitio antiguo. Lo confirmado es el objetivo de actualizar la presencia en línea y adaptarla a dispositivos móviles, junto con la intención de mejorar la visibilidad en búsquedas locales. Esto explica por qué la solución debía atender a la vez la presentación y la ubicación: los visitantes necesitaban encontrar información sobre la transportista y entender sus servicios y zonas de atención. El registro no especifica objetivos numéricos, ciudades concretas, perfiles de clientes ni metas de conversión."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Construcción del sitio",
           "paragraphs": [
-            "Con WordPress y el tema Astra, construí una versión adaptable y trabajé el SEO página por página. Definí palabras clave con Semrush y Ubersuggest, en coordinación con quien gestionaba las campañas de Google Ads. La estructura destacó los servicios y las zonas atendidas para las búsquedas locales."
+            "Construí la nueva versión en WordPress, basada en el tema Astra. El perfil profesional indica que esa elección aceleró la construcción tanto para la persona responsable del diseño como para mí, que desarrollé el sitio. Esta es una decisión concreta de implementación: el proyecto necesitaba un camino viable para construir el sitio y mantener el foco en actualizar la presencia institucional de la empresa y adaptarla a pantallas móviles.",
+            "El registro también indica que la estructura destacó los servicios y las zonas de atención. Esa orientación conectaba el contenido con el problema local: la empresa necesitaba presentar lo que hacía y dejar claro dónde atendía. El caso no especifica la cantidad de páginas, el orden de los elementos, los nombres de los menús, formularios, integraciones ni decisiones visuales. Por tanto, puede describir WordPress y Astra, la adaptación a pantallas móviles y el énfasis en los servicios y las zonas atendidas, sin atribuir a la entrega funciones que no están documentadas."
           ]
         },
         {
           "id": "section-3",
+          "title": "SEO local e investigación de palabras clave",
+          "paragraphs": [
+            "El trabajo de SEO se realizó página por página. Utilicé Semrush y Ubersuggest para definir palabras clave y coordiné el trabajo con la persona responsable de las campañas de Google Ads. El registro describe esta colaboración como una forma de alinear la investigación de términos con la difusión pagada de la empresa; no significa que se usaran en los anuncios la misma estrategia, el mismo presupuesto o el mismo conjunto de palabras. El perfil vincula estas actividades con el objetivo de facilitar que Google encontrara a MB Transportes en su zona de atención.",
+            "Las búsquedas locales formaban parte del propósito del sitio, pero los registros no identifican términos concretos, la página asignada a cada término, títulos, metadatos, textos optimizados ni ajustes técnicos. No hay pruebas de herramientas analíticas, píxeles publicitarios, creación de campañas o seguimiento de conversiones en este proyecto. El relato se mantiene, por tanto, en el nivel confirmado: investigación de palabras clave con dos herramientas, SEO en cada página y coordinación con quien gestionaba Google Ads, prestando atención a la ubicación del público."
+          ]
+        },
+        {
+          "id": "section-4",
           "title": "Resultado registrado",
           "paragraphs": [
-            "El perfil indica que la empresa pasó a encontrarse con mayor facilidad en la región atendida. No publica posiciones, período de comparación ni volumen de visitas para cuantificar el resultado."
+            "El resultado que recoge el perfil es que la empresa pasó a ser más fácil de encontrar en Google dentro de su zona de atención gracias al trabajo de SEO realizado en las páginas del sitio. Esto conecta el objetivo con la entrega: la estructura presentaba los servicios y las zonas atendidas, mientras que el trabajo de búsqueda pretendía apoyar el descubrimiento regional. El resultado disponible es cualitativo y debe seguir expresándose como tal, sin convertir una afirmación del perfil en una medición del rendimiento.",
+            "El registro no proporciona posiciones en Google, términos seguidos, período de comparación, impresiones, clics, visitas ni solicitudes de cotización atribuibles al proyecto. Tampoco hay una línea de base que permita calcular cuánto cambió la visibilidad. El caso no afirma aumentos en ventas, consultas, tráfico o ingresos, ni atribuye el cambio a campañas publicitarias. Mantener el resultado en los términos documentados y aclarar qué no se midió reconoce la contribución sin prometer un efecto cuantitativo que la fuente no muestra."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Capturas actuales y evidencia histórica",
+          "paragraphs": [
+            "La página institucional de MB Transportes en LinkedIn identifica mbtransportes.com.br como su sitio, y el dominio está accesible actualmente. El sitio público de hoy presenta servicios, información de la empresa y contacto, pero su pie de página indica derechos de autor de 2026 y acredita a Agência Kombi. Estas señales indican que la versión visible no debe tratarse automáticamente como la entrega de febrero de 2021, construida en WordPress con Astra para Innsite. El registro local no documenta la relación entre el dominio actual y la dirección utilizada para aquella entrega.",
+            "Se pueden capturar la página de inicio actual, “Quem somos”, una página de servicios y la página de cotización para mostrar la presencia digital contemporánea de la empresa. Los pies de foto deben identificarlas como pantallas actuales, no como reproducciones del diseño del proyecto de 2021. Para documentar aquella versión faltan capturas archivadas, archivos de diseño o la confirmación de Diego sobre la dirección histórica. La imagen del case en el repositorio también está identificada como ilustración editorial, no como captura real del sitio entregado."
           ]
         }
       ],
@@ -8623,7 +8921,9 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/mb-transportes.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://mbtransportes.com.br/",
+      "project_link_label": "Sitio actual de la empresa"
     }
   },
   "militao-engenharia": {
@@ -10502,23 +10802,28 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e público do projeto",
           "paragraphs": [
-            "A profissional precisava divulgar seus serviços em buscas e publicar conteúdo em um blog, com foco na região de Sorocaba."
+            "O projeto de Simone Silva foi registrado em março de 2021. Ela precisava de um site para divulgar seus serviços por meio de campanhas no Google e publicar conteúdo textual em um blog. A área atendida era Sorocaba, então o trabalho reunia duas necessidades: apresentar os serviços da profissional e dar suporte à descoberta local nos mecanismos de busca. O registro não descreve uma campanha ampla de marca nem uma plataforma de treino; o foco documentado é uma presença digital para serviços de personal training, com páginas de serviço e um espaço de publicação.",
+            "A página de case publicada pela Innsite descreve Simone como personal trainer especializada em exercícios físicos para pessoas com patologias. Também afirma que o site foi direcionado a esse assunto, com seções voltadas a explicar características das pessoas que poderiam procurar esse tipo de atendimento. Essa especificidade muda a forma de ler o projeto: não era apenas um perfil genérico de treinadora, mas uma apresentação que precisava explicar a especialidade da profissional e apoiar quem buscava um serviço local. O escopo local também confirma a região de Sorocaba como a área atendida.",
+            "A versão arquivada da página de projeto da Innsite tem título “Simone Personal Trainer” e foi publicada em 28 de abril de 2021, com atualização indicada em 19 de maio. A imagem de capa do site mostra uma navegação com itens como Home, Sobre, Serviços, Cálculo IMC, Blog e Contato; outras imagens de projeto exibem categorias de atendimento, uma apresentação da profissional e um formulário para solicitar avaliação. Esses elementos são evidências visuais do material publicado pela agência. A captura de portfólio comprova o que estava exposto naquela versão, mas não permite afirmar que cada item tenha sido produzido por mim ou que a interface tenha permanecido inalterada depois."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Desenvolvi o site e organizei serviços e artigos do blog para apoiar anúncios no Google e a descoberta local em Sorocaba, região atendida pela profissional. O SEO foi planejado com esse recorte geográfico. Como o perfil não separa visitas orgânicas, mídia paga e contatos, não atribuo o resultado a um canal específico."
+            "Minha contribuição registrada foi desenvolver o site e organizar os serviços e artigos do blog. A estrutura precisava atender tanto quem buscava uma personal trainer em Sorocaba quanto quem chegava por um artigo. Páginas de serviço e conteúdo editorial cumprem papéis diferentes: uma explica a oferta profissional; o blog permite publicar textos. A navegação visível nas imagens do projeto mantém essas entradas identificáveis, com serviços e blog no menu. Assim, a arquitetura conectava apresentação do trabalho e conteúdo sem tratar os dois como a mesma coisa.",
+            "O SEO foi planejado para a região de Sorocaba e para apoiar campanhas de Google Ads, conforme o registro de projeto do Diego. Isso significa que o recorte geográfico fazia parte do objetivo, pois o serviço era oferecido nessa região. Não há uma lista documentada de palavras-chave, localidades adicionais, páginas específicas otimizadas ou procedimentos técnicos usados. Por isso, descrevo a intenção e o resultado relatado sem atribuir ao projeto técnicas de SEO que não estejam registradas. Também não afirmo que fui responsável por criar os artigos: a evidência local confirma sua organização no blog, não a autoria editorial.",
+            "Nos projetos web, meu escopo geral pode acompanhar o trabalho desde as operações de servidor até a publicação, com atenção a SEO e desempenho. Neste case, os detalhes confirmados são o desenvolvimento do site, a organização de serviços e artigos e o planejamento de SEO para a região. A tecnologia não está documentada no registro técnico. Não especifico CMS, linguagem, hospedagem, integrações, ferramenta de análise ou configuração de servidor, nem atribuo a mim a operação de campanhas, pois essas tarefas não estão descritas como parte da minha contribuição."
           ]
         },
         {
           "id": "section-3",
-          "title": "Escopo e resultado esperado",
+          "title": "Resultado e limites do registro",
           "paragraphs": [
-            "A arquitetura combinava páginas de serviço e blog para atender intenções diferentes: quem procurava uma personal trainer em Sorocaba e quem chegava por conteúdo. A estrutura também podia receber campanhas de Google Ads. O registro não separa visitas orgânicas de pagas nem mede solicitações, então o resultado descrito é a preparação desses canais."
+            "A página de portfólio da Innsite relata que, com o SEO otimizado, o custo por clique ficou em torno de R$ 0,30 na campanha de pesquisa e que o site subiu progressivamente nas pesquisas do Google. Esse é o único indicador quantitativo localizado e deve ser apresentado como informação publicada pela agência, sem extrapolar para retorno financeiro, volume de leads ou número de clientes. A página não informa período de medição, orçamento da campanha, quantidade de cliques ou método de comparação. O perfil do Diego descreve o SEO como pensado para facilitar campanhas de Google Ads e melhorar a classificação local em Sorocaba.",
+            "O registro do projeto não fornece volume de visitas, solicitações recebidas, conversões ou resultados separados por tráfego orgânico e pago. Portanto, o resultado que se pode contar é a estrutura criada para combinar apresentação de serviços, blog e visibilidade local, acompanhada do resultado de SEO e CPC publicado pela agência com contexto limitado. O endereço atual do site da cliente não foi confirmado. A rota antiga do case no site da Innsite hoje redireciona para a página seletora da agência, embora as imagens da interface de 2021 ainda estejam disponíveis no servidor da Innsite. Esse material oferece referências visuais para o case sem confundir a captura histórica com uma versão atual."
           ]
         }
       ],
@@ -10561,23 +10866,28 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Project context and audience",
           "paragraphs": [
-            "The professional needed to promote her services in search and publish blog content, focusing on Sorocaba."
+            "Simone Silva’s project is recorded as taking place in March 2021. She needed a website to promote her services through Google campaigns and publish written content in a blog. Her service area was Sorocaba, so the work addressed two needs: present her services and support local discovery in search. The record does not describe a broad brand campaign or a training platform; its documented focus is a digital presence for personal-training services, with service information and a place to publish articles.",
+            "Innsite’s project page describes Simone as a personal trainer specializing in physical exercise for people with health conditions. It also says the site was focused on that subject, with sections explaining the characteristics of people who might seek this kind of support. That specificity changes how the project reads: it was not just a generic trainer profile, but a presentation that needed to explain the professional’s specialty and support people looking for a local service. The local case record also confirms Sorocaba as the area served.",
+            "The archived Innsite project page is titled “Simone Personal Trainer,” was published on April 28, 2021, and shows an indicated update date of May 19. The site cover image shows navigation items such as Home, About, Services, BMI Calculation, Blog, and Contact; other project images show service categories, an introduction to the trainer, and a form to request an assessment. These are visual records of material published by the agency. The portfolio capture confirms what was displayed in that version, but does not establish that I created every item or that the interface remained unchanged afterward."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I built the site and organized service information and blog articles to support Google Ads and local discovery in Sorocaba, the professional’s service area. SEO was planned around that geographic focus. Since the profile does not separate organic visits, paid media, and inquiries, I do not attribute outcomes to a specific channel."
+            "My documented contribution was to build the website and organize its services and blog articles. The structure needed to serve both people searching for a personal trainer in Sorocaba and readers arriving through an article. Service pages and editorial content have different roles: one explains the professional offer, while the blog provides a place to publish text. The project images show these entry points in the navigation, with services and the blog listed separately. The architecture therefore connected the presentation of the work with the publishing channel without treating them as the same thing.",
+            "SEO was planned for the Sorocaba area and to support Google Ads campaigns, according to Diego’s project record. The geographic focus was part of the goal because the service was offered in that area. There is no documented list of keywords, additional locations, specific optimized pages, or technical procedures. I therefore describe the intent and reported outcome without assigning SEO techniques that are not in the record. I also do not claim to have written the articles: the local evidence confirms that they were organized in the blog, not that I authored them.",
+            "Across my web projects, my broader scope can span from server operations through publication, with attention to SEO and performance. For this case, the confirmed details are website development, organization of services and articles, and SEO planning for the area. The technical record does not document the stack. I do not specify a CMS, programming language, hosting provider, integration, analytics tool, or server configuration, and I do not claim campaign operations as part of my contribution because those tasks are not recorded."
           ]
         },
         {
           "id": "section-3",
-          "title": "Scope and intended outcome",
+          "title": "Outcome and limits of the record",
           "paragraphs": [
-            "The structure combined service pages and a blog for different needs: people searching for a personal trainer in Sorocaba and readers arriving through content. It could also support Google Ads campaigns. The record does not separate organic from paid visits or measure inquiries, so the outcome described is readiness for these channels."
+            "Innsite’s portfolio page reports that, with SEO optimization, the cost per click was around R$0.30 in the search campaign and that the site rose progressively in Google search results. This is the only quantitative indicator located. It should be presented as a figure published by the agency, without extending it to financial return, lead volume, or number of clients. The page does not state the measurement period, campaign budget, click count, or comparison method. Diego’s profile describes the SEO as intended to support Google Ads campaigns and improve local ranking in Sorocaba.",
+            "The project record provides no visit volume, incoming inquiries, conversions, or breakdown between organic and paid traffic. The outcome that can be described is therefore the structure created to combine service information, a blog, and local visibility, alongside the SEO and CPC results reported by the agency with limited context. The client’s current website address has not been confirmed. The old case route on Innsite’s website now redirects to the agency’s destination selector, although the 2021 interface images remain available on Innsite’s server. Those assets can serve as visual references without presenting the historical capture as a current version."
           ]
         }
       ],
@@ -10614,23 +10924,28 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto del proyecto y público",
           "paragraphs": [
-            "La profesional necesitaba difundir sus servicios en buscadores y publicar contenido en un blog, con foco en Sorocaba."
+            "El proyecto de Simone Silva está registrado en marzo de 2021. Necesitaba un sitio para promocionar sus servicios mediante campañas en Google y publicar contenido escrito en un blog. Su zona de atención era Sorocaba, por lo que el trabajo reunía dos necesidades: presentar sus servicios y apoyar la búsqueda local. El registro no describe una campaña amplia de marca ni una plataforma de entrenamiento; el foco documentado es una presencia digital para servicios de entrenamiento personal, con información de servicios y un espacio para publicar artículos.",
+            "La página de proyecto de Innsite describe a Simone como entrenadora personal especializada en ejercicios físicos para personas con patologías. También indica que el sitio se orientó a ese tema, con secciones para explicar las características de quienes podrían buscar este tipo de atención. Esa especificidad cambia la lectura del proyecto: no era solo un perfil genérico de entrenadora, sino una presentación que debía explicar su especialidad y ayudar a quienes buscaban un servicio local. El registro local del caso también confirma Sorocaba como zona atendida.",
+            "La página archivada del proyecto de Innsite se titula “Simone Personal Trainer”, se publicó el 28 de abril de 2021 y señala una actualización del 19 de mayo. La imagen de portada muestra una navegación con elementos como Inicio, Sobre mí, Servicios, Cálculo IMC, Blog y Contacto; otras imágenes del proyecto muestran categorías de atención, una presentación de la profesional y un formulario para solicitar una evaluación. Son evidencias visuales del material publicado por la agencia. La captura del portafolio confirma lo que aparecía en esa versión, pero no permite afirmar que yo creara cada elemento ni que la interfaz permaneciera igual después."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé el sitio y organicé los servicios y artículos del blog para apoyar anuncios en Google y el descubrimiento local en Sorocaba, zona atendida por la profesional. El SEO se planificó con ese enfoque geográfico. Como el perfil no separa visitas orgánicas, medios pagados y consultas, no atribuyo resultados a un canal específico."
+            "Mi contribución documentada fue desarrollar el sitio y organizar los servicios y artículos del blog. La estructura debía atender tanto a quienes buscaban una entrenadora personal en Sorocaba como a quienes llegaban por un artículo. Las páginas de servicios y el contenido editorial cumplen funciones distintas: una explica la oferta profesional y el blog permite publicar textos. Las imágenes del proyecto muestran estas entradas separadas en la navegación, con servicios y blog en el menú. Así, la arquitectura conectaba la presentación del trabajo con el canal de publicación sin tratarlos como si fueran lo mismo.",
+            "El SEO se planificó para la zona de Sorocaba y para apoyar campañas de Google Ads, según el registro del proyecto de Diego. El enfoque geográfico formaba parte del objetivo porque el servicio se ofrecía en esa zona. No hay una lista documentada de palabras clave, otras localidades, páginas concretas optimizadas ni procedimientos técnicos utilizados. Por eso, describo la intención y el resultado informado sin atribuir técnicas de SEO que no estén registradas. Tampoco afirmo haber escrito los artículos: la evidencia local confirma su organización en el blog, no su autoría.",
+            "En mis proyectos web, mi alcance general puede abarcar desde las operaciones del servidor hasta la publicación, con atención al SEO y al rendimiento. Para este caso, los detalles confirmados son el desarrollo del sitio, la organización de servicios y artículos, y la planificación de SEO para la zona. El registro técnico no documenta la tecnología. No especifico CMS, lenguaje de programación, alojamiento, integraciones, herramienta de analítica ni configuración del servidor, y no me atribuyo la operación de las campañas porque esas tareas no están registradas como parte de mi contribución."
           ]
         },
         {
           "id": "section-3",
-          "title": "Alcance y resultado esperado",
+          "title": "Resultado y límites del registro",
           "paragraphs": [
-            "La estructura combinaba páginas de servicios y un blog para distintas necesidades: quienes buscaban una entrenadora personal en Sorocaba y quienes llegaban por contenido. También podía recibir campañas de Google Ads. El registro no separa visitas orgánicas de pagadas ni mide consultas, por lo que el resultado descrito es la preparación de esos canales."
+            "La página de portafolio de Innsite informa que, con la optimización SEO, el coste por clic rondó los R$ 0,30 en la campaña de búsqueda y que el sitio subió progresivamente en las búsquedas de Google. Este es el único indicador cuantitativo localizado. Debe presentarse como un dato publicado por la agencia, sin extrapolarlo a retorno financiero, volumen de consultas o cantidad de clientes. La página no indica el período de medición, presupuesto de campaña, número de clics ni método de comparación. El perfil de Diego describe el SEO como pensado para facilitar campañas de Google Ads y mejorar el posicionamiento local en Sorocaba.",
+            "El registro del proyecto no aporta volumen de visitas, consultas recibidas, conversiones ni una separación entre tráfico orgánico y pagado. Por tanto, el resultado que se puede describir es la estructura creada para combinar servicios, blog y visibilidad local, junto con los resultados de SEO y CPC publicados por la agencia con contexto limitado. No se ha confirmado la dirección actual del sitio de la cliente. La antigua ruta del caso en el sitio de Innsite ahora redirige al selector de destino de la agencia, aunque las imágenes de la interfaz de 2021 siguen disponibles en el servidor de Innsite. Esos archivos sirven como referencias visuales sin presentar la captura histórica como una versión actual."
           ]
         }
       ],
