@@ -619,43 +619,56 @@
           "id": "section-1",
           "title": "Problema e contexto",
           "paragraphs": [
-            "Quem recebe um documento em Word, OpenDocument, Markdown ou outro formato pode querer continuar o trabalho em LaTeX sem reconstruir o conteúdo do zero. O Bellbird transforma esse ponto de partida em uma estrutura LaTeX que pode ser revisada."
+            "O Bellbird parte de uma situação comum a quem começa a preparar um trabalho em LaTeX: o conteúdo já existe em um documento de outro formato, e recriá-lo manualmente levaria tempo. O objetivo registrado do aplicativo é converter documentos locais em uma estrutura LaTeX editável, para que a pessoa possa revisar e continuar a edição em uma ferramenta LaTeX. O resultado é um ponto de partida para o trabalho, não uma promessa de equivalência perfeita entre a aparência do arquivo original e a composição final.",
+            "A proposta é um aplicativo desktop para GNOME, com processamento no próprio computador e uso offline. Isso define uma fronteira clara para o fluxo documentado: a pessoa escolhe um arquivo local, acompanha a conversão e recebe uma saída editável. O site do projeto descreve o princípio de manter os documentos no computador, e o registro do case informa que o processamento não exige conta nem conexão. Não há no material afirmações sobre criptografia, telemetria, auditoria de segurança ou garantias de privacidade além desse processamento local.",
+            "O registro do projeto atribui a Diego o papel de projeto e desenvolvimento. O repositório público e o site oficial identificam Bellbird como um projeto associado a Diego e disponibilizam código e documentação. A cronologia pública do repositório começa em outubro de 2026: o repositório público foi criado no GitHub em 11 de outubro, a versão 0.1.0 foi publicada no dia seguinte, e a versão 0.5.0 foi publicada em 29 de novembro. Essas datas descrevem o histórico público de código e releases; não devem ser tratadas como prova de quando surgiu a ideia ou começou todo o trabalho."
           ]
         },
         {
           "id": "section-2",
-          "title": "Como funciona",
+          "title": "Fluxo e formatos",
           "paragraphs": [
-            "A pessoa escolhe o documento de origem e um modelo acadêmico, como ABNT, IEEE, ACM, Elsevier ou Springer Nature. O aplicativo converte o conteúdo localmente e mostra o LaTeX resultante com numeração de linhas."
+            "O fluxo apresentado pelo site organiza a tarefa em três ações: escolher um documento existente, selecionar um modelo de saída e continuar o trabalho em LaTeX. O manual detalha esse uso como abrir o arquivo de origem, selecionar o padrão desejado e revisar, copiar ou exportar o resultado. Essa descrição concreta permite explicar o que o produto entrega sem inventar cenários de uso, perfis de usuário ou etapas de pesquisa que não estão documentados.",
+            "Entre os formatos de entrada listados estão DOC e DOCX, ODT e EPUB, HTML, Markdown, Org, reStructuredText, LaTeX e texto simples. As opções de saída documentadas incluem modelos acadêmicos ABNT, IEEE, ACM, Elsevier e Springer Nature. A informação de autoria pode ser aproveitada quando está presente no documento original. A lista descreve formatos e modelos declarados pelo projeto; ela não demonstra que todo arquivo de uma dessas extensões será convertido sem ajustes ou que cada recurso do formato de origem seja preservado.",
+            "A saída do Bellbird é um arquivo .tex editável, que pode ser copiado ou exportado para continuar em outro fluxo de trabalho LaTeX. O aplicativo não compila o documento nem gera PDF. Também não exporta imagens, anexos ou arquivos de bibliografia como arquivos separados; descrições de imagens permanecem como texto quando estão disponíveis na origem. Por isso, o arquivo resultante precisa ser revisado de acordo com o conteúdo de entrada e as normas da instituição ou publicação a que se destina."
           ]
         },
         {
           "id": "section-3",
-          "title": "Limites claros de saída",
-          "paragraphs": [],
-          "points": [
-            "O Bellbird exporta um arquivo `.tex`; não compila nem gera PDF.",
-            "Imagens e anexos não são exportados como arquivos separados. Descrições de imagens são mantidas como texto quando disponíveis.",
-            "O documento gerado precisa ser revisado conforme a instituição, publicação e conteúdo de origem."
+          "title": "Implementação e limites",
+          "paragraphs": [
+            "O Bellbird é documentado como aplicativo de desktop feito com Rust, GTK e Libadwaita para GNOME. O repositório contém o código-fonte, instruções de compilação, informações para contribuições e a licença GPL-3.0-or-later. Esses elementos ajudam a descrever a natureza do produto: uma ferramenta local que prepara uma estrutura LaTeX para edição, com código acessível publicamente. O registro não especifica como cada conversor é implementado por dentro, quais dependências de parsing são usadas ou que decisões arquiteturais foram tomadas, então a descrição permanece no nível sustentado pela documentação pública.",
+            "Os limites da saída são parte importante da proposta. O aplicativo cria uma base editável, mas não substitui a revisão humana do conteúdo, não monta um PDF e não empacota os arquivos auxiliares de imagem ou bibliografia. Essa distinção ajuda a enquadrar o trabalho como conversão e preparação de fonte, sem alegar que ele substitui um editor LaTeX completo, compila projetos ou garante conformidade acadêmica automática. O manual explica formatos de entrada, modelos e limites para que a pessoa saiba o que esperar antes de continuar a edição."
           ]
         },
         {
           "id": "section-4",
-          "title": "Resultado observável",
+          "title": "Entrega observável e evidências",
           "paragraphs": [
-            "O fluxo não exige conta e não precisa de conexão para processar os arquivos. O código está no repositório. O manual do Bellbird ↗ explica os formatos de entrada e os limites da conversão."
+            "Os entregáveis verificáveis são o aplicativo Bellbird, o site de apresentação, o manual do usuário e o repositório público com releases. No estado atual consultado, o site apresenta a versão 0.5.0 e oferece links para download e documentação. Isso documenta a condição pública do projeto no momento da verificação; não é uma métrica de adoção ou qualidade. Não encontrei dados publicados sobre quantidade de downloads, número de usuários, taxa de conversões bem-sucedidas, precisão de preservação de conteúdo ou tempo economizado.",
+            "A captura fornecida para este case mostra a página atual do site e uma prévia da interface do aplicativo. Ela pode ser usada com uma legenda como “Site do Bellbird no estado da captura fornecida; a página anuncia a versão 0.5.0”. Esse print não comprova como eram versões anteriores da interface. Para uma narrativa histórica sobre a evolução do produto, é preciso associar cada captura a uma versão ou release correspondente. Os recursos ao final deste arquivo apontam para o site, o manual, o repositório e o histórico de releases que sustentam a descrição."
           ]
         }
       ],
       "resources": [
         {
-          "label": "Artigo relacionado",
-          "url": "/blog/bellbird-documentos-latex/",
-          "external": false
+          "label": "Site oficial do Bellbird",
+          "url": "https://diegopn.github.io/bellbird-site/",
+          "external": true
         },
         {
-          "label": "manual do Bellbird",
+          "label": "Manual do Bellbird",
           "url": "https://diegopn.github.io/bellbird-site/manual/",
+          "external": true
+        },
+        {
+          "label": "Repositório público",
+          "url": "https://github.com/diegopn/bellbird",
+          "external": true
+        },
+        {
+          "label": "Histórico de versões",
+          "url": "https://github.com/diegopn/bellbird/releases",
           "external": true
         }
       ],
@@ -700,30 +713,34 @@
           "id": "section-1",
           "title": "Problem and context",
           "paragraphs": [
-            "Starting LaTeX from scratch can be a barrier when source material already exists in another format. Bellbird creates an editable LaTeX draft from supported local documents."
+            "Bellbird starts from a familiar situation for someone preparing a document in LaTeX: the content already exists in another file format, and recreating it manually takes time. The documented goal of the application is to convert local documents into an editable LaTeX structure so the writer can review and continue editing in a LaTeX tool. The result is a starting point for further work, not a promise that the original file’s appearance will be reproduced perfectly.",
+            "The product is a desktop application for GNOME, with processing on the computer and offline use. This sets a clear boundary for the documented workflow: the person selects a local file, follows the conversion, and receives editable output. The project site says documents stay on the user’s computer, and the case record says processing needs neither an account nor a network connection. The available material makes no claims about encryption, telemetry, security audits, or privacy guarantees beyond local processing.",
+            "The project record lists Diego’s role as project and development. The public repository and official site identify Bellbird as a project associated with Diego and provide code and documentation. The public repository timeline begins in October 2026: the GitHub repository was created on October 11, version 0.1.0 was published the next day, and version 0.5.0 was published on November 29. These dates describe the public code and release history; they should not be treated as proof of when the idea originated or when all project work began."
           ]
         },
         {
           "id": "section-2",
-          "title": "How it works",
+          "title": "Workflow and formats",
           "paragraphs": [
-            "The user opens a file, chooses a conversion profile, and reviews the generated source. Supported inputs include common office, web, markup, and text formats; templates apply when the source contains enough structure."
+            "The website presents the task in three actions: choose an existing document, select an output template, and continue working in LaTeX. The manual describes this as opening the source file, selecting the desired format, and reviewing, copying, or exporting the result. This concrete description explains what the product delivers without inventing use cases, user profiles, or research activities that the record does not document.",
+            "Listed input formats include DOC and DOCX, ODT and EPUB, HTML, Markdown, Org, reStructuredText, LaTeX, and plain text. The documented output options include the academic templates ABNT, IEEE, ACM, Elsevier, and Springer Nature. Author information can be used when it exists in the source document. This list describes formats and templates supported by the project; it does not show that every file with one of these extensions converts without adjustments or that every source-format feature is preserved.",
+            "Bellbird outputs one editable .tex file that can be copied or exported for continued work in another LaTeX workflow. The application does not compile the document or generate a PDF. It also does not export images, attachments, or bibliography files as separate files; image descriptions remain as text when available in the source. The output therefore needs review against the source content and the requirements of the institution or publication it is intended for."
           ]
         },
         {
           "id": "section-3",
-          "title": "Clear output limits",
-          "points": [
-            "Bellbird exports an editable .tex file; it does not compile documents or generate PDFs.",
-            "Images and attachments are not exported as separate files. Image descriptions remain as text when available.",
-            "Review the generated document against the institution, publication, and source material."
+          "title": "Implementation and limits",
+          "paragraphs": [
+            "Bellbird is documented as a GNOME desktop application built with Rust, GTK, and Libadwaita. The repository contains the source code, build instructions, contribution information, and a GPL-3.0-or-later license. These details help describe the nature of the product: a local tool that prepares a LaTeX structure for editing, with publicly accessible code. The record does not explain the internals of each converter, the parsing dependencies, or architectural decisions, so this description stays at the level supported by the public documentation.",
+            "The output limits are an important part of the product’s scope. The application creates editable source, but it does not replace human review, create a PDF, or bundle image and bibliography support files. This distinction frames Bellbird as a conversion and source-preparation tool without claiming that it replaces a full LaTeX editor, compiles projects, or guarantees automatic academic compliance. The manual explains the input formats, templates, and limits so people know what to expect before continuing the edit."
           ]
         },
         {
           "id": "section-4",
-          "title": "Observable result",
+          "title": "Observable delivery and evidence",
           "paragraphs": [
-            "The workflow needs no account or network connection to process files locally. The source code is public, and the Bellbird manual explains supported input formats and conversion limits."
+            "The verifiable deliverables are the Bellbird application, its project website, the user manual, and the public repository with releases. In the current state checked, the website presents version 0.5.0 and links to downloads and documentation. This records the project’s public state at the time of verification; it is not an adoption or quality metric. I found no published figures for downloads, users, successful conversions, content-preservation accuracy, or time saved.",
+            "The image supplied for this case shows the current project website and a preview of the application interface. It can be captioned “Bellbird website as shown in the supplied capture; the page advertises version 0.5.0.” This screenshot does not prove what earlier interface versions looked like. A historical account of the product’s evolution should associate each screenshot with its corresponding version or release. The resources at the end of this file point to the website, manual, repository, and release history that support this description."
           ]
         }
       ],
@@ -738,7 +755,29 @@
       "resource_link_label": "Source repository ↗",
       "closing_label": "Project context",
       "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products.",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Bellbird project website",
+          "url": "https://diegopn.github.io/bellbird-site/",
+          "external": true
+        },
+        {
+          "label": "Bellbird user manual",
+          "url": "https://diegopn.github.io/bellbird-site/manual/",
+          "external": true
+        },
+        {
+          "label": "Public repository",
+          "url": "https://github.com/diegopn/bellbird",
+          "external": true
+        },
+        {
+          "label": "Release history",
+          "url": "https://github.com/diegopn/bellbird/releases",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Bellbird",
@@ -772,30 +811,34 @@
           "id": "section-1",
           "title": "Problema y contexto",
           "paragraphs": [
-            "Empezar en LaTeX puede ser una barrera cuando el material ya existe en otro formato. Bellbird crea un borrador editable a partir de documentos locales compatibles."
+            "Bellbird parte de una situación habitual para quien empieza a preparar un documento en LaTeX: el contenido ya existe en otro formato y recrearlo manualmente lleva tiempo. El objetivo documentado de la aplicación es convertir documentos locales en una estructura LaTeX editable para que la persona pueda revisarla y continuar la edición en una herramienta LaTeX. El resultado es un punto de partida para el trabajo, no una promesa de reproducir perfectamente la apariencia del archivo original.",
+            "El producto es una aplicación de escritorio para GNOME, con procesamiento en el ordenador y uso sin conexión. Esto establece un límite claro para el flujo documentado: la persona selecciona un archivo local, sigue la conversión y recibe una salida editable. El sitio del proyecto indica que los documentos permanecen en el ordenador, y el registro del caso señala que el procesamiento no requiere cuenta ni conexión. El material disponible no hace afirmaciones sobre cifrado, telemetría, auditorías de seguridad ni garantías de privacidad más allá del procesamiento local.",
+            "El registro del proyecto atribuye a Diego el papel de proyecto y desarrollo. El repositorio público y el sitio oficial identifican Bellbird como un proyecto asociado a Diego y ofrecen código y documentación. La cronología pública del repositorio empieza en octubre de 2026: el repositorio de GitHub se creó el 11 de octubre, la versión 0.1.0 se publicó al día siguiente y la versión 0.5.0 se publicó el 29 de noviembre. Estas fechas describen el historial público del código y de las versiones; no prueban cuándo surgió la idea ni cuándo comenzó todo el trabajo."
           ]
         },
         {
           "id": "section-2",
-          "title": "Cómo funciona",
+          "title": "Flujo y formatos",
           "paragraphs": [
-            "La persona abre un archivo, elige un perfil de conversión y revisa el código generado. Se admiten formatos comunes de oficina, web, marcado y texto; las plantillas se aplican cuando el origen aporta estructura suficiente."
+            "El sitio presenta la tarea en tres acciones: elegir un documento existente, seleccionar una plantilla de salida y continuar el trabajo en LaTeX. El manual describe este flujo como abrir el archivo de origen, seleccionar el formato deseado y revisar, copiar o exportar el resultado. Esta descripción concreta explica qué entrega el producto sin inventar casos de uso, perfiles de usuario ni actividades de investigación que no están documentados.",
+            "Entre los formatos de entrada indicados se encuentran DOC y DOCX, ODT y EPUB, HTML, Markdown, Org, reStructuredText, LaTeX y texto sin formato. Las opciones de salida documentadas incluyen las plantillas académicas ABNT, IEEE, ACM, Elsevier y Springer Nature. Se puede aprovechar la información de autoría cuando está presente en el documento de origen. La lista describe los formatos y las plantillas declarados por el proyecto; no demuestra que todos los archivos con una de estas extensiones se conviertan sin ajustes ni que se conserve cada característica del formato original.",
+            "Bellbird produce un archivo .tex editable que se puede copiar o exportar para seguir trabajando en otro flujo de LaTeX. La aplicación no compila el documento ni genera un PDF. Tampoco exporta imágenes, adjuntos o archivos de bibliografía como archivos separados; las descripciones de imágenes se conservan como texto cuando están disponibles en el origen. Por eso, el archivo resultante debe revisarse según el contenido de entrada y los requisitos de la institución o publicación a la que se destina."
           ]
         },
         {
           "id": "section-3",
-          "title": "Límites claros de salida",
-          "points": [
-            "Bellbird exporta un archivo .tex editable; no compila documentos ni genera PDF.",
-            "Las imágenes y los adjuntos no se exportan como archivos separados. Las descripciones de imágenes se conservan como texto cuando están disponibles.",
-            "El documento generado debe revisarse según la institución, la publicación y el contenido de origen."
+          "title": "Implementación y límites",
+          "paragraphs": [
+            "Bellbird está documentado como una aplicación de escritorio para GNOME desarrollada con Rust, GTK y Libadwaita. El repositorio contiene el código fuente, instrucciones de compilación, información para contribuir y una licencia GPL-3.0-or-later. Estos datos ayudan a describir la naturaleza del producto: una herramienta local que prepara una estructura LaTeX para editar, con código disponible públicamente. El registro no explica el funcionamiento interno de cada conversor, las dependencias de análisis ni las decisiones de arquitectura, así que la descripción se mantiene en el nivel respaldado por la documentación pública.",
+            "Los límites de la salida forman parte importante del alcance. La aplicación genera una fuente editable, pero no sustituye la revisión humana, no crea un PDF ni empaqueta archivos auxiliares de imágenes y bibliografía. Esta distinción presenta Bellbird como una herramienta de conversión y preparación de código fuente, sin afirmar que sustituye a un editor LaTeX completo, compila proyectos o garantiza el cumplimiento académico automático. El manual explica los formatos de entrada, las plantillas y los límites para que la persona sepa qué esperar antes de continuar la edición."
           ]
         },
         {
           "id": "section-4",
-          "title": "Resultado observable",
+          "title": "Entrega observable y evidencias",
           "paragraphs": [
-            "El flujo no requiere una cuenta ni conexión para procesar archivos localmente. El código es público y el manual de Bellbird explica los formatos de entrada admitidos y los límites de la conversión."
+            "Los entregables verificables son la aplicación Bellbird, su sitio de presentación, el manual de usuario y el repositorio público con sus versiones. En el estado actual consultado, el sitio presenta la versión 0.5.0 y ofrece enlaces de descarga y documentación. Esto documenta el estado público del proyecto en el momento de la verificación; no es una métrica de adopción ni de calidad. No encontré cifras publicadas sobre descargas, usuarios, conversiones exitosas, precisión de conservación del contenido o tiempo ahorrado.",
+            "La imagen proporcionada para este caso muestra el sitio actual del proyecto y una vista previa de la interfaz de la aplicación. Se puede usar con el pie “Sitio de Bellbird tal como aparece en la captura proporcionada; la página anuncia la versión 0.5.0”. Esta captura no demuestra cómo eran las versiones anteriores de la interfaz. Para narrar la evolución histórica del producto, cada captura debe asociarse a su versión o lanzamiento correspondiente. Los recursos al final del archivo enlazan el sitio, el manual, el repositorio y el historial de versiones que respaldan esta descripción."
           ]
         }
       ],
@@ -810,7 +853,29 @@
       "resource_link_label": "Repositorio de código ↗",
       "closing_label": "Contexto del proyecto",
       "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos.",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Sitio oficial de Bellbird",
+          "url": "https://diegopn.github.io/bellbird-site/",
+          "external": true
+        },
+        {
+          "label": "Manual de Bellbird",
+          "url": "https://diegopn.github.io/bellbird-site/manual/",
+          "external": true
+        },
+        {
+          "label": "Repositorio público",
+          "url": "https://github.com/diegopn/bellbird",
+          "external": true
+        },
+        {
+          "label": "Historial de versiones",
+          "url": "https://github.com/diegopn/bellbird/releases",
+          "external": true
+        }
+      ]
     }
   },
   "inteli": {
@@ -2077,7 +2142,7 @@
       "title": "Famintoo",
       "kicker": "Plataforma de cardápios · Alimentação · Faminto",
       "lead": "Plataforma de cardápios online para divulgar restaurantes da região de Cornélio Procópio.",
-      "project_link_label": "Visitar o site do projeto",
+      "project_link_label": "Versão arquivada do site",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -2095,6 +2160,10 @@
         {
           "label": "Área",
           "value": "Alimentação"
+        },
+        {
+          "label": "Período",
+          "value": "abr. 2015–jan. 2016"
         }
       ],
       "sections": [
@@ -2102,32 +2171,65 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "O Famintoo reunia restaurantes locais e seus cardápios em páginas públicas, além de páginas institucionais."
+            "Famintoo, também apresentado no perfil profissional como Faminto.com, foi uma plataforma de cardápios online criada inicialmente para divulgar restaurantes da região de Cornélio Procópio, no Paraná. O trabalho de Diego no projeto aparece entre abril de 2015 e janeiro de 2016. A necessidade era dar visibilidade a negócios locais por meio de páginas públicas que reunissem informações institucionais e cardápios. O recorte do case é o produto web e sua camada acessível a visitantes, não uma operação de restaurante ou uma plataforma de pedidos.",
+            "A ideia de um guia digital parte de uma tarefa cotidiana: descobrir quais estabelecimentos existem na região e entender o que oferecem. No Famintoo, o centro da experiência eram listagens públicas de restaurantes e cardápios, com páginas institucionais que ajudavam a contextualizar o serviço. O perfil descreve essas páginas como visualização pública, sem necessidade de login. Isso permite caracterizar a proposta como acesso aberto à informação, mas não afirmar que o sistema recebia pedidos, pagamentos ou administrava entregas.",
+            "O produto foi pensado inicialmente para a divulgação de restaurantes locais. Essa concentração regional dava um contexto concreto ao desenvolvimento: construir a apresentação pública de estabelecimentos e seus menus em um só serviço. O registro disponível não informa o número de restaurantes, a quantidade de cardápios, o modelo comercial ou as cidades atendidas depois da fase inicial. A narrativa, portanto, preserva a região e a finalidade indicadas nas fontes, sem ampliar o alcance do produto com números ou resultados que não foram publicados."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Implementei páginas institucionais e listas públicas de restaurantes e cardápios. O layout precisava ajudar visitantes a descobrir onde comer e consultar opções, enquanto cada estabelecimento apresentava seu menu. A base técnica registrada inclui PHP, PostgreSQL, JavaScript e jQuery.",
-            "O trabalho de engenharia organizou a informação em páginas institucionais, listagens de estabelecimentos e cardápios. PHP e PostgreSQL sustentavam a aplicação e seus dados; JavaScript e jQuery apoiavam as interações no navegador. Essa descrição se limita às tecnologias registradas e não presume um fluxo de pedidos ou pagamento."
+            "Minha atuação cobriu o front-end e o back-end das páginas institucionais e das listagens públicas de cardápios. Em termos de experiência, isso significava construir as partes que visitantes podiam consultar sem entrar em uma área restrita. O trabalho se concentrou na visualização pública do produto: páginas institucionais, listagens de restaurantes e cardápios. Não há registro de que eu tenha desenvolvido funções administrativas, cadastro privado de estabelecimentos ou um fluxo de compra; por isso, não os incluo como entregáveis.",
+            "As listagens eram o elo entre descobrir um estabelecimento e consultar seu menu. A organização desse material importa porque o valor do serviço dependia de tornar a oferta dos restaurantes fácil de percorrer. O projeto não documenta um sistema de avaliação, filtros, busca geográfica ou recomendações automáticas, então o relato não presume esses recursos. O que as fontes confirmam é a presença de páginas públicas de restaurantes e cardápios, além de páginas institucionais que apresentavam a plataforma.",
+            "A base técnica documentada inclui PHP, PostgreSQL, JavaScript e jQuery. O registro de evidências associa PHP às rotinas do servidor e PostgreSQL ao armazenamento dos dados de restaurantes e cardápios. JavaScript e jQuery apoiavam as interações nas páginas públicas. Essa divisão permite explicar a contribuição em termos compreensíveis: uma aplicação que apresentava dados de estabelecimentos e menus, com rotinas de servidor, armazenamento e comportamento no navegador. Não atribuo framework, serviço de hospedagem, APIs ou arquitetura que não apareçam nas fontes.",
+            "O escopo também ajuda a distinguir a contribuição individual do produto colaborativo. Famintoo era o serviço e o trabalho registrado de Diego foi a implementação das partes públicas descritas no perfil. Não há evidência de autoria exclusiva do conceito, do conteúdo de cada cardápio, da operação comercial ou da administração da empresa. Por isso, o case descreve o trabalho técnico nas páginas institucionais e listagens, sem tomar para si decisões ou resultados que não foram atribuídos ao desenvolvimento dessas páginas."
           ]
         },
         {
           "id": "section-3",
-          "title": "Escopo e resultado esperado",
+          "title": "Escopo e alcance",
           "paragraphs": [
-            "O valor do produto estava em aproximar a busca por restaurantes da consulta do cardápio: em vez de tratar cada menu como um arquivo isolado, o visitante podia explorar estabelecimentos e opções num mesmo serviço. Esse recorte descreve a estrutura pública e as tecnologias registradas; não presume pagamentos, pedidos ou outras funções que não estejam documentadas."
+            "O resultado de produto documentado é uma plataforma em que visitantes podiam consultar páginas institucionais, restaurantes e cardápios sem login. Esse é um alcance concreto: a informação pública dos estabelecimentos e de seus menus era apresentada em um serviço online voltado inicialmente à região de Cornélio Procópio. O registro permite explicar o que o sistema tornava consultável, mas não quantas pessoas o usavam ou quantos restaurantes foram cadastrados.",
+            "Não há dados publicados de tráfego, pedidos, receita, conversão, restaurantes ativos ou crescimento. Também não é possível afirmar que o produto processasse pagamentos, organizasse entregas ou substituísse plataformas de delivery. A evidência sustenta o diretório público de restaurantes e cardápios, não um fluxo transacional. Manter esse limite evita transformar o objetivo de divulgar estabelecimentos em uma promessa de impacto comercial medido.",
+            "Um documento do Sebrae Paraná identifica Famintoo como guia de cardápios sediado em Cornélio Procópio e registra o domínio famintoo.com. A versão arquivada do site tem páginas capturadas em 2015 e 2016, dentro ou próximas do período do projeto. Esses registros dão contexto à forma pública do produto, mas não comprovam desempenho nem garantem que cada página arquivada represente a versão final. A proposta mantém o que o case consegue demonstrar: construção de páginas e listagens públicas com PHP, PostgreSQL, JavaScript e jQuery, em uma plataforma criada para apresentar restaurantes e menus locais."
           ]
         }
       ],
-      "resources": [],
+      "resources": [
+        {
+          "label": "Perfil profissional de Diego",
+          "url": "https://br.linkedin.com/in/diegopn",
+          "external": true
+        },
+        {
+          "label": "Mapeamento de Startups Paranaenses · 4ª edição",
+          "url": "https://sebraepr.com.br/wp-content/uploads/2024/02/Mapeamento-das-Startups-Paranaenses-04a-edicao.pdf#page=44",
+          "external": true
+        },
+        {
+          "label": "Página inicial arquivada · 23 ago. 2015",
+          "url": "https://web.archive.org/web/20150823173230/http://famintoo.com/",
+          "external": true
+        },
+        {
+          "label": "Cardápios arquivados · 23 ago. 2015",
+          "url": "https://web.archive.org/web/20150823172639/http://famintoo.com/cardapios",
+          "external": true
+        },
+        {
+          "label": "Restaurantes arquivados · 23 ago. 2015",
+          "url": "https://web.archive.org/web/20150823174532/http://famintoo.com/cardapios/restaurantes",
+          "external": true
+        }
+      ],
       "next_case": {
         "title": "Ver todos os projetos",
         "url": "/projetos/"
       },
       "image": "/assets/images/cases/famintoo.jpg",
-      "image_alt": "Ilustração editorial do contexto de Famintoo."
+      "image_alt": "Ilustração editorial do contexto de Famintoo.",
+      "project_url": "https://web.archive.org/web/20150823173230/http://famintoo.com/"
     },
     "en-US": {
       "title": "Faminto.com",
@@ -2145,7 +2247,7 @@
         },
         {
           "label": "Period",
-          "value": "Nov 2014–Feb 2016"
+          "value": "Apr 2015–Jan 2016"
         },
         {
           "label": "Area",
@@ -2157,38 +2259,70 @@
           "id": "section-1",
           "title": "Context",
           "paragraphs": [
-            "Restaurants needed a straightforward way to publish menus online and help nearby customers discover available options. Faminto.com brought those listings into a shared product."
+            "Famintoo, also called Faminto.com in the professional profile, was an online menu platform initially created to promote restaurants in the Cornélio Procópio region of Paraná, Brazil. Diego’s work on the project is listed from April 2015 to January 2016. The need was to give local businesses visibility through public pages combining institutional information and menus. This case focuses on the web product and its visitor-facing layer, not restaurant operations or an ordering platform.",
+            "A digital guide starts with an everyday task: find out which places are nearby and understand what they offer. In Famintoo, the core experience was public restaurant and menu listings, supported by institutional pages that introduced the service. The profile describes these pages as public views that did not require a login. This supports describing the product as open access to information, but not claiming that the system handled orders, payments, or deliveries.",
+            "The product was initially intended to promote local restaurants. That regional focus gave the development a concrete setting: build the public presentation of establishments and their menus in one service. The available record does not state the number of restaurants, menus, the business model, or the cities served after the initial phase. This account therefore preserves the region and purpose named in the sources without extending the product’s reach through unpublished numbers or outcomes."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I built institutional pages and public restaurant and menu listings. The layout helped visitors discover places to eat and review options, while giving each restaurant a page for its menu. The recorded stack includes PHP, PostgreSQL, JavaScript, and jQuery.",
-            "The engineering work organized information across institutional pages, restaurant listings, and menus. PHP and PostgreSQL supported the application and its data, while JavaScript and jQuery supported browser interactions. This account stays within the documented technologies and does not assume ordering or payment flows."
-          ],
-          "points": []
+            "My work covered the front end and back end of the institutional pages and public menu listings. In terms of the visitor experience, that meant building the parts people could consult without entering a restricted area. The work focused on the product’s public view: institutional pages, restaurant listings, and menus. The record does not say that I built administrative functions, private restaurant onboarding, or a purchase flow, so these are not included as deliverables.",
+            "The listings connected discovering an establishment with reviewing its menu. Organizing that material mattered because the service’s value depended on making restaurant offerings easy to browse. The project does not document a rating system, filters, geographic search, or automated recommendations, so this account does not assume those features. What the sources confirm is the presence of public restaurant and menu pages, alongside institutional pages that introduced the platform.",
+            "The documented technical foundation includes PHP, PostgreSQL, JavaScript, and jQuery. The evidence record associates PHP with server routines and PostgreSQL with storing restaurant and menu data. JavaScript and jQuery supported interactions on public pages. This division helps explain the contribution in practical terms: an application that presented establishment and menu data through server routines, storage, and browser behavior. I do not add a framework, hosting service, API, or architecture absent from the sources.",
+            "The scope also distinguishes an individual contribution from the collaborative product. Famintoo was the service, and Diego’s recorded work was implementation of the public-facing areas described in his profile. There is no evidence that he solely authored the concept, each menu’s content, the commercial operation, or company administration. The case therefore describes technical work on institutional pages and listings without claiming decisions or outcomes that were not attributed to that development."
+          ]
         },
         {
           "id": "section-3",
-          "title": "Scope and intended outcome",
+          "title": "Scope and reach",
           "paragraphs": [
-            "The product connected restaurant discovery with menu browsing: instead of treating each menu as an isolated file, visitors could explore establishments and their options in one service. This account describes the public structure and documented technologies; it does not assume payments, ordering, or other features that are not recorded."
+            "The documented product outcome is a platform where visitors could review institutional pages, restaurants, and menus without logging in. That is a concrete scope: public information about establishments and their menus was presented through an online service initially aimed at the Cornélio Procópio region. The record explains what the system made available, but not how many people used it or how many restaurants were listed.",
+            "There are no published figures for traffic, orders, revenue, conversion, active restaurants, or growth. It is also not possible to say that the product processed payments, organized deliveries, or replaced delivery platforms. The evidence supports a public directory of restaurants and menus, not a transactional flow. Keeping this boundary prevents the goal of promoting establishments from becoming an unsupported claim of measured commercial impact.",
+            "A Paraná Sebrae publication identifies Famintoo as a menu guide based in Cornélio Procópio and lists famintoo.com. Archived versions of the website include captures from 2015 and 2016, within or close to the project period. These records add context about the product’s public form, but do not prove performance or ensure that every archived page reflects the final version. This proposal stays with what the case can demonstrate: public pages and listings built with PHP, PostgreSQL, JavaScript, and jQuery for a platform presenting local restaurants and menus."
           ]
         }
       ],
-      "project_url": null,
+      "project_url": "https://web.archive.org/web/20150823173230/http://famintoo.com/",
       "repo_url": null,
       "catalog_url": "/en/projects/",
       "catalog_label": "All projects",
-      "project_link_label": "Open current project",
+      "project_link_label": "Archived website snapshot",
       "contents_label": "On this page",
       "resource_url": null,
       "resource_label": "Resources",
       "resource_link_label": "Source repository ↗",
       "closing_label": "Project context",
       "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products.",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Diego’s professional profile",
+          "url": "https://br.linkedin.com/in/diegopn",
+          "external": true
+        },
+        {
+          "label": "Paraná Startup Mapping · 4th edition",
+          "url": "https://sebraepr.com.br/wp-content/uploads/2024/02/Mapeamento-das-Startups-Paranaenses-04a-edicao.pdf#page=44",
+          "external": true
+        },
+        {
+          "label": "Archived homepage · 23 Aug 2015",
+          "url": "https://web.archive.org/web/20150823173230/http://famintoo.com/",
+          "external": true
+        },
+        {
+          "label": "Archived menus · 23 Aug 2015",
+          "url": "https://web.archive.org/web/20150823172639/http://famintoo.com/cardapios",
+          "external": true
+        },
+        {
+          "label": "Archived restaurant listings · 23 Aug 2015",
+          "url": "https://web.archive.org/web/20150823174532/http://famintoo.com/cardapios/restaurantes",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Faminto.com",
@@ -2206,7 +2340,7 @@
         },
         {
           "label": "Periodo",
-          "value": "nov 2014–feb 2016"
+          "value": "abr. 2015–ene. 2016"
         },
         {
           "label": "Área",
@@ -2218,38 +2352,70 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "Los restaurantes necesitaban publicar menús en línea y ayudar a clientes cercanos a descubrir opciones. Faminto.com reunió esas ofertas en un producto compartido."
+            "Famintoo, también llamado Faminto.com en el perfil profesional, fue una plataforma de menús en línea creada inicialmente para promocionar restaurantes de la región de Cornélio Procópio, en Paraná, Brasil. El trabajo de Diego en el proyecto figura entre abril de 2015 y enero de 2016. La necesidad era dar visibilidad a negocios locales mediante páginas públicas que reunieran información institucional y menús. Este caso se centra en el producto web y su parte accesible a visitantes, no en la operación de restaurantes ni en una plataforma de pedidos.",
+            "La idea de una guía digital parte de una tarea cotidiana: descubrir qué establecimientos hay en la zona y saber qué ofrecen. En Famintoo, el centro de la experiencia eran los listados públicos de restaurantes y menús, con páginas institucionales que presentaban el servicio. El perfil describe esas páginas como una vista pública que no necesitaba inicio de sesión. Esto permite caracterizar el producto como acceso abierto a la información, pero no afirmar que el sistema gestionara pedidos, pagos o entregas.",
+            "El producto se concibió inicialmente para promocionar restaurantes locales. Ese enfoque regional daba un contexto concreto al desarrollo: crear la presentación pública de los establecimientos y sus menús en un mismo servicio. El registro disponible no indica el número de restaurantes, la cantidad de menús, el modelo de negocio ni las ciudades atendidas después de la fase inicial. Por eso, este relato conserva la región y el propósito que aparecen en las fuentes, sin ampliar el alcance del producto con cifras o resultados no publicados."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Implementé páginas institucionales y listados públicos de restaurantes y menús. El diseño ayudaba a encontrar lugares y consultar opciones, mientras cada establecimiento presentaba su carta. La base técnica registrada incluye PHP, PostgreSQL, JavaScript y jQuery.",
-            "El trabajo de ingeniería organizó la información en páginas institucionales, listados de establecimientos y cartas. PHP y PostgreSQL daban soporte a la aplicación y sus datos; JavaScript y jQuery apoyaban las interacciones en el navegador. Esta descripción se limita a las tecnologías registradas y no supone pedidos o pagos."
-          ],
-          "points": []
+            "Mi trabajo abarcó el front-end y el back-end de las páginas institucionales y de los listados públicos de menús. En la experiencia de quienes visitaban el sitio, esto significaba construir las partes que se podían consultar sin entrar en un área restringida. El trabajo se centró en la vista pública del producto: páginas institucionales, listados de restaurantes y menús. El registro no dice que yo desarrollara funciones administrativas, altas privadas de establecimientos ni un proceso de compra, así que no los incluyo como entregables.",
+            "Los listados conectaban la búsqueda de un establecimiento con la consulta de su menú. Organizar ese material era importante porque el valor del servicio dependía de que las ofertas de los restaurantes fueran fáciles de recorrer. El proyecto no documenta un sistema de valoraciones, filtros, búsqueda geográfica ni recomendaciones automáticas, por lo que este relato no supone esas funciones. Lo que confirman las fuentes es la existencia de páginas públicas de restaurantes y menús, además de páginas institucionales que presentaban la plataforma.",
+            "La base técnica documentada incluye PHP, PostgreSQL, JavaScript y jQuery. El registro de evidencias relaciona PHP con las rutinas del servidor y PostgreSQL con el almacenamiento de los datos de restaurantes y menús. JavaScript y jQuery apoyaban las interacciones en las páginas públicas. Esta división permite explicar la contribución en términos prácticos: una aplicación que presentaba datos de establecimientos y menús mediante rutinas de servidor, almacenamiento y comportamiento en el navegador. No añado frameworks, alojamiento, API ni arquitectura que no aparezcan en las fuentes.",
+            "El alcance también permite distinguir una contribución individual de un producto colaborativo. Famintoo era el servicio, y el trabajo registrado de Diego fue la implementación de las áreas públicas descritas en su perfil. No hay pruebas de autoría exclusiva del concepto, del contenido de cada menú, de la operación comercial ni de la administración de la empresa. Por eso, el caso describe el trabajo técnico en las páginas institucionales y los listados sin atribuir decisiones o resultados que no se asignaron al desarrollo de esas páginas."
+          ]
         },
         {
           "id": "section-3",
-          "title": "Alcance y resultado esperado",
+          "title": "Alcance y cobertura",
           "paragraphs": [
-            "El valor del producto estaba en conectar la búsqueda de restaurantes con la consulta de sus cartas: en lugar de tratar cada menú como un archivo aislado, la persona podía explorar establecimientos y opciones en un mismo servicio. Este recorte describe la estructura pública y las tecnologías registradas; no supone pagos, pedidos ni funciones que no estén documentadas."
+            "El resultado de producto documentado es una plataforma donde los visitantes podían consultar páginas institucionales, restaurantes y menús sin iniciar sesión. Ese es un alcance concreto: la información pública de los establecimientos y sus menús se presentaba en un servicio en línea dirigido inicialmente a la región de Cornélio Procópio. El registro permite explicar qué podía consultarse en el sistema, pero no cuántas personas lo utilizaban ni cuántos restaurantes estaban dados de alta.",
+            "No se publican cifras de tráfico, pedidos, ingresos, conversión, restaurantes activos ni crecimiento. Tampoco se puede afirmar que el producto procesara pagos, organizara entregas o sustituyera plataformas de delivery. Las evidencias respaldan un directorio público de restaurantes y menús, no un flujo transaccional. Mantener este límite evita convertir el objetivo de promocionar establecimientos en una promesa de impacto comercial medido.",
+            "Una publicación de Sebrae Paraná identifica Famintoo como una guía de menús con sede en Cornélio Procópio y registra el dominio famintoo.com. Las versiones archivadas del sitio incluyen capturas de 2015 y 2016, dentro o cerca del periodo del proyecto. Estos registros aportan contexto sobre la forma pública del producto, pero no demuestran su rendimiento ni garantizan que cada página archivada corresponda a la versión final. La propuesta se limita a lo que el caso puede demostrar: páginas y listados públicos construidos con PHP, PostgreSQL, JavaScript y jQuery para presentar restaurantes y menús locales."
           ]
         }
       ],
-      "project_url": null,
+      "project_url": "https://web.archive.org/web/20150823173230/http://famintoo.com/",
       "repo_url": null,
       "catalog_url": "/es/proyectos/",
       "catalog_label": "Todos los proyectos",
-      "project_link_label": "Visitar el proyecto",
+      "project_link_label": "Versión archivada del sitio",
       "contents_label": "En esta página",
       "resource_url": null,
       "resource_label": "Recursos",
       "resource_link_label": "Repositorio de código ↗",
       "closing_label": "Contexto del proyecto",
       "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos.",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Perfil profesional de Diego",
+          "url": "https://br.linkedin.com/in/diegopn",
+          "external": true
+        },
+        {
+          "label": "Mapeo de startups de Paraná · 4.ª edición",
+          "url": "https://sebraepr.com.br/wp-content/uploads/2024/02/Mapeamento-das-Startups-Paranaenses-04a-edicao.pdf#page=44",
+          "external": true
+        },
+        {
+          "label": "Página de inicio archivada · 23 ago. 2015",
+          "url": "https://web.archive.org/web/20150823173230/http://famintoo.com/",
+          "external": true
+        },
+        {
+          "label": "Menús archivados · 23 ago. 2015",
+          "url": "https://web.archive.org/web/20150823172639/http://famintoo.com/cardapios",
+          "external": true
+        },
+        {
+          "label": "Restaurantes archivados · 23 ago. 2015",
+          "url": "https://web.archive.org/web/20150823174532/http://famintoo.com/cardapios/restaurantes",
+          "external": true
+        }
+      ]
     }
   },
   "dootax-blog": {
@@ -11120,6 +11286,11 @@
           "label": "Archived product page · Aug 2022",
           "url": "https://web.archive.org/web/20220813192841/https://www.placas.autos/placas/placa-de-colecionador-de-carros",
           "external": true
+        },
+        {
+          "label": "Archived product page · Apr 2021",
+          "url": "https://web.archive.org/web/20210413080940/https://www.placas.autos/placas/conjunto-com-2-placas-automoveis-1-par",
+          "external": true
         }
       ]
     },
@@ -11214,6 +11385,11 @@
         {
           "label": "Página de producto archivada · ago. 2022",
           "url": "https://web.archive.org/web/20220813192841/https://www.placas.autos/placas/placa-de-colecionador-de-carros",
+          "external": true
+        },
+        {
+          "label": "Página de producto archivada · abr. 2021",
+          "url": "https://web.archive.org/web/20210413080940/https://www.placas.autos/placas/conjunto-com-2-placas-automoveis-1-par",
           "external": true
         }
       ]
