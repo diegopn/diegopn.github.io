@@ -3217,6 +3217,10 @@
         {
           "label": "Área",
           "value": "Energia"
+        },
+        {
+          "label": "Período",
+          "value": "abr. 2021"
         }
       ],
       "sections": [
@@ -3224,21 +3228,30 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "A demanda veio de uma agência que prestava serviços à CTG Brasil. O site reunia informações dos colaboradores das unidades e os resultados gerados pelos setores."
+            "Em abril de 2021, uma agência que prestava serviços à CTG Brasil me contratou para desenvolver um site interno voltado aos colaboradores. A proposta era reunir informações dos colaboradores das unidades, organizá-las por escritório e setor e apresentar os resultados que cada setor gerava para a empresa. O projeto foi uma entrega em equipe; o registro não atribui autoria integral a uma pessoa.",
+            "O portal atendia a uma necessidade interna de consulta. Em vez de apresentar a empresa a visitantes externos, reunia informações para que colaboradores pudessem entender como os setores e escritórios se organizavam e quais resultados eram associados a cada área. Essa distinção importa: não se tratava do site institucional público da CTG Brasil nem de uma campanha de recrutamento ou de divulgação comercial.",
+            "O desafio de conteúdo estava na relação entre pessoas, setores e resultados. O registro descreve a apresentação dos colaboradores das unidades separados por escritório e pelo setor em que trabalhavam, além dos resultados gerados pelos setores. Isso define a organização central do portal. As fontes não detalham as telas, os nomes dos setores, a quantidade de unidades ou os dados exibidos, então não acrescento exemplos específicos.",
+            "A ficha caracteriza o produto como um site interno simples, mas incomum entre os projetos do perfil. A simplicidade descrita se refere ao escopo geral registrado; não há documentação de regras de acesso, perfis de usuário, fluxos de aprovação ou arquitetura. O relato, portanto, se mantém no propósito comprovado: tornar visível a composição das equipes por área e relacionar cada área aos resultados correspondentes."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Desenvolvi o portal interno contratado por uma agência que atendia à CTG Brasil. A interface organizava colaboradores por escritório e setor e relacionava cada área aos resultados correspondentes. A estrutura facilitava a consulta interna; não reproduzo nomes, indicadores ou telas privadas da empresa."
+            "Desenvolvi o portal interno contratado por uma agência que atendia à CTG Brasil. O projeto foi realizado em equipe, e minha contribuição registrada foi construir o site que organizava essas informações. A descrição disponível não identifica outros integrantes, a divisão completa de responsabilidades ou tecnologias utilizadas. Por isso, apresento minha participação sem assumir a autoria exclusiva de todo o trabalho.",
+            "A interface agrupava os colaboradores por escritório e setor e relacionava cada área aos resultados correspondentes. Essa estrutura era a parte central da experiência: pessoas e áreas podiam ser entendidas dentro de uma mesma organização, com os resultados associados ao setor. Não atribuo ao portal recursos adicionais, como busca, filtros, painéis, login ou edição de dados, pois essas funções não aparecem na ficha do projeto.",
+            "O registro descreve o site como um projeto simples e, ao mesmo tempo, como um dos mais singulares que desenvolvi. Essa impressão pessoal ajuda a explicar por que o trabalho foi memorável para mim, mas não substitui uma avaliação de adoção ou de impacto. O valor que posso afirmar está no escopo entregue: reunir e apresentar a estrutura de colaboradores e resultados para consulta interna.",
+            "Nos projetos web, minha atuação também inclui SEO, desempenho e acompanhamento do ciclo do servidor até a publicação. Neste caso, a ficha registra um portal de uso interno e não descreve trabalho de SEO para indexação pública. Também não informa ajustes de desempenho, configuração do servidor, tecnologia ou medições; por isso, não atribuo ao portal detalhes técnicos específicos."
           ]
         },
         {
           "id": "section-3",
           "title": "Resultado registrado",
           "paragraphs": [
-            "O portal era de uso interno e o registro não publica medidas de adoção. Por isso, o case descreve a organização da informação sem divulgar métricas nem dados de colaboradores."
+            "O resultado documentado é um portal interno que organizava colaboradores das unidades por escritório e setor e associava cada área aos resultados que ela gerava. O projeto possibilitava apresentar essas informações de forma estruturada aos colaboradores. O registro não publica medidas de uso, adesão, tempo de consulta ou qualquer outro indicador que permita afirmar como o portal foi adotado depois da entrega.",
+            "Não divulgo nomes de funcionários, resultados numéricos ou telas privadas da empresa. Esses elementos não são necessários para explicar a contribuição e não fazem parte das evidências disponíveis para o portfólio. Também não atribuo ao portal mudanças na produtividade, comunicação interna ou desempenho dos setores; essas conclusões exigiriam dados que o registro não fornece.",
+            "A CTG Brasil mantém hoje um site corporativo público em ctgbr.com.br. A própria empresa anunciou em fevereiro de 2023 uma reformulação desse site público, após um trabalho feito ao longo de 2022. Esse é outro projeto e não deve ser confundido com o portal interno de colaboradores realizado em abril de 2021. Uma captura da página pública atual pode contextualizar a empresa, mas não comprova a interface do portal interno.",
+            "Não encontrei uma URL pública nem uma captura verificável do portal interno. A imagem que acompanha este case no portfólio é uma ilustração editorial, não uma tela do sistema. Para mostrar o produto, a opção adequada seria obter uma captura autorizada e anonimizada, sem nomes ou indicadores confidenciais. Sem essa autorização, imagens do site corporativo público devem ser identificadas apenas como contexto, não como telas do projeto."
           ]
         }
       ],
@@ -3247,6 +3260,16 @@
           "label": "Militão Engenharia",
           "url": "/projetos/militao-engenharia/",
           "external": false
+        },
+        {
+          "label": "Site público atual da CTG · não é o portal interno",
+          "url": "https://www.ctgbr.com.br/",
+          "external": true
+        },
+        {
+          "label": "Notícia sobre o novo site público · projeto distinto",
+          "url": "https://www.ctgbr.com.br/ctg-brasil-reforca-posicionamento-de-marca-com-novo-site/",
+          "external": true
         }
       ],
       "next_case": {
@@ -3277,6 +3300,10 @@
         {
           "label": "Purpose",
           "value": "Internal information portal"
+        },
+        {
+          "label": "Period",
+          "value": "Apr 2021"
         }
       ],
       "sections": [
@@ -3284,21 +3311,30 @@
           "id": "section-1",
           "title": "Context",
           "paragraphs": [
-            "Employees needed a clearer way to understand which teams work across business areas and what those groups deliver. The portal organized information by unit and sector."
+            "In April 2021, an agency serving CTG Brasil hired me to develop an internal website for the company’s employees. The goal was to bring together employee information from its units, organize it by office and department, and present the results generated by each department. This was a team delivery; the record does not assign sole authorship to one person.",
+            "The portal served an internal lookup need. Rather than introducing the company to outside visitors, it brought together information so employees could understand how offices and departments were organized and which results were associated with each area. This distinction matters: it was not CTG Brasil’s public corporate website, nor a recruitment or commercial campaign.",
+            "The content challenge was the relationship between people, departments, and results. The record describes presenting employees across the units, grouped by office and by the department where they worked, along with the results generated by those departments. That defines the portal’s central organization. The sources do not detail screens, department names, unit counts, or displayed data, so I do not add specific examples.",
+            "The project record calls the product a simple internal website, while my profile describes it as an unusual project among my work. The stated simplicity relates to the general recorded scope; there is no documentation of access rules, user roles, approval flows, or architecture. This account therefore stays with the verified purpose: making teams visible by area and linking each area to its corresponding results."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribution",
+          "title": "My contribution",
           "paragraphs": [
-            "I built the internal portal commissioned by an agency serving CTG Brasil. The interface grouped employees by office and department and connected each area with its corresponding results. The structure supported internal lookup; I do not reproduce employee names, company indicators, or private screens."
+            "I developed the internal portal commissioned by an agency serving CTG Brasil. The project was delivered as a team, and my recorded contribution was building the site that organized this information. The available description does not identify the other contributors, the full division of responsibilities, or the technologies used. I describe my role without claiming sole authorship of the entire product.",
+            "The interface grouped employees by office and department and connected each area with its corresponding results. This structure was the core of the experience: people and areas could be understood within one organization, with results associated with the relevant department. I do not attribute additional features such as search, filters, dashboards, login, or data editing because those functions are not listed in the project record.",
+            "The record describes the site as a simple project and, in my own account, one of the most unusual I had worked on. That personal impression helps explain why the project stayed memorable to me, but it is not an adoption or impact assessment. The value I can substantiate is the delivered scope: bringing together and presenting employee and results information for internal lookup.",
+            "Across web projects, my work also includes SEO, performance, and following the cycle from the server through publication. Here, the record describes an internal portal and does not document SEO work for public indexing. It also does not specify performance adjustments, server configuration, technology, or measurements, so I do not attribute technical specifics to the portal."
           ]
         },
         {
           "id": "section-3",
-          "title": "Result",
+          "title": "Recorded outcome",
           "paragraphs": [
-            "The portal was for internal use, and the record publishes no adoption measures. This case therefore describes how information was organized without disclosing metrics or employee data."
+            "The documented outcome is an internal portal that organized employees across the company’s units by office and department and associated each area with the results it generated. The project made it possible to present this information in a structured way for employees. The record publishes no measures of usage, adoption, lookup time, or other indicators that would show how the portal was used after delivery.",
+            "I do not disclose employee names, numerical results, or private company screens. These details are not necessary to explain the contribution and are not part of the evidence available for the portfolio. I also do not attribute changes in productivity, internal communication, or departmental performance to the portal; those conclusions would require data the record does not provide.",
+            "CTG Brasil currently maintains a public corporate website at ctgbr.com.br. The company announced a redesign of that public site in February 2023, following work carried out during 2022. That was a separate project and should not be confused with the internal employee portal delivered in April 2021. A capture of today’s public site can provide company context, but cannot verify the internal portal’s interface.",
+            "I could not find a public URL or verifiable capture of the internal portal. The image accompanying this portfolio case is an editorial illustration, not a screen from the system. To show the product itself, the appropriate option would be an authorized, anonymized capture with no confidential names or indicators. Without that authorization, public corporate-site images should be labeled as context only, not as project screens."
           ]
         }
       ],
@@ -3313,7 +3349,19 @@
       "resource_link_label": "Source repository ↗",
       "closing_label": "Project context",
       "closing_text": "This page describes my contribution and the scope of the work without claiming sole authorship of collaborative products.",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Current CTG public website · not the internal portal",
+          "url": "https://www.ctgbr.com.br/",
+          "external": true
+        },
+        {
+          "label": "Announcement of the new public site · separate project",
+          "url": "https://www.ctgbr.com.br/ctg-brasil-reforca-posicionamento-de-marca-com-novo-site/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Portal de colaboradores de CTG Brasil",
@@ -3336,6 +3384,10 @@
         {
           "label": "Propósito",
           "value": "Portal de información interna"
+        },
+        {
+          "label": "Periodo",
+          "value": "abr. 2021"
         }
       ],
       "sections": [
@@ -3343,21 +3395,30 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "Los colaboradores necesitaban comprender mejor qué equipos trabajan en cada área y qué entregan. El portal organizó esa información por unidad y sector."
+            "En abril de 2021, una agencia que prestaba servicios a CTG Brasil me contrató para desarrollar un sitio interno para los colaboradores de la empresa. El objetivo era reunir información de los colaboradores de sus unidades, organizarla por oficina y sector, y presentar los resultados generados por cada sector. Fue una entrega en equipo; el registro no atribuye la autoría exclusiva a una persona.",
+            "El portal respondía a una necesidad de consulta interna. En lugar de presentar la empresa a visitantes externos, reunía información para que los colaboradores pudieran entender cómo se organizaban las oficinas y los sectores y qué resultados correspondían a cada área. Esta diferencia importa: no era el sitio institucional público de CTG Brasil ni una campaña de contratación o comunicación comercial.",
+            "El reto de contenido estaba en la relación entre personas, sectores y resultados. El registro describe la presentación de los colaboradores de las unidades, separados por oficina y por el sector en el que trabajaban, junto con los resultados generados por esos sectores. Eso define la organización principal del portal. Las fuentes no detallan pantallas, nombres de sectores, cantidad de unidades ni datos mostrados, así que no añado ejemplos concretos.",
+            "La ficha describe el producto como un sitio interno sencillo, mientras que mi perfil lo presenta como un proyecto poco habitual entre mis trabajos. La sencillez se refiere al alcance general documentado; no hay información sobre reglas de acceso, perfiles de usuario, flujos de aprobación o arquitectura. Por tanto, el relato se limita al propósito comprobado: hacer visibles los equipos por área y relacionar cada área con sus resultados."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribución",
+          "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé el portal interno contratado por una agencia que atendía a CTG Brasil. La interfaz agrupaba a las personas por oficina y área y relacionaba cada sector con sus resultados. La estructura facilitaba las consultas internas; no reproduzco nombres, indicadores ni pantallas privadas de la empresa."
+            "Desarrollé el portal interno contratado por una agencia que atendía a CTG Brasil. El proyecto se realizó en equipo y mi contribución registrada fue construir el sitio que organizaba esta información. La descripción disponible no identifica a los demás participantes, la división completa de responsabilidades ni las tecnologías utilizadas. Presento mi participación sin asumir la autoría exclusiva del producto.",
+            "La interfaz agrupaba a los colaboradores por oficina y sector y relacionaba cada área con sus resultados. Esta estructura era el centro de la experiencia: las personas y las áreas podían entenderse dentro de una misma organización, con los resultados asociados al sector correspondiente. No atribuyo funciones adicionales como búsqueda, filtros, paneles, acceso o edición de datos, porque no aparecen en la ficha.",
+            "El registro describe el sitio como un proyecto sencillo y, en mi relato, como uno de los proyectos más singulares que había desarrollado. Esa impresión personal explica por qué me resultó memorable, pero no constituye una evaluación de adopción o impacto. El valor que puedo respaldar es el alcance entregado: reunir y presentar la estructura de colaboradores y resultados para consultas internas.",
+            "En proyectos web, mi trabajo también incluye SEO, rendimiento y seguimiento del ciclo desde el servidor hasta la publicación. En este caso, la ficha describe un portal interno y no documenta trabajo de SEO para la indexación pública. Tampoco especifica ajustes de rendimiento, configuración del servidor, tecnología o mediciones, así que no atribuyo detalles técnicos concretos al portal."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado",
+          "title": "Resultado registrado",
           "paragraphs": [
-            "El portal era de uso interno y el registro no publica medidas de adopción. Por eso, el caso describe cómo se organizaba la información sin divulgar métricas ni datos de empleados."
+            "El resultado documentado es un portal interno que organizaba a los colaboradores de las unidades por oficina y sector y asociaba cada área con los resultados que generaba. El proyecto permitía presentar esta información de forma estructurada a los colaboradores. El registro no publica medidas de uso, adopción, tiempo de consulta ni otros indicadores que permitan saber cómo se utilizó el portal tras la entrega.",
+            "No divulgo nombres de empleados, resultados numéricos ni pantallas privadas de la empresa. Estos elementos no son necesarios para explicar la contribución y no forman parte de las pruebas disponibles para el portafolio. Tampoco atribuyo al portal cambios en productividad, comunicación interna o rendimiento de los sectores; esas conclusiones requerirían datos que el registro no proporciona.",
+            "Hoy CTG Brasil mantiene un sitio corporativo público en ctgbr.com.br. La empresa anunció en febrero de 2023 una renovación de ese sitio público, tras un trabajo realizado durante 2022. Fue otro proyecto y no debe confundirse con el portal interno de colaboradores desarrollado en abril de 2021. Una captura del sitio público actual puede contextualizar a la empresa, pero no demuestra cómo era la interfaz del portal interno.",
+            "No encontré una URL pública ni una captura verificable del portal interno. La imagen que acompaña este caso en el portafolio es una ilustración editorial, no una pantalla del sistema. Para mostrar el producto, lo adecuado sería obtener una captura autorizada y anonimizada, sin nombres ni indicadores confidenciales. Sin esa autorización, las imágenes del sitio corporativo público deben identificarse como contexto, no como pantallas del proyecto."
           ]
         }
       ],
@@ -3372,7 +3433,19 @@
       "resource_link_label": "Repositorio de código ↗",
       "closing_label": "Contexto del proyecto",
       "closing_text": "Esta página describe mi contribución y el alcance del trabajo sin atribuirme la autoría exclusiva de productos colaborativos.",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Sitio público actual de CTG · no es el portal interno",
+          "url": "https://www.ctgbr.com.br/",
+          "external": true
+        },
+        {
+          "label": "Anuncio del nuevo sitio público · proyecto distinto",
+          "url": "https://www.ctgbr.com.br/ctg-brasil-reforca-posicionamento-de-marca-com-novo-site/",
+          "external": true
+        }
+      ]
     }
   },
   "innsite": {
@@ -3876,7 +3949,7 @@
       "title": "Agro Sampaio",
       "kicker": "Site institucional · Agronegócio · Innsite Agência Web",
       "lead": "Site de uma página para apresentar o negócio com clareza e apoiar sua divulgação.",
-      "project_link_label": "Visitar o site do projeto",
+      "project_link_label": "Site arquivado · mai. 2021",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -3894,28 +3967,37 @@
         {
           "label": "Área",
           "value": "Agronegócio"
+        },
+        {
+          "label": "Período",
+          "value": "mar—abr. 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e decisão de estrutura",
           "paragraphs": [
-            "O site anterior estava desatualizado e tinha dificuldade para aparecer nas buscas. Como havia pouco conteúdo disponível, uma estrutura extensa não era adequada."
+            "Entre março e abril de 2021, trabalhei no redesenho do site da Agro Sampaio. O registro do projeto descreve o site anterior como desatualizado e difícil de encontrar nas buscas. Também havia uma restrição concreta de conteúdo: a empresa tinha pouco material disponível e não tinha tempo para produzir muito mais. O objetivo, portanto, era apresentar o negócio de forma compreensível sem depender de páginas para as quais ainda não havia informação suficiente. Essa limitação definiu uma parte importante do problema. Uma apresentação digital podia ser útil mesmo com pouco texto, desde que reunisse as informações essenciais e tornasse claro ao visitante o que era a empresa.",
+            "A escolha de uma página única foi uma decisão de escopo relacionada ao material disponível. Em vez de espalhar poucas informações por várias páginas, a estrutura concentrou a apresentação do negócio em um só lugar. O registro local explica que isso evitou páginas vazias e permitiu uma publicação mais direta. A solução não se baseou em afirmar que uma página única seria a melhor opção para qualquer empresa; ela respondia a este caso específico, no qual a produção de conteúdo era limitada. O formato também estabelecia um limite claro para a entrega: organizar o que a empresa podia fornecer, sem inventar páginas ou conteúdo para preencher espaço.",
+            "Uma captura arquivada de 15 de maio de 2021 mostra a página organizada em torno de seções como “Quem Somos”, “Nossas Redes Sociais”, “Nossos Serviços” e “Entre em Contato”, além de endereço, e-mail e telefones. A captura também contém uma imagem da fachada da loja e uma chamada para conhecer o aplicativo da empresa. Isso ajuda a visualizar a natureza da apresentação: informação institucional, serviços e formas de contato reunidos em uma página. Como o registro é posterior ao período de março e abril indicado para o projeto, ele confirma o que estava disponível naquela data, mas não prova que cada elemento visível tenha sido criado por mim ou incluído exatamente no lançamento."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Desenhei e implementei uma página única com as informações que a empresa podia fornecer e trabalhei o SEO. Como havia pouco conteúdo, concentrar a apresentação evitou páginas vazias e tornou a publicação mais direta."
+            "Minha contribuição documentada foi desenhar e implementar a página única usando as informações que a empresa podia fornecer e trabalhar o SEO. A estrutura precisava transformar um volume reduzido de material em uma apresentação que ainda fosse útil. Em uma página só, a pessoa podia encontrar a apresentação do negócio, consultar as informações de serviços e seguir para o contato sem depender de uma arquitetura extensa. No registro arquivado, o menu liga diretamente às seções principais da página. Isso mostra como a organização do conteúdo e a navegação estavam relacionadas, sem exigir que cada assunto tivesse uma página independente.",
+            "O trabalho de SEO respondia ao problema registrado de visibilidade nas buscas. O relato do projeto afirma que o site anterior tinha dificuldade para se posicionar no Google, e o registro do case atribui ao trabalho realizado uma melhora qualitativa no posicionamento. Não há uma lista de palavras-chave, uma posição específica, dados de tráfego, período de comparação ou descrição das técnicas empregadas. Por isso, o case fala do objetivo e do resultado qualitativo informado, mas não inventa uma receita técnica ou uma medida de desempenho que não foi documentada.",
+            "Em projetos web, meu escopo geral pode acompanhar o trabalho desde as operações de servidor até a publicação, com atenção a SEO e desempenho. Para este projeto, os detalhes confirmados são o desenho da página, sua implementação e o trabalho de SEO. O registro técnico marca a tecnologia como não documentada; não atribuo ao case um CMS, linguagem, hospedagem, integrações, ferramenta de análise, configuração de servidor ou otimização específica. O conteúdo também dependia das informações fornecidas pela empresa, então não descrevo como minha a autoria do material institucional ou das decisões comerciais."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Resultado e limites do registro",
           "paragraphs": [
-            "A página única foi uma decisão de escopo: com pouco material disponível, reunir dados essenciais do negócio evitou uma arquitetura extensa sem conteúdo suficiente. O registro informa melhora no posicionamento no Google e preparo para futuras campanhas. Não há posição, período ou volume de acesso publicados, então não quantifico essa evolução."
+            "O resultado registrado foi uma página única com informações suficientes para apresentar o negócio dentro das condições de conteúdo existentes. Essa estrutura evitou dividir material escasso entre páginas sem conteúdo e deixou os principais assuntos reunidos em uma apresentação direta. O relato de Diego afirma que o site passou a se posicionar bem no Google após o trabalho de SEO e ficou preparado para futuras campanhas de Google Ads e Facebook Ads. A preparação para campanhas aparece como possibilidade futura; as fontes não dizem que essas campanhas foram lançadas nem documentam seus resultados.",
+            "O case não apresenta posições de busca, período medido, aumento de visitas, contatos gerados, conversões ou comparação antes e depois. “Melhor posicionamento” deve, portanto, permanecer uma descrição qualitativa atribuída ao registro, sem números. A captura de maio de 2021 é uma boa referência visual histórica da página única. O domínio agrosampaio.com.br responde atualmente, mas sua página apresenta uma URL canônica externa em ushort.info que não foi possível resolver, e uma rota relacionada a “/site” retorna erro 500. Por esse motivo, o estado atual do domínio precisa ser confirmado antes de tratá-lo como endereço oficial ou usar uma captura atual. A página atual de nome semelhante em gruposampaio.com parece pertencer a outro grupo e não foi tratada como continuação deste projeto."
           ]
         }
       ],
@@ -3924,6 +4006,11 @@
           "label": "Baú Missionário",
           "url": "/projetos/bau-missionario/",
           "external": false
+        },
+        {
+          "label": "Página única arquivada · mai. 2021",
+          "url": "https://web.archive.org/web/20210515045912/https://agrosampaio.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -3931,7 +4018,8 @@
         "url": "/projetos/bau-missionario/"
       },
       "image": "/assets/images/cases/agro-sampaio.jpg",
-      "image_alt": "Ilustração editorial do contexto de Agro Sampaio."
+      "image_alt": "Ilustração editorial do contexto de Agro Sampaio.",
+      "project_url": "https://web.archive.org/web/20210515045912/https://agrosampaio.com.br/"
     },
     "en-US": {
       "title": "Agro Sampaio",
@@ -3953,28 +4041,37 @@
         {
           "label": "Area",
           "value": "Agribusiness"
+        },
+        {
+          "label": "Period",
+          "value": "Mar–Apr 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Context and structural decision",
           "paragraphs": [
-            "The previous site was outdated and hard to find in search. With little content available, a large multi-page structure was not suitable."
+            "Between March and April 2021, I worked on redesigning the Agro Sampaio website. The project record describes the previous site as outdated and difficult to find in search. There was also a concrete content constraint: the company had little material available and did not have time to produce much more. The goal, then, was to present the business clearly without depending on pages for which there was not enough information. That constraint shaped an important part of the problem. A digital presentation could still be useful with limited copy if it brought together essential information and made it clear to visitors what the business was.",
+            "Choosing a one-page format was a scope decision tied to the available material. Rather than spreading a small amount of information across many pages, the structure concentrated the business presentation in one place. The local case record says this avoided empty pages and made publication more direct. The solution does not claim that a one-page site is the right choice for every company; it responded to this specific project, where content production was limited. The format also set a clear boundary for the delivery: organize what the company could provide without inventing pages or copy simply to fill space.",
+            "An archived capture from May 15, 2021 shows the page arranged around sections such as “Who We Are,” “Our Social Networks,” “Our Services,” and “Contact Us,” along with an address, email, and phone numbers. The capture also includes a storefront image and an invitation to learn about the company’s app. This helps show the nature of the presentation: institutional information, services, and contact options gathered on one page. Because the archive is from after the March–April project period, it confirms what was available on that date but does not prove that I created every visible element or that each element appeared exactly at launch."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I designed and built a one-page site around the information the company could provide and worked on SEO. Since the available content was limited, a single presentation avoided empty pages and made publication more direct."
+            "My documented contribution was to design and build the one-page site using the information the company could provide, and to work on SEO. The structure needed to turn a limited amount of material into a presentation that remained useful. On one page, visitors could find an introduction to the business, review service information, and continue to contact without relying on a large site architecture. In the archived page, the menu links directly to the main sections. This shows how content organization and navigation were connected without requiring a separate page for every topic.",
+            "The SEO work addressed the project record’s search visibility concern. The project account says the previous website had difficulty ranking on Google, and the case record attributes a qualitative improvement in ranking to the work. It does not provide a keyword list, a specific position, traffic figures, a comparison period, or a description of the techniques used. The case therefore states the objective and the reported qualitative outcome without inventing a technical recipe or a performance measurement that was not documented.",
+            "Across my web projects, my broader scope can span from server operations through publication, with attention to SEO and performance. For this project, the confirmed details are page design, implementation, and SEO work. The technical record marks the stack as undocumented, so I do not assign a CMS, programming language, hosting provider, integration, analytics tool, server configuration, or specific optimization to the case. The content also depended on information supplied by the company, so I do not claim authorship of its institutional material or commercial decisions."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "Outcome and limits of the record",
           "paragraphs": [
-            "The one-page site was a scope decision: with little content available, bringing essential business information together avoided an extensive structure without enough material. The record reports improved Google ranking and readiness for future campaigns. No ranking, period, or traffic figures were published, so I do not quantify that change."
+            "The recorded outcome was a one-page site with enough information to present the business within the available content constraints. This structure avoided dividing limited material among pages that lacked content and kept the main topics together in a direct presentation. Diego’s project account says the site began ranking well on Google after the SEO work and was ready for future Google Ads and Facebook Ads campaigns. Campaign readiness is described as a future possibility; the sources do not say that those campaigns launched or document their results.",
+            "The case provides no search positions, measurement period, increase in visits, contacts generated, conversions, or before-and-after comparison. “Improved ranking” should therefore remain a qualitative description attributed to the project record, without numbers. The May 2021 archive is a useful historical visual reference for the one-page site. The agrosampaio.com.br domain responds today, but its page specifies an external canonical URL on ushort.info that could not be resolved, and a related “/site” route returns a 500 error. The current domain status should be confirmed before treating it as the official address or using a current screenshot. A present-day page with a similar name on gruposampaio.com appears to belong to a different group and is not treated as a continuation of this project."
           ]
         }
       ],
@@ -3984,7 +4081,16 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/agro-sampaio.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://web.archive.org/web/20210515045912/https://agrosampaio.com.br/",
+      "project_link_label": "Archived website · May 2021",
+      "resources": [
+        {
+          "label": "Archived one-page website · May 2021",
+          "url": "https://web.archive.org/web/20210515045912/https://agrosampaio.com.br/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Agro Sampaio",
@@ -4006,28 +4112,37 @@
         {
           "label": "Área",
           "value": "Agronegocios"
+        },
+        {
+          "label": "Periodo",
+          "value": "mar–abr. 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto y decisión de estructura",
           "paragraphs": [
-            "El sitio anterior estaba desactualizado y era difícil de encontrar en las búsquedas. Como había poco contenido, una estructura extensa no era adecuada."
+            "Entre marzo y abril de 2021 trabajé en el rediseño del sitio de Agro Sampaio. El registro del proyecto describe el sitio anterior como desactualizado y difícil de encontrar en las búsquedas. También existía una limitación concreta de contenido: la empresa disponía de poco material y no tenía tiempo para producir mucho más. El objetivo era presentar el negocio con claridad sin depender de páginas para las que no había información suficiente. Esa limitación definió una parte importante del problema. Una presentación digital podía ser útil incluso con poco texto si reunía la información esencial y dejaba claro a las visitas a qué se dedicaba el negocio.",
+            "La elección de una página única fue una decisión de alcance vinculada al material disponible. En lugar de repartir poca información entre muchas páginas, la estructura concentró la presentación del negocio en un solo lugar. El registro local del caso indica que esto evitó páginas vacías y permitió publicar de forma más directa. La solución no afirma que una página única sea adecuada para cualquier empresa; respondía a este proyecto concreto, en el que la producción de contenido era limitada. El formato también establecía un límite claro para la entrega: organizar lo que la empresa podía aportar, sin inventar páginas o textos solo para llenar espacio.",
+            "Una captura archivada del 15 de mayo de 2021 muestra la página organizada en torno a secciones como “Quiénes somos”, “Nuestras redes sociales”, “Nuestros servicios” y “Contacto”, además de dirección, correo electrónico y teléfonos. La captura también incluye una imagen de la fachada de la tienda y una invitación a conocer la aplicación de la empresa. Esto ayuda a ver la naturaleza de la presentación: información institucional, servicios y formas de contacto reunidos en una página. Como el archivo es posterior al período del proyecto, entre marzo y abril, confirma lo que estaba disponible en esa fecha, pero no demuestra que yo creara cada elemento visible ni que todos estuvieran presentes exactamente desde el lanzamiento."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Diseñé e implementé una página única con la información que la empresa podía ofrecer y trabajé el SEO. Como había poco contenido, concentrar la presentación evitó páginas vacías y permitió publicar de forma más directa."
+            "Mi contribución documentada fue diseñar e implementar la página única con la información que la empresa podía aportar y trabajar el SEO. La estructura debía convertir una cantidad limitada de material en una presentación que siguiera siendo útil. En una sola página, las visitas podían encontrar una introducción al negocio, consultar la información de servicios y continuar hacia el contacto sin depender de una arquitectura extensa. En la página archivada, el menú enlaza directamente con las secciones principales. Esto muestra cómo se relacionaban la organización del contenido y la navegación, sin exigir que cada tema tuviera una página independiente.",
+            "El trabajo de SEO respondía al problema de visibilidad en las búsquedas que recoge el registro. El relato del proyecto dice que el sitio anterior tenía dificultades para posicionarse en Google, y el registro del caso atribuye al trabajo realizado una mejora cualitativa del posicionamiento. No se aporta una lista de palabras clave, una posición concreta, datos de tráfico, un período de comparación ni una descripción de las técnicas utilizadas. Por eso, el caso expone el objetivo y el resultado cualitativo informado, pero no inventa una receta técnica ni una medición de rendimiento que no esté documentada.",
+            "En mis proyectos web, mi alcance general puede abarcar desde las operaciones del servidor hasta la publicación, con atención al SEO y al rendimiento. Para este proyecto, los detalles confirmados son el diseño de la página, su implementación y el trabajo de SEO. El registro técnico indica que la tecnología no está documentada, así que no atribuyo al caso un CMS, lenguaje de programación, proveedor de alojamiento, integración, herramienta de analítica, configuración del servidor ni optimización específica. El contenido también dependía de la información que aportaba la empresa; por tanto, no me atribuyo la autoría del material institucional ni de las decisiones comerciales."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Resultado y límites del registro",
           "paragraphs": [
-            "La página única fue una decisión de alcance: con poco contenido disponible, reunir la información esencial del negocio evitó una estructura extensa sin material suficiente. El registro indica una mejora en el posicionamiento de Google y preparación para futuras campañas. No se publicaron posición, período ni visitas, por lo que no cuantifico ese cambio."
+            "El resultado registrado fue un sitio de una sola página con información suficiente para presentar el negocio dentro de las limitaciones de contenido disponibles. Esta estructura evitó repartir material escaso entre páginas sin contenido y mantuvo los temas principales reunidos en una presentación directa. El relato de Diego afirma que el sitio empezó a posicionarse bien en Google después del trabajo de SEO y quedó preparado para futuras campañas de Google Ads y Facebook Ads. La preparación para campañas se presenta como una posibilidad futura; las fuentes no dicen que esas campañas se hayan lanzado ni documentan sus resultados.",
+            "El caso no ofrece posiciones en buscadores, período de medición, aumento de visitas, contactos generados, conversiones ni una comparación antes y después. Por eso, “mejor posicionamiento” debe seguir siendo una descripción cualitativa atribuida al registro del proyecto, sin cifras. El archivo de mayo de 2021 es una referencia visual histórica útil de la página única. El dominio agrosampaio.com.br responde en la actualidad, pero la página especifica una URL canónica externa en ushort.info que no se pudo resolver y una ruta relacionada “/site” devuelve un error 500. Conviene confirmar el estado actual del dominio antes de tratarlo como dirección oficial o capturar la versión actual. Una página actual con un nombre parecido en gruposampaio.com parece pertenecer a otro grupo y no se trata como continuación de este proyecto."
           ]
         }
       ],
@@ -4037,7 +4152,16 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/agro-sampaio.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://web.archive.org/web/20210515045912/https://agrosampaio.com.br/",
+      "project_link_label": "Sitio archivado · may. 2021",
+      "resources": [
+        {
+          "label": "Sitio de una página archivado · may. 2021",
+          "url": "https://web.archive.org/web/20210515045912/https://agrosampaio.com.br/",
+          "external": true
+        }
+      ]
     }
   },
   "aimes": {
@@ -4401,28 +4525,39 @@
         {
           "label": "Área",
           "value": "Ação social"
+        },
+        {
+          "label": "Período",
+          "value": "abr. 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Uma iniciativa que precisava ser apresentada",
           "paragraphs": [
-            "Um missionário buscava divulgar seu projeto e explicar de forma direta o público atendido e as maneiras de ajudar."
+            "O Baú Missionário foi registrado como um projeto independente de ação social. Um missionário procurou ajuda para divulgar a iniciativa e tornar mais claro a quem ela apoiava e de que maneira outras pessoas poderiam contribuir. Esse pedido define o problema de comunicação que orientou o site: apresentar a iniciativa de forma direta, sem pressupor que quem chegasse à página já conhecesse seu propósito.",
+            "O briefing pode ser entendido a partir de três perguntas práticas: o que é o projeto, quem recebe apoio e como alguém pode participar. Essas perguntas não são uma lista de funcionalidades atribuídas ao site; são uma leitura do objetivo documentado. Elas ajudam a explicar por que a apresentação do projeto, a identificação do público atendido e as orientações para ajudar aparecem como partes centrais do escopo. A página precisava servir tanto a quem buscava compreender a iniciativa quanto a quem já queria saber como colaborar.",
+            "O registro não informa o nome do missionário, a localidade, a comunidade atendida, a natureza exata do apoio nem a instituição religiosa ou organização envolvida. Também não descreve uma campanha específica. Por isso, este case apresenta o Baú Missionário como a iniciativa social independente que aparece na documentação, sem preencher esses espaços com informações de outros projetos que usam nomes semelhantes."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Minha contribuição: layout, desenvolvimento e SEO",
           "paragraphs": [
-            "O site foi criado para tornar a divulgação possível com poucos passos: uma apresentação do projeto, a identificação do público apoiado e orientações para contribuir. Participei do layout, desenvolvimento e SEO. A opção por uma estrutura enxuta respeitou o propósito da iniciativa e evitou complexidade sem utilidade para quem buscava ajudar."
+            "Minha participação registrada abrangeu layout, desenvolvimento e SEO. A proposta era manter a experiência simples e objetiva: explicar o projeto, indicar a quem ele apoiava e apresentar maneiras de ajudar. O foco não era construir um portal com áreas e processos que não faziam parte do pedido, mas organizar a informação necessária para que a iniciativa pudesse ser divulgada com poucos passos.",
+            "A hierarquia do conteúdo é parte importante dessa escolha. Quando alguém chega a uma página sobre uma iniciativa social, precisa conseguir distinguir a apresentação do projeto, a explicação de seu público atendido e a orientação para participação. No caso do Baú Missionário, essas necessidades são as únicas que o registro identifica. Descrever essa lógica ajuda a tornar o trabalho compreensível sem afirmar que existiam formulários, cadastro de apoiadores, calendário, prestação de contas, catálogo de necessidades ou outro recurso não documentado.",
+            "A decisão por uma estrutura enxuta também respeitava a escala do objetivo informado. Simplicidade, aqui, não significa deixar a proposta vaga; significa evitar camadas que não foram solicitadas e concentrar a comunicação no que uma pessoa interessada precisava entender. O registro associa essa concisão à divulgação da iniciativa e à facilidade de perceber como contribuir. Não há material que permita descrever a composição visual específica, os textos publicados ou a navegação final, então o case permanece no nível das prioridades confirmadas.",
+            "O SEO aparece explicitamente entre as frentes do meu trabalho nesse projeto. Em projetos web, meu escopo geral acompanha o ciclo do servidor à publicação e inclui atenção a SEO e desempenho. Para o Baú Missionário, porém, a documentação confirma layout, desenvolvimento e SEO sem identificar tarefas específicas de infraestrutura, técnicas de otimização, ferramentas, palavras-chave ou alterações de desempenho. A descrição preserva esse limite: mostra as áreas de atuação confirmadas e não transforma o escopo geral em uma lista de ações particulares que não foram registradas."
           ]
         },
         {
           "id": "section-3",
           "title": "Escopo e resultado esperado",
           "paragraphs": [
-            "A estrutura foi orientada pelas perguntas que uma pessoa interessada precisava responder: qual era a iniciativa, quem recebia apoio e como participar. Em vez de criar um portal complexo, a página priorizava entendimento rápido e divulgação. O perfil não informa volume de doações, visitantes ou resultados de campanhas."
+            "O resultado esperado era uma página simples capaz de apoiar a divulgação do projeto e tornar mais fácil compreender quem recebia apoio e como participar. A entrega traduziu esse propósito em uma presença digital objetiva, adequada ao escopo descrito. Essa é uma afirmação sobre a finalidade do site, não uma alegação de que uma campanha específica tenha sido concluída ou de que a iniciativa tenha alcançado determinado volume de pessoas.",
+            "O registro profissional não apresenta números de visitantes, doações, contatos, voluntários ou resultados de campanha. Também não há uma comparação de tráfego antes e depois, posições em buscadores ou qualquer medida que permita atribuir impacto quantitativo ao site. Por essa razão, o case não afirma que a página aumentou arrecadações, gerou determinado alcance ou mudou a atividade do projeto. O valor documentado está em estruturar uma apresentação clara e um caminho de divulgação coerente com o pedido recebido.",
+            "Não encontrei uma URL pública atual ou uma captura arquivada confirmada do site do Baú Missionário. A imagem que acompanha o registro no portfólio é uma ilustração editorial e não deve ser tratada como screenshot do site. Para mostrar a interface real, seria preciso recuperar o endereço histórico ou receber capturas e arquivos originais do projeto. Essa evidência permitiria selecionar as telas que melhor explicassem a iniciativa e a forma de contribuição, sem expor informações de beneficiários ou atribuir ao site elementos que não constem da fonte."
           ]
         }
       ],
@@ -4460,28 +4595,39 @@
         {
           "label": "Area",
           "value": "Social initiative"
+        },
+        {
+          "label": "Period",
+          "value": "Apr 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "An initiative that needed a clear introduction",
           "paragraphs": [
-            "A missionary wanted to introduce the initiative and explain whom it supported and how people could help."
+            "Baú Missionário is recorded as an independent social initiative. A missionary asked for help promoting the project and making it clearer whom it supported and how other people could contribute. That request defines the communication need behind the website: introduce the initiative directly without assuming that visitors already knew its purpose.",
+            "The brief can be understood through three practical questions: what the project is, who receives support, and how someone can take part. These questions are not a list of features attributed to the site; they are a reading of the documented goal. They help explain why introducing the project, identifying its intended beneficiaries, and explaining ways to help are central to the recorded scope. The page needed to serve both people seeking to understand the initiative and those already looking for ways to contribute.",
+            "The record does not provide the missionary’s name, location, community served, exact nature of the support, or the religious institution or organization involved. It also does not describe a specific campaign. This case therefore presents Baú Missionário as the independent social initiative documented in the project record, without filling in those gaps with information from other projects that use similar names."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "My contribution: layout, development, and SEO",
           "paragraphs": [
-            "The site made outreach possible in a few steps: introduce the project, identify whom it supports, and explain how to contribute. I worked on the layout, implementation, and SEO. A lean structure fit the initiative’s purpose and avoided complexity that would not help people looking to support it."
+            "My recorded contribution covered layout, development, and SEO. The proposal was to keep the experience simple and direct: explain the project, say whom it supported, and present ways to help. The goal was not to build a portal with sections and processes outside the request, but to organize the necessary information so the initiative could be shared in a few steps.",
+            "Content hierarchy is an important part of that choice. When someone arrives at a page about a social initiative, they need to distinguish the project introduction, the explanation of its intended beneficiaries, and the guidance for taking part. For Baú Missionário, these are the only needs identified in the record. Describing this logic makes the work understandable without claiming that the site included forms, supporter registration, a calendar, financial reporting, a needs catalog, or another undocumented feature.",
+            "Choosing a lean structure also matched the scale of the stated goal. Simplicity here does not mean leaving the purpose vague; it means avoiding layers that were not requested and focusing the communication on what an interested person needed to understand. The record connects this concise approach to outreach and to making it easier to see how to contribute. There is no material that documents the specific visual composition, published copy, or final navigation, so this case stays with the confirmed priorities.",
+            "SEO is explicitly listed among my areas of work on this project. More broadly, my web scope follows the lifecycle from server operations through publication and includes attention to SEO and performance. For Baú Missionário, however, the documentation confirms layout, development, and SEO without identifying specific infrastructure tasks, optimization techniques, tools, keywords, or performance changes. This account preserves that boundary: it describes the confirmed areas of work without turning my general scope into a list of project-specific actions that were never recorded."
           ]
         },
         {
           "id": "section-3",
           "title": "Scope and intended outcome",
           "paragraphs": [
-            "The structure followed the questions an interested visitor needed answered: what the initiative was, who received support, and how to take part. Rather than building a complex portal, the page prioritized quick understanding and outreach. The profile provides no figures for donations, visitors, or campaign outcomes."
+            "The intended result was a simple page that could support the project’s outreach and make it easier to understand who received support and how to take part. The delivery translated that purpose into a direct digital presence suited to the scope described. This is a statement about the website’s purpose, not a claim that a particular campaign was completed or that the initiative reached a specific number of people.",
+            "The professional record provides no figures for visitors, donations, inquiries, volunteers, or campaign outcomes. There is also no before-and-after traffic comparison, search ranking, or other measure that would make it possible to attribute quantitative impact to the site. For that reason, the case does not claim that the page increased donations, generated a particular level of reach, or changed the project’s activity. The documented value lies in creating a clear presentation and an outreach path consistent with the request.",
+            "I could not confirm a current public URL or an archived capture of the Baú Missionário website. The image accompanying the portfolio record is an editorial illustration, not a screenshot of the site. To show the actual interface, the historical address or original project screenshots and files would need to be recovered. That evidence would make it possible to select the screens that best explain the initiative and how people could contribute, without exposing beneficiary information or attributing unsupported elements to the website."
           ]
         }
       ],
@@ -4491,7 +4637,8 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/bau-missionario.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": []
     },
     "es-ES": {
       "title": "Baú Missionário",
@@ -4513,28 +4660,39 @@
         {
           "label": "Área",
           "value": "Acción social"
+        },
+        {
+          "label": "Periodo",
+          "value": "abr. 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Una iniciativa que necesitaba una presentación clara",
           "paragraphs": [
-            "Un misionero quería presentar la iniciativa y explicar a quién apoyaba y cómo colaborar."
+            "Baú Missionário figura en el registro como una iniciativa social independiente. Un misionero pidió ayuda para difundir el proyecto y explicar con más claridad a quién apoyaba y cómo podían colaborar otras personas. Esa solicitud define la necesidad de comunicación detrás del sitio: presentar la iniciativa directamente, sin suponer que quienes llegaban a la página ya conocían su propósito.",
+            "El encargo puede entenderse a partir de tres preguntas prácticas: qué es el proyecto, quién recibe apoyo y cómo se puede participar. No se trata de una lista de funcionalidades atribuidas al sitio, sino de una lectura del objetivo documentado. Estas preguntas ayudan a explicar por qué la presentación del proyecto, la identificación de las personas atendidas y las indicaciones para ayudar forman parte central del alcance registrado. La página debía servir tanto a quien necesitaba entender la iniciativa como a quien ya buscaba maneras de colaborar.",
+            "El registro no indica el nombre del misionero, la localidad, la comunidad atendida, la naturaleza exacta del apoyo ni la institución religiosa u organización relacionada. Tampoco describe una campaña concreta. Por eso, este caso presenta Baú Missionário como la iniciativa social independiente que aparece en la documentación, sin completar esos vacíos con datos de otros proyectos que usan nombres parecidos."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Mi contribución: diseño, desarrollo y SEO",
           "paragraphs": [
-            "El sitio facilitó la difusión en pocos pasos: presentar el proyecto, identificar a quién apoya y explicar cómo colaborar. Participé en el diseño, el desarrollo y el SEO. Una estructura sencilla respetó el propósito de la iniciativa y evitó complejidad innecesaria para quienes querían ayudar."
+            "Mi contribución registrada incluyó el diseño, el desarrollo y el SEO. La propuesta era mantener una experiencia sencilla y directa: explicar el proyecto, indicar a quién apoyaba y presentar formas de ayudar. El objetivo no era crear un portal con áreas y procesos ajenos al encargo, sino organizar la información necesaria para difundir la iniciativa en pocos pasos.",
+            "La jerarquía de contenidos forma parte importante de esa decisión. Al llegar a una página sobre una iniciativa social, una persona necesita distinguir la presentación del proyecto, la explicación de quién recibe apoyo y las instrucciones para participar. Para Baú Missionário, estas son las únicas necesidades que identifica el registro. Describir esta lógica ayuda a hacer comprensible el trabajo sin afirmar que el sitio incluía formularios, registro de colaboradores, calendario, rendición de cuentas, catálogo de necesidades u otra función no documentada.",
+            "Elegir una estructura ligera también respondía a la escala del objetivo descrito. Aquí, sencillez no significa dejar el propósito poco claro, sino evitar capas que no se solicitaron y concentrar la comunicación en lo que una persona interesada necesitaba entender. El registro relaciona esta concisión con la difusión y con la facilidad para conocer cómo colaborar. No hay material que documente la composición visual concreta, los textos publicados o la navegación final; por eso, el caso se mantiene en las prioridades confirmadas.",
+            "El SEO aparece expresamente entre las áreas de mi trabajo en este proyecto. De forma general, mi alcance web acompaña el ciclo desde las operaciones del servidor hasta la publicación e incluye atención al SEO y al rendimiento. Sin embargo, para Baú Missionário, la documentación confirma diseño, desarrollo y SEO sin identificar tareas específicas de infraestructura, técnicas de optimización, herramientas, palabras clave ni cambios de rendimiento. El texto conserva ese límite: describe las áreas confirmadas y no convierte mi alcance general en una lista de acciones particulares que nunca se registraron."
           ]
         },
         {
           "id": "section-3",
           "title": "Alcance y resultado esperado",
           "paragraphs": [
-            "La estructura se organizó alrededor de las preguntas que debía responder una persona interesada: qué era la iniciativa, a quién apoyaba y cómo participar. En lugar de crear un portal complejo, la página priorizaba la comprensión rápida y la difusión. El perfil no indica cifras de donaciones, visitantes ni resultados de campañas."
+            "El resultado esperado era una página sencilla que apoyara la difusión del proyecto y facilitara entender quién recibía apoyo y cómo participar. La entrega tradujo ese propósito en una presencia digital directa, acorde con el alcance descrito. Esta es una afirmación sobre la finalidad del sitio, no una afirmación de que se haya completado una campaña concreta o de que la iniciativa haya llegado a un número determinado de personas.",
+            "El registro profesional no incluye cifras de visitantes, donaciones, consultas, voluntarios ni resultados de campañas. Tampoco hay una comparación de tráfico antes y después, posiciones en buscadores u otra medida que permita atribuir un impacto cuantitativo al sitio. Por esa razón, el caso no afirma que la página aumentara las donaciones, generara un alcance determinado o cambiara la actividad del proyecto. El valor documentado está en organizar una presentación clara y un camino de difusión coherente con la solicitud recibida.",
+            "No pude confirmar una URL pública actual ni una captura archivada del sitio de Baú Missionário. La imagen que acompaña el registro del portafolio es una ilustración editorial, no una captura de pantalla del sitio. Para mostrar la interfaz real, habría que recuperar la dirección histórica o recibir capturas y archivos originales del proyecto. Esa evidencia permitiría elegir las pantallas que mejor expliquen la iniciativa y las formas de colaborar, sin exponer información de las personas atendidas ni atribuir al sitio elementos que no constan en la fuente."
           ]
         }
       ],
@@ -4544,7 +4702,8 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/bau-missionario.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": []
     }
   },
   "bazar-sao-judas-tadeu": {
@@ -8472,7 +8631,7 @@
       "title": "Militão Engenharia",
       "kicker": "Site institucional · Engenharia · Innsite Agência Web",
       "lead": "Site de página única que concentrou a apresentação da empresa e seu conteúdo principal.",
-      "project_link_label": "Visitar o site do projeto",
+      "project_link_label": "Site atual · versão posterior",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -8490,35 +8649,51 @@
         {
           "label": "Área",
           "value": "Engenharia"
+        },
+        {
+          "label": "Período",
+          "value": "abr. 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e decisão",
           "paragraphs": [
-            "O desenvolvimento do site havia se estendido por anos, mas o conteúdo disponível não justificava a estrutura de várias páginas originalmente imaginada."
+            "O registro profissional de Militão Engenharia descreve um desenvolvimento de site que se estendia havia anos. O conteúdo disponível não justificava a estrutura de várias páginas que havia sido imaginada, então a decisão central foi concluir a apresentação da empresa com uma página única. A entrada do projeto no perfil profissional está datada de abril de 2021; essa data identifica o trabalho registrado, enquanto a referência a vários anos descreve o histórico anterior de desenvolvimento. São informações diferentes e o case deve mantê-las separadas.",
+            "O problema não era simplesmente escolher entre muitas páginas e poucas páginas. Era equilibrar a estrutura pensada originalmente com o material que de fato estava disponível para publicar. Uma página institucional de engenharia precisava reunir a apresentação da empresa e o conteúdo principal sem depender de textos que ainda não existiam. O registro não identifica uma lista de serviços, segmentos de clientes ou projetos específicos; por isso, a narrativa não tenta preencher essas lacunas com informações que talvez não pertencessem à versão entregue."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Uma apresentação concentrada",
           "paragraphs": [
-            "Reuni as informações essenciais em uma página única, trabalhei o layout e construí o site com SEO. Essa entrega permitiu concluir a apresentação da empresa usando o conteúdo disponível, sem aguardar materiais para páginas que não poderiam ser preenchidas."
+            "Minha contribuição foi reunir as informações essenciais em uma página única, trabalhar o layout e construir o site com SEO. Essa decisão permitiu finalizar a apresentação usando o conteúdo que existia, em vez de manter a entrega parada à espera de materiais para páginas que não poderiam ser preenchidas. A página única funciona aqui como resposta ao escopo real: concentrar o núcleo da apresentação empresarial num lugar coerente e publicável.",
+            "O registro não documenta a ordem dos blocos, os nomes de seções, a navegação, os componentes visuais ou como a página se comportava em diferentes dispositivos. Não há base, portanto, para descrever uma estrutura detalhada, formulários, animações ou recursos técnicos. O ponto comprovado é mais específico: o conteúdo essencial foi reunido em uma página e o layout foi trabalhado para completar o site institucional. Explicar a decisão nesse nível torna visível o raciocínio do projeto sem inventar telas que não foram preservadas."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Layout e SEO",
           "paragraphs": [
-            "O registro aponta uma apresentação bem resolvida e melhor posicionada no Google."
+            "O layout e o SEO aparecem no registro como parte do trabalho. No contexto desse case, o objetivo era apresentar com clareza as informações disponíveis e construir o site considerando sua presença nos mecanismos de busca. Essa conexão é pertinente porque o site precisava estar pronto para apresentar a empresa e ser encontrado, mas o material não informa quais ações concretas de SEO foram aplicadas. Não cita termos de busca, textos otimizados, metadados, marcação estruturada, ferramentas ou configurações técnicas.",
+            "Por isso, o texto pode registrar que o site foi construído com SEO, sem transformar essa descrição em uma lista presumida de práticas. Também não deve afirmar que a escolha por página única, sozinha, produziu melhor desempenho nos buscadores. O que está documentado é a combinação de uma apresentação concentrada, trabalho de layout e atenção a SEO. Se houver capturas da versão original, elas poderão mostrar a solução visual; só documentação adicional poderá explicar detalhes de implementação ou quais ajustes de busca foram realizados."
           ]
         },
         {
           "id": "section-4",
-          "title": "Escopo e resultado esperado",
+          "title": "Resultado registrado",
           "paragraphs": [
-            "O registro profissional descreve boa apresentação e melhor posicionamento no Google, mas não inclui datas, termos de busca nem volume de acessos. Sem essa linha de base, não é possível quantificar a mudança."
+            "O resultado profissional foi descrito como uma página única bem apresentada e bem posicionada no Google. O registro local também resume o resultado como uma apresentação bem resolvida e uma melhora de posicionamento. Essa é uma evidência qualitativa importante para o case: a decisão de concentrar o conteúdo permitiu concluir a apresentação, e o perfil profissional relata um resultado positivo de visibilidade em busca.",
+            "Não há, porém, datas de comparação, posições para termos específicos, volume de acessos, impressões, cliques ou uma linha de base. Portanto, não é possível quantificar a mudança nem atribuir um número à melhora. O case não deve sugerir aumento de contatos, vendas, tráfego ou oportunidades comerciais, pois esses resultados não constam do registro. A formulação mais fiel é manter a observação qualitativa exatamente como registrada e deixar claro que não há dados analíticos disponíveis para medir sua extensão."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Evidências disponíveis e limites",
+          "paragraphs": [
+            "O registro do projeto permite contar o problema, a decisão e a contribuição, mas não contém uma captura comprovada da página entregue em 2021. A imagem associada ao case no repositório atual está identificada como ilustração editorial, não como screenshot do site. Encontrei também o domínio construmilitao.com.br, hoje ligado a uma apresentação atual da Militão Engenharia e creditado à Innsite. A agência publicou uma divulgação chamando esse material de novo site; por isso, a página atual serve como referência do estado presente, não como prova visual da versão antiga.",
+            "Uma captura da página inicial atual ou da galeria de projetos pode ilustrar a presença online de hoje, desde que a legenda diga que se trata do site atual. Ela não deve ser apresentada como tela do case de 2021. Para mostrar a entrega histórica, faltam a URL usada naquele período, arquivos de design, screenshots ou outro registro contemporâneo. Também não há tecnologia confirmada no cadastro local. Antes de acrescentar detalhes visuais, estrutura de páginas ou stack, é necessário validar esses elementos com Diego ou localizar evidência histórica confiável."
           ]
         }
       ],
@@ -8527,6 +8702,11 @@
           "label": "AIMES",
           "url": "/projetos/aimes/",
           "external": false
+        },
+        {
+          "label": "Site atual · nova versão, não a página de 2021",
+          "url": "https://construmilitao.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -8534,7 +8714,8 @@
         "url": "/projetos/aimes/"
       },
       "image": "/assets/images/cases/militao-engenharia.jpg",
-      "image_alt": "Ilustração editorial do contexto de Militão Engenharia."
+      "image_alt": "Ilustração editorial do contexto de Militão Engenharia.",
+      "project_url": "https://construmilitao.com.br/"
     },
     "en-US": {
       "title": "Militão Engineering",
@@ -8556,35 +8737,51 @@
         {
           "label": "Area",
           "value": "Engineering"
+        },
+        {
+          "label": "Period",
+          "value": "Apr 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Context and decision",
           "paragraphs": [
-            "Website development had continued for years, but the available content did not justify the planned multi-page structure."
+            "The professional record for Militão Engenharia describes website development that had been going on for years. The available content did not justify the multi-page structure originally imagined, so the central decision was to complete the company presentation on a single page. The project entry in the professional profile is dated April 2021; that date identifies the recorded work, while the reference to several years describes the earlier development history. These are different pieces of information and the case should keep them separate.",
+            "The problem was not simply choosing between many pages and few pages. It was balancing the structure originally envisioned with the material that was actually available to publish. An engineering company’s institutional website needed to bring together the company introduction and core content without depending on copy that did not yet exist. The record does not identify a list of services, customer segments, or specific projects, so the narrative does not fill those gaps with information that may not have belonged to the delivered version."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "A focused presentation",
           "paragraphs": [
-            "I brought the essential information together on a single page, worked on the layout, and built the site with SEO. This completed the company presentation using the available content rather than waiting for material to fill additional pages."
+            "My contribution was to bring the essential information together on a single page, work on the layout, and build the site with SEO. This decision made it possible to complete the company presentation with the content that existed instead of keeping delivery on hold for materials to fill pages that could not be completed. The single page served as a response to the actual scope: placing the core of the company introduction in one coherent, publishable place.",
+            "The record does not document the order of page sections, section names, navigation, visual components, or how the page behaved on different devices. There is therefore no basis for describing a detailed structure, forms, animations, or technical features. The confirmed point is narrower: the essential content was gathered on one page, and the layout was worked on to complete the institutional website. Explaining the decision at that level makes the project reasoning clear without inventing screens that were not preserved."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "Layout and SEO",
           "paragraphs": [
-            "The record describes a clear presentation and improved Google positioning."
+            "The layout and SEO appear in the record as part of the work. In this case, the goal was to present the available information clearly and build the site with its presence in search engines in mind. That connection matters because the website needed to introduce the company and be discoverable, but the material does not say which specific SEO actions were applied. It names no search terms, optimized copy, metadata, structured markup, tools, or technical settings.",
+            "The text can therefore record that the site was built with SEO without turning that description into a presumed list of practices. It should also avoid claiming that the single-page choice, on its own, produced better search performance. What is documented is the combination of a focused presentation, layout work, and attention to SEO. If captures of the original version are found, they can show the visual solution; additional documentation would be needed to explain implementation details or specific search adjustments."
           ]
         },
         {
           "id": "section-4",
-          "title": "Scope and intended outcome",
+          "title": "Recorded outcome",
           "paragraphs": [
-            "The professional record describes a clear presentation and improved Google visibility, but includes no dates, search terms, or visit volume. Without that baseline, the change cannot be quantified."
+            "The professional record describes the outcome as a well-presented one-page website that ranked well on Google. The local record also summarizes the result as a clear presentation and improved positioning. This is useful qualitative evidence for the case: concentrating the content made it possible to complete the presentation, and the professional profile reports a positive search visibility outcome.",
+            "There are no comparison dates, positions for specific search terms, visit volumes, impressions, clicks, or baseline measurements. It is therefore impossible to quantify the change or attach a number to the improvement. The case should not suggest increased inquiries, sales, traffic, or business opportunities, because those outcomes are not in the record. The most faithful wording is to preserve the qualitative observation as recorded and make clear that no analytics data is available to measure its extent."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Available evidence and limits",
+          "paragraphs": [
+            "The project record supports a story about the problem, the decision, and the contribution, but it does not contain a verified capture of the page delivered in 2021. The image associated with the case in the current repository is identified as an editorial illustration, not a screenshot of the website. I also found construmilitao.com.br, now linked to a current presentation of Militão Engenharia and credited to Innsite. The agency published an announcement calling this a new website, so the live page is a reference for the present-day state, not visual evidence of the older version.",
+            "A capture of the current homepage or project gallery could illustrate the company’s online presence today, provided its caption says it is the current website. It should not be presented as a screen from the 2021 case. To show the historical delivery, the URL used at the time, design files, screenshots, or another contemporary record are missing. The local project record also does not confirm the technology. Visual details, page structure, or a stack should be added only after Diego confirms them or reliable historical evidence is found."
           ]
         }
       ],
@@ -8594,7 +8791,16 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/militao-engenharia.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://construmilitao.com.br/",
+      "project_link_label": "Current website · later version",
+      "resources": [
+        {
+          "label": "Current website · newer version, not the 2021 page",
+          "url": "https://construmilitao.com.br/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Militão Engenharia",
@@ -8616,35 +8822,51 @@
         {
           "label": "Área",
           "value": "Ingeniería"
+        },
+        {
+          "label": "Periodo",
+          "value": "abr. 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto y decisión",
           "paragraphs": [
-            "El desarrollo del sitio se había prolongado durante años, pero el contenido no justificaba la estructura de varias páginas prevista."
+            "El registro profesional de Militão Engenharia describe un desarrollo web que llevaba años en curso. El contenido disponible no justificaba la estructura de varias páginas que se había imaginado, así que la decisión central fue completar la presentación de la empresa en una sola página. La entrada del proyecto en el perfil profesional está fechada en abril de 2021; esa fecha identifica el trabajo registrado, mientras que la referencia a varios años describe el historial anterior del desarrollo. Son datos distintos y el caso debe mantenerlos separados.",
+            "El problema no consistía simplemente en elegir entre muchas páginas y pocas. Había que equilibrar la estructura prevista originalmente con el material que realmente estaba disponible para publicar. Un sitio institucional de una empresa de ingeniería debía reunir la presentación de la empresa y el contenido principal sin depender de textos que todavía no existían. El registro no identifica una lista de servicios, segmentos de clientes ni proyectos específicos; por eso, el relato no llena esas lagunas con información que quizá no perteneciera a la versión entregada."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Una presentación concentrada",
           "paragraphs": [
-            "Reuní la información esencial en una sola página, trabajé el diseño y construí el sitio con SEO. Así se completó la presentación de la empresa con el contenido disponible, sin esperar materiales para páginas que no podían llenarse."
+            "Mi contribución fue reunir la información esencial en una sola página, trabajar el diseño y construir el sitio con SEO. Esta decisión permitió completar la presentación de la empresa con el contenido que existía, en vez de mantener la entrega pendiente de materiales para páginas que no podían completarse. La página única respondió al alcance real: reunir el núcleo de la presentación empresarial en un lugar coherente y listo para publicarse.",
+            "El registro no documenta el orden de los bloques, los nombres de las secciones, la navegación, los componentes visuales ni el comportamiento de la página en distintos dispositivos. Por tanto, no hay base para describir una estructura detallada, formularios, animaciones o funciones técnicas. Lo confirmado es más concreto: se reunió el contenido esencial en una página y se trabajó el diseño para completar el sitio institucional. Explicar la decisión en esos términos hace visible el razonamiento del proyecto sin inventar pantallas que no se conservaron."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Diseño y SEO",
           "paragraphs": [
-            "El registro describe una presentación clara y un mejor posicionamiento en Google."
+            "El diseño y el SEO aparecen en el registro como parte del trabajo. En este caso, el objetivo era presentar con claridad la información disponible y construir el sitio teniendo en cuenta su presencia en los buscadores. Esta conexión es pertinente porque el sitio debía presentar a la empresa y poder encontrarse, pero el material no indica qué acciones concretas de SEO se aplicaron. No menciona términos de búsqueda, textos optimizados, metadatos, datos estructurados, herramientas ni configuraciones técnicas.",
+            "Por eso, el texto puede indicar que el sitio se construyó con SEO sin convertir esa descripción en una lista supuesta de prácticas. Tampoco debe afirmar que la decisión de usar una sola página, por sí sola, mejoró el rendimiento en buscadores. Lo documentado es la combinación de una presentación concentrada, trabajo de diseño y atención al SEO. Si aparecen capturas de la versión original, podrán mostrar la solución visual; haría falta documentación adicional para explicar detalles de implementación o ajustes concretos de búsqueda."
           ]
         },
         {
           "id": "section-4",
-          "title": "Alcance y resultado esperado",
+          "title": "Resultado registrado",
           "paragraphs": [
-            "El registro profesional describe una presentación clara y mejor visibilidad en Google, pero no incluye fechas, términos de búsqueda ni volumen de visitas. Sin esa línea de base, no es posible cuantificar el cambio."
+            "El registro profesional describe el resultado como un sitio de una sola página bien presentado y bien posicionado en Google. El registro local también resume el resultado como una presentación bien resuelta y una mejora de posicionamiento. Esta es una evidencia cualitativa útil para el caso: concentrar el contenido permitió completar la presentación y el perfil profesional comunica un resultado positivo de visibilidad en las búsquedas.",
+            "No hay fechas de comparación, posiciones para términos concretos, volumen de visitas, impresiones, clics ni una línea de base. Por tanto, no es posible cuantificar el cambio ni asignar una cifra a la mejora. El caso no debe insinuar un aumento de consultas, ventas, tráfico u oportunidades comerciales, ya que esos resultados no figuran en el registro. La formulación más fiel mantiene la observación cualitativa tal como se documentó y aclara que no hay datos analíticos para medir su alcance."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Evidencias disponibles y límites",
+          "paragraphs": [
+            "El registro del proyecto permite contar el problema, la decisión y la contribución, pero no contiene una captura verificada de la página entregada en 2021. La imagen asociada al caso en el repositorio actual está identificada como ilustración editorial, no como captura del sitio. También encontré construmilitao.com.br, vinculado hoy a una presentación actual de Militão Engenharia y con crédito a Innsite. La agencia publicó un anuncio en el que lo llama un sitio nuevo; por eso, la página activa sirve como referencia del estado actual, no como evidencia visual de la versión anterior.",
+            "Una captura de la página de inicio actual o de la galería de proyectos puede ilustrar la presencia en línea de hoy, siempre que el pie indique que se trata del sitio actual. No debe presentarse como una pantalla del caso de 2021. Para mostrar la entrega histórica faltan la URL utilizada entonces, archivos de diseño, capturas u otro registro contemporáneo. El registro local tampoco confirma la tecnología. Los detalles visuales, la estructura de páginas o el stack solo deberían añadirse después de validarlos con Diego o encontrar evidencia histórica fiable."
           ]
         }
       ],
@@ -8654,7 +8876,16 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/militao-engenharia.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://construmilitao.com.br/",
+      "project_link_label": "Sitio actual · versión posterior",
+      "resources": [
+        {
+          "label": "Sitio actual · nueva versión, no la página de 2021",
+          "url": "https://construmilitao.com.br/",
+          "external": true
+        }
+      ]
     }
   },
   "new-plastic": {
@@ -10416,8 +10647,8 @@
     "pt-BR": {
       "title": "Smash Center Academia de Tênis",
       "kicker": "Site institucional · Esporte · Innsite Agência Web",
-      "lead": "Site da academia com apresentação atual e linguagem visual ligada ao universo do tênis.",
-      "project_link_label": "Visitar o site do projeto",
+      "lead": "Implementei o layout de um site institucional para a Smash Center com linguagem visual ligada ao tênis e elementos de movimento. Também trabalhei o SEO e mantive informações práticas dos serviços acessíveis pela navegação.",
+      "project_link_label": "Site arquivado · out. 2021",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -10435,35 +10666,67 @@
         {
           "label": "Área",
           "value": "Esporte"
+        },
+        {
+          "label": "Período",
+          "value": "mai. 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e objetivo",
           "paragraphs": [
-            "A empresa precisava de um site mais moderno que representasse sua área de atuação e atraísse seu público."
+            "O projeto da Smash Center partiu da necessidade de uma apresentação digital mais moderna, que representasse a atividade da academia e conversasse com o público do esporte. No meu perfil profissional, o trabalho aparece em maio de 2021 e é descrito como a criação de um site atualizado, com aparência esportiva e movimento sutil. O registro do case acrescenta que implementei o layout, trabalhei o SEO e mantive informações práticas dos serviços acessíveis na navegação. Esse é o escopo confirmado. O relato não documenta números de visitas, novos alunos ou contatos gerados, então a história se concentra na experiência e na organização da presença institucional."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Uma linguagem ligada ao tênis",
           "paragraphs": [
-            "Implementei o layout da academia com uma linguagem visual ligada ao tênis e elementos de movimento para transmitir energia. Também trabalhei o SEO e mantive as informações práticas dos serviços acessíveis na navegação."
+            "A direção visual precisava deixar clara a relação da marca com o tênis. O case registra elementos de movimento usados para transmitir energia e uma linguagem esportiva, enquanto o perfil público resume o resultado como um site moderno com um estilo de movimento discreto. Não há detalhes documentados sobre animações específicas, transições, efeitos ou componentes; por isso, descrevo a intenção sem transformar a palavra movimento em uma promessa técnica. O ponto importante para a apresentação era conectar a navegação e a imagem da academia ao universo do esporte que ela representa. As capturas históricas ajudam a observar essa relação na página, mas não substituem uma confirmação sobre quais elementos foram implementados por mim."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Serviços fáceis de consultar",
           "paragraphs": [
-            "O resultado registrado foi um site moderno, com linguagem esportiva e movimento, conforme o direcionamento do projeto."
+            "Além da direção visual, o case destaca a importância de deixar as informações práticas dos serviços acessíveis na navegação. A cópia arquivada da página inicial organiza o conteúdo em torno das modalidades e dos serviços da academia, com caminhos para conhecer a empresa, ver as atividades e entrar em contato. Essa estrutura respondia a uma necessidade simples de quem chega ao site: entender o que a academia oferece e encontrar a próxima informação sem precisar decifrar uma apresentação genérica. O case não registra decisões de pesquisa com usuários ou testes de navegação, então não atribuo ao projeto um método específico. Posso afirmar que a acessibilidade das informações de serviço fez parte do objetivo registrado."
           ]
         },
         {
           "id": "section-4",
-          "title": "Escopo e resultado esperado",
+          "title": "O conteúdo público do site histórico",
           "paragraphs": [
-            "O perfil não apresenta números de matrículas, visitas ou conversões. Por isso, este case descreve a entrega visual e técnica sem atribuir a ela um resultado comercial mensurado."
+            "As cópias arquivadas de 2021 mostram páginas de início, apresentação da academia, modalidades e contato. Na página de modalidades, o conteúdo público apresentava tênis, beach tennis e padel; no resumo de serviços da página inicial, apareciam aulas e locação de quadras. A página Sobre Nós explicava a proposta da academia e reunia informações sobre sua estrutura, enquanto o contato oferecia canais para conversar com a empresa. Esse registro fornece exemplos concretos do tipo de informação que a navegação precisava acomodar. Como esses textos são cópias do site público, eles ajudam a documentar o conteúdo exibido naquele período, mas não comprovam que todas as frases ou ofertas tenham sido escritas ou definidas por mim."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Do site institucional à loja online",
+          "paragraphs": [
+            "O site institucional também continha uma ligação para a loja online Smash Online. No arquivo histórico, a loja aparece como um destino separado, e o repositório mantém Smash Online em um case próprio. Por isso, este relato trata da presença institucional da academia e não incorpora ao mesmo escopo a construção da loja, integrações de comércio eletrônico ou resultados de venda. Essa distinção é útil para entender a relação entre as duas páginas de portfólio: o site institucional apresentava a academia, suas modalidades e serviços; a loja era uma iniciativa digital separada. A existência do link no site arquivado explica a conexão entre os projetos, sem permitir atribuir à entrega institucional o trabalho específico registrado para a loja."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "SEO e escopo técnico documentado",
+          "paragraphs": [
+            "O registro confirma que trabalhei o SEO, mas não especifica quais ajustes foram feitos, que páginas foram priorizadas ou quais resultados foram acompanhados. Também não informa CMS, ferramentas, hospedagem, técnicas de desempenho ou mudanças técnicas específicas. Na minha atuação geral em projetos web, acompanho etapas que vão das operações do servidor à publicação e trabalho com SEO e desempenho. Para a Smash Center, contudo, o material disponível documenta o layout e a implementação do site, além do SEO; não identifica tarefas individuais de servidor ou de performance. Essa separação preserva o que o case pode afirmar com segurança e evita transformar meu escopo geral em uma lista de entregas que não foi registrada para este cliente."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "O que as capturas históricas acrescentam",
+          "paragraphs": [
+            "O domínio smashcenter.com.br tem capturas arquivadas de 2021, incluindo uma página inicial de junho e páginas do site acessíveis em uma captura de outubro. Uma publicação da Federação Paulista de Tênis também registrava www.smashcenter.com.br como site da academia em 2022. Hoje, uma solicitação automatizada ao domínio recebe resposta HTTP 403, então não foi possível confirmar o conteúdo público atual. As imagens recomendadas para este case devem vir do arquivo histórico e ser legendadas com a data da captura. A página atual de erro não serve como imagem do projeto. Se Diego tiver capturas da versão lançada, elas podem representar a entrega de maio com mais precisão do que as cópias posteriores."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "O resultado descrito no perfil profissional é um site moderno, com aparência esportiva e movimento sutil. O case também registra que o layout foi relacionado ao tênis e que a informação prática dos serviços permaneceu acessível pela navegação. Não há indicadores de matrículas, tráfego, pedidos de contato ou conversões, nem comparação entre a versão antiga e a nova. Assim, o resultado apresentado é a entrega visual e informativa documentada, não uma alegação de crescimento comercial. O case pode ganhar força com capturas do início, da página de modalidades e do contato, sempre identificadas como arquivo histórico. Para afirmar impacto além da entrega, faltam métricas e registros que ainda precisam ser confirmados."
           ]
         }
       ],
@@ -10472,6 +10735,21 @@
           "label": "Smash Online",
           "url": "/projetos/smash-online/",
           "external": false
+        },
+        {
+          "label": "Página inicial · out. 2021",
+          "url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/",
+          "external": true
+        },
+        {
+          "label": "Modalidades · out. 2021",
+          "url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/modalidades/",
+          "external": true
+        },
+        {
+          "label": "Sobre nós · out. 2021",
+          "url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/sobre-nos-somos-a-smash-center/",
+          "external": true
         }
       ],
       "next_case": {
@@ -10479,12 +10757,13 @@
         "url": "/projetos/smash-online/"
       },
       "image": "/assets/images/cases/smash-center.jpg",
-      "image_alt": "Ilustração editorial do contexto de Smash Center Academia de Tênis."
+      "image_alt": "Ilustração editorial do contexto de Smash Center Academia de Tênis.",
+      "project_url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/"
     },
     "en-US": {
       "title": "Smash Center Tennis Academy",
       "kicker": "Institutional website · Sports · Innsite Web Agency",
-      "lead": "An updated website with a visual language connected to the world of tennis.",
+      "lead": "I implemented the layout of an institutional website for Smash Center, using a visual language connected to tennis and elements of movement. I also worked on SEO and kept practical service information accessible through the navigation.",
       "visual_label": "Institutional website",
       "visual_title": "Smash Center Tennis Academy",
       "visual_note": "An updated website with a visual language connected to the world of tennis.",
@@ -10501,6 +10780,10 @@
         {
           "label": "Area",
           "value": "Sports"
+        },
+        {
+          "label": "Period",
+          "value": "May 2021"
         }
       ],
       "sections": [
@@ -10508,28 +10791,56 @@
           "id": "section-1",
           "title": "Context and goal",
           "paragraphs": [
-            "The business needed a more modern website that reflected its field and appealed to its audience."
+            "The Smash Center project began with the need for a more modern digital presentation that reflected the academy's activity and spoke to people interested in the sport. My professional profile dates the work to May 2021 and describes an updated website with a sports-oriented appearance and subtle movement. The case record adds that I implemented the layout, worked on SEO, and kept practical service information accessible in the navigation. That is the documented scope. The record provides no figures for visits, new students, or inquiries, so this account focuses on the institutional experience and how the website presented information."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "A visual language connected to tennis",
           "paragraphs": [
-            "I implemented the academy’s layout with a visual language connected to tennis and motion elements to convey energy. I also worked on SEO and kept practical service information accessible in the navigation."
+            "The visual direction needed to make the connection with tennis clear. The case records movement elements used to convey energy and a sports-oriented language, while the public profile summarizes the result as a modern website with a slight motion style. Specific animations, transitions, effects, or components are not documented, so I describe the intent without turning the word movement into a technical claim. The presentation needed to connect the academy's image and navigation with the sport it represents. Historical captures can help readers observe that relationship on the page, but they do not replace confirmation about which elements I personally implemented."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "Services that are easy to find",
           "paragraphs": [
-            "The recorded outcome was a modern site with sports-oriented styling and motion, following the project brief."
+            "Alongside the visual direction, the case highlights the importance of keeping practical service information accessible through the navigation. The archived homepage copy organizes its content around the academy's modalities and services, with paths to learn about the business, see activities, and make contact. That structure served a straightforward need for someone arriving at the website: understand what the academy offers and find the next piece of information without having to interpret a generic presentation. The case does not document user research or navigation testing, so I do not attribute a specific method to the work. I can say that making service information accessible was part of the recorded goal."
           ]
         },
         {
           "id": "section-4",
-          "title": "Scope and intended outcome",
+          "title": "Content on the historical website",
           "paragraphs": [
-            "The profile provides no enrollment, visit, or conversion figures. This case therefore describes the visual and technical delivery without attributing a measured commercial outcome to it."
+            "Archived copies from 2021 show pages for Home, About, Modalities, and Contact. On the Modalities page, the public content presented tennis, beach tennis, and padel; the homepage's service overview included lessons and court rentals. The About page explained the academy's offer and included information about its facilities, while Contact provided channels for reaching the business. These captures give concrete examples of the information the site's navigation needed to hold. Because this material comes from copies of the public website, it documents what appeared at the time but does not prove that I wrote or defined every sentence or offer."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "From the institutional site to the online store",
+          "paragraphs": [
+            "The institutional website also linked to the Smash Online store. In the historical archive, the store appears as a separate destination, and the repository keeps Smash Online as its own case. This account therefore covers the academy's institutional presence and does not fold in the store's build, e-commerce integrations, or sales results. That distinction helps explain the relationship between the two portfolio entries: the institutional website introduced the academy, its modalities, and services; the store was a separate digital initiative. The archived link shows how the projects were connected without attributing the store work documented in its own case to the institutional website."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "SEO and the documented technical scope",
+          "paragraphs": [
+            "The record confirms that I worked on SEO but does not specify which adjustments were made, which pages were prioritized, or what results were monitored. It also does not identify a CMS, tools, hosting, performance techniques, or specific technical changes. Across my web work generally, I cover stages from server operations through publication and work on SEO and performance. For Smash Center, however, the available material documents the layout and website implementation, along with SEO; it does not identify individual server or performance tasks. Keeping those points separate preserves what the case can support and avoids turning my general scope into an unrecorded list of client-specific deliveries."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "What historical captures add",
+          "paragraphs": [
+            "The smashcenter.com.br domain has archived captures from 2021, including a June homepage and pages available in an October capture. A publication from the São Paulo Tennis Federation also listed www.smashcenter.com.br as the academy's website in 2022. Today, an automated request to the domain receives HTTP 403, so the current public content could not be confirmed. Recommended images for this case should come from the archive and carry the capture date in their captions. The current access-denied page is not a project image. If Diego has screenshots of the launched version, they can represent the May delivery more precisely than the later archived copies."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Recorded outcome",
+          "paragraphs": [
+            "The professional profile describes the outcome as a modern website with a sports-oriented appearance and slight movement. The case also records a tennis-related layout and practical service information kept accessible through navigation. There are no figures for enrollments, traffic, contact requests, or conversions, and no comparison between the old and new versions. The outcome presented here is therefore the documented visual and informational delivery, not a claim of commercial growth. The case can become more tangible with captures of the homepage, Modalities page, and Contact page, clearly labeled as historical archive material. To claim impact beyond the delivery, additional metrics and records still need confirmation."
           ]
         }
       ],
@@ -10539,12 +10850,31 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/smash-center.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/",
+      "project_link_label": "Archived website · Oct 2021",
+      "resources": [
+        {
+          "label": "Homepage · Oct 2021",
+          "url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/",
+          "external": true
+        },
+        {
+          "label": "Sports · Oct 2021",
+          "url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/modalidades/",
+          "external": true
+        },
+        {
+          "label": "About · Oct 2021",
+          "url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/sobre-nos-somos-a-smash-center/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Academia de Tenis Smash Center",
       "kicker": "Sitio institucional · Deporte · Agencia Web Innsite",
-      "lead": "Sitio de la academia con una presentación actual y un lenguaje visual vinculado al tenis.",
+      "lead": "Implementé el diseño del sitio institucional de Smash Center con un lenguaje visual vinculado al tenis y elementos de movimiento. También trabajé el SEO y mantuve accesible en la navegación la información práctica sobre los servicios.",
       "visual_label": "Sitio institucional",
       "visual_title": "Academia de Tenis Smash Center",
       "visual_note": "Sitio de la academia con una presentación actual y un lenguaje visual vinculado al tenis.",
@@ -10561,6 +10891,10 @@
         {
           "label": "Área",
           "value": "Deporte"
+        },
+        {
+          "label": "Periodo",
+          "value": "may. 2021"
         }
       ],
       "sections": [
@@ -10568,28 +10902,56 @@
           "id": "section-1",
           "title": "Contexto y objetivo",
           "paragraphs": [
-            "La empresa necesitaba un sitio moderno que representara su actividad y atrajera a su público."
+            "El proyecto de Smash Center partió de la necesidad de una presentación digital más actual, que representara la actividad de la academia y conectara con el público interesado en el deporte. En mi perfil profesional, el trabajo figura en mayo de 2021 y se describe como un sitio actualizado, con apariencia deportiva y movimiento sutil. El registro del caso añade que implementé el diseño, trabajé el SEO y mantuve accesible en la navegación la información práctica de los servicios. Ese es el alcance confirmado. El material no ofrece cifras de visitas, nuevos alumnos o consultas, así que el relato se centra en la experiencia institucional y en la forma de presentar la información."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Un lenguaje visual vinculado al tenis",
           "paragraphs": [
-            "Implementé el diseño de la academia con un lenguaje visual relacionado con el tenis y elementos de movimiento para transmitir energía. También trabajé el SEO y mantuve accesible en la navegación la información práctica sobre los servicios."
+            "La dirección visual debía dejar clara la relación con el tenis. El caso registra elementos de movimiento para transmitir energía y un lenguaje deportivo, mientras que el perfil público resume el resultado como un sitio moderno con un estilo de movimiento sutil. No se documentan animaciones, transiciones, efectos o componentes concretos, así que describo la intención sin convertir la palabra movimiento en una afirmación técnica. La presentación tenía que conectar la imagen y la navegación de la academia con el deporte que representa. Las capturas históricas ayudan a observar esa relación en la página, pero no sustituyen la confirmación sobre qué elementos implementé personalmente."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Servicios fáciles de consultar",
           "paragraphs": [
-            "El resultado registrado fue un sitio moderno, con lenguaje deportivo y movimiento, acorde con el enfoque del proyecto."
+            "Además de la dirección visual, el caso destaca la importancia de mantener accesible en la navegación la información práctica de los servicios. El texto archivado de la página de inicio organiza el contenido alrededor de las modalidades y los servicios de la academia, con recorridos para conocer la empresa, consultar las actividades y ponerse en contacto. Esa estructura respondía a una necesidad sencilla de quien llegaba al sitio: entender qué ofrecía la academia y encontrar la información siguiente sin tener que interpretar una presentación genérica. El caso no documenta investigación con usuarios ni pruebas de navegación, por lo que no atribuyo un método específico al trabajo. Sí puedo afirmar que la accesibilidad de la información de servicios formaba parte del objetivo registrado."
           ]
         },
         {
           "id": "section-4",
-          "title": "Alcance y resultado esperado",
+          "title": "Contenido del sitio histórico",
           "paragraphs": [
-            "El perfil no ofrece cifras de matrículas, visitas o conversiones. Por eso, este caso describe la entrega visual y técnica sin atribuirle un resultado comercial medido."
+            "Las copias archivadas de 2021 muestran páginas de Inicio, Sobre nosotros, Modalidades y Contacto. En la página de modalidades, el contenido público presentaba tenis, beach tennis y pádel; el resumen de servicios de la página inicial incluía clases y alquiler de pistas. La página Sobre nosotros explicaba la propuesta de la academia e incluía información sobre sus instalaciones, mientras que Contacto ofrecía canales para comunicarse con la empresa. Estas capturas aportan ejemplos concretos de la información que debía organizar la navegación. Como se trata de copias del sitio público, documentan lo que aparecía en ese momento, pero no demuestran que yo redactara o definiera cada frase u oferta."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Del sitio institucional a la tienda online",
+          "paragraphs": [
+            "El sitio institucional también enlazaba con la tienda Smash Online. En el archivo histórico, la tienda aparece como un destino separado, y el repositorio mantiene Smash Online como un caso propio. Por eso, este relato cubre la presencia institucional de la academia y no incorpora la construcción de la tienda, integraciones de comercio electrónico ni resultados de ventas. Esta distinción ayuda a explicar la relación entre las dos páginas del portafolio: el sitio institucional presentaba la academia, sus modalidades y servicios; la tienda era una iniciativa digital independiente. El enlace archivado muestra la conexión entre ambos proyectos sin atribuir al sitio institucional el trabajo específico de la tienda."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "SEO y alcance técnico documentado",
+          "paragraphs": [
+            "El registro confirma que trabajé el SEO, pero no especifica qué ajustes se hicieron, qué páginas se priorizaron ni qué resultados se siguieron. Tampoco identifica CMS, herramientas, alojamiento, técnicas de rendimiento o cambios técnicos concretos. En mi trabajo web general, cubro etapas que van desde las operaciones del servidor hasta la publicación y trabajo en SEO y rendimiento. Para Smash Center, sin embargo, el material disponible documenta el diseño y la implementación del sitio, además del SEO; no identifica tareas individuales de servidor o rendimiento. Mantener separados esos datos conserva lo que el caso puede afirmar y evita transformar mi alcance general en una lista de entregas específicas que no se registraron para este cliente."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Qué aportan las capturas históricas",
+          "paragraphs": [
+            "El dominio smashcenter.com.br conserva capturas archivadas de 2021, incluida una página inicial de junio y páginas disponibles en una captura de octubre. Una publicación de la Federación Paulista de Tenis también identificó www.smashcenter.com.br como sitio de la academia en 2022. Hoy, una solicitud automatizada al dominio recibe HTTP 403, por lo que no se pudo confirmar el contenido público actual. Las imágenes recomendadas para este caso deben proceder del archivo y llevar la fecha de captura en el pie. La página actual de acceso denegado no es una imagen del proyecto. Si Diego conserva capturas de la versión publicada, podrán representar la entrega de mayo con más precisión que las copias archivadas posteriores."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Resultado registrado",
+          "paragraphs": [
+            "El perfil profesional describe el resultado como un sitio moderno, con apariencia deportiva y movimiento sutil. El caso también registra un diseño relacionado con el tenis y la información práctica de los servicios accesible desde la navegación. No hay cifras de matrículas, visitas, solicitudes de contacto o conversiones, ni comparaciones entre la versión antigua y la nueva. Por tanto, el resultado presentado es la entrega visual e informativa documentada, no una afirmación de crecimiento comercial. El caso puede ser más concreto con capturas de la página de inicio, Modalidades y Contacto, siempre identificadas como material histórico. Para atribuir un impacto más allá de la entrega, todavía hacen falta métricas y registros que deben confirmarse."
           ]
         }
       ],
@@ -10599,15 +10961,34 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/smash-center.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/",
+      "project_link_label": "Sitio archivado · oct. 2021",
+      "resources": [
+        {
+          "label": "Página de inicio · oct. 2021",
+          "url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/",
+          "external": true
+        },
+        {
+          "label": "Modalidades · oct. 2021",
+          "url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/modalidades/",
+          "external": true
+        },
+        {
+          "label": "Sobre nosotros · oct. 2021",
+          "url": "https://web.archive.org/web/20211026201309/https://smashcenter.com.br/sobre-nos-somos-a-smash-center/",
+          "external": true
+        }
+      ]
     }
   },
   "smash-online": {
     "pt-BR": {
       "title": "Smash Online",
-      "kicker": "Loja virtual · Esporte · Innsite Agência Web",
-      "lead": "Loja online para reduzir a dependência de vendas feitas somente por um marketplace.",
-      "project_link_label": "Visitar o site do projeto",
+      "kicker": "Loja virtual · Esporte · maio de 2021",
+      "lead": "Loja própria na Tray para ampliar os canais de venda da Smash Center e manter a conexão com o Mercado Livre e outros marketplaces.",
+      "project_link_label": "Loja arquivada · set. 2021",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -10619,34 +11000,59 @@
           "value": "Loja virtual"
         },
         {
-          "label": "Contexto",
-          "value": "Innsite Agência Web"
+          "label": "Período registrado",
+          "value": "maio de 2021"
         },
         {
-          "label": "Área",
-          "value": "Esporte"
+          "label": "Plataforma",
+          "value": "Tray"
+        },
+        {
+          "label": "Integrações registradas",
+          "value": "Mercado Livre e outros marketplaces"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Uma loja própria sem abandonar marketplaces",
           "paragraphs": [
-            "A Smash Center vendia seus produtos diretamente pelo Mercado Livre e buscava uma alternativa com menor custo de comissão e integração com marketplaces."
+            "Smash Online é o nome usado para a loja virtual desenvolvida em maio de 2021 para a Smash Center. O registro de Diego descreve a empresa começando a vender alguns produtos pela internet, mas concentrando essas vendas diretamente no Mercado Livre. Esse canal atendia à operação online, porém as comissões representavam uma parcela relevante do resultado dos produtos. A necessidade registrada era abrir outra frente de venda, com uma loja própria e menor custo de comissão, sem perder a conexão com os marketplaces. O relato não especifica o catálogo completo, quais itens entraram na loja, o perfil dos compradores ou o volume de vendas. Por isso, o case parte da decisão comercial documentada: ampliar os canais de venda e conectar a operação própria ao marketplace que a empresa já utilizava."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Contexto: vendas online concentradas no Mercado Livre",
           "paragraphs": [
-            "Implementei e configurei a loja na Tray, trabalhei layout e SEO e conectei o catálogo ao Mercado Livre e a outros marketplaces. A operação própria foi pensada para reduzir a dependência das vendas feitas apenas pelo marketplace e o peso das comissões, mantendo os canais de venda já usados pela empresa."
+            "O ponto de partida não era abandonar o Mercado Livre, mas reduzir a dependência de um único canal de venda. A loja própria permitiria apresentar a operação online em um endereço da empresa, enquanto a integração manteria o catálogo conectado ao marketplace e a outros marketplaces. Essa combinação responde ao problema informado no perfil: as vendas digitais já aconteciam, mas passavam diretamente por uma plataforma que cobrava comissões consideradas altas pela empresa. O objetivo era dar à Smash Center uma alternativa de operação que coexistisse com os canais existentes. O registro não descreve o processo de decisão do comprador, os pagamentos, o frete ou a gestão de pedidos; o case não presume como essas etapas foram resolvidas."
           ]
         },
         {
           "id": "section-3",
-          "title": "Escopo e resultado esperado",
+          "title": "Configuração na Tray e conexão do catálogo",
           "paragraphs": [
-            "A expectativa era ganhar mais controle sobre a operação própria e reduzir o peso das comissões. O perfil não informa economia, receita ou participação de cada canal após o lançamento, então não quantifico esse efeito."
+            "A loja foi implementada e configurada na Tray, plataforma identificada no registro do projeto. A escolha se relacionava, segundo o perfil, à integração da Tray com o Mercado Livre e outros marketplaces. No escopo documentado, conectei o catálogo da loja a esses canais para que a empresa pudesse operar uma loja própria sem cortar a presença no marketplace. O material não detalha quais dados eram compartilhados entre os canais, se havia sincronização de estoque, atualização automática de preços, importação de pedidos ou alguma rotina específica. Assim, a palavra “integração” é usada no sentido descrito pela fonte — conexão do catálogo com os marketplaces — e não como afirmação sobre funções operacionais que o registro não confirma."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Layout, SEO e limites técnicos documentados",
+          "paragraphs": [
+            "Além da configuração da loja, o case registra trabalho no layout e no SEO. Esses pontos fazem parte da experiência de apresentar produtos e de permitir que a loja seja encontrada por buscas; ainda assim, não há evidência para descrever telas, categorias, filtros, campos de produto, palavras-chave, metadados ou alterações técnicas específicas. Também não há uma avaliação de desempenho associada a essa entrega. Diego confirmou como escopo geral dos projetos web acompanhar o ciclo do servidor até a publicação e trabalhar SEO e desempenho. Para Smash Online, os fatos específicos que podem ser nomeados são a implementação e configuração na Tray, o layout, o SEO e a conexão do catálogo aos marketplaces. Não atribuo a esse projeto uma intervenção particular que não esteja registrada."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Resultado esperado, não medido",
+          "paragraphs": [
+            "O resultado esperado era reduzir a dependência das vendas feitas apenas pelo Mercado Livre e o peso das comissões, mantendo os canais comerciais já usados pela empresa. A criação da loja própria também tinha a intenção de oferecer mais controle sobre a operação online. O perfil não apresenta uma estimativa de economia, valores de comissão, faturamento, conversão, participação de vendas por canal ou comparação entre períodos. Por isso, esse case descreve a solução e seu objetivo, não afirma que a economia projetada foi alcançada nem quantifica resultados. Para tornar o impacto mensurável, seriam necessários dados da operação antes e depois, além de uma definição clara do que a empresa considerava como redução de custo ou ganho de controle."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Páginas atuais e arquivo histórico",
+          "paragraphs": [
+            "Hoje, o domínio smashonline.com.br continua listado como destino da loja no Linktree associado à Smash Online, mas as versões com e sem “www” retornaram erro 404 na verificação atual; não foi possível confirmar uma página ativa ou uma URL canônica presente. O Internet Archive conserva páginas da loja, incluindo a página inicial e uma categoria de acessórios em setembro de 2021, poucos meses depois do período registrado do projeto. Essas capturas podem mostrar a aparência de uma versão histórica da loja, mas não comprovam que a interface já estava exatamente assim no lançamento de maio de 2021. Uma captura de página de produto de outubro de 2021 pode complementar a sequência, com a data claramente indicada. O site institucional de Smash Center registrado em um case separado não deve ser confundido com a loja Smash Online, e um erro de acesso não serve como imagem do projeto."
           ]
         }
       ],
@@ -10655,6 +11061,21 @@
           "label": "Agro Sampaio",
           "url": "/projetos/agro-sampaio/",
           "external": false
+        },
+        {
+          "label": "Loja arquivada · set. 2021",
+          "url": "https://web.archive.org/web/20210919041013/https://www.smashonline.com.br/",
+          "external": true
+        },
+        {
+          "label": "Acessórios · set. 2021",
+          "url": "https://web.archive.org/web/20210919052333/https://www.smashonline.com.br/acessorios",
+          "external": true
+        },
+        {
+          "label": "Produto · out. 2021",
+          "url": "https://web.archive.org/web/20211022042951/https://www.smashonline.com.br/acessorios/antivibrador-minions-ed-limitada-wilson",
+          "external": true
         }
       ],
       "next_case": {
@@ -10662,12 +11083,13 @@
         "url": "/projetos/agro-sampaio/"
       },
       "image": "/assets/images/cases/smash-online.jpg",
-      "image_alt": "Ilustração editorial do contexto de Smash Online."
+      "image_alt": "Ilustração editorial do contexto de Smash Online.",
+      "project_url": "https://web.archive.org/web/20210919041013/https://www.smashonline.com.br/"
     },
     "en-US": {
       "title": "Smash Online",
-      "kicker": "Online store · Sports · Innsite Web Agency",
-      "lead": "An online store reducing reliance on marketplace-only sales.",
+      "kicker": "Online store · Sports · May 2021",
+      "lead": "A Tray storefront to expand Smash Center’s sales channels while staying connected to Mercado Livre and other marketplaces.",
       "visual_label": "Online store",
       "visual_title": "Smash Online",
       "visual_note": "An online store reducing reliance on marketplace-only sales.",
@@ -10678,34 +11100,63 @@
           "value": "Online store"
         },
         {
-          "label": "Context",
-          "value": "Innsite Web Agency"
+          "label": "Recorded period",
+          "value": "May 2021"
         },
         {
-          "label": "Area",
-          "value": "Sports"
+          "label": "Platform",
+          "value": "Tray"
+        },
+        {
+          "label": "Recorded integrations",
+          "value": "Mercado Livre and other marketplaces"
+        },
+        {
+          "label": "Period",
+          "value": "May 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "An owned store alongside marketplaces",
           "paragraphs": [
-            "Smash Center sold products through Mercado Livre and wanted an option with lower commissions and marketplace integration."
+            "Smash Online is the name used for the online store developed in May 2021 for Smash Center. Diego’s project record says the company was beginning to sell some products online but handled those sales directly through Mercado Livre. That channel supported online sales, but its commissions took a significant share of the products’ proceeds. The documented need was to add another sales option, with an owned store and lower commission costs, while keeping a connection to marketplaces. The record does not specify the full catalog, which items were added, the buyer profile, or sales volume. This case therefore starts from the documented commercial decision: expand the sales channels and connect the company’s own store to the marketplace it already used."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "Context: online sales concentrated on Mercado Livre",
           "paragraphs": [
-            "I implemented and configured the Tray store, worked on layout and SEO, and connected its catalog to Mercado Livre and other marketplaces. The owned store was intended to reduce dependence on marketplace-only sales and their commissions while keeping the channels already used by the business."
+            "The starting point was not to leave Mercado Livre, but to reduce reliance on a single sales channel. An owned store could present the online operation on a company storefront, while an integration would keep the catalog connected to the marketplace and other marketplaces. This combination responds to the problem described in the profile: digital sales were already happening, but ran directly through a platform whose commissions the company considered high. The aim was to give Smash Center another operating option alongside its existing channels. The record does not describe the buyer journey, payments, shipping, or order management, so this account does not assume how those steps were handled."
           ]
         },
         {
           "id": "section-3",
-          "title": "Scope and intended outcome",
+          "title": "Tray setup and catalog connections",
           "paragraphs": [
-            "The intended outcome was greater control over the owned store and lower commission costs. The profile reports no savings, revenue, or channel share after launch, so I do not quantify this effect."
+            "The store was implemented and configured on Tray, the platform identified in the project record. According to the profile, the choice related to Tray’s integrations with Mercado Livre and other marketplaces. Within the documented scope, I connected the store catalog to those channels so the company could operate its own store without dropping its marketplace presence. The materials do not explain which data was shared across channels, whether inventory synchronized, prices updated automatically, orders were imported, or any particular routine was configured. The word “integration” is therefore used in the sense supported by the source—connecting the catalog to marketplaces—and not as a claim about operational features the record does not confirm."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Layout, SEO, and documented technical limits",
+          "paragraphs": [
+            "The case also records work on the store layout and SEO. These activities relate to presenting products and helping the store be found through search; however, there is no evidence to describe specific screens, categories, filters, product fields, keywords, metadata, or technical changes. There is also no performance assessment tied to this delivery. Diego has confirmed that his general scope across web projects covers the cycle from server operations through publication, as well as SEO and performance work. For Smash Online, the project-specific facts that can be named are implementation and configuration on Tray, layout, SEO, and connecting the catalog to marketplaces. I do not attribute a particular intervention to this project when it is not documented."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Intended outcome, not measured",
+          "paragraphs": [
+            "The intended outcome was to reduce reliance on sales made only through Mercado Livre and the weight of its commissions, while keeping the commercial channels the company already used. Creating an owned store was also meant to provide more control over the online operation. The profile gives no estimated savings, commission values, revenue, conversion rate, sales share by channel, or before-and-after comparison. This case therefore describes the solution and its objective; it does not claim that projected savings were achieved or quantify results. Measuring impact would require operating data from before and after launch, along with a clear definition of what the company counted as lower cost or greater control."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Current pages and historical archive",
+          "paragraphs": [
+            "Today, smashonline.com.br is still listed as the store destination on the Linktree associated with Smash Online, but both the www and non-www versions returned a 404 error during the current check; an active page or current canonical URL could not be confirmed. The Internet Archive preserves pages from the store, including its homepage and an accessories category from September 2021, a few months after the project period recorded in the profile. These captures can show the appearance of a historical store version, but do not prove that the interface looked exactly the same at the May 2021 launch. An October 2021 product-page capture may add another view, with its archive date clearly shown. The separate Smash Center institutional-site case should not be confused with the Smash Online store, and an access error is not a project screenshot."
           ]
         }
       ],
@@ -10715,12 +11166,31 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/smash-online.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://web.archive.org/web/20210919041013/https://www.smashonline.com.br/",
+      "project_link_label": "Archived store · Sep 2021",
+      "resources": [
+        {
+          "label": "Archived store · Sep 2021",
+          "url": "https://web.archive.org/web/20210919041013/https://www.smashonline.com.br/",
+          "external": true
+        },
+        {
+          "label": "Accessories · Sep 2021",
+          "url": "https://web.archive.org/web/20210919052333/https://www.smashonline.com.br/acessorios",
+          "external": true
+        },
+        {
+          "label": "Product page · Oct 2021",
+          "url": "https://web.archive.org/web/20211022042951/https://www.smashonline.com.br/acessorios/antivibrador-minions-ed-limitada-wilson",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Smash Online",
-      "kicker": "Tienda en línea · Deporte · Agencia Web Innsite",
-      "lead": "Tienda en línea para reducir la dependencia de las ventas realizadas solo en marketplaces.",
+      "kicker": "Tienda en línea · Deporte · mayo de 2021",
+      "lead": "Tienda propia en Tray para ampliar los canales de venta de Smash Center y mantener la conexión con Mercado Livre y otros marketplaces.",
       "visual_label": "Tienda en línea",
       "visual_title": "Smash Online",
       "visual_note": "Tienda en línea para reducir la dependencia de las ventas realizadas solo en marketplaces.",
@@ -10731,34 +11201,63 @@
           "value": "Tienda en línea"
         },
         {
-          "label": "Contexto",
-          "value": "Agencia Web Innsite"
+          "label": "Periodo registrado",
+          "value": "mayo de 2021"
         },
         {
-          "label": "Área",
-          "value": "Deporte"
+          "label": "Plataforma",
+          "value": "Tray"
+        },
+        {
+          "label": "Integraciones registradas",
+          "value": "Mercado Livre y otros marketplaces"
+        },
+        {
+          "label": "Periodo",
+          "value": "may. 2021"
         }
       ],
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Una tienda propia junto a los marketplaces",
           "paragraphs": [
-            "Smash Center vendía sus productos en Mercado Livre y buscaba una opción con menores comisiones e integración con marketplaces."
+            "Smash Online es el nombre utilizado para la tienda en línea desarrollada en mayo de 2021 para Smash Center. El registro profesional de Diego indica que la empresa empezaba a vender algunos productos por internet, pero realizaba esas ventas directamente en Mercado Livre. Ese canal permitía vender en línea, aunque sus comisiones representaban una parte importante de los ingresos de los productos. La necesidad documentada era abrir otra vía de venta, con una tienda propia y un coste menor de comisiones, sin perder la conexión con los marketplaces. El registro no especifica el catálogo completo, qué productos se incorporaron, el perfil de los compradores ni el volumen de ventas. Por eso, el caso parte de la decisión comercial documentada: ampliar los canales de venta y conectar la tienda propia con el marketplace que la empresa ya utilizaba."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Contexto: ventas online concentradas en Mercado Livre",
           "paragraphs": [
-            "Implementé y configuré la tienda en Tray, trabajé el diseño y el SEO y conecté el catálogo con Mercado Livre y otros marketplaces. La tienda propia buscaba reducir la dependencia de ventas exclusivas en marketplaces y sus comisiones, manteniendo los canales que la empresa ya utilizaba."
+            "El punto de partida no era abandonar Mercado Livre, sino reducir la dependencia de un único canal de venta. Una tienda propia permitiría presentar la operación online desde un escaparate de la empresa, mientras que la integración mantendría el catálogo conectado al marketplace y a otros marketplaces. Esta combinación responde al problema descrito en el perfil: ya había ventas digitales, pero se hacían directamente a través de una plataforma cuyas comisiones la empresa consideraba elevadas. El objetivo era ofrecer a Smash Center otra opción operativa que coexistiera con los canales existentes. El registro no describe el recorrido de compra, los pagos, los envíos ni la gestión de pedidos; el caso no presupone cómo se resolvieron esas etapas."
           ]
         },
         {
           "id": "section-3",
-          "title": "Alcance y resultado esperado",
+          "title": "Configuración en Tray y conexión del catálogo",
           "paragraphs": [
-            "La expectativa era obtener más control sobre la tienda propia y reducir el peso de las comisiones. El perfil no informa ahorros, ingresos ni la participación de cada canal tras el lanzamiento, por lo que no cuantifico este efecto."
+            "La tienda se implementó y configuró en Tray, la plataforma identificada en el registro del proyecto. Según el perfil, la elección estaba relacionada con las integraciones de Tray con Mercado Livre y otros marketplaces. Dentro del alcance documentado, conecté el catálogo de la tienda a esos canales para que la empresa pudiera operar una tienda propia sin abandonar su presencia en los marketplaces. El material no detalla qué datos se compartían entre canales, si se sincronizaba el inventario, si los precios se actualizaban automáticamente, si se importaban pedidos o si se configuraba alguna rutina concreta. Por tanto, la palabra «integración» se utiliza en el sentido respaldado por la fuente —conectar el catálogo con los marketplaces— y no como afirmación de funciones operativas que el registro no confirma."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Diseño, SEO y límites técnicos documentados",
+          "paragraphs": [
+            "El caso también registra trabajo en el diseño de la tienda y en SEO. Estos aspectos se relacionan con la presentación de productos y con la posibilidad de encontrar la tienda mediante búsquedas; aun así, no hay evidencia para describir pantallas, categorías, filtros, campos de producto, palabras clave, metadatos ni cambios técnicos concretos. Tampoco existe una evaluación del rendimiento vinculada a esta entrega. Diego ha confirmado que su alcance general en proyectos web incluye el ciclo desde las operaciones del servidor hasta la publicación, además del trabajo de SEO y rendimiento. Para Smash Online, los hechos específicos que se pueden nombrar son la implementación y configuración en Tray, el diseño, el SEO y la conexión del catálogo con los marketplaces. No atribuyo a este proyecto una intervención concreta que no esté documentada."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Resultado esperado, no medido",
+          "paragraphs": [
+            "El resultado esperado era reducir la dependencia de las ventas realizadas solo a través de Mercado Livre y el peso de sus comisiones, manteniendo los canales comerciales que la empresa ya utilizaba. La creación de una tienda propia también pretendía dar más control sobre la operación online. El perfil no ofrece una estimación de ahorro, importes de comisiones, ingresos, conversión, participación de las ventas por canal ni una comparación entre periodos. Por eso, este caso describe la solución y su objetivo; no afirma que se consiguieran los ahorros previstos ni cuantifica resultados. Para medir el impacto harían falta datos de la operación antes y después del lanzamiento, además de una definición clara de qué entendía la empresa por reducción de costes o mayor control."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Páginas actuales y archivo histórico",
+          "paragraphs": [
+            "Actualmente, smashonline.com.br sigue apareciendo como destino de la tienda en el Linktree asociado a Smash Online, pero las versiones con y sin «www» devolvieron un error 404 durante la comprobación; no se pudo confirmar una página activa ni una URL canónica actual. Internet Archive conserva páginas de la tienda, incluida la página de inicio y una categoría de accesorios de septiembre de 2021, unos meses después del periodo registrado del proyecto. Estas capturas pueden mostrar el aspecto de una versión histórica de la tienda, pero no demuestran que la interfaz fuera exactamente así en el lanzamiento de mayo de 2021. Una captura de una página de producto de octubre de 2021 puede añadir otra vista, indicando claramente su fecha de archivo. El case separado del sitio institucional de Smash Center no debe confundirse con la tienda Smash Online, y un error de acceso no es una captura del proyecto."
           ]
         }
       ],
@@ -10768,7 +11267,26 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/smash-online.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://web.archive.org/web/20210919041013/https://www.smashonline.com.br/",
+      "project_link_label": "Tienda archivada · sep. 2021",
+      "resources": [
+        {
+          "label": "Tienda archivada · sep. 2021",
+          "url": "https://web.archive.org/web/20210919041013/https://www.smashonline.com.br/",
+          "external": true
+        },
+        {
+          "label": "Accesorios · sep. 2021",
+          "url": "https://web.archive.org/web/20210919052333/https://www.smashonline.com.br/acessorios",
+          "external": true
+        },
+        {
+          "label": "Página de producto · oct. 2021",
+          "url": "https://web.archive.org/web/20211022042951/https://www.smashonline.com.br/acessorios/antivibrador-minions-ed-limitada-wilson",
+          "external": true
+        }
+      ]
     }
   },
   "software-calibracao": {

@@ -900,7 +900,25 @@
     "technology_status": "not_documented"
   },
   "militao-engenharia": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/militao-engineering-current-2026-12.webp",
+        "width": 1400,
+        "height": 900,
+        "section_id": "section-5",
+        "alt": {
+          "pt": "Página atual da Militão Engenharia com navegação para Quem Somos, Serviços, Projetos e Orçamento.",
+          "en": "Current Militão Engenharia website with navigation to About, Services, Projects, and Quote Request.",
+          "es": "Sitio actual de Militão Engenharia con navegación a Quiénes somos, Servicios, Proyectos y Presupuesto."
+        },
+        "caption": {
+          "pt": "Captura feita em 16/12/2026. A Innsite identifica esta página como um site novo; ela mostra a presença atual, não a página única descrita no registro de abril de 2021.",
+          "en": "Captured on 16 Dec 2026. Innsite identifies this page as a new website; it shows the current presence, not the one-page site described in the April 2021 record.",
+          "es": "Captura realizada el 16/12/2026. Innsite identifica esta página como un sitio nuevo; muestra la presencia actual, no el sitio de una página descrito en el registro de abril de 2021."
+        }
+      }
+    ]
   },
   "new-plastic": {
     "technology_status": "not_documented"

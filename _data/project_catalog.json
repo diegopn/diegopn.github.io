@@ -345,17 +345,17 @@
     "slug": "smash-center",
     "pt-BR": {
       "title": "Smash Center Academia de Tênis",
-      "description": "Site da academia com apresentação atual e linguagem visual ligada ao universo do tênis.",
+      "description": "Site institucional para academia de tênis, com direção visual esportiva e navegação por modalidades, equipe e contato.",
       "meta": "Site institucional · Esporte · Innsite Agência Web"
     },
     "en-US": {
       "title": "Smash Center Tennis Academy",
-      "description": "An updated website with a visual language connected to the world of tennis.",
+      "description": "Institutional website for a tennis academy, with a sports-focused visual direction and navigation for its activities, team, and contact.",
       "meta": "Institutional website · Sports · Innsite Web Agency"
     },
     "es-ES": {
       "title": "Academia de Tenis Smash Center",
-      "description": "Sitio de la academia con una presentación actual y un lenguaje visual vinculado al tenis.",
+      "description": "Sitio institucional para una academia de tenis, con dirección visual deportiva y navegación por modalidades, equipo y contacto.",
       "meta": "Sitio institucional · Deporte · Agencia Web Innsite"
     }
   },
@@ -363,17 +363,17 @@
     "slug": "smash-online",
     "pt-BR": {
       "title": "Smash Online",
-      "description": "Loja online para reduzir a dependência de vendas feitas somente por um marketplace.",
+      "description": "Loja na Tray com integração ao Mercado Livre e a outros marketplaces; capturas arquivadas posteriores ao início do projeto.",
       "meta": "Loja virtual · Esporte · Innsite Agência Web"
     },
     "en-US": {
       "title": "Smash Online",
-      "description": "An online store reducing reliance on marketplace-only sales.",
+      "description": "A Tray store integrated with Mercado Livre and other marketplaces; archived captures postdate the start of the project.",
       "meta": "Online store · Sports · Innsite Web Agency"
     },
     "es-ES": {
       "title": "Smash Online",
-      "description": "Tienda en línea para reducir la dependencia de las ventas realizadas solo en marketplaces.",
+      "description": "Tienda en Tray integrada con Mercado Livre y otros marketplaces; las capturas archivadas son posteriores al inicio del proyecto.",
       "meta": "Tienda en línea · Deporte · Agencia Web Innsite"
     }
   },
@@ -381,17 +381,17 @@
     "slug": "agro-sampaio",
     "pt-BR": {
       "title": "Agro Sampaio",
-      "description": "Site de uma página para apresentar o negócio com clareza e apoiar sua divulgação.",
+      "description": "Site institucional de uma página para apresentar a Agro Sampaio, seus serviços e contato; registro de SEO qualitativo.",
       "meta": "Site institucional · Agronegócio · Innsite Agência Web"
     },
     "en-US": {
       "title": "Agro Sampaio",
-      "description": "A one-page website that presents the business clearly and supports its promotion.",
+      "description": "A one-page institutional site introducing Agro Sampaio, its services, and contact information, with qualitative SEO results recorded.",
       "meta": "Institutional website · Agribusiness · Innsite Web Agency"
     },
     "es-ES": {
       "title": "Agro Sampaio",
-      "description": "Un sitio de una sola página que presenta el negocio con claridad y apoya su difusión.",
+      "description": "Sitio institucional de una página para presentar Agro Sampaio, sus servicios y contacto, con resultados cualitativos de SEO.",
       "meta": "Sitio institucional · Agronegocios · Agencia Web Innsite"
     }
   },
@@ -399,17 +399,17 @@
     "slug": "bau-missionario",
     "pt-BR": {
       "title": "Baú Missionário",
-      "description": "Site simples para apresentar a iniciativa, quem ela apoia e como contribuir.",
+      "description": "Site simples para apresentar uma iniciativa social, as pessoas apoiadas e formas de contribuir; sem métricas públicas.",
       "meta": "Site de iniciativa · Ação social · Projeto independente"
     },
     "en-US": {
       "title": "Baú Missionário",
-      "description": "A simple website explaining the initiative, whom it supports, and how to contribute.",
+      "description": "A simple website introducing a social initiative, the people it supports, and ways to contribute; no public metrics are available.",
       "meta": "Initiative website · Social initiative · Independent project"
     },
     "es-ES": {
       "title": "Baú Missionário",
-      "description": "Un sitio sencillo para presentar la iniciativa, a quién apoya y cómo colaborar.",
+      "description": "Sitio sencillo para presentar una iniciativa social, a las personas apoyadas y formas de contribuir; no hay métricas públicas.",
       "meta": "Sitio de iniciativa · Acción social · Proyecto independiente"
     }
   },
@@ -417,17 +417,17 @@
     "slug": "ctg-brasil-colaboradores",
     "pt-BR": {
       "title": "Colaboradores · CTG Brasil",
-      "description": "Site interno para apresentar equipes por setor e tornar visíveis os resultados de cada área.",
+      "description": "Portal interno para organizar colaboradores por escritório e setor e apresentar resultados por área; não há capturas públicas do sistema.",
       "meta": "Plataforma interna · Energia · Projeto em equipe"
     },
     "en-US": {
       "title": "CTG Brasil employee portal",
-      "description": "An internal site to present teams by department and make each area’s results visible.",
+      "description": "Internal portal organizing employees by office and department and presenting results by area; no public system screenshots are available.",
       "meta": "Energy · Team project"
     },
     "es-ES": {
       "title": "Portal de colaboradores de CTG Brasil",
-      "description": "Sitio interno para presentar equipos por área y hacer visibles los resultados de cada equipo.",
+      "description": "Portal interno para organizar empleados por oficina y sector y presentar resultados por área; no hay capturas públicas del sistema.",
       "meta": "Energía · Proyecto en equipo"
     }
   },
@@ -435,17 +435,17 @@
     "slug": "militao-engenharia",
     "pt-BR": {
       "title": "Militão Engenharia",
-      "description": "Site de página única que concentrou a apresentação da empresa e seu conteúdo principal.",
+      "description": "Site de página única e SEO para empresa de engenharia; o site ativo é uma versão posterior, não a captura da entrega de 2021.",
       "meta": "Site institucional · Engenharia · Innsite Agência Web"
     },
     "en-US": {
       "title": "Militão Engineering",
-      "description": "A one-page website bringing together the company introduction and its core content.",
+      "description": "A one-page website and SEO work for an engineering company; the live site is a later version, not a capture of the 2021 delivery.",
       "meta": "Institutional website · Engineering · Innsite Web Agency"
     },
     "es-ES": {
       "title": "Militão Engenharia",
-      "description": "Sitio de una sola página que reúne la presentación de la empresa y su contenido principal.",
+      "description": "Sitio de una página y trabajo de SEO para una empresa de ingeniería; el sitio activo es una versión posterior, no una captura de la entrega de 2021.",
       "meta": "Sitio institucional · Ingeniería · Agencia Web Innsite"
     }
   },
