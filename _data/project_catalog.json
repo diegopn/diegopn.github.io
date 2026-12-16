@@ -3,17 +3,17 @@
     "slug": "inteli",
     "pt-BR": {
       "title": "Instituto de Tecnologia e Liderança",
-      "description": "Coordenação de atividades técnicas em projetos WordPress, com foco em performance e escalabilidade.",
+      "description": "Site institucional do Inteli, incluindo as páginas e o blog, com coordenação técnica, SEO e desempenho.",
       "meta": "2025—atual · Educação"
     },
     "en-US": {
       "title": "Institute of Technology and Leadership",
-      "description": "Coordinated technical work on WordPress projects, with a focus on performance and scalability.",
+      "description": "Inteli’s institutional website, including its pages and blog, with technical coordination, SEO, and performance work.",
       "meta": "2025–present · Education"
     },
     "es-ES": {
       "title": "Instituto de Tecnología y Liderazgo",
-      "description": "Coordinación de actividades técnicas en proyectos WordPress, con foco en rendimiento y escalabilidad.",
+      "description": "Sitio institucional de Inteli, incluidas sus páginas y el blog, con coordinación técnica, SEO y rendimiento.",
       "meta": "2025–actualidad · Educación"
     }
   },
@@ -57,17 +57,17 @@
     "slug": "mei-facil",
     "pt-BR": {
       "title": "Blog MEI Fácil",
-      "description": "SEO, manutenção técnica e redesign para um blog voltado a microempreendedores; o conteúdo foi integrado ao Neon Aprenda.",
+      "description": "SEO, desempenho, manutenção técnica e redesign do blog MEI Fácil, depois integrado ao Neon Aprenda.",
       "meta": "dez 2022—out 2024"
     },
     "en-US": {
       "title": "MEI Fácil blog",
-      "description": "SEO, technical maintenance, and redesign for a blog for small business owners, later integrated into Neon Aprenda.",
+      "description": "SEO, performance, technical maintenance, and redesign for the MEI Fácil blog, later integrated into Neon Aprenda.",
       "meta": "Dec 2022–Oct 2024 · Storm Group"
     },
     "es-ES": {
       "title": "Blog MEI Fácil",
-      "description": "SEO, mantenimiento técnico y rediseño de un blog para microempresarios, luego integrado en Neon Aprenda.",
+      "description": "SEO, rendimiento, mantenimiento técnico y rediseño del blog MEI Fácil, luego integrado en Neon Aprenda.",
       "meta": "dic 2022–oct 2024 · Storm Group"
     }
   },
@@ -81,12 +81,12 @@
     "en-US": {
       "title": "Dootax institutional website",
       "description": "Updated the site for a new visual identity and improved how the website and landing pages captured leads.",
-      "meta": "Aug 2021–Oct 2022"
+      "meta": "Dec 2021–Oct 2022"
     },
     "es-ES": {
       "title": "Sitio institucional de Dootax",
       "description": "Actualización del sitio para una nueva identidad visual y mejora de la captación de clientes potenciales.",
-      "meta": "ago 2021–oct 2022"
+      "meta": "dic 2021–oct 2022"
     }
   },
   {
@@ -99,12 +99,12 @@
     "en-US": {
       "title": "Dootax blog",
       "description": "Separated the blog into its own platform, with a redesign and SEO and performance improvements.",
-      "meta": "Feb–Aug 2022"
+      "meta": "Feb–Oct 2022 · Dootax"
     },
     "es-ES": {
       "title": "Blog Dootax",
       "description": "Separación del blog en una plataforma propia, con rediseño y mejoras de SEO y rendimiento.",
-      "meta": "feb–ago 2022"
+      "meta": "feb–oct 2022 · Dootax"
     }
   },
   {

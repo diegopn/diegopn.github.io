@@ -553,7 +553,73 @@
       "en": "WordPress supports publishing and organizing the encyclopedia entries. As a personal project, the work also involves maintaining the reference structure and gradually expanding content for seminary students and readers interested in theology.",
       "es": "WordPress facilita la publicación y organización de las entradas de la enciclopedia. Como proyecto personal, el trabajo también incluye mantener la estructura de consulta y ampliar gradualmente el contenido para estudiantes de seminario y lectores interesados en teología."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/teologico-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-1",
+        "alt": {
+          "pt": "Página inicial atual do Teológico, com caminhos para Bíblia e Teologia, Vida Cristã, sermões e outros conteúdos.",
+          "en": "Current Teológico homepage, with links to Bible and theology, Christian life, sermons, and other content.",
+          "es": "Página de inicio actual de Teológico, con accesos a Biblia y Teología, Vida Cristiana, sermones y otros contenidos."
+        },
+        "caption": {
+          "pt": "Portal consultado em 15/12/2026. A captura mostra a versão pública atual do projeto em andamento.",
+          "en": "Portal viewed on 15 Dec 2026. The screenshot shows the current public version of this ongoing project.",
+          "es": "Portal consultado el 15/12/2026. La captura muestra la versión pública actual de este proyecto en curso."
+        }
+      },
+      {
+        "src": "/assets/images/cases/evidence/teologico-termos-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página Termos Teológicos com navegação por conceitos e temas.",
+          "en": "Termos Teológicos page with navigation by concepts and topics.",
+          "es": "Página de Términos Teológicos con navegación por conceptos y temas."
+        },
+        "caption": {
+          "pt": "Página consultada em 15/12/2026. Documenta a organização atual do acervo temático.",
+          "en": "Page viewed on 15 Dec 2026. It documents the current organization of the topical archive.",
+          "es": "Página consultada el 15/12/2026. Documenta la organización actual del archivo temático."
+        }
+      },
+      {
+        "src": "/assets/images/cases/evidence/teologico-estudos-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página Estudos Bíblicos com lista de artigos e datas.",
+          "en": "Estudos Bíblicos page with a list of articles and dates.",
+          "es": "Página de Estudios Bíblicos con una lista de artículos y fechas."
+        },
+        "caption": {
+          "pt": "Página consultada em 15/12/2026. Mostra a listagem atual e não representa necessariamente o acervo de 2023.",
+          "en": "Page viewed on 15 Dec 2026. It shows the current listing and does not necessarily represent the 2023 archive.",
+          "es": "Página consultada el 15/12/2026. Muestra el listado actual y no necesariamente representa el archivo de 2023."
+        }
+      },
+      {
+        "src": "/assets/images/cases/evidence/teologico-mapa-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Mapa do site atual do Teológico, agrupando páginas e temas por áreas de conteúdo.",
+          "en": "Current Teológico sitemap, grouping pages and topics by content area.",
+          "es": "Mapa actual del sitio Teológico, que agrupa páginas y temas por área de contenido."
+        },
+        "caption": {
+          "pt": "Mapa do site consultado em 15/12/2026. A captura documenta a estrutura pública atual, que pode mudar conforme o projeto evolui.",
+          "en": "Sitemap viewed on 15 Dec 2026. The screenshot documents the current public structure, which may change as the project evolves.",
+          "es": "Mapa del sitio consultado el 15/12/2026. La captura documenta la estructura pública actual, que puede cambiar con la evolución del proyecto."
+        }
+      }
+    ]
   },
   "neon": {
     "technology_status": "not_documented",
@@ -577,13 +643,147 @@
     ]
   },
   "mei-facil": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/mei-facil-category-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Categoria MEI no portal Neon Aprenda, com uma grade de artigos para microempreendedores.",
+          "en": "The MEI category in Neon Aprenda, showing a grid of articles for microentrepreneurs.",
+          "es": "La categoría MEI en Neon Aprenda, con una cuadrícula de artículos para microempresarios."
+        },
+        "caption": {
+          "pt": "Categoria consultada em 15/12/2026. Mostra conteúdo disponível hoje após a integração do acervo; não representa o layout original do Blog MEI Fácil.",
+          "en": "Category viewed on 15 Dec 2026. It shows content available today after the archive integration; it is not the original Blog MEI Fácil layout.",
+          "es": "Categoría consultada el 15/12/2026. Muestra contenido disponible hoy tras la integración del archivo; no representa el diseño original de Blog MEI Fácil."
+        }
+      },
+      {
+        "src": "/assets/images/cases/evidence/mei-facil-article-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Artigo “Como vender mais” aberto no portal Neon Aprenda, com título, data e seções do texto.",
+          "en": "The “How to sell more” article on Neon Aprenda, showing its title, date, and article sections.",
+          "es": "Artículo “Cómo vender más” en Neon Aprenda, con el título, la fecha y las secciones del texto."
+        },
+        "caption": {
+          "pt": "Artigo da categoria MEI consultado em 15/12/2026. A captura mostra a versão atual da página, não o redesign histórico.",
+          "en": "Article in the MEI category viewed on 15 Dec 2026. The screenshot shows the current page, not the historical redesign.",
+          "es": "Artículo de la categoría MEI consultado el 15/12/2026. La captura muestra la página actual, no el rediseño histórico."
+        }
+      }
+    ]
   },
   "dootax": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/dootax-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-6",
+        "alt": {
+          "pt": "Página inicial atual da Dootax, com apresentação de automação fiscal e acesso às soluções.",
+          "en": "Current Dootax homepage, presenting tax automation and links to its solutions.",
+          "es": "Página de inicio actual de Dootax, con presentación de automatización fiscal y acceso a sus soluciones."
+        },
+        "caption": {
+          "pt": "Site consultado em 15/12/2026. Esta versão é posterior ao trabalho de 2021–2022.",
+          "en": "Website viewed on 15 Dec 2026. This version is later than the 2021–2022 project.",
+          "es": "Sitio consultado el 15/12/2026. Esta versión es posterior al trabajo de 2021–2022."
+        }
+      },
+      {
+        "src": "/assets/images/cases/evidence/dootax-about-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-6",
+        "alt": {
+          "pt": "Página “Quem Somos” atual da Dootax, com texto institucional e foto da equipe.",
+          "en": "Current Dootax “About us” page, with institutional copy and a team photo.",
+          "es": "Página actual “Quiénes somos” de Dootax, con texto institucional y una foto del equipo."
+        },
+        "caption": {
+          "pt": "Página institucional consultada em 15/12/2026. Mostra o site atual, não a versão redesenhada durante o projeto.",
+          "en": "Institutional page viewed on 15 Dec 2026. It shows the current site, not the version redesigned during the project.",
+          "es": "Página institucional consultada el 15/12/2026. Muestra el sitio actual, no la versión rediseñada durante el proyecto."
+        }
+      },
+      {
+        "src": "/assets/images/cases/evidence/dootax-solutions-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-6",
+        "alt": {
+          "pt": "Página atual de solução da Dootax para automatizar recolhimento de tributos, com chamada para contato.",
+          "en": "Current Dootax solution page for automating tax payments, with a contact call to action.",
+          "es": "Página actual de solución de Dootax para automatizar el pago de impuestos, con una llamada a contacto."
+        },
+        "caption": {
+          "pt": "Exemplo atual de página de solução, consultado em 15/12/2026. Não é uma das landing pages históricas sem confirmação.",
+          "en": "Current example of a solution page, viewed on 15 Dec 2026. It is not one of the historical landing pages without confirmation.",
+          "es": "Ejemplo actual de página de solución, consultado el 15/12/2026. No es una de las landing pages históricas sin confirmación."
+        }
+      }
+    ]
   },
   "dootax-blog": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/dootax-blog-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-5",
+        "alt": {
+          "pt": "Página atual do Blog Dootax com navegação de categorias e publicações recentes.",
+          "en": "Current Blog Dootax page with category navigation and recent posts.",
+          "es": "Página actual de Blog Dootax con navegación por categorías y publicaciones recientes."
+        },
+        "caption": {
+          "pt": "Página consultada em 15/12/2026. A captura documenta o blog atual e não comprova o redesign de 2022.",
+          "en": "Page viewed on 15 Dec 2026. This records the current blog and does not prove the 2022 redesign.",
+          "es": "Página consultada el 15/12/2026. La captura documenta el blog actual y no prueba el rediseño de 2022."
+        }
+      },
+      {
+        "src": "/assets/images/cases/evidence/dootax-blog-category-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-5",
+        "alt": {
+          "pt": "Arquivo atual da categoria Reforma Tributária no Blog Dootax, com artigo e navegação editorial.",
+          "en": "Current Reforma Tributária category archive on Blog Dootax, with an article and editorial navigation.",
+          "es": "Archivo actual de la categoría Reforma Tributária en Blog Dootax, con un artículo y navegación editorial."
+        },
+        "caption": {
+          "pt": "Categoria consultada em 15/12/2026. Representa a organização atual, não a interface do período do redesign.",
+          "en": "Category viewed on 15 Dec 2026. It represents the current organization, not the redesign-period interface.",
+          "es": "Categoría consultada el 15/12/2026. Representa la organización actual, no la interfaz del periodo del rediseño."
+        }
+      },
+      {
+        "src": "/assets/images/cases/evidence/dootax-blog-article-current-2026-12.webp",
+        "width": 1280,
+        "height": 757,
+        "section_id": "section-5",
+        "alt": {
+          "pt": "Artigo atual do Blog Dootax com título, autoria, data e índice do conteúdo.",
+          "en": "Current Blog Dootax article showing its title, author, date, and table of contents.",
+          "es": "Artículo actual de Blog Dootax con título, autoría, fecha e índice del contenido."
+        },
+        "caption": {
+          "pt": "Artigo consultado em 15/12/2026. É um exemplo do modelo editorial atual, não uma captura histórica.",
+          "en": "Article viewed on 15 Dec 2026. It is an example of the current editorial template, not a historical screenshot.",
+          "es": "Artículo consultado el 15/12/2026. Es un ejemplo de la plantilla editorial actual, no una captura histórica."
+        }
+      }
+    ]
   },
   "ctg-brasil-colaboradores": {
     "technology_status": "not_documented"
