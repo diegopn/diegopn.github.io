@@ -313,7 +313,27 @@
       "en": "The store was implemented on Tray and connected to the Bling ERP to support invoice generation. Mercado Livre extended the sales channels being managed; the work also covered sales monitoring, email marketing, social media, and Google Ads.",
       "es": "La tienda se implementó en Tray y se integró con el ERP Bling para apoyar la emisión de facturas. Mercado Livre amplió los canales de venta gestionados; el trabajo también incluyó seguimiento de ventas, email marketing, redes sociales y Google Ads."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/loja-crp-current-acessorios-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Categoria atual de acessórios da Loja CRP, com produtos, filtros e opções de compra.",
+          "en": "Current Loja CRP accessories category, with products, filters, and purchase options.",
+          "es": "Categoría actual de accesorios de Loja CRP, con productos, filtros y opciones de compra."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 da categoria atual. Os produtos e a promoção exibidos incluem conteúdo de 2026; não representam a versão do período 2018–2019.",
+          "en": "Screenshot captured on 16 Dec 2026 from the current category page. Products and promotion shown include 2026 content; they do not represent the 2018–2019 version.",
+          "es": "Captura del 16/12/2026 de la categoría actual. Los productos y la promoción incluyen contenido de 2026; no representan la versión de 2018–2019."
+        },
+        "source_url": "https://www.lojacrp.com.br/acessorios",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "loja-cafe-jaguari": {
     "technologies": [
@@ -324,7 +344,27 @@
       "en": "The Mercado Livre integration complemented the company’s own e-commerce. The work combined the institutional site and store, SEO, campaigns, and offers to support discovery and the growth of digital sales; the main platform is not specified in the record.",
       "es": "La integración con Mercado Livre complementó el comercio electrónico propio. El trabajo combinó el sitio institucional y la tienda, SEO, campañas y ofertas para apoyar el descubrimiento y la evolución de las ventas digitales; el registro no detalla la plataforma principal."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/cafe-jaguari-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página inicial atual da Café Jaguari, com categorias de produtos e uma janela de inscrição na newsletter aberta.",
+          "en": "Current Café Jaguari homepage, with product categories and a newsletter sign-up window open.",
+          "es": "Página de inicio actual de Café Jaguari, con categorías de productos y una ventana de suscripción al boletín abierta."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 da loja atual; a janela de newsletter apareceu durante a captura e cobre parte da página. Não é prova da interface de 2019–2020.",
+          "en": "Screenshot captured on 16 Dec 2026 from the current store; the newsletter window appeared during capture and covers part of the page. It is not evidence of the 2019–2020 interface.",
+          "es": "Captura del 16/12/2026 de la tienda actual; la ventana del boletín apareció durante la captura y cubre parte de la página. No demuestra la interfaz de 2019–2020."
+        },
+        "source_url": "https://www.cafejaguari.com.br/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "mb-transportes": {
     "technologies": [
@@ -371,7 +411,27 @@
       "en": "WordPress was used to publish the site, with infrastructure configured on an AWS EC2 instance, including SSL and a database. Development and deployment were completed within the short one-week timeline recorded for the project.",
       "es": "WordPress se utilizó para publicar el sitio y la infraestructura se configuró en una instancia de AWS EC2, con SSL y base de datos. El desarrollo y el despliegue se completaron en el plazo breve de una semana registrado para el proyecto."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/novaxd-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-5",
+        "alt": {
+          "pt": "Página inicial atual da NOVA XD, com navegação para soluções, software, integração audiovisual e cases.",
+          "en": "Current NOVA XD homepage, with navigation for solutions, software, audiovisual integration, and case studies.",
+          "es": "Página de inicio actual de NOVA XD, con navegación a soluciones, software, integración audiovisual y casos."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do site atual. A página apresenta uma versão posterior à entrega registrada em 2019 e não documenta a interface original.",
+          "en": "Screenshot captured on 16 Dec 2026 from the current website. It shows a version later than the 2019 delivery and does not document the original interface.",
+          "es": "Captura del 16/12/2026 del sitio actual. Muestra una versión posterior a la entrega registrada en 2019 y no documenta la interfaz original."
+        },
+        "source_url": "https://novaxd.tech/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "qualicast": {
     "technologies": [
@@ -1049,7 +1109,27 @@
     ]
   },
   "sahao-sabiao-advogados": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/sahao-sabiao-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-7",
+        "alt": {
+          "pt": "Página inicial atual do escritório Sahão Sabião Usso Advogados, com navegação, imagem institucional e dados de contato.",
+          "en": "Current Sahão Sabião Usso Advogados homepage, with navigation, an institutional image, and contact details.",
+          "es": "Página de inicio actual de Sahão Sabião Usso Advogados, con navegación, imagen institucional y datos de contacto."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do site atual da firma. A marca e a página mudaram desde o trabalho de 2020; esta imagem não representa a entrega original.",
+          "en": "Screenshot captured on 16 Dec 2026 from the firm’s current website. The brand and page have changed since the 2020 work; this image does not represent the original delivery.",
+          "es": "Captura del 16/12/2026 del sitio actual del bufete. La marca y la página cambiaron desde el trabajo de 2020; esta imagen no representa la entrega original."
+        },
+        "source_url": "https://www.ssulaw.com.br/home",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "simone-silva-personal-trainer": {
     "technology_status": "not_documented",

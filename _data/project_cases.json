@@ -2777,8 +2777,8 @@
     "pt-BR": {
       "title": "Placas.Autos · Loja virtual",
       "kicker": "Loja virtual · Automotivo · Innsite Agência Web",
-      "lead": "Nova loja com integrações de marketing e pagamento e uma apresentação mais simples.",
-      "project_link_label": "Visitar o site do projeto",
+      "lead": "Migrei a loja Placas.Autos de OpenCart para Tray, contribuí para o layout e reconstruí o fluxo de compra. O projeto conectou meios de pagamento e ferramentas de marketing e análise, com SEO no escopo.",
+      "project_link_label": "Versão arquivada (23/04/2021)",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -2801,23 +2801,58 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "O ponto de partida",
           "paragraphs": [
-            "A loja anterior, feita em OpenCart, tinha obstáculos para integrar e-mail marketing, pagamentos e marcações personalizadas de análise e campanhas."
+            "O perfil profissional registra o projeto em fevereiro de 2021. A necessidade era ter uma loja com layout mais simples e que pudesse se integrar ao e-mail marketing e às plataformas de pagamento. A operação existente usava OpenCart e, segundo o registro, havia obstáculos para conectar a loja ao RD Station e adicionar marcações personalizadas do Google Analytics e do Google Ads. O case é sobre a loja virtual da Placas.Autos: a meta do trabalho era reorganizar a apresentação da loja e viabilizar integrações necessárias para a operação de marketing e pagamento. Não se trata do projeto separado do blog Placas Autos."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "A mudança de plataforma",
           "paragraphs": [
-            "Migrei a loja de OpenCart para Tray e participei do layout e da reconstrução do fluxo de compra. Configurei meios de pagamento, RD Station, Google Analytics e marcações de campanhas, além do SEO. A decisão respondeu às barreiras de integração que dificultavam a operação de marketing da loja anterior."
+            "A migração levou a loja de OpenCart para Tray. O perfil do projeto explica que a Tray foi escolhida pelas facilidades de integração com meios de pagamento e outras plataformas. Essa decisão respondia às limitações que a loja anterior apresentava para conectar ferramentas usadas pela empresa, incluindo o RD Station e as marcações de campanha e análise. O registro não descreve uma migração automática nem lista um método técnico detalhado; o que está confirmado é a troca de plataforma como parte da reconstrução da loja. A escolha de uma solução com conexões mais adequadas ao escopo ajudava a reunir a experiência de compra e as integrações necessárias em uma operação mais simples."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado e alcance",
+          "title": "Layout e fluxo de compra",
           "paragraphs": [
-            "A loja passou a operar com meios de pagamento e conexões com ferramentas de marketing e análise. O perfil registra essas integrações como parte da entrega, mas não traz números de conversão, receita ou atribuição para medir impacto comercial."
+            "Além da migração, participei do layout e da reconstrução do fluxo de compra. O perfil descreve a nova apresentação como mais limpa e registra que foram disponibilizadas mais opções de pagamento. O case local confirma a intenção de simplificar a experiência e configurar os meios de pagamento. Esses pontos delimitam a contribuição sem presumir detalhes de telas, regras de frete, cadastro, carrinho ou checkout que não aparecem nas fontes. Uma captura histórica da página inicial e de uma página de produto pode mostrar como a loja apresentava seus itens depois do projeto, mas deve ser identificada como uma versão publicada em abril de 2021, não como uma reprodução garantida da tela entregue em fevereiro."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Integrações de marketing e análise",
+          "paragraphs": [
+            "O trabalho também envolveu configurar RD Station, Google Analytics e marcações de campanhas do Google Ads. O motivo registrado era superar as barreiras de integração da loja anterior e apoiar as atividades de marketing. Em uma loja virtual, conectar ferramentas pode permitir que a equipe trabalhe com seus canais de comunicação e acompanhe campanhas, mas o material do case não especifica quais dados foram coletados, quais eventos foram instrumentados ou como cada ferramenta foi configurada. Por isso, a descrição nomeia apenas os sistemas e as integrações documentadas. Não atribuo à entrega uma implantação de automações específicas, relatórios, segmentações ou atribuição de vendas que não conste no registro."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO sem promessas de resultado",
+          "paragraphs": [
+            "O SEO também fez parte do projeto. O perfil fala em trabalho de SEO otimizado, mas não detalha páginas, termos de busca, metadados, redirecionamentos ou ajustes técnicos realizados. A proposta da loja era simplificar sua apresentação e conectar integrações importantes para pagamento e marketing; a otimização para busca era outra frente do escopo, não uma garantia de posição no Google. O registro não inclui dados de tráfego orgânico, conversões, pedidos ou receita depois da migração. Assim, o resultado que pode ser descrito é a nova operação da loja com ferramentas conectadas e meios de pagamento configurados, sem transformar objetivos e configurações em uma alegação de crescimento comercial."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "O que as versões arquivadas mostram",
+          "paragraphs": [
+            "Há uma captura da página inicial em 31 de outubro de 2020, anterior ao projeto, e outra em 23 de abril de 2021, posterior ao mês de trabalho indicado no perfil. A primeira preserva o domínio placas.autos e inclui referências a OpenCart no código arquivado; a segunda usa a versão www.placas.autos e contém marcações da plataforma Tray. Também há páginas arquivadas de loja, produto, perguntas frequentes e contato em abril de 2021. Esse material permite mostrar uma versão anterior e outra posterior, desde que as datas e o caráter histórico fiquem visíveis. A captura de abril não prova por si só como a loja estava exatamente no dia de lançamento."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Disponibilidade atual e imagens",
+          "paragraphs": [
+            "Na consulta de 15 de dezembro de 2026, nem placas.autos nem www.placas.autos resolveram por DNS neste ambiente, então não consegui confirmar uma loja ativa ou uma URL canônica atual. O último registro de homepage que encontrei no índice do Internet Archive é de março de 2025. Isso não explica por que o domínio deixou de resolver nem confirma quando a loja foi retirada do ar. No repositório, a imagem atual de Placas.Autos é uma ilustração editorial, não uma captura do site. Para representar o projeto visualmente, as capturas mais úteis são a página inicial anterior, a página inicial posterior e uma página de produto arquivada, todas com data e legenda corretas."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Escopo e limites do case",
+          "paragraphs": [
+            "As fontes sustentam a migração de OpenCart para Tray, o trabalho de layout e fluxo de compra, as configurações de meios de pagamento, RD Station, Google Analytics, tags de Google Ads e SEO. Não há dados que permitam quantificar pedidos, conversão, receita, tráfego ou retorno de campanha, e não há documentação dos detalhes de cada integração. O case deve permanecer separado do Placas Autos Blog, que é outro projeto com escopo próprio. Com imagens históricas devidamente datadas e, se possível, capturas originais de fevereiro de 2021, a narrativa pode mostrar a mudança da loja sem confundir versões arquivadas com a entrega exata nem atribuir resultados que não foram medidos."
           ]
         }
       ],
@@ -2833,12 +2868,13 @@
         "url": "/projetos/sahao-sabiao-advogados/"
       },
       "image": "/assets/images/cases/placas-autos.jpg",
-      "image_alt": "Ilustração editorial do contexto de Placas.Autos · Loja virtual."
+      "image_alt": "Ilustração editorial do contexto de Placas.Autos · Loja virtual.",
+      "project_url": "https://web.archive.org/web/20210423022938/https://www.placas.autos/"
     },
     "en-US": {
       "title": "Placas.Autos online store",
       "kicker": "E-commerce · automotive services",
-      "lead": "A rebuild of an automotive-plate storefront, connecting product presentation with payment, marketing, and customer-contact services.",
+      "lead": "I migrated the Placas.Autos store from OpenCart to Tray, contributed to its layout, and rebuilt the purchase flow. The project connected payment methods with marketing and analytics tools, with SEO included in the scope.",
       "image": "/assets/images/cases/placas-autos.jpg",
       "image_alt": "Editorial illustration of the Placas.Autos online store project context.",
       "visual_label": "E-commerce · automotive services",
@@ -2861,32 +2897,66 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context",
+          "title": "The starting point",
           "paragraphs": [
-            "The store needed to present automotive products clearly and connect the purchase path to payment and marketing services used by the business."
+            "The professional profile dates this project to February 2021. The need was for a store with a simpler layout that could connect to email marketing and payment platforms. The existing operation used OpenCart and, according to the record, had obstacles to connecting the store to RD Station and adding custom Google Analytics and Google Ads tags. This case is about the Placas.Autos online store: the work aimed to reorganize its presentation and make the integrations needed for marketing and payments possible. It is separate from the Placas Autos blog project."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribution",
+          "title": "Changing platforms",
           "paragraphs": [
-            "I migrated the store from OpenCart to Tray and contributed to its layout and purchase flow. I configured payment methods, RD Station, Google Analytics, campaign tags, and SEO. The decision addressed integration barriers that had made marketing operations difficult on the previous store."
-          ],
-          "points": []
+            "The migration moved the store from OpenCart to Tray. The project profile says Tray was selected because it offered integration facilities for payment methods and other platforms. That decision addressed limitations in the previous store, including connections to RD Station and custom campaign and analytics tags. The record does not describe an automated migration or provide a detailed technical method; what it confirms is the platform change as part of the store rebuild. Choosing a solution that better fit the integration scope helped bring the purchasing experience and the required connections into a simpler operation."
+          ]
         },
         {
           "id": "section-3",
-          "title": "Outcome and scope",
+          "title": "Layout and purchase flow",
           "paragraphs": [
-            "The store operated with payment methods and connections to marketing and analytics tools. The profile records these integrations as part of the delivery, but provides no conversion, revenue, or attribution figures to measure commercial impact."
+            "Alongside the migration, I contributed to the layout and rebuilt the purchase flow. The profile describes the new presentation as cleaner and records that the store offered more payment options. The local case record confirms the goal of simplifying the experience and configuring payment methods. These points define the contribution without assuming details about screens, shipping rules, account creation, cart behavior, or checkout that the sources do not provide. A historical capture of the homepage and a product page can show how the store presented its items after the project, but it should be labeled as a version published in April 2021, not as a guaranteed reproduction of the screen delivered in February."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Marketing and analytics integrations",
+          "paragraphs": [
+            "The work also included configuring RD Station, Google Analytics, and Google Ads campaign tags. The recorded reason was to address integration barriers in the previous store and support the business's marketing operations. Connecting these tools in an online store can give a team ways to work with communication channels and monitor campaigns, but the case material does not identify which data was collected, which events were instrumented, or how each tool was configured. For that reason, this account names only the systems and integrations documented in the record. It does not claim specific automations, reports, audience segments, or sales attribution that the available evidence does not mention."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO without a ranking claim",
+          "paragraphs": [
+            "SEO was another part of the project. The profile mentions optimized SEO work but does not detail pages, search terms, metadata, redirects, or technical changes. The store project aimed to simplify its presentation and connect integrations important to payments and marketing; search optimization was another workstream, not a guarantee of a Google position. The record contains no organic traffic, conversion, order, or revenue figures from after the migration. The outcome that can be described is a new store operation with connected tools and configured payment methods, without turning objectives and configurations into a claim of commercial growth."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "What the archived versions show",
+          "paragraphs": [
+            "There is a homepage capture from October 31, 2020, before the project, and another from April 23, 2021, after the project month listed on the profile. The first preserves the placas.autos domain and contains OpenCart references in its archived code; the second uses www.placas.autos and contains Tray platform markers. Archived pages are also available for the store, a product, FAQs, and contact from April 2021. This material can show a version from before and after the project if the dates and historical context remain visible. The April capture does not by itself prove exactly how the store looked on launch day."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Current availability and image status",
+          "paragraphs": [
+            "On December 15, 2026, neither placas.autos nor www.placas.autos resolved through DNS in this environment, so I could not confirm a live store or current canonical URL. The latest homepage record I found in the Internet Archive index is from March 2025. That does not explain why the domain stopped resolving or establish when the store was taken offline. The current Placas.Autos asset in the repository is an editorial illustration, not a screenshot of the site. For a visual case study, the most useful images would be the earlier homepage, the later homepage, and an archived product page, each with the correct date and caption."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Scope and limits",
+          "paragraphs": [
+            "The sources support the migration from OpenCart to Tray, layout and purchase-flow work, payment-method configuration, RD Station, Google Analytics, Google Ads tags, and SEO. They provide no figures to quantify orders, conversion, revenue, traffic, or campaign returns, and they do not document the settings used for each integration. This case should remain separate from Placas Autos Blog, which has its own project scope. With dated historical images and, if possible, original screenshots from February 2021, the case can show the store's change without confusing archived versions with the exact delivery or claiming outcomes that were never measured."
           ]
         }
       ],
-      "project_url": null,
+      "project_url": "https://web.archive.org/web/20210423022938/https://www.placas.autos/",
       "repo_url": null,
       "catalog_url": "/en/projects/",
       "catalog_label": "All projects",
-      "project_link_label": "Open current project",
+      "project_link_label": "Archived version (23 Apr 2021)",
       "contents_label": "On this page",
       "resource_url": null,
       "resource_label": "Resources",
@@ -2898,7 +2968,7 @@
     "es-ES": {
       "title": "Tienda en línea Placas.Autos",
       "kicker": "Comercio electrónico · sector automotriz",
-      "lead": "Renovación de una tienda de placas automotrices, conectando productos con servicios de pago, marketing y contacto.",
+      "lead": "Migré la tienda Placas.Autos de OpenCart a Tray, participé en el diseño y reconstruí el proceso de compra. El proyecto conectó medios de pago con herramientas de marketing y análisis, e incluyó SEO.",
       "image": "/assets/images/cases/placas-autos.jpg",
       "image_alt": "Ilustración editorial del contexto de Tienda en línea Placas.Autos.",
       "visual_label": "Comercio electrónico · sector automotriz",
@@ -2921,32 +2991,66 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "El punto de partida",
           "paragraphs": [
-            "La tienda debía presentar productos con claridad y conectar la compra con servicios de pago y marketing usados por el negocio."
+            "El perfil profesional sitúa este proyecto en febrero de 2021. La necesidad era tener una tienda con un diseño más sencillo que pudiera integrarse con plataformas de email marketing y pago. La operación existente utilizaba OpenCart y, según el registro, presentaba obstáculos para conectar la tienda con RD Station y añadir etiquetas personalizadas de Google Analytics y Google Ads. Este caso trata de la tienda online de Placas.Autos: el objetivo era reorganizar su presentación y hacer posibles las integraciones necesarias para la operación de marketing y pagos. Es un proyecto distinto del blog Placas Autos."
           ]
         },
         {
           "id": "section-2",
-          "title": "Contribución",
+          "title": "El cambio de plataforma",
           "paragraphs": [
-            "Migré la tienda de OpenCart a Tray y participé en el diseño y la reconstrucción del proceso de compra. Configuré medios de pago, RD Station, Google Analytics, etiquetas de campañas y SEO. La decisión respondió a barreras de integración que dificultaban la operación de marketing de la tienda anterior."
-          ],
-          "points": []
+            "La migración trasladó la tienda de OpenCart a Tray. El perfil del proyecto explica que se eligió Tray por sus facilidades de integración con medios de pago y otras plataformas. Esa decisión respondía a los límites de la tienda anterior, incluidas las conexiones con RD Station y las etiquetas personalizadas de campañas y análisis. El registro no describe una migración automática ni detalla un método técnico; lo que confirma es el cambio de plataforma como parte de la reconstrucción. Elegir una solución más adecuada al alcance de las integraciones ayudaba a reunir la experiencia de compra y las conexiones necesarias en una operación más sencilla."
+          ]
         },
         {
           "id": "section-3",
-          "title": "Resultado y alcance",
+          "title": "Diseño y proceso de compra",
           "paragraphs": [
-            "La tienda pasó a operar con medios de pago y conexiones con herramientas de marketing y análisis. El perfil registra estas integraciones como parte de la entrega, pero no ofrece cifras de conversión, ingresos o atribución para medir el impacto comercial."
+            "Además de la migración, participé en el diseño y reconstruí el proceso de compra. El perfil describe la nueva presentación como más limpia y señala que la tienda ofrecía más opciones de pago. El registro local confirma el objetivo de simplificar la experiencia y configurar los medios de pago. Estos puntos delimitan la contribución sin suponer detalles de pantallas, reglas de envío, creación de cuentas, comportamiento del carrito o checkout que las fuentes no indican. Una captura histórica de la página inicial y de un producto puede mostrar cómo presentaba la tienda sus artículos después del proyecto, pero debe identificarse como una versión publicada en abril de 2021, no como una reproducción garantizada de la pantalla entregada en febrero."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Integraciones de marketing y análisis",
+          "paragraphs": [
+            "El trabajo también incluyó la configuración de RD Station, Google Analytics y etiquetas de campañas de Google Ads. El motivo registrado era superar las barreras de integración de la tienda anterior y apoyar la operación de marketing del negocio. Conectar estas herramientas en una tienda online puede ofrecer al equipo recursos para trabajar con sus canales de comunicación y seguir campañas, pero el material del caso no especifica qué datos se recopilaron, qué eventos se instrumentaron ni cómo se configuró cada herramienta. Por eso, este relato nombra únicamente los sistemas y las integraciones documentados. No afirma automatizaciones, informes, segmentos de audiencia o atribución de ventas que las fuentes no mencionan."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO sin prometer posiciones",
+          "paragraphs": [
+            "El SEO también formó parte del proyecto. El perfil menciona un trabajo de SEO optimizado, pero no detalla páginas, términos de búsqueda, metadatos, redirecciones ni cambios técnicos. La tienda buscaba simplificar su presentación y conectar integraciones importantes para pagos y marketing; la optimización para buscadores era otra línea de trabajo, no una garantía de posición en Google. El registro no incluye cifras de tráfico orgánico, conversiones, pedidos o ingresos posteriores a la migración. El resultado que se puede describir es una nueva operación de tienda con herramientas conectadas y medios de pago configurados, sin convertir los objetivos y las configuraciones en una afirmación de crecimiento comercial."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Qué muestran las versiones archivadas",
+          "paragraphs": [
+            "Hay una captura de la página inicial del 31 de octubre de 2020, anterior al proyecto, y otra del 23 de abril de 2021, posterior al mes de trabajo indicado en el perfil. La primera conserva el dominio placas.autos y contiene referencias a OpenCart en el código archivado; la segunda utiliza www.placas.autos y contiene marcas de la plataforma Tray. También hay páginas archivadas de tienda, producto, preguntas frecuentes y contacto de abril de 2021. Este material permite mostrar una versión anterior y otra posterior si se mantienen visibles las fechas y el contexto histórico. La captura de abril no demuestra por sí sola cómo era exactamente la tienda el día de su lanzamiento."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Disponibilidad actual y estado de las imágenes",
+          "paragraphs": [
+            "En la consulta del 15 de diciembre de 2026, ni placas.autos ni www.placas.autos resolvieron por DNS en este entorno, por lo que no pude confirmar una tienda activa ni una URL canónica actual. El último registro de página inicial que encontré en el índice de Internet Archive es de marzo de 2025. Esto no explica por qué el dominio dejó de resolver ni confirma cuándo se retiró la tienda. El recurso actual de Placas.Autos en el repositorio es una ilustración editorial, no una captura del sitio. Para ilustrar el case, las imágenes más útiles serían la página inicial anterior, la posterior y una página de producto archivada, todas con fecha y pie de imagen correctos."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Alcance y límites",
+          "paragraphs": [
+            "Las fuentes respaldan la migración de OpenCart a Tray, el trabajo de diseño y proceso de compra, la configuración de medios de pago, RD Station, Google Analytics, etiquetas de Google Ads y SEO. No ofrecen cifras para cuantificar pedidos, conversión, ingresos, tráfico o retorno de campañas, ni documentan los ajustes de cada integración. Este caso debe mantenerse separado de Placas Autos Blog, que tiene su propio alcance. Con imágenes históricas fechadas y, si es posible, capturas originales de febrero de 2021, el relato podrá mostrar el cambio de la tienda sin confundir las versiones archivadas con la entrega exacta ni atribuir resultados que nunca se midieron."
           ]
         }
       ],
-      "project_url": null,
+      "project_url": "https://web.archive.org/web/20210423022938/https://www.placas.autos/",
       "repo_url": null,
       "catalog_url": "/es/proyectos/",
       "catalog_label": "Todos los proyectos",
-      "project_link_label": "Visitar el proyecto",
+      "project_link_label": "Versión archivada (23/04/2021)",
       "contents_label": "En esta página",
       "resource_url": null,
       "resource_label": "Recursos",
@@ -8362,7 +8466,7 @@
       "title": "Loja Café Jaguari",
       "kicker": "E-commerce · Café · NovaMCP",
       "lead": "Integração entre site institucional e loja virtual, acompanhada de ações para ampliar as vendas online.",
-      "project_link_label": "Visitar o site do projeto",
+      "project_link_label": "Loja atual",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -8387,21 +8491,29 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "A empresa mantinha uma loja online, mas ainda não havia desenvolvido ações consistentes para promover as vendas digitais."
+            "O projeto Loja Café Jaguari aparece no perfil profissional no contexto da NovaMCP, com período informado entre dezembro de 2019 e fevereiro de 2020. A empresa já mantinha uma loja online, mas, até o fim de 2018, ainda não havia realizado ações consistentes voltadas a ela. A oportunidade era aproximar o site institucional do e-commerce e trabalhar de forma mais ativa as vendas digitais. O ponto de partida, portanto, era uma operação existente, não uma loja criada do zero.",
+            "Essa distinção orientou o trabalho. Um site institucional apresenta a empresa e seus produtos; a loja virtual oferece um caminho para conhecer a oferta e comprar. Quando os dois espaços não se conectam, a presença online pode não levar visitantes até o canal comercial. Para o Café Jaguari, o objetivo registrado era integrá-los e apoiar as vendas com ações de layout, SEO, ofertas e presença em marketplace. O histórico não identifica a arquitetura técnica nem a plataforma da loja naquele período.",
+            "Não há linha de base de tráfego, receita ou pedidos, nem detalhes sobre páginas específicas ou a antiga plataforma. Este case se apoia no escopo confirmado: unir o site institucional ao e-commerce, redesenhar a apresentação comercial e acompanhar iniciativas para ampliar a presença e as vendas online."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Concebi a integração entre o site institucional e a loja virtual e redesenhei a apresentação comercial. O trabalho incluiu SEO, combos e promoções, integração com o Mercado Livre e acompanhamento da evolução das vendas. Também apoiei estratégias de marketing para gerar tráfego e observar a resposta da loja, sem atribuir resultados numéricos não publicados."
+            "A primeira frente foi reunir o site institucional e a loja virtual em uma experiência conectada. A intenção era aproximar a apresentação da empresa do canal de compra, fazendo a presença de marca e a oferta comercial trabalharem em conjunto. O registro não detalha menus ou fluxos de navegação, mas confirma que a integração era parte do projeto. A loja já existia; a proposta foi aproximá-la do restante da presença digital da empresa.",
+            "Além do aspecto visual, a integração respondia a uma questão de percurso. A empresa pretendia que sua apresentação institucional e a possibilidade de compra coexistissem na presença digital, enquanto SEO e divulgação apoiavam a descoberta. Essa relação ajuda a explicar por que o trabalho reuniu ajustes de apresentação e ações comerciais, sem afirmar que um caminho de navegação específico tenha sido construído.",
+            "Também redesenhei a apresentação comercial em uma direção descrita como mais premium. Essa caracterização consta do relato e orienta como apresentar o trabalho, embora não identifique cores, tipografia ou telas específicas. O redesign é uma atividade documentada, não uma prova de mudança em conversão ou percepção da marca. Seu objetivo era apresentar a empresa e seus produtos com uma linguagem visual mais valorizada.",
+            "O escopo incluiu ajustes de SEO, combos e promoções. O perfil descreve essas ações como formas de aumentar a visibilidade da loja e apoiar a venda online, além de registrar meu apoio à formulação de estratégias de marketing para atrair tráfego e vendas. Não há dados sobre palavras-chave, ferramentas ou testes. Assim, o que se pode afirmar é que o projeto combinou ações de descoberta orgânica com ofertas e divulgação.",
+            "A integração com o Mercado Livre complementou o e-commerce próprio e ampliou os canais considerados no trabalho. O registro não descreve sincronização de estoque, preços ou logística no marketplace. Por fim, acompanhei e analisei a evolução das vendas; essa atividade consta do escopo, mas os dados analisados não foram publicados."
           ]
         },
         {
           "id": "section-3",
           "title": "Resultado e alcance",
           "paragraphs": [
-            "A descrição profissional não publica a série de vendas, a receita nem dados de campanha. Por isso, o case registra o acompanhamento e as ações realizadas, mas não atribui crescimento a uma integração ou promoção específica."
+            "O material registra ações para conectar e fortalecer a presença comercial digital: integração do site institucional com o e-commerce, redesign, SEO, combos e promoções, Mercado Livre e acompanhamento das vendas. A descrição indica que o trabalho buscava apoiar a descoberta da loja e a evolução das vendas online, mas não apresenta resultados quantitativos para medir cada iniciativa ou comparar canais.",
+            "Não há série histórica, dados de tráfego, faturamento, pedidos, conversão ou retorno de campanhas. Por isso, não é possível atribuir crescimento a uma promoção específica, à integração com o marketplace ou ao redesign. O acompanhamento foi realizado, mas seus resultados não aparecem no relato público. O case registra o trabalho e o objetivo perseguido sem transformar essa intenção em impacto medido.",
+            "A sequência mostra uma operação existente e um conjunto de ações para conectá-la à presença institucional e apoiar a venda digital: apresentação comercial, descoberta, ofertas, marketplace e monitoramento. O registro não detalha os resultados por ação nem a continuidade depois do período informado. Assim, o alcance do case fica delimitado às atividades documentadas entre dezembro de 2019 e fevereiro de 2020."
           ]
         }
       ],
@@ -8417,7 +8529,8 @@
         "url": "/projetos/loja-crp/"
       },
       "image": "/assets/images/cases/loja-cafe-jaguari.jpg",
-      "image_alt": "Ilustração editorial do contexto de Loja Café Jaguari."
+      "image_alt": "Ilustração editorial do contexto de Loja Café Jaguari.",
+      "project_url": "https://www.cafejaguari.com.br/"
     },
     "en-US": {
       "title": "Café Jaguari Store",
@@ -8444,23 +8557,31 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Context",
           "paragraphs": [
-            "The company had an online store but had not yet developed consistent initiatives to promote digital sales."
+            "The Café Jaguari Store project appears in the professional profile in the context of NovaMCP, with dates listed from December 2019 to February 2020. The company already had an online store, but by the end of 2018 it had not carried out consistent initiatives focused on that channel. The opportunity was to bring the institutional website closer to e-commerce and take a more active approach to online sales. The starting point was an existing operation, not a store built from scratch.",
+            "That distinction shaped the work. An institutional website introduces a company and its products; an online store offers a path to browse the offer and buy. When the two are disconnected, a web presence may not lead visitors to the commercial channel. For Café Jaguari, the documented goal was to connect them and support sales through layout work, SEO, offers, and marketplace presence. The history does not identify the technical architecture or the store platform at the time.",
+            "There is no baseline for traffic, revenue, or orders, nor detail about specific pages or the previous platform. This case stays with the confirmed scope: connect the institutional website and e-commerce, redesign the commercial presentation, and monitor initiatives intended to expand the store’s presence and online sales."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I conceived the connection between the institutional site and online store and redesigned the commercial presentation. The work included SEO, bundles and promotions, Mercado Livre integration, and sales monitoring. I also supported marketing strategies to attract traffic and observe the store’s response without claiming unpublished numerical outcomes."
+            "The first part was to bring the institutional website and online store into a connected experience. The intention was to bring the company’s presentation closer to the purchase channel, so brand presence and commercial offer worked together. The record does not detail menus or navigation flows, but confirms that the connection was part of the project. The store already existed; the aim was to bring it closer to the company’s broader web presence.",
+            "Beyond visual presentation, the integration addressed how the company’s online presence could lead people toward its store. The intention was for the institutional presentation and the opportunity to buy to coexist, while SEO and promotion supported discovery. This helps explain why the work combined presentation changes with commercial initiatives, without claiming that a specific navigation flow was built.",
+            "I also redesigned the commercial presentation in a direction described as more premium. That characterization comes from the project account, although it does not identify colors, typography, or specific screens. The redesign is a documented activity, not proof of a change in conversion or brand perception. Its goal was to present the company and its products in a more elevated visual language.",
+            "The scope included SEO adjustments, bundles, and promotions. The profile describes these as ways to increase store visibility and support online sales, and records my support in shaping marketing strategies to attract traffic and sales. There is no data about keywords, tools, or tests. What can be said is that the project combined organic discovery work with offers and promotion.",
+            "Mercado Livre integration complemented the company’s own e-commerce and expanded the channels considered in the work. The record does not describe inventory, pricing, or marketplace fulfillment. Finally, I monitored and analyzed sales evolution; that activity appears in the scope, but the data analyzed was not published."
           ]
         },
         {
           "id": "section-3",
           "title": "Outcome and scope",
           "paragraphs": [
-            "The professional description does not publish a sales series, revenue, or campaign data. This case records the monitoring and work performed without attributing growth to a specific integration or promotion."
+            "The material records actions to connect and strengthen the company’s digital commercial presence: institutional website and e-commerce integration, redesign, SEO, bundles and promotions, Mercado Livre, and sales monitoring. The description says the work aimed to support store discovery and the evolution of online sales, but provides no quantitative results to measure each initiative or compare channels.",
+            "There is no time series, traffic, revenue, order, conversion, or campaign return data. It is therefore not possible to attribute growth to a particular promotion, marketplace integration, or redesign. Monitoring took place, but its results do not appear in the public account. The case records the work and its goal without turning intent into a measured impact.",
+            "The sequence shows an existing operation and a set of actions to connect it with the institutional presence and support digital sales: commercial presentation, discovery, offers, marketplace, and monitoring. The record does not detail results by action or work after the listed period. The case therefore stays within activities documented between December 2019 and February 2020."
           ]
         }
       ],
@@ -8470,7 +8591,9 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/loja-cafe-jaguari.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://www.cafejaguari.com.br/",
+      "project_link_label": "Current store"
     },
     "es-ES": {
       "title": "Tienda Café Jaguari",
@@ -8497,23 +8620,31 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto",
           "paragraphs": [
-            "La empresa tenía una tienda en línea, pero aún no había desarrollado acciones constantes para impulsar las ventas digitales."
+            "El proyecto Tienda Café Jaguari aparece en el perfil profesional en el contexto de NovaMCP, con fechas indicadas entre diciembre de 2019 y febrero de 2020. La empresa ya tenía una tienda en línea, pero hasta finales de 2018 no había realizado acciones constantes centradas en ese canal. La oportunidad consistía en acercar el sitio institucional al comercio electrónico y trabajar de forma más activa las ventas digitales. El punto de partida era una operación existente, no una tienda creada desde cero.",
+            "Esa diferencia orientó el trabajo. Un sitio institucional presenta la empresa y sus productos; una tienda en línea ofrece un camino para recorrer la oferta y comprar. Cuando ambos espacios están desconectados, la presencia web puede no conducir a las personas hacia el canal comercial. Para Café Jaguari, el objetivo documentado era conectarlos y apoyar las ventas con acciones de diseño, SEO, ofertas y presencia en un marketplace. El historial no identifica la arquitectura técnica ni la plataforma de la tienda en aquel periodo.",
+            "No hay datos de referencia sobre tráfico, ingresos o pedidos, ni detalles de páginas concretas o de la plataforma anterior. Este caso se limita al alcance confirmado: unir el sitio institucional con el comercio electrónico, rediseñar la presentación comercial y hacer seguimiento de iniciativas para ampliar la presencia y las ventas en línea."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Concebí la unión entre el sitio institucional y la tienda en línea y rediseñé su presentación comercial. El trabajo incluyó SEO, combos y promociones, integración con Mercado Livre y seguimiento de las ventas. También apoyé estrategias de marketing para atraer tráfico y observar la respuesta de la tienda, sin atribuir resultados numéricos no publicados."
+            "El primer frente fue reunir el sitio institucional y la tienda en línea en una experiencia conectada. La intención era acercar la presentación de la empresa al canal de compra, para que la presencia de marca y la oferta comercial trabajaran juntas. El registro no detalla menús ni recorridos de navegación, pero confirma que la conexión formaba parte del proyecto. La tienda ya existía; la propuesta era acercarla al resto de la presencia digital de la empresa.",
+            "Además de la presentación visual, la integración respondía a cómo la presencia digital de la empresa podía acercar a las personas a la tienda. La intención era que la presentación institucional y la posibilidad de comprar coexistieran, mientras el SEO y la promoción apoyaban el descubrimiento. Esto ayuda a explicar por qué el trabajo combinó cambios de presentación con acciones comerciales, sin afirmar que se hubiera creado un recorrido de navegación concreto.",
+            "También rediseñé la presentación comercial con una orientación descrita como más premium. Esa caracterización aparece en el relato, aunque no identifica colores, tipografías ni pantallas concretas. El rediseño es una actividad documentada, no una prueba de cambios en la conversión o en la percepción de marca. Su objetivo era presentar la empresa y sus productos con un lenguaje visual más cuidado.",
+            "El alcance incluyó ajustes de SEO, combos y promociones. El perfil los describe como formas de aumentar la visibilidad de la tienda y apoyar las ventas en línea; también registra mi apoyo a la formulación de estrategias de marketing para atraer tráfico y ventas. No hay datos sobre palabras clave, herramientas o pruebas. Lo que se puede afirmar es que el proyecto combinó acciones de descubrimiento orgánico con ofertas y promoción.",
+            "La integración con Mercado Livre complementó el comercio electrónico propio y amplió los canales considerados en el trabajo. El registro no describe la sincronización del inventario, los precios ni la logística del marketplace. Por último, hice seguimiento y análisis de la evolución de las ventas; esa actividad está documentada, pero los datos analizados no se publicaron."
           ]
         },
         {
           "id": "section-3",
           "title": "Resultado y alcance",
           "paragraphs": [
-            "La descripción profesional no publica una serie de ventas, ingresos ni datos de campañas. Por eso, el caso registra el seguimiento y las acciones realizadas, pero no atribuye crecimiento a una integración o promoción específica."
+            "El material registra acciones para conectar y reforzar la presencia comercial digital: integración del sitio institucional con el comercio electrónico, rediseño, SEO, combos y promociones, Mercado Livre y seguimiento de las ventas. La descripción indica que el trabajo buscaba apoyar el descubrimiento de la tienda y la evolución de las ventas en línea, pero no ofrece resultados cuantitativos para medir cada iniciativa o comparar los canales.",
+            "No hay una serie temporal ni datos de tráfico, ingresos, pedidos, conversión o retorno de campañas. Por eso, no se puede atribuir crecimiento a una promoción concreta, a la integración con el marketplace o al rediseño. El seguimiento se realizó, pero sus resultados no aparecen en el relato público. El caso registra el trabajo y el objetivo perseguido sin convertir esa intención en un impacto medido.",
+            "La secuencia muestra una operación existente y varias acciones para conectarla con la presencia institucional y apoyar la venta digital: presentación comercial, descubrimiento, ofertas, marketplace y seguimiento. El registro no detalla resultados por acción ni la continuidad después del periodo indicado. Por tanto, el alcance del caso se limita a las actividades documentadas entre diciembre de 2019 y febrero de 2020."
           ]
         }
       ],
@@ -8523,7 +8654,9 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/loja-cafe-jaguari.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://www.cafejaguari.com.br/",
+      "project_link_label": "Tienda actual"
     }
   },
   "loja-crp": {
@@ -8531,7 +8664,7 @@
       "title": "Loja CRP",
       "kicker": "E-commerce · Eventos · NovaMCP",
       "lead": "Loja online do Circuito Rancho Primavera, com acompanhamento de vendas e integração a marketplaces.",
-      "project_link_label": "Visitar o site do projeto",
+      "project_link_label": "Loja atual",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -8556,21 +8689,30 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "O projeto lançou a loja virtual da empresa de rodeios Circuito Rancho Primavera e conectou a operação de vendas aos sistemas existentes."
+            "Entre setembro de 2018 e dezembro de 2019, participei do lançamento da loja virtual do Circuito Rancho Primavera, empresa ligada ao rodeio CRP. O objetivo era colocar a operação de vendas online no ar e conectá-la aos sistemas usados pela empresa. O registro identifica a loja como uma frente de e-commerce dentro do contexto de eventos, sem detalhar metas comerciais ou volumes esperados.",
+            "A operação foi montada em torno de uma plataforma de loja e de um sistema de gestão existente. A ficha registra Tray para administrar o e-commerce e Bling ERP para apoiar a emissão de notas fiscais. Esse relato informa quais produtos foram usados no projeto, mas não descreve a arquitetura de integração, a configuração dos sistemas ou o tratamento de exceções. Não acrescento etapas técnicas que as fontes não documentam.",
+            "Além da publicação da loja, o trabalho envolvia acompanhar vendas e ações de divulgação. O registro cita e-mail marketing, publicações em redes sociais, campanhas de Google Ads e integração com Mercado Livre. Esses canais fazem parte do escopo descrito, mas não há calendário, orçamento, segmentação de público ou resultados por campanha. Por isso, o case apresenta as frentes realizadas sem inventar estratégias detalhadas.",
+            "O ponto central era ligar a abertura de um canal próprio de vendas à rotina operacional já existente. Isso incluía considerar pedidos e emissão fiscal, acompanhar a evolução das vendas e observar ações de divulgação. A documentação não lista categorias ou produtos da versão lançada em 2018, então evito usar itens que aparecem no catálogo atual como se fossem parte daquela loja histórica."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Participei da implementação da loja na Tray e do fluxo com o ERP Bling para emissão de notas. Também acompanhei vendas e ações de e-mail marketing, redes sociais, Google Ads e Mercado Livre. O escopo conectava publicação, operação de pedidos e divulgação."
+            "Participei da implementação da loja na Tray e do fluxo com o Bling ERP para emissão de notas. A plataforma de e-commerce concentrava a operação da loja, enquanto o Bling apoiava a emissão fiscal. A ficha confirma essas ferramentas e esse propósito, mas não informa como os sistemas foram conectados, quais dados circulavam entre eles ou se a integração foi feita por um conector específico.",
+            "Também participei da integração com o Mercado Livre, que ampliava os canais de venda acompanhados no projeto. Não há informações sobre catálogo sincronizado, estoque compartilhado, regras de preço ou quantidade de anúncios. Por isso, descrevo a integração no nível comprovado pelo perfil profissional e não atribuo a ela funções adicionais que podem depender de configuração específica.",
+            "Além da implantação, acompanhei a evolução das vendas e analisei a efetividade das ações de mídia digital relacionadas à loja. O registro cita e-mail marketing, publicações em redes sociais e campanhas de Google Ads. Isso descreve trabalho de acompanhamento e análise, sem informar indicadores, ferramentas de mensuração, periodicidade, orçamento ou qual canal contribuiu mais para o resultado.",
+            "Minha atuação geral em projetos web também inclui SEO, desempenho e acompanhamento do ciclo do servidor até a publicação. Neste case, as fontes específicas destacam o lançamento da loja, as integrações, o monitoramento de vendas e as ações de divulgação. Não há lista de otimizações de SEO, configurações de hospedagem ou medições de desempenho da loja, então não apresento detalhes técnicos adicionais."
           ]
         },
         {
           "id": "section-3",
           "title": "Resultado e alcance",
           "paragraphs": [
-            "O perfil registra acompanhamento da evolução das vendas, mas não apresenta uma série numérica que permita atribuir crescimento à loja ou a um canal específico. O resultado fica descrito como uma operação monitorada, sem estimativa de impacto."
+            "O resultado documentado foi colocar a loja virtual do Circuito Rancho Primavera em operação, com Tray, apoio do Bling para emissão de notas e integração com Mercado Livre. O trabalho também incluiu acompanhamento de vendas e análise das ações de e-mail, redes sociais e Google Ads. Essas informações descrevem o escopo operacional registrado, sem afirmar que um canal específico gerou crescimento.",
+            "O perfil menciona o acompanhamento da evolução das vendas, mas não publica uma série numérica, uma comparação anterior e posterior ou uma atribuição de impacto por campanha. Não há valores de receita, pedidos, conversão ou retorno de mídia que possam sustentar um resultado quantitativo. Assim, o case registra a operação monitorada, sem estimar aumento de vendas ou impacto financeiro.",
+            "Há capturas históricas da página inicial da loja em 2019, incluindo uma versão arquivada em 11 de dezembro, já perto do fim do período documentado, e outra de 24 de agosto. Elas permitem mostrar a interface que estava pública na época; como as capturas ocorreram durante o projeto, não provam sozinhas a data exata de lançamento nem a aparência final de dezembro de 2019.",
+            "O domínio lojacrp.com.br continua ativo. A loja atual apresenta produtos e conteúdo referentes a 2025 e 2026, então uma captura de hoje deve ser identificada como versão atual, não como a interface do lançamento. A ilustração editorial do portfólio também não é um print. Para mostrar a execução histórica, use a captura datada da Wayback; para mostrar a operação vigente, capture a loja atual e diferencie as duas versões."
           ]
         }
       ],
@@ -8586,7 +8728,8 @@
         "url": "/projetos/novaxd/"
       },
       "image": "/assets/images/cases/loja-crp.jpg",
-      "image_alt": "Ilustração editorial do contexto de Loja CRP."
+      "image_alt": "Ilustração editorial do contexto de Loja CRP.",
+      "project_url": "https://www.lojacrp.com.br/"
     },
     "en-US": {
       "title": "CRP Store",
@@ -8615,21 +8758,30 @@
           "id": "section-1",
           "title": "Context and goal",
           "paragraphs": [
-            "The project launched an online store for Circuito Rancho Primavera and connected sales with existing systems."
+            "From September 2018 to December 2019, I took part in launching the online store for Circuito Rancho Primavera, the rodeo company associated with CRP. The goal was to bring online sales into operation and connect them with the company’s existing systems. The record identifies the store as an e-commerce project in the events context, without detailing commercial targets or expected sales volumes.",
+            "The operation was built around a store platform and an existing management system. The project record lists Tray for running the e-commerce store and Bling ERP to support invoice generation. This confirms which products were used and their documented purpose, but not the integration architecture, system configuration, or exception handling. I do not add technical steps that the sources do not describe.",
+            "Alongside publishing the store, the work involved monitoring sales and promotional activity. The record names email marketing, social media posts, Google Ads campaigns, and integration with Mercado Livre. These channels are part of the documented scope, but there is no campaign calendar, budget, audience segmentation, or channel-level outcome. The case describes the recorded activities without inventing detailed strategies.",
+            "The central task was to connect a new online sales channel with the existing operating routine. That included accounting for orders and invoicing, monitoring sales evolution, and observing promotional actions. The documentation does not list categories or products from the 2018 launch version, so I avoid treating items on today’s catalog as if they were part of that historical store."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I contributed to implementing the Tray store and its connection with Bling ERP for invoicing. I also monitored sales and email marketing, social media, Google Ads, and Mercado Livre activities. The scope connected publishing, order operations, and promotion."
+            "I contributed to implementing the store on Tray and to the flow with Bling ERP for invoice generation. The e-commerce platform handled the store operation, while Bling supported invoicing. The record confirms these tools and purposes, but does not explain how the systems were connected, which data moved between them, or whether a particular connector was used.",
+            "I also took part in the Mercado Livre integration, which extended the sales channels covered by the project. There is no information about synchronized catalogs, shared inventory, pricing rules, or listing counts. I therefore describe the integration at the level supported by the project record and do not assign additional features that could depend on specific configuration.",
+            "Beyond implementation, I monitored sales evolution and analyzed the effectiveness of digital media actions related to the store. The record names email marketing, social media posts, and Google Ads campaigns. This describes monitoring and analysis work, without identifying metrics, measurement tools, reporting frequency, budget, or which channel contributed most to an outcome.",
+            "My general work on web projects also includes SEO, performance, and following the cycle from the server through publication. In this case, the project-specific sources highlight the store launch, integrations, sales monitoring, and promotional activity. They do not list SEO changes, hosting configuration, or performance measurements for this store, so I do not add further technical detail."
           ]
         },
         {
           "id": "section-3",
           "title": "Outcome and scope",
           "paragraphs": [
-            "The profile records sales monitoring but provides no numerical series that would attribute growth to the store or a specific channel. The result is described as a monitored operation, without an impact estimate."
+            "The documented outcome was bringing Circuito Rancho Primavera’s online store into operation with Tray, Bling support for invoicing, and a Mercado Livre integration. The work also covered sales monitoring and analysis of email, social media, and Google Ads activity. These details describe the recorded operating scope, without claiming that a specific channel generated growth.",
+            "The profile mentions monitoring sales evolution but publishes no numerical series, before-and-after comparison, or attribution of impact to a campaign. There are no figures for revenue, orders, conversion, or media return that would support a quantitative outcome. The case therefore records a monitored operation without estimating sales growth or financial impact.",
+            "Historical captures of the store homepage are available from 2019, including a version archived on December 11, near the end of the documented project period, and another from August 24. They can show the public interface at the time; because the captures fall within the project period, they do not by themselves prove the exact launch date or the final appearance in December 2019.",
+            "The lojacrp.com.br domain remains active. Today’s store features products and content from 2025 and 2026, so a current capture should be labeled as the current version, not the launch interface. The portfolio illustration is also not a website screenshot. To show the historical work, use a dated Wayback capture; to show the store as it operates today, capture the current site and distinguish the two versions."
           ]
         }
       ],
@@ -8639,7 +8791,9 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/loja-crp.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://www.lojacrp.com.br/",
+      "project_link_label": "Current store"
     },
     "es-ES": {
       "title": "Tienda CRP",
@@ -8668,21 +8822,30 @@
           "id": "section-1",
           "title": "Contexto y objetivo",
           "paragraphs": [
-            "El proyecto lanzó la tienda en línea de Circuito Rancho Primavera y conectó las ventas con los sistemas existentes."
+            "Entre septiembre de 2018 y diciembre de 2019, participé en el lanzamiento de la tienda en línea de Circuito Rancho Primavera, la empresa de rodeo asociada a CRP. El objetivo era poner en marcha las ventas online y conectarlas con los sistemas existentes de la empresa. El registro identifica la tienda como un proyecto de comercio electrónico en el contexto de eventos, sin detallar metas comerciales ni volúmenes de venta previstos.",
+            "La operación se organizó en torno a una plataforma de tienda y un sistema de gestión existente. La ficha registra Tray para administrar el comercio electrónico y Bling ERP para apoyar la emisión de facturas. Esto confirma qué productos se utilizaron y su propósito documentado, pero no describe la arquitectura de integración, la configuración de los sistemas ni la gestión de excepciones. No añado pasos técnicos que las fuentes no describen.",
+            "Además de publicar la tienda, el trabajo incluía seguir las ventas y las acciones de difusión. El registro menciona email marketing, publicaciones en redes sociales, campañas de Google Ads e integración con Mercado Livre. Estos canales forman parte del alcance documentado, pero no hay calendario de campañas, presupuesto, segmentación de público ni resultados por canal. El caso describe las actividades registradas sin inventar estrategias detalladas.",
+            "La tarea central era conectar un nuevo canal de ventas en línea con la rutina operativa existente. Esto incluía tener en cuenta los pedidos y la facturación, seguir la evolución de las ventas y observar las acciones de difusión. La documentación no enumera categorías ni productos de la versión lanzada en 2018, así que no presento artículos del catálogo actual como si hubieran formado parte de aquella tienda."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Participé en la implementación de la tienda en Tray y su conexión con el ERP Bling para emitir facturas. También acompañé ventas y acciones de email marketing, redes sociales, Google Ads y Mercado Livre. El alcance conectaba publicación, operación de pedidos y difusión."
+            "Participé en la implementación de la tienda en Tray y del flujo con Bling ERP para emitir facturas. La plataforma de comercio electrónico gestionaba la tienda y Bling apoyaba la facturación. El registro confirma estas herramientas y sus propósitos, pero no explica cómo se conectaron los sistemas, qué datos circulaban entre ellos ni si se utilizó un conector específico.",
+            "También participé en la integración con Mercado Livre, que ampliaba los canales de venta incluidos en el proyecto. No hay información sobre sincronización del catálogo, inventario compartido, reglas de precios ni cantidad de anuncios. Por eso, describo la integración al nivel que respalda el registro y no le atribuyo funciones adicionales que podrían depender de una configuración concreta.",
+            "Además de la implementación, hice seguimiento de la evolución de las ventas y analicé la eficacia de las acciones de medios digitales relacionadas con la tienda. El registro menciona email marketing, publicaciones en redes sociales y campañas de Google Ads. Esto describe tareas de seguimiento y análisis, sin indicar métricas, herramientas de medición, periodicidad, presupuesto ni qué canal aportó más a un resultado.",
+            "Mi trabajo general en proyectos web también incluye SEO, rendimiento y seguimiento del ciclo desde el servidor hasta la publicación. En este caso, las fuentes específicas destacan el lanzamiento de la tienda, las integraciones, el seguimiento de ventas y las acciones de difusión. No hay una lista de ajustes de SEO, configuración del alojamiento ni mediciones de rendimiento de la tienda, así que no añado otros detalles técnicos."
           ]
         },
         {
           "id": "section-3",
           "title": "Resultado y alcance",
           "paragraphs": [
-            "El perfil registra el seguimiento de la evolución de ventas, pero no ofrece una serie numérica que permita atribuir crecimiento a la tienda o a un canal concreto. El resultado se describe como una operación monitorizada, sin estimar su impacto."
+            "El resultado documentado fue poner en marcha la tienda en línea de Circuito Rancho Primavera con Tray, el apoyo de Bling para emitir facturas y la integración con Mercado Livre. El trabajo también incluyó el seguimiento de ventas y el análisis de acciones de email, redes sociales y Google Ads. Estos datos describen el alcance operativo registrado, sin afirmar que un canal concreto generara crecimiento.",
+            "El perfil menciona el seguimiento de la evolución de las ventas, pero no publica una serie numérica, una comparación antes y después ni una atribución del impacto a una campaña. No hay cifras de ingresos, pedidos, conversión o retorno publicitario que respalden un resultado cuantitativo. El caso registra una operación monitorizada, sin estimar el aumento de ventas ni el impacto financiero.",
+            "Hay capturas históricas de la página de inicio de la tienda de 2019, incluida una versión archivada el 11 de diciembre, cerca del final del periodo documentado, y otra del 24 de agosto. Permiten mostrar la interfaz pública de entonces; como las capturas se hicieron durante el proyecto, por sí solas no prueban la fecha exacta de lanzamiento ni el aspecto final de diciembre de 2019.",
+            "El dominio lojacrp.com.br sigue activo. La tienda actual presenta productos y contenido de 2025 y 2026, por lo que una captura de hoy debe identificarse como versión actual, no como la interfaz del lanzamiento. La ilustración editorial del portafolio tampoco es una captura del sitio. Para mostrar el trabajo histórico, utiliza una captura Wayback con fecha; para mostrar la operación vigente, captura la tienda actual y diferencia ambas versiones."
           ]
         }
       ],
@@ -8692,7 +8855,9 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/loja-crp.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://www.lojacrp.com.br/",
+      "project_link_label": "Tienda actual"
     }
   },
   "mb-transportes": {
@@ -9445,7 +9610,7 @@
       "title": "NovaXD",
       "kicker": "Site institucional · Tecnologia · NovaMCP",
       "lead": "Site de lançamento para apresentar a empresa, seus trabalhos e seus casos em um prazo curto.",
-      "project_link_label": "Visitar o site do projeto",
+      "project_link_label": "Site atual da NOVA XD",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -9468,30 +9633,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e objetivo",
           "paragraphs": [
-            "A NovaXD, antes Nova 3D, precisava de um site moderno que transmitisse dinamismo e desse espaço aos principais projetos."
+            "O perfil profissional registra o projeto da NovaXD entre novembro e dezembro de 2019. A empresa, antes chamada Nova 3D, precisava lançar um site moderno que transmitisse dinamismo e apresentasse seus principais trabalhos e cases. O desafio não era apenas colocar uma página no ar: era dar uma forma digital mais ampla a uma empresa cujo nome e posicionamento já sinalizavam uma atuação que ultrapassava o rótulo “3D”. O perfil situa o site nesse momento de apresentação da NovaXD, sem detalhar metas de negócio ou público em números.",
+            "Um projeto de branding publicado no Behance em setembro de 2019 apresenta a transição de Nova3D para Nova XD e lista novaxd.tech como endereço do site. Essa fonte ajuda a situar a identidade visual e confirma que o endereço estava associado ao projeto, enquanto o perfil de Diego descreve o lançamento feito pouco depois. As fontes sustentam o objetivo de comunicar dinamismo e dar espaço aos cases, mas não autorizam inferir um inventário específico de páginas, um conjunto fixo de recursos visuais ou mensagens que não estejam registradas."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Apresentação de trabalhos em prazo curto",
           "paragraphs": [
-            "Desenvolvi o site em WordPress para destacar os trabalhos da empresa e trabalhei o SEO. Configurei a infraestrutura em AWS EC2, com SSL e banco de dados. A configuração do servidor fez parte da publicação do site, junto ao layout e ao desenvolvimento."
+            "A entrega precisava reunir layout, desenvolvimento do site e infraestrutura num prazo curto. O perfil registra que o conjunto foi colocado no ar em uma semana. Esse intervalo é um dado sobre o cronograma de produção, não uma medida de qualidade, de velocidade percebida pelo visitante ou de resultado comercial. Ele também ajuda a explicar o desafio: o site precisava tornar a empresa apresentável em pouco tempo, com um formato moderno que desse visibilidade aos trabalhos e aos principais cases.",
+            "A página de branding credita o trabalho do site a Diego Pereira e Vinícius D'Arcadia Cruz. O registro de Diego descreve sua contribuição no desenvolvimento em WordPress, no SEO e na infraestrutura, junto ao trabalho de layout. Assim, o case reconhece a colaboração registrada sem atribuir todo o design ou a direção de arte a uma única pessoa. Não há documentação sobre wireframes, etapas de aprovação, entrevistas, testes com usuários, animações ou componentes específicos; por isso, o relato se concentra nas decisões e entregas que as fontes de fato registram."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Desenvolvimento e publicação",
           "paragraphs": [
-            "O layout, o site e a infraestrutura foram colocados no ar em uma semana."
+            "Desenvolvi o site em WordPress para apresentar o trabalho e os casos da empresa. Também configurei a infraestrutura em uma instância AWS EC2, incluindo SSL e banco de dados. O registro trata a configuração do servidor como parte da publicação, em conjunto com layout e desenvolvimento. Isso permite explicar o escopo de ponta a ponta: o trabalho envolveu construir o site e preparar a infraestrutura necessária para colocá-lo no ar, não apenas produzir uma composição visual isolada.",
+            "As fontes disponíveis não identificam o sistema operacional, a distribuição Linux, o servidor web, a configuração de rede, o provedor de DNS, a solução de backup, o banco de dados específico ou outros detalhes de implantação. O case não deve completar esses pontos por suposição. Também não há evidência posterior de disponibilidade, segurança operacional, tráfego, velocidade ou manutenção. A descrição pode informar WordPress, AWS EC2, SSL e banco de dados porque aparecem no registro, mantendo cada item no nível documentado e sem sugerir uma arquitetura mais detalhada."
           ]
         },
         {
           "id": "section-4",
-          "title": "Escopo e resultado esperado",
+          "title": "SEO e resultado registrado",
           "paragraphs": [
-            "O registro do projeto situa a entrega em uma semana, incluindo layout, construção e infraestrutura. Não há dados posteriores de tráfego, disponibilidade ou desempenho para transformar o prazo em uma afirmação sobre impacto."
+            "O trabalho incluiu ajustes de SEO voltados a melhorar a posição do site no Google. Essa é a finalidade registrada para a otimização: ajudar a empresa a apresentar seu trabalho com uma página que pudesse ser encontrada. A fonte não especifica palavras-chave, títulos, metadados, conteúdo otimizado, ferramentas de análise ou tarefas técnicas. Por isso, o case pode dizer que houve trabalho de SEO, mas não deve atribuir ao projeto uma lista de intervenções que não está documentada.",
+            "O resultado verificável no registro é o lançamento do layout, do site e da infraestrutura em uma semana. Não há posições alcançadas no Google, tráfego, impressões, contatos, conversões, disponibilidade ou dados de desempenho depois da publicação. A publicação de 2019 no Behance serve para contextualizar a marca e indicar o endereço histórico, enquanto o perfil profissional é a fonte para o prazo, o desenvolvimento e o objetivo de SEO. Separar essas evidências evita transformar o curto cronograma em promessa de impacto ou o objetivo de busca em resultado quantificado."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "URL, versões e estado das imagens",
+          "paragraphs": [
+            "A URL novaxd.tech aparece tanto no projeto de branding de 2019 quanto no perfil corporativo atual da NOVA_XD. A versão atual está acessível e apresenta navegação e conteúdo diferentes da página histórica. O Internet Archive preserva uma captura da página inicial em 30 de outubro de 2020, depois da janela de lançamento registrada para novembro e dezembro de 2019. Essa captura é uma fonte visual histórica posterior ao lançamento, não uma prova de que cada elemento estava igual na semana de estreia.",
+            "O repositório deste case usa uma imagem identificada como ilustração editorial, não como screenshot. Há três opções visuais com qualificações distintas: usar a captura arquivada de 30/10/2020 como versão histórica datada; capturar hoje a página inicial, os cases ou a página institucional de novaxd.tech e rotular como site atual; ou usar o Behance de setembro de 2019 para mostrar o contexto de marca e os créditos, sem apresentá-lo como screenshot da interface. Para comprovar a tela exata do lançamento, ainda seriam necessários arquivos originais ou uma confirmação de Diego sobre a versão publicada naquela semana."
           ]
         }
       ],
@@ -9507,7 +9684,8 @@
         "url": "/projetos/comunidade-restauracao/"
       },
       "image": "/assets/images/cases/novaxd.jpg",
-      "image_alt": "Ilustração editorial do contexto de NovaXD."
+      "image_alt": "Ilustração editorial do contexto de NovaXD.",
+      "project_url": "https://novaxd.tech/"
     },
     "en-US": {
       "title": "NovaXD",
@@ -9536,28 +9714,40 @@
           "id": "section-1",
           "title": "Context and goal",
           "paragraphs": [
-            "NovaXD, previously Nova 3D, needed a modern site that conveyed movement and highlighted its projects."
+            "Diego’s professional profile records the NovaXD project from November to December 2019. The company, formerly known as Nova 3D, needed to launch a modern site that conveyed dynamism and presented its main work and case studies. The challenge was not simply to put a page online: it was to give a broader digital expression to a company whose name and positioning already pointed beyond the label “3D.” The profile places the website in this moment of presenting NovaXD, without detailing business goals or quantified audiences.",
+            "A branding project published on Behance in September 2019 presents the transition from Nova3D to Nova XD and lists novaxd.tech as the website. This source helps situate the visual identity and confirms that the address was associated with the project, while Diego’s profile describes the launch that followed. The sources support the goal of communicating dynamism and making room for case studies, but they do not justify inferring a specific page inventory, a fixed set of visual features, or messages that are not documented."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "Showcasing work on a short timeline",
           "paragraphs": [
-            "I built the WordPress site to highlight the company’s work and handled SEO. I configured the infrastructure on AWS EC2, including SSL and the database. Server setup was part of publishing the site, alongside layout and implementation."
+            "The delivery needed to bring together layout, website development, and infrastructure on a short timeline. The profile records that the full set was launched within one week. That period is a production schedule, not a measure of quality, perceived visitor speed, or business impact. It also helps explain the challenge: the site needed to present the company in a short time, using a modern format that gave visibility to its work and main case studies.",
+            "The branding page credits the website to Diego Pereira and Vinícius D’Arcadia Cruz. Diego’s record describes his contribution to WordPress development, SEO, and infrastructure, alongside the layout work. The case therefore recognizes the documented collaboration without assigning all design or art direction to one person. There is no documentation of wireframes, approval stages, interviews, user testing, animations, or specific components, so the account stays with the decisions and deliverables the sources actually record."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "Development and launch",
           "paragraphs": [
-            "The layout, website, and infrastructure were launched within one week, according to the record."
+            "I developed the site in WordPress to present the company’s work and case studies. I also configured the infrastructure on an AWS EC2 instance, including SSL and the database. The record treats server configuration as part of publication, together with layout and development. This makes it possible to describe the scope end to end: the work involved building the site and preparing the infrastructure needed to launch it, not only producing a visual composition in isolation.",
+            "The available sources do not identify the operating system, Linux distribution, web server, network configuration, DNS provider, backup solution, specific database, or other deployment details. The case should not fill in those points by assumption. Nor is there later evidence about availability, operational security, traffic, speed, or maintenance. It can name WordPress, AWS EC2, SSL, and a database because those appear in the record, while keeping each item at the documented level and avoiding a more detailed architecture claim."
           ]
         },
         {
           "id": "section-4",
-          "title": "Scope and intended outcome",
+          "title": "SEO and recorded outcome",
           "paragraphs": [
-            "The project record places the delivery within one week, including layout, implementation, and infrastructure. No later traffic, availability, or performance data is available to turn the timeline into a claim about impact."
+            "The work included SEO adjustments intended to improve the site’s Google ranking. That is the recorded purpose of the optimization: helping the company present its work with a website that could be found. The source does not specify keywords, titles, metadata, optimized copy, analytics tools, or technical tasks. The case can therefore say that SEO work was done, but it should not attribute a list of interventions to the project when none is documented.",
+            "The verifiable outcome in the record is that the layout, website, and infrastructure were launched within one week. There are no Google rankings, traffic, impressions, inquiries, conversions, availability, or post-launch performance data. The 2019 Behance page provides brand context and the historical site address, while the professional profile is the source for the schedule, development, and SEO goal. Keeping these pieces of evidence separate prevents the short timeline from becoming a promise of impact or the search objective from turning into a quantified result."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "URL, versions, and image status",
+          "paragraphs": [
+            "The URL novaxd.tech appears both in the 2019 branding project and on the current NOVA_XD company profile. The current site is accessible and presents navigation and content that differ from the historical page. The Internet Archive preserves a homepage capture from October 30, 2020, after the November–December 2019 launch window in the profile. This is a dated historical visual record after launch, not proof that every element looked the same during the launch week.",
+            "The case image in the repository is identified as an editorial illustration, not a screenshot. There are three visual options with different qualifications: use the archived capture from October 30, 2020 as a dated historical version; capture the current homepage, cases, or company page at novaxd.tech and label it as the current site; or use the September 2019 Behance page for brand context and credits, without presenting it as a screenshot of the interface. To verify the exact launch screen, original files or confirmation from Diego about the version published that week are still needed."
           ]
         }
       ],
@@ -9567,7 +9757,9 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/novaxd.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://novaxd.tech/",
+      "project_link_label": "Current NOVA XD website"
     },
     "es-ES": {
       "title": "NovaXD",
@@ -9596,28 +9788,40 @@
           "id": "section-1",
           "title": "Contexto y objetivo",
           "paragraphs": [
-            "NovaXD, antes Nova 3D, necesitaba un sitio moderno que transmitiera dinamismo y destacara sus proyectos."
+            "El perfil profesional de Diego sitúa el proyecto de NovaXD entre noviembre y diciembre de 2019. La empresa, antes llamada Nova 3D, necesitaba lanzar un sitio moderno que transmitiera dinamismo y presentara sus principales trabajos y casos. El reto no era simplemente publicar una página: se trataba de dar una expresión digital más amplia a una empresa cuyo nombre y posicionamiento ya iban más allá de la etiqueta “3D”. El perfil sitúa el sitio en ese momento de presentación de NovaXD, sin detallar metas de negocio ni públicos cuantificados.",
+            "Un proyecto de branding publicado en Behance en septiembre de 2019 presenta la transición de Nova3D a Nova XD e indica novaxd.tech como dirección del sitio. Esta fuente ayuda a situar la identidad visual y confirma que la dirección estaba asociada al proyecto, mientras que el perfil de Diego describe el lanzamiento posterior. Las fuentes respaldan el objetivo de comunicar dinamismo y dar espacio a los casos, pero no justifican inferir un inventario concreto de páginas, un conjunto fijo de recursos visuales o mensajes que no estén documentados."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Presentación de trabajos en un plazo breve",
           "paragraphs": [
-            "Desarrollé el sitio en WordPress para destacar los trabajos de la empresa y trabajé el SEO. Configuré la infraestructura en AWS EC2, con SSL y base de datos. La configuración del servidor formó parte de la publicación, junto con el diseño y el desarrollo."
+            "La entrega debía reunir diseño, desarrollo del sitio e infraestructura en un plazo breve. El perfil registra que el conjunto se publicó en una semana. Ese plazo es un dato del cronograma de producción, no una medida de calidad, velocidad percibida por los visitantes ni impacto comercial. También ayuda a explicar el reto: el sitio debía presentar a la empresa en poco tiempo, con un formato moderno que diera visibilidad a sus trabajos y principales casos.",
+            "La página de branding acredita el sitio a Diego Pereira y Vinícius D’Arcadia Cruz. El registro de Diego describe su contribución al desarrollo en WordPress, al SEO y a la infraestructura, junto con el trabajo de diseño. Así, el caso reconoce la colaboración documentada sin atribuir todo el diseño o la dirección de arte a una sola persona. No hay documentación sobre wireframes, etapas de aprobación, entrevistas, pruebas con usuarios, animaciones o componentes concretos; por eso, el relato se limita a las decisiones y entregas que las fuentes registran."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Desarrollo y publicación",
           "paragraphs": [
-            "Según el registro, el diseño, el sitio y la infraestructura se publicaron en una semana."
+            "Desarrollé el sitio en WordPress para presentar los trabajos y casos de la empresa. También configuré la infraestructura en una instancia de AWS EC2, incluido SSL y la base de datos. El registro trata la configuración del servidor como parte de la publicación, junto con el diseño y el desarrollo. Esto permite describir el alcance de principio a fin: el trabajo incluyó construir el sitio y preparar la infraestructura necesaria para ponerlo en línea, no solo producir una composición visual aislada.",
+            "Las fuentes disponibles no identifican el sistema operativo, la distribución de Linux, el servidor web, la configuración de red, el proveedor de DNS, la solución de copias de seguridad, la base de datos concreta ni otros detalles del despliegue. El caso no debe completar esos puntos por suposición. Tampoco hay evidencia posterior sobre disponibilidad, seguridad operativa, tráfico, velocidad o mantenimiento. Puede mencionar WordPress, AWS EC2, SSL y una base de datos porque aparecen en el registro, manteniendo cada elemento en el nivel documentado y sin afirmar una arquitectura más detallada."
           ]
         },
         {
           "id": "section-4",
-          "title": "Alcance y resultado esperado",
+          "title": "SEO y resultado registrado",
           "paragraphs": [
-            "El registro del proyecto sitúa la entrega en una semana, con diseño, desarrollo e infraestructura. No hay datos posteriores de tráfico, disponibilidad o rendimiento que permitan convertir el plazo en una afirmación de impacto."
+            "El trabajo incluyó ajustes de SEO dirigidos a mejorar el posicionamiento del sitio en Google. Ese es el propósito registrado para la optimización: ayudar a la empresa a presentar sus trabajos mediante un sitio que pudiera encontrarse. La fuente no especifica palabras clave, títulos, metadatos, textos optimizados, herramientas analíticas ni tareas técnicas. Por tanto, el caso puede decir que se trabajó el SEO, pero no atribuir al proyecto una lista de intervenciones que no está documentada.",
+            "El resultado verificable en el registro es que el diseño, el sitio y la infraestructura se publicaron en una semana. No hay posiciones alcanzadas en Google, tráfico, impresiones, consultas, conversiones, disponibilidad ni datos de rendimiento posteriores. La página de Behance de 2019 aporta contexto de marca y la dirección histórica, mientras que el perfil profesional es la fuente del plazo, el desarrollo y el objetivo de SEO. Mantener separadas estas evidencias evita convertir el cronograma breve en una promesa de impacto o el objetivo de búsqueda en un resultado cuantificado."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "URL, versiones y estado de las imágenes",
+          "paragraphs": [
+            "La URL novaxd.tech aparece tanto en el proyecto de branding de 2019 como en el perfil corporativo actual de NOVA_XD. El sitio actual está accesible y muestra una navegación y un contenido distintos de la página histórica. Internet Archive conserva una captura de la página de inicio del 30 de octubre de 2020, posterior al período de lanzamiento de noviembre y diciembre de 2019 indicado en el perfil. Es un registro visual histórico fechado y posterior al lanzamiento, no una prueba de que todos los elementos fueran iguales durante la semana de publicación.",
+            "La imagen del caso en el repositorio está identificada como ilustración editorial, no como captura. Hay tres opciones visuales con distintas calificaciones: usar la captura archivada del 30/10/2020 como versión histórica fechada; capturar hoy la página inicial, los casos o la página corporativa de novaxd.tech e identificarla como sitio actual; o utilizar la página de Behance de septiembre de 2019 para mostrar el contexto de marca y los créditos, sin presentarla como captura de la interfaz. Para confirmar la pantalla exacta del lanzamiento aún harían falta archivos originales o la confirmación de Diego sobre la versión publicada esa semana."
           ]
         }
       ],
@@ -9627,7 +9831,9 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/novaxd.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://novaxd.tech/",
+      "project_link_label": "Sitio actual de NOVA XD"
     }
   },
   "peregrinos": {
@@ -10609,8 +10815,8 @@
     "pt-BR": {
       "title": "Sahão Sabião Advogados",
       "kicker": "Site institucional · Advocacia · Projeto independente",
-      "lead": "Ajustes no site para aproximar a interface do que o escritório precisava e melhorar a presença em buscas.",
-      "project_link_label": "Visitar o site do projeto",
+      "lead": "Ajustes pontuais de código, layout e SEO em um site institucional que já existia.",
+      "project_link_label": "Site atual do escritório",
       "repo_link_label": "Código-fonte",
       "catalog_label": "Todos os projetos",
       "catalog_url": "/projetos/",
@@ -10633,23 +10839,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Uma intervenção pontual em um site existente",
           "paragraphs": [
-            "O projeto envolveu ajustes pontuais em um site existente, com atenção a posicionamento no Google e à apresentação da interface."
+            "Entre novembro e dezembro de 2020, trabalhei em ajustes no site institucional do escritório Sahão Sabião Advogados. O registro do projeto indica que o site já existia e que a demanda era aproximar a interface das expectativas do escritório e melhorar a presença em buscas. A contribuição foi pontual: ajustes de código relacionados a SEO e mudanças de layout, sem reconstrução da plataforma ou reformulação ampla do conteúdo. Esse recorte é central para entender o case. O trabalho se concentrou em aperfeiçoar uma presença digital existente e não em criar um novo produto. Os materiais disponíveis não registram páginas específicas, tecnologias utilizadas, indicadores de busca ou resultados posteriores."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Contexto: interface e presença em buscas",
           "paragraphs": [
-            "Como o site já existia, a intervenção ficou concentrada em ajustes de código, layout e SEO, conforme as expectativas do escritório. Não reconstruí a plataforma nem reivindico uma mudança ampla no produto. O case registra uma melhoria incremental com foco em apresentação e busca, sem posição exata ou comparação de tráfego."
+            "O contexto documentado é simples e específico. Havia um site institucional em uso, e o escritório esperava que sua apresentação visual correspondesse melhor ao que precisava. Ao mesmo tempo, o perfil de Diego descreve a intenção de melhorar a posição do site no Google por meio de pequenos ajustes de código voltados a SEO. Essa combinação explica por que o projeto reuniu interface e busca: a apresentação do escritório e a capacidade de encontrá-lo eram as duas frentes mencionadas. Não há, porém, uma auditoria inicial, descrição de páginas prioritárias, lista de termos de pesquisa ou análise técnica que permita reconstruir um diagnóstico mais detalhado. O case preserva a escala incremental indicada pelo próprio registro."
           ]
         },
         {
           "id": "section-3",
-          "title": "Escopo e resultado esperado",
+          "title": "Ajustes de código para SEO",
           "paragraphs": [
-            "O escopo foi uma evolução pontual de um site existente: ajustar código para SEO e aproximar a interface das expectativas do escritório. Não se tratou de criar uma nova plataforma nem de refazer todo o conteúdo. O perfil registra a intenção de melhorar a descoberta no Google, mas não informa posições ou variações mensuradas."
+            "Na frente técnica, Diego relata pequenas mudanças no código para melhorar SEO e posicionar melhor o site no Google. Isso permite falar de ajustes de código com objetivo de busca, mas não de quais elementos foram alterados. A documentação não informa se houve mudanças em títulos, metadados, cabeçalhos, conteúdo, dados estruturados, links, indexação ou velocidade. Também não identifica linguagem, CMS, hospedagem ou ferramenta de análise. Sem esses registros, nomear uma técnica ou componente transformaria o objetivo geral em uma ação específica sem comprovação. A formulação adequada permanece direta: foram feitos ajustes pontuais de código para apoiar o SEO, dentro de um site que já estava publicado."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Layout sem reconstrução ampla",
+          "paragraphs": [
+            "A interface também recebeu ajustes de layout para se aproximar das expectativas do escritório. O material local e o perfil não descrevem telas, navegação, páginas de serviços, formulários, equipe ou identidade visual, então não é possível atribuir a essa etapa componentes específicos. O que está documentado é a finalidade: aproximar a apresentação existente daquilo que o cliente esperava. Essa distinção importa porque o projeto não foi registrado como um redesign completo. Os ajustes de layout coexistiram com mudanças pequenas de código e SEO, formando uma intervenção focada no site em uso. O case não afirma que a marca, a estrutura de conteúdo ou a arquitetura geral do site tenham sido criadas ou refeitas nessa etapa."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Escopo técnico e limites da atribuição",
+          "paragraphs": [
+            "O trabalho se enquadra como evolução de uma plataforma existente. Diego confirmou que, em seus projetos web, acompanha o ciclo do servidor até a publicação e trabalha SEO e desempenho. Esse escopo geral descreve como costuma conduzir projetos de web, mas não documenta uma configuração de servidor ou uma otimização de desempenho específica para o escritório Sahão Sabião. Para este case, as tarefas que podem ser atribuídas com segurança são os ajustes pontuais de código voltados a SEO e as mudanças de layout alinhadas às expectativas do cliente. Manter essa fronteira mostra a contribuição sem transformar um padrão de atuação geral em uma lista de tarefas que o registro deste projeto não contém."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Objetivo registrado, sem medição publicada",
+          "paragraphs": [
+            "O objetivo era melhorar a descoberta do site no Google e aproximar a interface do que o escritório esperava. O perfil não publica uma posição antes ou depois, dados de tráfego, termos em que o site passou a aparecer, leads ou qualquer indicador de negócio. Por isso, não é possível afirmar que o ranking subiu, atribuir crescimento orgânico ao trabalho ou quantificar uma mudança na procura pelo escritório. A conclusão sustentada é sobre escopo e intenção: houve ajustes de código relacionados a SEO e ajustes visuais em um site existente, voltados a uma melhor apresentação e presença em buscas. Qualquer avaliação de impacto exige dados que não aparecem nas fontes disponíveis."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "O site atual e a falta de uma captura do projeto",
+          "paragraphs": [
+            "A presença oficial do escritório mudou desde o projeto. A página da empresa no LinkedIn lista sahaosabiao.com.br como site; esse domínio hoje redireciona para www.ssulaw.com.br, cuja marca atual é Sahão Sabião Usso Advogados e cuja página inicial declara https://www.ssulaw.com.br/home como URL canônica. Essa versão atual pode ser capturada em páginas como Início, Sobre e Atuação, mas deve ser identificada como a versão atual, não como o resultado entregue em 2020. O Internet Archive registra a página de sahaosabiao.com.br em 23 de dezembro de 2021 como “PÁGINA EM CONSTRUÇÃO”, e outra captura semelhante em abril de 2022. Não encontrei uma captura arquivada do site de 2020; essas páginas de construção não são screenshots adequados do projeto."
           ]
         }
       ],
@@ -10665,12 +10899,13 @@
         "url": "/projetos/temperos-tentacoes/"
       },
       "image": "/assets/images/cases/sahao-sabiao-advogados.jpg",
-      "image_alt": "Ilustração editorial do contexto de Sahão Sabião Advogados."
+      "image_alt": "Ilustração editorial do contexto de Sahão Sabião Advogados.",
+      "project_url": "https://www.ssulaw.com.br/home"
     },
     "en-US": {
       "title": "Sahão Sabião Law Firm",
       "kicker": "Institutional website · Law · Independent project",
-      "lead": "Updates to the website interface and search presence to better fit the law firm’s needs.",
+      "lead": "Targeted code, layout, and SEO updates to an institutional website that was already in use.",
       "visual_label": "Institutional website",
       "visual_title": "Sahão Sabião Law Firm",
       "visual_note": "Updates to the website interface and search presence to better fit the law firm’s needs.",
@@ -10692,23 +10927,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "A focused intervention on an existing website",
           "paragraphs": [
-            "The project involved targeted changes to an existing site, with attention to search positioning and interface presentation."
+            "From November to December 2020, I worked on updates to the Sahão Sabião Advogados institutional website. The project record says the site already existed and that the request was to bring its interface closer to the firm’s expectations and improve its search presence. The contribution was focused: code adjustments related to SEO and layout changes, without rebuilding the platform or broadly rewriting the content. This scope is central to understanding the case. The work aimed to improve an existing digital presence rather than create a new product. The available materials do not record specific pages, technologies, search indicators, or later results."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "Context: interface and search presence",
           "paragraphs": [
-            "Because the site already existed, the work focused on code, layout, and SEO adjustments aligned with the firm’s expectations. I did not rebuild the platform or claim a broad product change. The case records an incremental improvement to presentation and search, without an exact ranking or traffic comparison."
+            "The documented context is simple and specific. The law firm already had a website in use and wanted its visual presentation to better match its needs. At the same time, Diego’s profile describes the intention to improve Google positioning through small code adjustments for SEO. This explains why the project combined interface and search: how the firm presented itself and how people could find it were the two stated work areas. There is no initial audit, list of priority pages, search terms, or technical analysis from which to reconstruct a more detailed diagnosis. The case keeps the incremental scale stated in the project record."
           ]
         },
         {
           "id": "section-3",
-          "title": "Scope and intended outcome",
+          "title": "Code adjustments for SEO",
           "paragraphs": [
-            "The scope was a focused improvement to an existing site: adjust code for SEO and bring the interface closer to the firm’s expectations. It was not a new platform or a full content rebuild. The profile records the aim of improving Google discovery but provides no rankings or measured changes."
+            "On the technical side, Diego reports small code changes intended to improve SEO and the website’s position on Google. That supports describing code adjustments aimed at search, but not which elements were changed. The documentation does not say whether titles, metadata, headings, page content, structured data, links, indexing, or speed were adjusted. It also does not identify a programming language, CMS, hosting provider, or analytics tool. Without those records, naming a technique or component would turn a general goal into an unsupported specific action. The accurate description remains straightforward: targeted code adjustments were made to support SEO within a website that was already published."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Layout updates without a full rebuild",
+          "paragraphs": [
+            "The interface also received layout adjustments to bring it closer to the firm’s expectations. The local record and Diego’s profile do not describe screens, navigation, practice pages, forms, staff sections, or visual identity, so specific components cannot be attributed to this work. What is documented is the purpose: refine the existing presentation to better match what the client expected. This distinction matters because the project was not recorded as a full redesign. Layout updates were carried out alongside small code and SEO adjustments, forming a focused intervention on the website already in use. The case does not claim that the brand, content structure, or overall site architecture was created or rebuilt during this project."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Technical scope and attribution limits",
+          "paragraphs": [
+            "This work is best described as an improvement to an existing platform. Diego has confirmed that, across his web projects, he follows the cycle from server operations through publication and works on SEO and performance. That general scope describes how he typically handles web projects, but it does not document a server configuration or a performance optimization specific to Sahão Sabião Advogados. For this case, the tasks that can be attributed with confidence are the targeted code adjustments for SEO and the layout changes aligned with the client’s expectations. Keeping that boundary clear presents the contribution without turning a general work pattern into a task list that this project’s record does not contain."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Recorded goal without published measurements",
+          "paragraphs": [
+            "The intended goals were to improve how the site could be found on Google and bring the interface closer to what the firm expected. The profile provides no before-and-after position, traffic data, search terms for which the site began appearing, leads, or business indicators. It is therefore not possible to claim that rankings improved, attribute organic growth to this work, or quantify a change in demand for the firm. The supported conclusion is about scope and intent: code adjustments related to SEO and visual updates were made to an existing website, aiming for stronger presentation and search presence. Any impact assessment would require data that is absent from the available sources."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "The current site and the missing project capture",
+          "paragraphs": [
+            "The firm’s official web presence has changed since the project. Its LinkedIn company page lists sahaosabiao.com.br as its website; that domain now redirects to www.ssulaw.com.br, whose current brand is Sahão Sabião Usso Advogados and whose homepage declares https://www.ssulaw.com.br/home as its canonical URL. This current version can be captured on pages such as Home, About, and Practice Areas, but must be labeled as the current site, not as the 2020 project result. The Internet Archive records the sahaosabiao.com.br homepage on December 23, 2021 as “PÁGINA EM CONSTRUÇÃO,” and a similar capture from April 2022. I found no archived capture of the 2020 site; these construction pages are not suitable project screenshots."
           ]
         }
       ],
@@ -10718,12 +10981,14 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/sahao-sabiao-advogados.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "project_url": "https://www.ssulaw.com.br/home",
+      "project_link_label": "Current firm website"
     },
     "es-ES": {
       "title": "Estudio jurídico Sahão Sabião",
       "kicker": "Sitio institucional · Derecho · Proyecto independiente",
-      "lead": "Ajustes al sitio para acercar la interfaz a las necesidades del estudio y mejorar su presencia en búsquedas.",
+      "lead": "Ajustes puntuales de código, diseño y SEO en un sitio institucional que ya estaba en funcionamiento.",
       "visual_label": "Sitio institucional",
       "visual_title": "Estudio jurídico Sahão Sabião",
       "visual_note": "Ajustes al sitio para acercar la interfaz a las necesidades del estudio y mejorar su presencia en búsquedas.",
@@ -10745,23 +11010,51 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Una intervención puntual en un sitio existente",
           "paragraphs": [
-            "El proyecto incluyó ajustes puntuales en un sitio existente, con atención al posicionamiento en Google y a la interfaz."
+            "Entre noviembre y diciembre de 2020, trabajé en ajustes del sitio institucional del estudio jurídico Sahão Sabião Advogados. El registro del proyecto indica que el sitio ya existía y que la petición consistía en acercar la interfaz a las expectativas del despacho y mejorar su presencia en búsquedas. La contribución fue puntual: ajustes de código relacionados con SEO y cambios de diseño, sin reconstruir la plataforma ni rehacer ampliamente el contenido. Este alcance es fundamental para entender el caso. El trabajo buscó mejorar una presencia digital existente, no crear un producto nuevo. Los materiales disponibles no registran páginas concretas, tecnologías utilizadas, indicadores de búsqueda ni resultados posteriores."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Contexto: interfaz y presencia en búsquedas",
           "paragraphs": [
-            "Como el sitio ya existía, la intervención se concentró en ajustes de código, diseño y SEO según las expectativas del despacho. No reconstruí la plataforma ni atribuyo un cambio amplio al producto. El caso registra una mejora incremental de presentación y búsqueda, sin posición ni comparación de tráfico."
+            "El contexto documentado es sencillo y específico. El estudio ya tenía un sitio web en funcionamiento y quería que su presentación visual se ajustara mejor a sus necesidades. Al mismo tiempo, el perfil de Diego describe el objetivo de mejorar el posicionamiento en Google mediante pequeños ajustes de código para SEO. Esto explica que el proyecto reuniera interfaz y búsqueda: la forma de presentar el despacho y la posibilidad de encontrarlo eran las dos líneas mencionadas. No hay una auditoría inicial, una lista de páginas prioritarias, términos de búsqueda ni un análisis técnico que permita reconstruir un diagnóstico más detallado. El caso mantiene la escala incremental indicada en el propio registro."
           ]
         },
         {
           "id": "section-3",
-          "title": "Alcance y resultado esperado",
+          "title": "Ajustes de código para SEO",
           "paragraphs": [
-            "El alcance fue una mejora puntual de un sitio existente: ajustar el código para SEO y acercar la interfaz a las expectativas del despacho. No fue una plataforma nueva ni una reconstrucción completa del contenido. El perfil registra el objetivo de mejorar el descubrimiento en Google, pero no indica posiciones ni cambios medidos."
+            "En el aspecto técnico, Diego menciona pequeños cambios de código con el objetivo de mejorar el SEO y la posición del sitio en Google. Esto permite hablar de ajustes de código orientados a búsquedas, pero no de los elementos concretos que se modificaron. La documentación no indica si se cambiaron títulos, metadatos, encabezados, contenido, datos estructurados, enlaces, indexación o velocidad. Tampoco identifica lenguaje, CMS, alojamiento ni herramientas de análisis. Sin esos registros, nombrar una técnica o componente convertiría un objetivo general en una acción específica sin respaldo. La descripción precisa sigue siendo directa: se realizaron ajustes puntuales de código para apoyar el SEO de un sitio que ya estaba publicado."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Cambios de diseño sin una reconstrucción integral",
+          "paragraphs": [
+            "La interfaz también recibió cambios de diseño para acercarla a las expectativas del despacho. El registro local y el perfil de Diego no describen pantallas, navegación, páginas de áreas jurídicas, formularios, equipo ni identidad visual, por lo que no es posible atribuir componentes concretos a esta etapa. Lo documentado es su finalidad: ajustar la presentación existente a lo que esperaba el cliente. Esta diferencia importa porque el proyecto no se registró como un rediseño integral. Los cambios de diseño se combinaron con pequeños ajustes de código y SEO para intervenir de forma acotada en el sitio en uso. El caso no afirma que en esta etapa se crearan o rehacieran la marca, la estructura de contenidos o la arquitectura general del sitio."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Alcance técnico y límites de atribución",
+          "paragraphs": [
+            "El trabajo se describe mejor como una mejora de una plataforma existente. Diego ha confirmado que, en sus proyectos web, acompaña el ciclo desde las operaciones del servidor hasta la publicación y trabaja SEO y rendimiento. Ese alcance general describe su forma habitual de trabajar en proyectos web, pero no documenta una configuración de servidor ni una optimización del rendimiento específica para Sahão Sabião Advogados. En este caso, las tareas que se pueden atribuir con seguridad son los ajustes puntuales de código orientados al SEO y los cambios de diseño alineados con las expectativas del cliente. Mantener ese límite presenta la contribución sin convertir una forma general de trabajar en una lista de tareas que el registro del proyecto no contiene."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Objetivo registrado, sin mediciones publicadas",
+          "paragraphs": [
+            "Los objetivos eran mejorar la posibilidad de encontrar el sitio en Google y acercar la interfaz a lo que esperaba el despacho. El perfil no ofrece posiciones antes y después, datos de tráfico, términos por los que empezó a aparecer el sitio, contactos ni indicadores de negocio. Por tanto, no es posible afirmar que mejorara el posicionamiento, atribuir crecimiento orgánico a este trabajo ni cuantificar un cambio en la demanda del despacho. La conclusión respaldada se refiere al alcance y a la intención: se hicieron ajustes de código relacionados con SEO y actualizaciones visuales en un sitio existente, con el objetivo de mejorar su presentación y presencia en búsquedas. Para evaluar el impacto harían falta datos que no aparecen en las fuentes disponibles."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "El sitio actual y la falta de una captura del proyecto",
+          "paragraphs": [
+            "La presencia oficial del despacho en internet ha cambiado desde el proyecto. La página de empresa en LinkedIn indica sahaosabiao.com.br como sitio web; ese dominio ahora redirige a www.ssulaw.com.br, cuya marca actual es Sahão Sabião Usso Advogados y cuya página de inicio declara https://www.ssulaw.com.br/home como URL canónica. Esta versión actual se puede capturar en páginas como Inicio, Sobre nosotros y Áreas de actuación, pero debe identificarse como el sitio actual, no como el resultado entregado en 2020. Internet Archive registra la página de sahaosabiao.com.br el 23 de diciembre de 2021 como «PÁGINA EM CONSTRUÇÃO» y otra captura similar de abril de 2022. No encontré una captura archivada del sitio de 2020; estas páginas en construcción no son imágenes adecuadas del proyecto."
           ]
         }
       ],
@@ -10771,7 +11064,9 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/sahao-sabiao-advogados.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "project_url": "https://www.ssulaw.com.br/home",
+      "project_link_label": "Sitio actual del bufete"
     }
   },
   "simone-silva-personal-trainer": {
@@ -12113,23 +12408,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e objetivo",
           "paragraphs": [
-            "A necessidade era reunir em uma única página um resumo dos produtos e as informações para contato."
+            "O registro disponível identifica Temperos & Tentações como um site institucional da área de alimentação, no contexto da NovaMCP. A descrição pública do projeto no perfil profissional de Diego situa o trabalho entre setembro e outubro de 2020. Esses dados ajudam a enquadrar o case no tempo e no tipo de entrega, mas não descrevem por si só a estrutura interna da empresa, o perfil de seus clientes ou a forma como o negócio operava. A narrativa deste estudo, portanto, parte do escopo web que está documentado, sem acrescentar objetivos comerciais que não aparecem nas fontes.",
+            "A necessidade registrada era reunir em uma página um resumo dos produtos da empresa e as informações para contato. O projeto foi descrito como um site de página única, com a função de apresentar esses dois conjuntos de informação em um mesmo lugar. Essa definição é mais concreta do que supor uma lista extensa de requisitos: o registro não especifica categorias, número de produtos, páginas auxiliares ou recursos de compra. O ponto comprovado é a intenção de tornar a apresentação dos produtos e as formas de contato parte de uma presença institucional direta.",
+            "A escolha de uma página única é coerente com a quantidade de conteúdo indicada no case, que caracteriza o material disponível como objetivo e suficiente para essa apresentação. Isso permite descrever a decisão editorial sem atribuir a ela testes ou resultados posteriores: a estrutura registrada não se propunha a explicar cada produto em páginas próprias, nem há evidência de catálogo transacional. O objetivo documentado era apresentar a empresa por meio de seus produtos e mostrar como entrar em contato, mantendo o escopo no tamanho do conteúdo que havia para publicar."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Desenvolvi o layout junto ao designer, construí a página única, trabalhei o SEO e configurei a hospedagem na Hostinger. A solução reuniu apresentação dos produtos e contato sem criar uma estrutura maior que o conteúdo disponível. Essa escolha facilitava manutenção e publicação para uma empresa que precisava de uma presença digital direta."
+            "A participação descrita por Diego reúne quatro atividades específicas: desenvolvimento do layout em conjunto com o designer, construção da página única, ajustes de SEO e configuração da hospedagem na Hostinger. A colaboração com o designer deve permanecer explícita na leitura do trabalho. O registro não apresenta a entrega como resultado de uma atuação individual isolada; ele menciona o trabalho de layout feito em conjunto e enumera as tarefas atribuídas a Diego dentro desse projeto.",
+            "O layout é caracterizado como simples e intuitivo na descrição profissional do projeto. Junto à estrutura de página única, essa característica situa a solução no propósito de apresentar produtos e contato sem exigir uma arquitetura maior que o conteúdo documentado. É possível afirmar que a informação foi organizada para caber em uma página; não é possível afirmar, sem evidência adicional, quais estudos de navegação, validações com usuários ou critérios visuais específicos orientaram essa organização. O relato se mantém no que a fonte registra.",
+            "O trabalho de SEO também aparece de forma delimitada: foram feitos ajustes com o objetivo declarado de melhorar o posicionamento no Google. Não há lista de palavras-chave, detalhes técnicos, ferramentas de análise ou números que permitam medir o efeito desses ajustes. A hospedagem foi configurada na Hostinger, mas a plataforma de publicação, a infraestrutura além desse provedor e os procedimentos de operação não estão especificados. Assim, a descrição pode registrar SEO e hospedagem como parte do trabalho, sem inventar técnicas ou uma stack."
           ]
         },
         {
           "id": "section-3",
-          "title": "Escopo e resultado esperado",
+          "title": "Escopo e resultado documentado",
           "paragraphs": [
-            "Uma página única fazia sentido porque o conteúdo necessário era objetivo: explicar os produtos e mostrar como entrar em contato. O layout foi desenvolvido com o designer, e SEO e hospedagem foram tratados como parte da publicação. O registro não identifica a plataforma do site nem informa pedidos ou visitas posteriores."
+            "O resultado que pode ser descrito com segurança é uma presença institucional de uma página voltada a resumir produtos e disponibilizar contato, com layout desenvolvido em conjunto com designer, construção da página, ajustes de SEO e hospedagem configurada na Hostinger. Esse é o escopo atestado pelas fontes consultadas. Ele é suficiente para explicar a forma da entrega, mas não deve ser ampliado para incluir comércio eletrônico, pagamentos, carrinho, estoque, integrações, atendimento automatizado ou publicação de conteúdo contínuo, pois esses itens não estão registrados.",
+            "Também não há dados posteriores sobre visitas, posições de busca, mensagens recebidas, pedidos, vendas ou impacto comercial. Por isso, o case não atribui conversões à página nem diz que o SEO elevou o tráfego ou o ranking. A referência pública descreve o objetivo dos ajustes, não comprova um resultado mensurado. Preservar essa diferença deixa claro o que foi feito e o que não pode ser concluído a partir do material disponível, sem transformar expectativa em evidência.",
+            "O domínio temperosetentacoes.com.br não resolveu durante a verificação atual, enquanto o link hub da marca no Linktree e o perfil associado no Instagram estavam acessíveis. A cópia de site que foi possível consultar no Internet Archive é de 2024, anos depois do projeto de 2020; ela serve como registro de uma versão posterior, não como imagem fiel da entrega original. Além disso, os principais arquivos de imagem dessa página não estavam disponíveis no arquivo consultado. Para documentar visualmente o case como foi lançado, seriam necessárias capturas originais ou confirmação do Diego e da empresa."
           ]
         }
       ],
@@ -12174,21 +12475,27 @@
           "id": "section-1",
           "title": "Context and goal",
           "paragraphs": [
-            "The goal was to bring a summary of the company’s products and contact details together on one page."
+            "The available project record identifies Temperos & Tentações as an institutional website in the food sector, in the NovaMCP context. Diego’s public project entry on his professional profile dates the work from September to October 2020. These details establish the project period and delivery type, but they do not describe the company’s internal structure, customer profile, or business operations. This case therefore starts from the documented web scope and does not add commercial goals that are absent from the available sources.",
+            "The recorded need was to bring a summary of the company’s products and its contact information together on one page. The project is described as a single-page website intended to present those two kinds of information in one place. That is more precise than assuming a long list of requirements: the record does not specify product categories, the number of products, supporting pages, or purchasing features. What is supported is the intention to make product information and ways to get in touch part of a direct institutional presence.",
+            "A single-page structure is consistent with the amount of content described in the case, which characterizes the material as concise and suitable for this presentation. This lets the decision be described without assigning it unverified tests or later outcomes: the documented structure did not call for a separate page for every product, and there is no evidence of a transactional catalog. The stated goal was to present the company through its products and show how to contact it, keeping the scope in line with the content available for publication."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed the layout with the designer, built the one-page site, worked on SEO, and configured Hostinger hosting. The solution brought product information and contact together without creating a structure larger than the available content. This kept maintenance and publishing straightforward for the business."
+            "Diego’s project entry lists four specific activities: developing the layout together with the designer, building the single-page website, making SEO adjustments, and configuring hosting with Hostinger. The collaboration with the designer should remain visible in the account of the work. The record does not present the delivery as the product of an isolated individual effort; it mentions the layout work as collaborative and names the tasks Diego performed within the project.",
+            "The professional project description characterizes the layout as simple and intuitive. Alongside the single-page format, that description places the solution within the purpose of presenting products and contact details without building a larger structure than the documented content required. It is possible to say that the information was organized to fit on one page. Without further evidence, it is not possible to state which navigation studies, user validations, or specific visual criteria guided that organization. The account stays with what the source records.",
+            "SEO work is also described within clear limits: adjustments were made with the stated aim of improving the site’s Google ranking. No keyword list, technical implementation details, analytics tools, or figures are provided to measure the effect of those adjustments. Hosting was configured with Hostinger, but the publishing platform, infrastructure beyond that provider, and operating procedures are not specified. The case can therefore record SEO and hosting as part of the work without inventing techniques or a technology stack."
           ]
         },
         {
           "id": "section-3",
-          "title": "Scope and intended outcome",
+          "title": "Documented scope and outcome",
           "paragraphs": [
-            "A one-page site fit the concise content need: explain the products and show how to get in touch. The layout was developed with the designer, and SEO and hosting were part of publishing. The record does not identify the site platform or report later orders or visits."
+            "The outcome that can be described with confidence is a one-page institutional presence intended to summarize products and provide contact information, with a layout developed together with a designer, page construction, SEO adjustments, and hosting configured with Hostinger. This is the scope supported by the sources consulted. It is enough to explain the form of the delivery, but it should not be expanded to include e-commerce, payments, a cart, inventory, integrations, automated support, or ongoing content publishing because none of those items appears in the record.",
+            "There are also no follow-up figures for visits, search positions, messages received, orders, sales, or business impact. For that reason, the case does not attribute conversions to the page or claim that SEO increased traffic or rankings. The public project entry states the purpose of the adjustments; it does not document a measured result. Keeping that distinction clear shows what was done and what cannot be concluded from the available material, without turning an intended outcome into evidence.",
+            "The temperosetentacoes.com.br domain did not resolve during the current check, while the brand’s Linktree hub and associated Instagram profile were accessible. The website copy that could be viewed in the Internet Archive is from 2024, several years after the 2020 project; it is evidence of a later version, not a faithful image of the original delivery. In addition, the main image files for that page were unavailable in the archive consulted. Original screenshots or confirmation from Diego and the company would be needed to document the launch version visually."
           ]
         }
       ],
@@ -12227,21 +12534,27 @@
           "id": "section-1",
           "title": "Contexto y objetivo",
           "paragraphs": [
-            "El objetivo era reunir en una página un resumen de los productos de la empresa y la información de contacto."
+            "El registro disponible identifica Temperos & Tentações como un sitio institucional del sector de la alimentación, en el contexto de NovaMCP. La ficha pública del proyecto en el perfil profesional de Diego sitúa el trabajo entre septiembre y octubre de 2020. Estos datos permiten encuadrar el periodo y el tipo de entrega, pero no describen la estructura interna de la empresa, el perfil de sus clientes ni el funcionamiento del negocio. Por eso, este caso parte del alcance web documentado y no añade objetivos comerciales que no figuran en las fuentes disponibles.",
+            "La necesidad registrada era reunir en una página un resumen de los productos de la empresa y la información de contacto. El proyecto se describe como un sitio de una sola página, destinado a presentar ambos tipos de información en un mismo lugar. Esta definición es más concreta que suponer una larga lista de requisitos: el registro no especifica categorías, cantidad de productos, páginas complementarias ni funciones de compra. Lo que sí está respaldado es la intención de integrar la presentación de productos y las formas de contacto en una presencia institucional directa.",
+            "La estructura de una sola página concuerda con la cantidad de contenido indicada en el caso, que describe el material disponible como conciso y adecuado para esta presentación. Esto permite explicar la decisión sin atribuirle pruebas u objetivos posteriores que no constan: la estructura registrada no requería una página propia para cada producto y tampoco hay evidencia de un catálogo transaccional. El objetivo documentado era presentar la empresa a través de sus productos e indicar cómo contactar con ella, manteniendo el alcance ajustado al contenido disponible para publicar."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé el diseño junto con el diseñador, construí la página única, trabajé el SEO y configuré el alojamiento en Hostinger. La solución reunió productos y contacto sin crear una estructura mayor que el contenido disponible. Esto facilitaba el mantenimiento y la publicación para la empresa."
+            "La ficha profesional de Diego enumera cuatro actividades concretas: desarrollar el diseño junto con el diseñador, construir el sitio de una sola página, realizar ajustes de SEO y configurar el alojamiento en Hostinger. La colaboración con el diseñador debe seguir visible al describir el trabajo. El registro no presenta la entrega como resultado de una actuación individual aislada; menciona el trabajo de diseño en conjunto y enumera las tareas que Diego realizó dentro del proyecto.",
+            "La descripción profesional del proyecto califica el diseño como sencillo e intuitivo. Junto con el formato de una sola página, esta descripción sitúa la solución en el propósito de presentar productos y contacto sin crear una estructura más amplia que la requerida por el contenido documentado. Se puede afirmar que la información se organizó para caber en una página. Sin más pruebas, no se puede afirmar qué estudios de navegación, validaciones con usuarios o criterios visuales concretos guiaron esa organización. El relato se limita a lo que registra la fuente.",
+            "El trabajo de SEO también aparece con límites claros: se hicieron ajustes con el objetivo declarado de mejorar el posicionamiento del sitio en Google. No se proporciona una lista de palabras clave, detalles técnicos, herramientas analíticas ni cifras para medir el efecto de esos ajustes. El alojamiento se configuró en Hostinger, pero no se especifican la plataforma de publicación, la infraestructura más allá de ese proveedor ni los procedimientos de operación. Por tanto, el caso puede registrar el SEO y el alojamiento como parte del trabajo sin inventar técnicas ni una pila tecnológica."
           ]
         },
         {
           "id": "section-3",
-          "title": "Alcance y resultado esperado",
+          "title": "Alcance y resultado documentados",
           "paragraphs": [
-            "Una página única tenía sentido porque el contenido era concreto: explicar los productos e indicar cómo contactar. El diseño se desarrolló con el diseñador, y el SEO y el alojamiento formaron parte de la publicación. El registro no identifica la plataforma del sitio ni informa pedidos o visitas posteriores."
+            "El resultado que se puede describir con seguridad es una presencia institucional de una página destinada a resumir productos y ofrecer información de contacto, con un diseño desarrollado junto con un diseñador, la construcción de la página, ajustes de SEO y alojamiento configurado en Hostinger. Este es el alcance respaldado por las fuentes consultadas. Basta para explicar la forma de la entrega, pero no debe ampliarse para incluir comercio electrónico, pagos, carrito, inventario, integraciones, atención automatizada o publicación continua de contenido, ya que ninguno de esos elementos consta en el registro.",
+            "Tampoco hay datos posteriores sobre visitas, posiciones en buscadores, mensajes recibidos, pedidos, ventas o impacto comercial. Por ese motivo, el caso no atribuye conversiones a la página ni afirma que el SEO aumentara el tráfico o el posicionamiento. La ficha pública indica el propósito de los ajustes, pero no documenta un resultado medido. Mantener clara esta diferencia permite mostrar qué se hizo y qué no se puede concluir a partir del material disponible, sin convertir una intención en evidencia.",
+            "El dominio temperosetentacoes.com.br no resolvió durante la comprobación actual, mientras que el centro de enlaces de la marca en Linktree y el perfil asociado de Instagram estaban accesibles. La copia del sitio que se pudo consultar en Internet Archive es de 2024, varios años después del proyecto de 2020; sirve como registro de una versión posterior, no como imagen fiel de la entrega original. Además, los principales archivos de imagen de esa página no estaban disponibles en el archivo consultado. Para documentar visualmente la versión de lanzamiento harían falta capturas originales o la confirmación de Diego y de la empresa."
           ]
         }
       ],
