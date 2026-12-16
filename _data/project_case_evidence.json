@@ -106,7 +106,45 @@
         "OpenCart → Tray",
         "Catálogos de productos de Facebook e Instagram"
       ]
-    }
+    },
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/bazar-current-product-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-7",
+        "alt": {
+          "pt": "Página atual de um produto da loja Bazar São Judas Tadeu, com imagens, cores e área de compra; o item aparece indisponível na captura.",
+          "en": "Current Bazar São Judas Tadeu product page, with images, color options, and purchase area; the item appears unavailable in this capture.",
+          "es": "Página actual de un producto de Bazar São Judas Tadeu, con imágenes, colores y área de compra; el artículo aparece no disponible en esta captura."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 da loja atual. O estado de disponibilidade é apenas o observado no momento da captura e não descreve o catálogo de 2021.",
+          "en": "Screenshot captured on 16 Dec 2026 from the current store. Product availability reflects only the moment of capture and does not describe the 2021 catalog.",
+          "es": "Captura del 16/12/2026 de la tienda actual. La disponibilidad refleja solo el momento de la captura y no describe el catálogo de 2021."
+        },
+        "source_url": "https://bazarsaojudastadeu.commercesuite.com.br/utilidades/necessair-para-viagem",
+        "captured_on": "2026-12-16"
+      },
+      {
+        "src": "/assets/images/cases/evidence/bazar-current-how-to-buy-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-7",
+        "alt": {
+          "pt": "Página atual Como Comprar do Bazar São Judas Tadeu, com etapas de navegação, pedido, envio e pagamento.",
+          "en": "Current Bazar São Judas Tadeu How to Buy page, with steps for browsing, ordering, shipping, and payment.",
+          "es": "Página actual Cómo Comprar de Bazar São Judas Tadeu, con pasos para navegar, realizar pedidos, envío y pago."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 da loja atual. Ela mostra as orientações de compra publicadas hoje e não a tela específica da migração de 2021.",
+          "en": "Screenshot captured on 16 Dec 2026 from the current store. It shows today’s purchase guidance, not the specific interface from the 2021 migration.",
+          "es": "Captura del 16/12/2026 de la tienda actual. Muestra las instrucciones de compra vigentes, no la interfaz específica de la migración de 2021."
+        },
+        "source_url": "https://www.bazarsaojudastadeu.com.br/como-comprar",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "casa-bella": {
     "technologies": [
@@ -231,7 +269,27 @@
       "en": "WordPress and an existing theme helped replace unsupported technology and speed up the rebuild. The layout was adjusted with the designer to improve mobile behavior and make navigation easier.",
       "es": "WordPress y un tema existente ayudaron a sustituir la tecnología sin soporte y acelerar la reconstrucción. El diseño se ajustó junto al diseñador para mejorar la adaptación a móviles y simplificar la navegación."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/domingues-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-4",
+        "alt": {
+          "pt": "Página inicial atual de Domingues Empreendimentos Imobiliários, com navegação e chamada para buscar imóveis em Boituva e região.",
+          "en": "Current Domingues Empreendimentos Imobiliários homepage, with navigation and a property search prompt for Boituva and the surrounding region.",
+          "es": "Página de inicio actual de Domingues Empreendimentos Imobiliários, con navegación y acceso a inmuebles de Boituva y la región."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do domínio indicado pela Innsite em uma publicação posterior. É uma versão mais recente; não comprova a interface entregue em fevereiro de 2021, e a continuidade exata entre versões não está documentada.",
+          "en": "Screenshot captured on 16 Dec 2026 from the domain linked by Innsite in a later portfolio post. This is a newer version; it does not prove the February 2021 interface, and continuity between versions is not documented.",
+          "es": "Captura del 16/12/2026 del dominio enlazado por Innsite en una publicación posterior. Es una versión más reciente; no demuestra la interfaz entregada en febrero de 2021 y no está documentada la continuidad exacta entre versiones."
+        },
+        "source_url": "https://dominguesadm.com.br/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "liloca-fotografia": {
     "technologies": [
@@ -281,7 +339,27 @@
       "en": "The site was built with WordPress and the Astra theme. Semrush and Ubersuggest supported keyword research for regional SEO. Google Ads campaigns were a complementary part of local outreach.",
       "es": "El sitio se desarrolló en WordPress con el tema Astra. Semrush y Ubersuggest apoyaron la investigación de palabras clave para el SEO regional. Las campañas de Google Ads eran una vía complementaria de difusión local."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/mb-transportes-current-2026-12.webp",
+        "width": 1400,
+        "height": 1050,
+        "section_id": "section-5",
+        "alt": {
+          "pt": "Página inicial atual da MB Transportes com formulário de cotação aberto e campos de coleta, entrega, carga e contato.",
+          "en": "Current MB Transportes homepage with the quote form open and fields for pickup, delivery, shipment, and contact details.",
+          "es": "Página de inicio actual de MB Transportes con el formulario de cotización abierto y campos para recogida, entrega, carga y contacto."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do site ativo. O formulário de cotação aparece aberto; a imagem registra a versão atual, não a entrega de 2021. O rodapé atribui o site a outra agência.",
+          "en": "Screenshot captured on 16 Dec 2026 from the active site. The quote form is open; this records the current version, not the 2021 delivery. The footer credits another agency.",
+          "es": "Captura del 16/12/2026 del sitio activo. El formulario de cotización está abierto; la imagen registra la versión actual, no la entrega de 2021. El pie de página acredita a otra agencia."
+        },
+        "source_url": "https://mbtransportes.com.br/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "novaxd": {
     "technologies": [
@@ -852,7 +930,27 @@
     "technology_status": "not_documented"
   },
   "aimes": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/aimes-current-institutions-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-6",
+        "alt": {
+          "pt": "Página atual de instituições associadas da AIMES-SP, com mapa de localização e logotipos das instituições.",
+          "en": "Current AIMES-SP affiliated institutions page, with a location map and institutional logos.",
+          "es": "Página actual de instituciones afiliadas de AIMES-SP, con un mapa de ubicación y logotipos institucionales."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 da página institucional atual. Ela ilustra a estrutura publicada hoje e não comprova a interface entregue entre 2020 e 2021.",
+          "en": "Screenshot captured on 16 Dec 2026 from the current institutional site. It illustrates the structure published today and does not prove the interface delivered in 2020–2021.",
+          "es": "Captura del 16/12/2026 de la página institucional actual. Ilustra la estructura publicada hoy y no demuestra la interfaz entregada entre 2020 y 2021."
+        },
+        "source_url": "https://aimessp.com.br/instituicoes-afiliadas/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "alpha-convites": {
     "technology_status": "not_documented"
@@ -954,7 +1052,27 @@
     "technology_status": "not_documented"
   },
   "simone-silva-personal-trainer": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/simone-portfolio-home-2021-04.webp",
+        "width": 1440,
+        "height": 702,
+        "section_id": "section-1",
+        "alt": {
+          "pt": "Recorte da página inicial de Simone Silva Personal Trainer reproduzido no portfólio da Innsite, com navegação e chamada principal.",
+          "en": "A crop of Simone Silva Personal Trainer’s homepage reproduced in Innsite’s portfolio, showing navigation and the main call to action.",
+          "es": "Recorte de la página de inicio de Simone Silva Personal Trainer reproducido en el portafolio de Innsite, con navegación y llamada principal."
+        },
+        "caption": {
+          "pt": "Imagem do portfólio da Innsite publicada em abril de 2021. Mostra o topo da página atribuída ao projeto; o domínio original atual da cliente não foi confirmado.",
+          "en": "Portfolio image published by Innsite in April 2021. It shows the top of the page attributed to this project; the client’s current original domain was not confirmed.",
+          "es": "Imagen del portafolio de Innsite publicada en abril de 2021. Muestra la parte superior de la página atribuida al proyecto; no se confirmó el dominio original actual de la clienta."
+        },
+        "source_url": "https://innsite.com.br/wp-content/uploads/2021/04/simone-1.png",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "smash-center": {
     "technology_status": "not_documented"
