@@ -807,7 +807,25 @@
     "technology_status": "not_documented"
   },
   "innsite": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/innsite-current-2026-12.webp",
+        "width": 1400,
+        "height": 900,
+        "section_id": "section-1",
+        "alt": {
+          "pt": "Página inicial atual da Innsite, com navegação para serviços, portfólio, blog e contato.",
+          "en": "Current Innsite homepage, with navigation to services, portfolio, blog, and contact.",
+          "es": "Página de inicio actual de Innsite, con navegación a servicios, portafolio, blog y contacto."
+        },
+        "caption": {
+          "pt": "Captura do site consultado em 16/12/2026. Registra a versão atual da agência e não documenta o redesenho de abril–maio de 2021.",
+          "en": "Website captured on 16 Dec 2026. It records the agency’s current version and does not document the April–May 2021 redesign.",
+          "es": "Sitio capturado el 16/12/2026. Registra la versión actual de la agencia y no documenta el rediseño de abril–mayo de 2021."
+        }
+      }
+    ]
   },
   "acquamedic": {
     "technology_status": "not_documented",
@@ -894,7 +912,25 @@
     "technology_status": "not_documented"
   },
   "recriar-pedagogico": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/recriar-pedagogico-portfolio-2021.webp",
+        "width": 712,
+        "height": 447,
+        "section_id": "section-2",
+        "alt": {
+          "pt": "Prévia da página inicial do Recriar Pedagógico publicada no portfólio da Innsite, com menu, chamada de aulas particulares e ilustração.",
+          "en": "Preview of the Recriar Pedagógico homepage published in Innsite’s portfolio, with navigation, a tutoring headline, and an illustration.",
+          "es": "Vista previa de la página de inicio de Recriar Pedagógico publicada en el portafolio de Innsite, con menú, propuesta de clases particulares e ilustración."
+        },
+        "caption": {
+          "pt": "Imagem de portfólio publicada em abril de 2021. É uma prévia da interface apresentada pela agência, não uma captura integral da página nem comprovação de todos os estados do site.",
+          "en": "Portfolio image published in April 2021. It is an agency preview of the interface, not a full-page capture or proof of every website state.",
+          "es": "Imagen de portafolio publicada en abril de 2021. Es una vista previa de la interfaz presentada por la agencia, no una captura completa ni prueba de todos los estados del sitio."
+        }
+      }
+    ]
   },
   "sahao-sabiao-advogados": {
     "technology_status": "not_documented"
