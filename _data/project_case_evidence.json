@@ -49,7 +49,27 @@
         "Google Ads",
         "Pasarelas de pago"
       ]
-    }
+    },
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/placas-autos-wayback-2021-04.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-6",
+        "alt": {
+          "pt": "Página inicial da Placas Autos arquivada em 23/04/2021; a barra do Internet Archive e partes do menu e da loja estão visíveis.",
+          "en": "Placas Autos homepage archived on 23 Apr 2021; the Internet Archive toolbar and parts of the store navigation are visible.",
+          "es": "Página de inicio de Placas Autos archivada el 23/04/2021; se ven la barra de Internet Archive y partes de la navegación de la tienda."
+        },
+        "caption": {
+          "pt": "Captura arquivada em 23/04/2021. A reprodução conserva a barra do Internet Archive e não carregou parte dos estilos e das imagens; serve como evidência parcial da navegação da loja, não como render completo.",
+          "en": "Internet Archive capture dated 23 Apr 2021. The replay retains the archive toolbar and did not load some styles and images; it is partial evidence of the store navigation, not a complete rendering.",
+          "es": "Captura de Internet Archive del 23/04/2021. La reproducción conserva la barra del archivo y no cargó algunos estilos e imágenes; es evidencia parcial de la navegación de la tienda, no una renderización completa."
+        },
+        "source_url": "https://web.archive.org/web/20210423022938/https://www.placas.autos/",
+        "captured_on": "2021-04-23"
+      }
+    ]
   },
   "blog-da-qualidade": {
     "technologies": [
@@ -298,7 +318,27 @@
       "en": "The migration from .NET to WordPress changed the publishing base and made content updates easier for the team. The work also considered indexing and load time without attributing the portal’s overall progress to a single technical change.",
       "es": "La migración de .NET a WordPress cambió la base de publicación y facilitó la actualización de contenidos por parte del equipo. El trabajo también tuvo en cuenta la indexación y la carga, sin atribuir toda la evolución del portal a un único cambio técnico."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/grupo-forlogic-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-8",
+        "alt": {
+          "pt": "Página inicial atual da ForLogic, com navegação em inglês, apresentação do software e informações da empresa.",
+          "en": "Current ForLogic homepage, with English navigation, software presentation, and company information.",
+          "es": "Página de inicio actual de ForLogic, con navegación en inglés, presentación del software e información de la empresa."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do site oficial atual da ForLogic. A página em inglês é posterior ao Portal Grupo Forlogic de 2017 e não mostra aquela entrega.",
+          "en": "Screenshot of the current official ForLogic website captured on 16 Dec 2026. This English-language page is later than the 2017 Grupo Forlogic portal and does not show that delivery.",
+          "es": "Captura del 16/12/2026 del sitio oficial actual de ForLogic. Esta página en inglés es posterior al portal Grupo Forlogic de 2017 y no muestra aquella entrega."
+        },
+        "source_url": "https://forlogic.net/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "imobiliaria-domingues": {
     "technologies": [
@@ -504,7 +544,27 @@
       "en": "WordPress hosted the podcast site, while Blubrry and iTunes Podcasts supported episode distribution. Server setup for audio files and SEO completed the publishing structure.",
       "es": "WordPress alojaba el sitio del podcast, mientras Blubrry e iTunes Podcasts apoyaban la distribución de episodios. La configuración del servidor para los archivos de audio y el SEO completaron la estructura de publicación."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/qualicast-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página atual do Qualicast com navegação, apresentação do podcast e links para plataformas de áudio e vídeo.",
+          "en": "Current Qualicast page with navigation, a podcast introduction, and links to audio and video platforms.",
+          "es": "Página actual de Qualicast con navegación, presentación del pódcast y enlaces a plataformas de audio y vídeo."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 da versão atual do Qualicast. A identidade e o conteúdo foram renovados; esta imagem não representa o site de lançamento de 2016–2017. O aviso de cookies e o bloco do YouTube aparecem na captura.",
+          "en": "Screenshot of the current Qualicast website captured on 16 Dec 2026. Its identity and content have since changed; this image does not represent the 2016–2017 launch site. The cookie notice and YouTube block are visible.",
+          "es": "Captura del sitio actual de Qualicast tomada el 16/12/2026. La identidad y el contenido cambiaron; esta imagen no representa el sitio de lanzamiento de 2016–2017. Se ven el aviso de cookies y el bloque de YouTube."
+        },
+        "source_url": "https://qualicast.com.br/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "smash-online": {
     "technologies": [
@@ -538,7 +598,27 @@
       "en": "The redesign replaced a previous .NET site with a WordPress structure and a reorganized, more intuitive presentation. The focus was updating the digital presence without assuming architectural details absent from the record.",
       "es": "La renovación sustituyó el sitio anterior en .NET por una estructura WordPress, con una presentación reorganizada y navegación más intuitiva. El objetivo fue actualizar la presencia digital sin suponer detalles de arquitectura que no aparecen en el registro."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/software-calibracao-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página atual da Metroex dedicada à gestão metrológica e à execução de calibrações, com imagem da interface do produto.",
+          "en": "Current Metroex page for metrology management and calibration execution, with a product-interface image.",
+          "es": "Página actual de Metroex sobre gestión metrológica y ejecución de calibraciones, con una imagen de la interfaz del producto."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 da página atual da Metroex. O domínio antigo do projeto redireciona hoje para a Metroex; esta imagem não documenta o visual do site de 2016.",
+          "en": "Screenshot captured on 16 Dec 2026 from Metroex’s current page. The former project domain now redirects to Metroex; this image does not document the 2016 website design.",
+          "es": "Captura del 16/12/2026 de la página actual de Metroex. El antiguo dominio del proyecto ahora redirige a Metroex; esta imagen no documenta el diseño del sitio de 2016."
+        },
+        "source_url": "https://metroex.com.br/metrologia-controle/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "ovenbird": {
     "screenshots": [
@@ -1047,7 +1127,27 @@
     ]
   },
   "agro-sampaio": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/agro-sampaio-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página inicial atual da Agropecuária Sampaio, com menu institucional, marcas parceiras e apresentação da empresa.",
+          "en": "Current Agropecuária Sampaio homepage, with institutional navigation, partner brands, and a company overview.",
+          "es": "Página de inicio actual de Agropecuária Sampaio, con navegación institucional, marcas asociadas y presentación de la empresa."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do site atual da Agropecuária Sampaio. É uma versão posterior ao projeto de 2021 e não comprova o layout entregue naquele período.",
+          "en": "Screenshot captured on 16 Dec 2026 from the current Agropecuária Sampaio website. It is later than the 2021 project and does not document the layout delivered at that time.",
+          "es": "Captura del 16/12/2026 del sitio actual de Agropecuária Sampaio. Es posterior al proyecto de 2021 y no documenta el diseño entregado en ese período."
+        },
+        "source_url": "https://agrosampaio.com.br/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "aimes": {
     "technology_status": "not_documented",
@@ -1117,7 +1217,27 @@
     "technology_status": "not_documented"
   },
   "bioin": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/bioin-wayback-2023-09.webp",
+        "width": 1400,
+        "height": 650,
+        "section_id": "section-1",
+        "alt": {
+          "pt": "Recorte da página inicial da BioIn arquivada em 02/09/2023, com o título “Controle Biológico de Pragas” e os botões Sobre Nós e Soluções.",
+          "en": "Crop of the BioIn homepage archived on 2 Sep 2023, showing the “Controle Biológico de Pragas” heading and the Sobre Nós and Soluções buttons.",
+          "es": "Recorte de la página de inicio de BioIn archivada el 02/09/2023, con el título “Controle Biológico de Pragas” y los botones Sobre Nós y Soluções."
+        },
+        "caption": {
+          "pt": "Recorte de uma captura do Internet Archive de 02/09/2023. O replay não carregou a imagem de fundo e outros elementos visuais; a captura mostra apenas o conteúdo textual visível nessa versão arquivada.",
+          "en": "Crop from an Internet Archive capture dated 2 Sep 2023. The replay did not load the background image and other visual elements; the screenshot shows only the text visible in that archived version.",
+          "es": "Recorte de una captura de Internet Archive del 02/09/2023. La reproducción no cargó la imagen de fondo ni otros elementos visuales; la captura muestra solo el texto visible en esa versión archivada."
+        },
+        "source_url": "https://web.archive.org/web/20230902043555/https://bioinagro.com.br/",
+        "captured_on": "2023-09-02"
+      }
+    ]
   },
   "blog-garen": {
     "technology_status": "not_documented",
@@ -1144,10 +1264,68 @@
     "technology_status": "not_documented"
   },
   "ferramentas-qualidade": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/ferramentas-qualidade-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-6",
+        "alt": {
+          "pt": "Página inicial atual de Ferramentas da Qualidade, com navegação do glossário e artigo em destaque.",
+          "en": "Current Ferramentas da Qualidade homepage, with glossary navigation and a featured article.",
+          "es": "Página de inicio actual de Ferramentas da Qualidade, con navegación del glosario y un artículo destacado."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 da página atual; o aviso de cookies está visível. A canonical da home aponta para um domínio temporário de hospedagem. A captura não representa a entrega de 2016–2017.",
+          "en": "Screenshot captured on 16 Dec 2026 from the current page; the cookie notice is visible. The homepage canonical points to a temporary hosting domain. This capture does not represent the 2016–2017 delivery.",
+          "es": "Captura del 16/12/2026 de la página actual; se ve el aviso de cookies. La canonical de la página de inicio apunta a un dominio temporal de alojamiento. Esta captura no representa la entrega de 2016–2017."
+        },
+        "source_url": "https://ferramentasdaqualidade.org/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "gente-forlogic": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/gente-forlogic-current-2026-12.webp",
+        "width": 1440,
+        "height": 1600,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Portal atual de vagas da ForLogic, com navegação, oportunidades abertas e candidatura espontânea.",
+          "en": "Current ForLogic careers portal, with navigation, open positions, and a spontaneous application option.",
+          "es": "Portal actual de empleo de ForLogic, con navegación, vacantes y opción de candidatura espontánea."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do portal atual de vagas; não representa o portal desenvolvido em 2016.",
+          "en": "Screenshot captured on 16 Dec 2026 from the current careers portal; it does not represent the portal developed in 2016.",
+          "es": "Captura del 16/12/2026 del portal actual de empleo; no representa el portal desarrollado en 2016."
+        },
+        "source_url": "https://gente.forlogic.net/",
+        "captured_on": "2026-12-16"
+      },
+      {
+        "src": "/assets/images/cases/evidence/gente-forlogic-wayback-2016-09-18.webp",
+        "width": 1440,
+        "height": 1000,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página Gente ForLogic arquivada em 18/09/2016; a barra do Wayback aparece e parte da navegação está sem estilo.",
+          "en": "Gente ForLogic page archived on 18 Sep 2016; the Wayback toolbar is visible and some navigation styles are missing.",
+          "es": "Página Gente ForLogic archivada el 18/09/2016; se ve la barra de Wayback y parte de la navegación no tiene estilos."
+        },
+        "caption": {
+          "pt": "Captura arquivada pelo Internet Archive em 18/09/2016, durante o período do projeto. O replay preserva a barra do Wayback e apresenta navegação/estilos parcialmente degradados; não é um render completo da entrega.",
+          "en": "Internet Archive snapshot from 18 Sep 2016, within the project period. The replay retains the Wayback toolbar and has partially degraded navigation/styles; it is not a complete rendering of the delivery.",
+          "es": "Captura de Internet Archive del 18/09/2016, dentro del período del proyecto. La reproducción conserva la barra de Wayback y muestra navegación/estilos parcialmente degradados; no es una renderización completa de la entrega."
+        },
+        "source_url": "https://web.archive.org/web/20160918151332/http://gente.forlogic.net/",
+        "captured_on": "2016-09-18"
+      }
+    ]
   },
   "instituto-dilly-troy": {
     "technology_status": "not_documented"
@@ -1177,13 +1355,53 @@
     ]
   },
   "new-plastic": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/new-plastic-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-5",
+        "alt": {
+          "pt": "Página inicial atual da New Plastic, com linha de utilidades para cozinha e navegação de produtos.",
+          "en": "Current New Plastic homepage, with a kitchenware range and product navigation.",
+          "es": "Página de inicio actual de New Plastic, con una línea de utensilios de cocina y navegación de productos."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do site atual. O catálogo visível é de utilidades para cozinha, enquanto o case de 2021 registra uma loja de produtos de limpeza; esta página é apenas referência atual e não a entrega original.",
+          "en": "Screenshot of the current website captured on 16 Dec 2026. The visible catalog features kitchenware, while the 2021 case records an online store for cleaning products; this is current context, not the original delivery.",
+          "es": "Captura del sitio actual tomada el 16/12/2026. El catálogo visible ofrece utensilios de cocina, mientras que el caso de 2021 registra una tienda de productos de limpieza; es una referencia actual, no la entrega original."
+        },
+        "source_url": "http://newplasticbrasil.com/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "peregrinos": {
     "technology_status": "not_documented"
   },
   "placas-autos-blog": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/placas-autos-blog-wayback-2021-04.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-7",
+        "alt": {
+          "pt": "Página de produto da loja Placas Autos arquivada em 13/04/2021, com a barra do Internet Archive visível e recursos de página parcialmente carregados.",
+          "en": "Placas Autos product page archived on 13 Apr 2021, with the Internet Archive toolbar visible and page assets only partially loaded.",
+          "es": "Página de producto de Placas Autos archivada el 13/04/2021, con la barra de Internet Archive visible y recursos de página cargados parcialmente."
+        },
+        "caption": {
+          "pt": "Captura de produto arquivada em 13/04/2021. O replay não carregou as imagens do produto nem os estilos completos; identifica-se como evidência parcial da loja, não do conteúdo do blog.",
+          "en": "Product page archived on 13 Apr 2021. The replay did not load product images or the full styles; it is partial evidence of the store, not of the blog content.",
+          "es": "Página de producto archivada el 13/04/2021. La reproducción no cargó las imágenes del producto ni todos los estilos; es evidencia parcial de la tienda, no del contenido del blog."
+        },
+        "source_url": "https://web.archive.org/web/20210413080940/https://www.placas.autos/placas/conjunto-com-2-placas-automoveis-1-par",
+        "captured_on": "2021-04-13"
+      }
+    ]
   },
   "recriar-pedagogico": {
     "technology_status": "not_documented",
@@ -1270,6 +1488,26 @@
     "technology_status": "not_documented"
   },
   "wiki-qualiex": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/wiki-qualiex-current-2026-12.webp",
+        "width": 1440,
+        "height": 1100,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página inicial atual da Central de Conhecimento Qualiex, com busca e categorias de ajuda.",
+          "en": "Current Qualiex Knowledge Center homepage, with search and help categories.",
+          "es": "Página de inicio actual de la Central de Conocimiento Qualiex, con búsqueda y categorías de ayuda."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 da Central de Conhecimento atual. A página atual não representa a interface da Wiki Qualiex em 2016.",
+          "en": "Screenshot of the current Knowledge Center captured on 16 Dec 2026. This page does not represent the Wiki Qualiex interface from 2016.",
+          "es": "Captura del Centro de Conocimiento actual tomada el 16/12/2026. Esta página no representa la interfaz de Wiki Qualiex en 2016."
+        },
+        "source_url": "https://qualiex.forlogic.net/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   }
 }

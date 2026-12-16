@@ -4115,6 +4115,11 @@
           "label": "Página única arquivada · mai. 2021",
           "url": "https://web.archive.org/web/20210515045912/https://agrosampaio.com.br/",
           "external": true
+        },
+        {
+          "label": "Site atual da Agropecuária Sampaio",
+          "url": "https://agrosampaio.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -4193,6 +4198,11 @@
           "label": "Archived one-page website · May 2021",
           "url": "https://web.archive.org/web/20210515045912/https://agrosampaio.com.br/",
           "external": true
+        },
+        {
+          "label": "Current Agropecuária Sampaio website",
+          "url": "https://agrosampaio.com.br/",
+          "external": true
         }
       ]
     },
@@ -4263,6 +4273,11 @@
         {
           "label": "Sitio de una página archivado · may. 2021",
           "url": "https://web.archive.org/web/20210515045912/https://agrosampaio.com.br/",
+          "external": true
+        },
+        {
+          "label": "Sitio actual de Agropecuária Sampaio",
+          "url": "https://agrosampaio.com.br/",
           "external": true
         }
       ]
@@ -7216,23 +7231,50 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Um glossário para consulta profissional",
           "paragraphs": [
-            "O projeto organizava conceitos e ferramentas de gestão da qualidade em um material de consulta para profissionais da área."
+            "O Ferramentas da Qualidade é descrito no perfil profissional de Diego como um glossário para apresentar as principais ferramentas utilizadas por profissionais da gestão da qualidade. O mesmo perfil situa o projeto entre dezembro de 2016 e março de 2017. O registro local do portfólio acrescenta que o material de consulta reunia conceitos e ferramentas, dentro do contexto do Grupo Forlogic Software.",
+            "Esse escopo é editorial e informativo. O projeto não é descrito como um sistema para executar análises, processar dados ou administrar processos de qualidade. A página do case registra que não há evidência de uma aplicação interativa ou de funcionalidades além do conteúdo organizado. Assim, o relato trata o glossário como um ponto de consulta sobre ferramentas, sem lhe atribuir capacidades de software ou uso que as fontes não registram."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Apresentação e organização do conteúdo",
           "paragraphs": [
-            "A contribuição foi estruturar a apresentação do glossário e trabalhar o SEO de suas páginas, para que profissionais pudessem chegar a ferramentas específicas por assunto. O projeto era de consulta editorial; não há registro de uma aplicação interativa ou de funcionalidades além do conteúdo organizado."
+            "A contribuição documentada de Diego foi estruturar a apresentação do glossário e trabalhar o SEO de suas páginas. Num material de referência, a apresentação ajuda o leitor a reconhecer o assunto e localizar a ferramenta que procura. O registro descreve a proposta de organizar cada ferramenta como unidade de consulta, com nome e explicação próprios, em vez de reunir todos os conceitos em um texto único e extenso.",
+            "Essa descrição permite falar de organização editorial sem inventar uma árvore de categorias, filtros, busca interna, sistema de navegação ou componentes específicos. Nenhum desses detalhes aparece no registro. Também não há uma lista fechada das entradas incluídas durante o período. O case pode, portanto, apresentar a intenção da estrutura — facilitar a leitura por assunto e a consulta individual — sem afirmar como essa intenção foi concretizada tecnicamente em cada página."
           ]
         },
         {
           "id": "section-3",
-          "title": "Escopo e resultado esperado",
+          "title": "SEO das páginas do glossário",
           "paragraphs": [
-            "O formato de glossário ajuda a tratar cada ferramenta como uma unidade de consulta, com nome e explicação próprios, em vez de esconder conceitos numa página única e longa. Essa organização favorece leitura por assunto e descoberta em buscas. A descrição disponível não identifica plataforma ou resultados de uso, então o case se limita à proposta editorial."
+            "O registro do projeto associa o trabalho de SEO à possibilidade de profissionais chegarem a ferramentas específicas por assunto. Essa é a finalidade documentada: dar às páginas do glossário uma apresentação e um tratamento de SEO orientados à descoberta dos tópicos. O perfil público de Diego confirma o período e o propósito geral do projeto, enquanto o registro local do portfólio é a fonte que detalha essa contribuição de SEO.",
+            "As fontes não discriminam alterações em títulos, descrições, URLs, marcação, links internos, conteúdo, redirecionamentos ou indexação. Por isso, a narrativa não transforma o trabalho de SEO em uma lista de tarefas técnicas sem comprovação. Tampouco afirma que uma posição no Google, o tráfego orgânico ou a descoberta das páginas aumentaram. O case pode explicar por que SEO fazia parte do projeto, mas precisa manter o resultado no campo da intenção quando não há medições ou relatórios disponíveis."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Um formato de referência, não uma aplicação",
+          "paragraphs": [
+            "O formato de glossário propõe um caminho de leitura diferente de um texto corrido longo: cada conceito pode ser consultado por seu nome e sua explicação. Isso combina com o objetivo descrito de apresentar ferramentas usadas na gestão da qualidade e tornar possível a chegada a assuntos específicos. O projeto é apresentado nesse nível de detalhe; não há fonte que comprove recursos interativos, contas de usuário, painéis, ferramentas de cálculo ou áreas restritas.",
+            "O portal público atual contém páginas individuais sobre temas de qualidade e mantém uma página de contato que convida leitores a enviar dúvidas ou sugerir ferramentas. Esses elementos ajudam a compreender o formato editorial observado hoje, mas não devem ser projetados automaticamente sobre a versão do período de Diego. A captura atual serve como referência da presença presente; a forma histórica deve ser consultada nas páginas preservadas pelo Internet Archive e identificada com suas datas."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "O que o histórico público permite afirmar",
+          "paragraphs": [
+            "O Internet Archive preserva capturas da página inicial em novembro de 2016, janeiro de 2017 e maio de 2017. A captura de novembro antecede o período de projeto listado no perfil; as de janeiro e maio ficam, respectivamente, durante e depois desse intervalo. Uma captura de uma página sobre Diagrama de Dispersão também existe em janeiro de 2017. Esses registros permitem sugerir imagens históricas datadas, mas não provam a participação de Diego em cada elemento visível.",
+            "A existência de uma captura anterior ao período impede tratar este trabalho, sem confirmação, como criação ou lançamento original do portal. A forma segura de dizer é que Diego trabalhou no projeto Ferramentas da Qualidade durante a janela informada e que o registro local descreve estruturação da apresentação e SEO. As páginas arquivadas mostram versões disponíveis em datas específicas; não isolam quais mudanças foram feitas por ele nem demonstram se a versão final do projeto ficou igual àquela capturada."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Limites de autoria, tecnologia e resultados",
+          "paragraphs": [
+            "O registro local não documenta plataforma, hospedagem, linguagem, bibliotecas, ferramentas de publicação, composição da equipe ou participação de outras pessoas. O perfil público de Diego descreve o objetivo do glossário e seu período, mas não detalha suas tarefas como uma lista de entregáveis. O escopo específico de estruturação da apresentação e SEO vem do case do portfólio; por isso, a atribuição deve permanecer dentro desses limites até que Diego confirme mais informações.",
+            "Também não há métricas de visitas, tráfego de busca, posições, cliques ou uso do portal, nem uma comparação antes e depois. O resultado registrável é a organização de um material online de consulta e o trabalho de SEO descritos no case, sem números ou afirmações de impacto. O site atual informa que é mantido pelo Qualiex e tem ligação institucional com ForLogic; essa informação esclarece sua presença pública de hoje, não o desempenho nem a estrutura de equipe durante o projeto de 2016–2017."
           ]
         }
       ],
@@ -7241,6 +7283,21 @@
           "label": "Qualicast · Podcast sobre qualidade, excelência e gestão",
           "url": "/projetos/qualicast/",
           "external": false
+        },
+        {
+          "label": "Site público atual Ferramentas da Qualidade",
+          "url": "https://ferramentasdaqualidade.org/",
+          "external": true
+        },
+        {
+          "label": "Página inicial arquivada em 01/01/2017",
+          "url": "https://web.archive.org/web/20170101042442/http://www.ferramentasdaqualidade.org/",
+          "external": true
+        },
+        {
+          "label": "Verbete “Diagrama de Dispersão” arquivado em 04/01/2017",
+          "url": "https://web.archive.org/web/20170104134120/http://www.ferramentasdaqualidade.org/diagrama-de-dispersao/",
+          "external": true
         }
       ],
       "next_case": {
@@ -7275,23 +7332,50 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "A glossary for professional reference",
           "paragraphs": [
-            "The project organized quality-management concepts and tools into a reference resource for professionals."
+            "Diego’s professional profile describes Ferramentas da Qualidade as a glossary intended to present the main tools used by quality-management professionals. The same profile places the project between December 2016 and March 2017. The local portfolio record adds that the reference material brought together quality-management concepts and tools in the context of Forlogic Software Group.",
+            "This is an editorial and informational scope. The project is not described as a system for performing analyses, processing data, or administering quality processes. The local case records no evidence of an interactive application or features beyond organized content. This account therefore treats the glossary as a reference point about tools, without assigning software capabilities or user behavior that the sources do not document."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "Content presentation and organization",
           "paragraphs": [
-            "My contribution was to structure the glossary presentation and work on page SEO so quality professionals could find specific tools by topic. The project was an editorial reference; the record does not describe an interactive application or features beyond organized content."
+            "Diego’s documented contribution was to structure the glossary presentation and work on SEO for its pages. In a reference resource, presentation helps readers recognize a topic and locate the tool they are looking for. The project record describes the intention to treat each tool as its own reference unit, with a name and explanation, instead of placing all concepts in one long text.",
+            "This description supports a discussion of editorial organization without inventing a category tree, filters, internal search, navigation system, or specific components. None of those details appears in the record. There is also no definitive list of entries published during the project period. The case can explain the purpose of the structure—topic-based reading and individual consultation—without claiming how that purpose was implemented technically on each page."
           ]
         },
         {
           "id": "section-3",
-          "title": "Scope and intended outcome",
+          "title": "SEO for glossary pages",
           "paragraphs": [
-            "A glossary treats each tool as its own reference unit, with a name and explanation, instead of burying concepts in one long page. This structure supports topic-based reading and search discovery. The available description identifies neither the platform nor usage outcomes, so this case stays focused on the editorial purpose."
+            "The project record connects SEO work with the possibility of helping professionals reach specific tools by topic. That is the documented purpose: giving glossary pages a presentation and SEO treatment oriented toward topic discovery. Diego’s public profile confirms the project period and general purpose, while the local portfolio record supplies the detail about his SEO contribution.",
+            "The sources do not identify changes to titles, descriptions, URLs, markup, internal links, content, redirects, or indexing. This account therefore does not turn the SEO work into an unverified list of technical tasks. It also does not claim that Google rankings, organic traffic, or discovery of the pages increased. The case can explain why SEO was part of the project, but it must leave outcomes in the realm of intent when no measurements or reports are available."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "A reference format, not an application",
+          "paragraphs": [
+            "A glossary offers a different reading path from a long continuous text: each concept can be consulted by its name and explanation. This fits the recorded goal of presenting tools used in quality management and making it possible to reach specific topics. The project is described at this level; no source documents interactive features, user accounts, dashboards, calculation tools, or restricted areas.",
+            "The current public portal contains individual pages about quality topics and a contact page inviting readers to send questions or suggest tools. These elements help explain the editorial format visible today, but should not automatically be projected onto Diego’s project-period version. A current capture is a reference to the present website; the historical appearance should be consulted in Internet Archive pages and captioned with their dates."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "What the public history supports",
+          "paragraphs": [
+            "The Internet Archive preserves homepage captures from November 2016, January 2017, and May 2017. The November capture predates the project period listed on the profile; the January and May captures fall, respectively, during and after that interval. A capture of a page about Scatter Diagram is also available from January 2017. These records make it possible to recommend dated historical images, but they do not prove Diego’s contribution to every visible element.",
+            "The existence of a capture from before the project period means this work should not be described as the portal’s original creation or launch without confirmation. The safe statement is that Diego worked on Ferramentas da Qualidade during the period listed and that the local record describes presentation structure and SEO. Archived pages show versions available on particular dates; they do not isolate which changes he made or establish whether the final project version matched a captured page."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Limits on authorship, technology, and results",
+          "paragraphs": [
+            "The local record does not document a platform, hosting, programming language, libraries, publishing tools, team composition, or the participation of other people. Diego’s public profile describes the glossary’s purpose and period, but does not list his tasks as specific deliverables. The project-specific scope of presentation structure and SEO comes from the portfolio case; attribution should stay within these limits until Diego confirms additional details.",
+            "There are also no figures for visits, search traffic, rankings, clicks, or portal usage, and no before-and-after comparison. The result that can be recorded is an online reference resource and SEO work described in the case, without metrics or impact claims. The current website says it is maintained by Qualiex and is institutionally connected to ForLogic; this clarifies its public presence today, not the performance or team structure during the 2016–2017 project."
           ]
         }
       ],
@@ -7301,7 +7385,24 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/ferramentas-qualidade.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Current public Ferramentas da Qualidade website",
+          "url": "https://ferramentasdaqualidade.org/",
+          "external": true
+        },
+        {
+          "label": "Homepage archived on 1 Jan 2017",
+          "url": "https://web.archive.org/web/20170101042442/http://www.ferramentasdaqualidade.org/",
+          "external": true
+        },
+        {
+          "label": "“Scatter Diagram” entry archived on 4 Jan 2017",
+          "url": "https://web.archive.org/web/20170104134120/http://www.ferramentasdaqualidade.org/diagrama-de-dispersao/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Herramientas de Calidad",
@@ -7328,23 +7429,50 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Un glosario de consulta profesional",
           "paragraphs": [
-            "El proyecto organizaba conceptos y herramientas de gestión de calidad como material de consulta para profesionales."
+            "El perfil profesional de Diego describe Ferramentas da Qualidade como un glosario que pretendía presentar las principales herramientas utilizadas por profesionales de gestión de calidad. El mismo perfil sitúa el proyecto entre diciembre de 2016 y marzo de 2017. El registro local del portafolio añade que el material de consulta reunía conceptos y herramientas de calidad, dentro del contexto del Grupo Forlogic Software.",
+            "El alcance es editorial e informativo. El proyecto no se describe como un sistema para realizar análisis, procesar datos o administrar procesos de calidad. El registro local del caso indica que no hay evidencias de una aplicación interactiva ni de funciones más allá del contenido organizado. Por ello, este relato trata el glosario como un punto de consulta sobre herramientas, sin atribuirle capacidades de software o usos que las fuentes no documentan."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Presentación y organización del contenido",
           "paragraphs": [
-            "Mi contribución fue estructurar la presentación del glosario y trabajar el SEO de sus páginas para que profesionales encontraran herramientas por tema. Era un proyecto editorial de consulta; el registro no describe una aplicación interactiva ni funciones más allá del contenido organizado."
+            "La contribución documentada de Diego fue estructurar la presentación del glosario y trabajar el SEO de sus páginas. En un material de referencia, la presentación ayuda al lector a reconocer un tema y localizar la herramienta que busca. El registro describe la intención de tratar cada herramienta como una unidad de consulta, con nombre y explicación propios, en lugar de reunir todos los conceptos en un único texto extenso.",
+            "Esta descripción permite hablar de organización editorial sin inventar un árbol de categorías, filtros, buscador interno, sistema de navegación ni componentes concretos. Ninguno de esos detalles aparece en el registro. Tampoco hay una lista definitiva de las entradas incluidas durante el periodo del proyecto. El caso puede explicar el propósito de la estructura —lectura por tema y consulta individual— sin afirmar cómo se implementó técnicamente en cada página."
           ]
         },
         {
           "id": "section-3",
-          "title": "Alcance y resultado esperado",
+          "title": "SEO de las páginas del glosario",
           "paragraphs": [
-            "El formato de glosario permite tratar cada herramienta como una unidad de consulta, con nombre y explicación propios, en vez de ocultar conceptos en una página larga. Esta organización facilita la lectura por tema y el descubrimiento en búsquedas. La descripción disponible no identifica la plataforma ni resultados de uso, por lo que el caso se limita al propósito editorial."
+            "El registro del proyecto relaciona el trabajo de SEO con la posibilidad de que profesionales llegaran a herramientas específicas por tema. Ese es el propósito documentado: dar a las páginas del glosario una presentación y un tratamiento de SEO orientados al descubrimiento de temas. El perfil público de Diego confirma el periodo y el objetivo general, mientras que el registro local del portafolio detalla su contribución de SEO.",
+            "Las fuentes no especifican cambios en títulos, descripciones, URL, marcado, enlaces internos, contenido, redirecciones o indexación. Por ello, este relato no convierte el trabajo de SEO en una lista de tareas técnicas sin comprobar. Tampoco afirma que aumentaran las posiciones en Google, el tráfico orgánico o el descubrimiento de las páginas. El caso puede explicar por qué el SEO formaba parte del proyecto, pero debe dejar los resultados en el terreno de la intención si no existen mediciones o informes."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Un formato de referencia, no una aplicación",
+          "paragraphs": [
+            "El formato de glosario propone un recorrido de lectura distinto al de un texto continuo y extenso: cada concepto puede consultarse por su nombre y explicación. Esto encaja con el objetivo registrado de presentar herramientas de gestión de calidad y facilitar la llegada a temas concretos. El proyecto se describe en este nivel; ninguna fuente documenta funciones interactivas, cuentas de usuario, paneles, herramientas de cálculo o zonas restringidas.",
+            "El portal público actual contiene páginas individuales sobre temas de calidad y una página de contacto que invita a enviar dudas o sugerir herramientas. Estos elementos ayudan a entender el formato editorial que se observa hoy, pero no deben proyectarse automáticamente sobre la versión del periodo de Diego. Una captura actual sirve como referencia del sitio presente; la apariencia histórica debe consultarse en las páginas preservadas por Internet Archive e identificarse con sus fechas."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Qué permite afirmar el historial público",
+          "paragraphs": [
+            "Internet Archive conserva capturas de la página inicial de noviembre de 2016, enero de 2017 y mayo de 2017. La de noviembre es anterior al periodo del proyecto registrado en el perfil; las de enero y mayo corresponden, respectivamente, a una fecha durante y otra después de ese intervalo. También existe una captura de enero de 2017 de una página sobre el Diagrama de Dispersión. Estos registros permiten recomendar imágenes históricas fechadas, pero no prueban la participación de Diego en cada elemento visible.",
+            "La existencia de una captura anterior al periodo del proyecto impide describir este trabajo como creación o lanzamiento original del portal sin confirmación. La formulación segura es que Diego trabajó en Ferramentas da Qualidade durante el intervalo indicado y que el registro local describe estructura de presentación y SEO. Las páginas archivadas muestran versiones disponibles en fechas concretas; no aíslan los cambios que él hizo ni demuestran que la versión final del proyecto coincidiera con una página capturada."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Límites de autoría, tecnología y resultados",
+          "paragraphs": [
+            "El registro local no documenta plataforma, alojamiento, lenguaje, bibliotecas, herramientas de publicación, composición del equipo ni participación de otras personas. El perfil público de Diego describe el propósito y el periodo del glosario, pero no enumera sus tareas como entregables específicos. El alcance concreto de estructura de presentación y SEO procede del caso del portafolio; la atribución debe mantenerse dentro de esos límites hasta que Diego confirme más información.",
+            "Tampoco hay cifras de visitas, tráfico de búsqueda, posiciones, clics o uso del portal ni una comparación de antes y después. El resultado que puede registrarse es un material de consulta en línea y trabajo de SEO descritos en el caso, sin métricas ni afirmaciones de impacto. El sitio actual indica que lo mantiene Qualiex y presenta una relación institucional con ForLogic; esto aclara su presencia pública actual, no el rendimiento ni la composición del equipo durante el proyecto de 2016–2017."
           ]
         }
       ],
@@ -7354,7 +7482,24 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/ferramentas-qualidade.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Sitio público actual de Ferramentas da Qualidade",
+          "url": "https://ferramentasdaqualidade.org/",
+          "external": true
+        },
+        {
+          "label": "Página de inicio archivada el 01/01/2017",
+          "url": "https://web.archive.org/web/20170101042442/http://www.ferramentasdaqualidade.org/",
+          "external": true
+        },
+        {
+          "label": "Entrada “Diagrama de dispersión” archivada el 04/01/2017",
+          "url": "https://web.archive.org/web/20170104134120/http://www.ferramentasdaqualidade.org/diagrama-de-dispersao/",
+          "external": true
+        }
+      ]
     }
   },
   "garen-institucional": {
@@ -7629,21 +7774,27 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "A Forlogic precisava de um fluxo para receber currículos de pessoas interessadas nas vagas e ajudar o RH a organizar as candidaturas."
+            "Entre agosto e setembro de 2016, desenvolvi o projeto Gente Forlogic para a Forlogic Software. A equipe precisava receber os currículos de pessoas interessadas nas vagas e ajudar o RH a organizar as candidaturas. A necessidade reunia duas pontas do mesmo processo: a pessoa interessada precisava enviar o currículo, e o time de Recursos Humanos precisava encontrar e organizar as candidaturas por vaga. O objetivo registrado era facilitar essas rotinas, sem atribuir ao projeto automações ou funcionalidades de seleção que não estão descritas.",
+            "O nome do projeto aparece no registro público do meu trabalho, que informa o período de agosto a setembro de 2016 e descreve a colaboração com as equipes de RH e marketing da Forlogic Software. Esse recorte ajuda a situar o case: não era uma ferramenta genérica de recrutamento, mas uma iniciativa voltada à necessidade interna de receber currículos para oportunidades da própria empresa. O registro local o classifica como plataforma de recrutamento, no contexto do Grupo Forlogic Software e da área de software.",
+            "O ponto central era conectar uma experiência externa de candidatura com uma necessidade interna de gestão. De um lado estavam as pessoas interessadas nas vagas, que precisavam ter um caminho para enviar seus currículos. Do outro estava o RH, que precisava administrar as candidaturas associadas a cada vaga. Essa conexão é o problema documentado. Não há informação sobre quantidade de vagas, volume de currículos, perfis de candidatos ou etapas específicas de seleção, então o relato não presume esses detalhes."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Desenvolvi o fluxo junto às equipes de RH e marketing: a pessoa candidata enviava o currículo, e o time interno precisava organizar as candidaturas por vaga. A solução conectava a experiência pública de inscrição à rotina de seleção. O registro não identifica framework nem sistema de gestão usado."
+            "Desenvolvi o fluxo junto às equipes de RH e marketing da Forlogic Software. O registro público descreve todo o desenvolvimento como realizado em conjunto com essas equipes. Minha contribuição, portanto, está documentada como trabalho de desenvolvimento colaborativo, voltado a facilitar o envio de currículos por quem se interessava pelas vagas e a gestão desses currículos pela equipe de RH. Não há uma divisão registrada de tarefas por pessoa ou área, então não atribuo decisões específicas de conteúdo, design ou recrutamento a cada equipe.",
+            "O fluxo precisava contemplar os dois lados que aparecem na descrição do projeto. Para quem buscava uma oportunidade, a finalidade era conseguir enviar um currículo à Forlogic. Para o RH, era ter uma forma de organizar as candidaturas por vaga. Pensar nessas necessidades em conjunto mantinha o problema completo dentro do escopo: o envio externo não se encerrava no recebimento do currículo, e a gestão interna não era descrita separadamente da candidatura que lhe dava origem. O material não informa como as telas foram divididas nem quais campos ou etapas eram usados.",
+            "O trabalho com RH e marketing também situa o desenvolvimento em um contexto de colaboração com as áreas que participavam da necessidade. O registro comprova a atuação conjunta, mas não explica se houve entrevistas, protótipos, workshops, ciclos de validação ou uma metodologia específica. Também não identifica linguagem, framework, hospedagem, banco de dados ou sistema de gestão. Por isso, descrevo a contribuição pelo que está documentado — o desenvolvimento do fluxo em colaboração com RH e marketing — e deixo as escolhas técnicas em aberto."
           ]
         },
         {
           "id": "section-3",
           "title": "Escopo e resultado esperado",
           "paragraphs": [
-            "O projeto conectava duas rotinas que costumam ficar separadas: a candidatura externa e a organização interna do RH. A participação conjunta de RH e marketing ajudou a definir a experiência e os critérios de gestão. O registro explica a finalidade, mas não especifica tecnologia, volume de candidaturas ou resultados de contratação."
+            "O escopo descrito reunia o recebimento de currículos de pessoas interessadas nas vagas e a organização das candidaturas pelo RH. O resultado esperado era tornar essas duas atividades mais simples de conduzir, mantendo a ligação entre cada candidatura e a vaga correspondente. Essa formulação preserva o propósito do projeto sem atribuir a ele recursos não registrados, como triagem automática, filtros, notificações, agendamento de entrevistas ou relatórios.",
+            "O principal resultado que posso afirmar é a realização do projeto Gente Forlogic durante o período registrado, com desenvolvimento feito junto às equipes de RH e marketing. A descrição pública identifica a finalidade da solução, e o case local registra o fluxo entre envio de currículo e organização interna das candidaturas. Não foram publicados números sobre pessoas candidatas, currículos recebidos, tempo de trabalho poupado, vagas preenchidas ou contratações. Assim, não apresento indicadores de adoção ou impacto que não estejam documentados.",
+            "A documentação disponível também não esclarece a tecnologia usada, a arquitetura, o modelo de acesso, a existência de contas ou as etapas do processo de seleção. Esses pontos permanecem como lacunas, e não são necessários para explicar a necessidade que orientou o desenvolvimento. O que fica claro é a relação entre uma ação pública — enviar um currículo para uma vaga — e a rotina interna de manter candidaturas organizadas por oportunidade. Essa relação dá forma ao case e delimita com precisão o que pode ser atribuído ao projeto."
           ]
         }
       ],
@@ -7652,6 +7803,16 @@
           "label": "Wiki Qualiex",
           "url": "/projetos/wiki-qualiex/",
           "external": false
+        },
+        {
+          "label": "Portal atual de vagas da ForLogic",
+          "url": "https://gente.forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Captura Wayback de 18/09/2016",
+          "url": "https://web.archive.org/web/20160918151332/http://gente.forlogic.net/",
+          "external": true
         }
       ],
       "next_case": {
@@ -7686,23 +7847,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Context",
           "paragraphs": [
-            "Forlogic needed a workflow to receive applications and help the HR team organize candidates."
+            "From August to September 2016, I developed the Gente Forlogic project for Forlogic Software. The team needed a way to receive résumés from people interested in open roles and help HR organize the applications. The need connected two sides of the same process: applicants needed to submit a résumé, and the Human Resources team needed to find and organize applications by vacancy. The stated goal was to make these routines easier, without attributing automation or recruiting features that the record does not describe.",
+            "The project name appears in the public record of my work, which lists the period as August to September 2016 and describes collaboration with Forlogic Software’s HR and marketing teams. That scope helps place this case: it was not a generic recruiting product, but an initiative focused on the company’s internal need to receive résumés for its own opportunities. The local project record classifies it as a recruitment platform in the Forlogic Software Group and software context.",
+            "The central challenge was to connect an external application experience with an internal management need. On one side were people interested in the open roles, who needed a way to send their résumés. On the other was HR, which needed to manage applications associated with each vacancy. That connection is the documented problem. There is no information about the number of openings, résumé volume, candidate profiles, or specific selection stages, so this account does not assume those details."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I developed the workflow with the HR and marketing teams: candidates submitted their résumés, and the internal team needed to organize applications by vacancy. The solution connected the public application experience with the recruiting process. The record does not identify a framework or management system."
+            "I developed the workflow with the Forlogic Software HR and marketing teams. The public record describes the development as a whole as being carried out together with those teams. My contribution is therefore documented as collaborative development intended to make it easier for people interested in the roles to submit résumés and for HR to manage them. No task split by person or department is recorded, so I do not assign specific content, design, or recruiting decisions to either team.",
+            "The workflow needed to address the two sides named in the project description. For someone seeking an opportunity, the purpose was to submit a résumé to Forlogic. For HR, it was to have a way to organize applications by vacancy. Considering those needs together kept the full problem within scope: the external submission did not end at receiving a résumé, and internal management was not described separately from the application that created it. The available material does not explain how screens were divided or which fields and steps were used.",
+            "The work with HR and marketing also places development in a collaborative context with the departments involved in the need. The record confirms that joint work, but does not explain whether it included interviews, prototypes, workshops, validation cycles, or a particular methodology. It also does not identify a programming language, framework, hosting provider, database, or management system. I therefore describe my contribution through what is documented — developing the workflow with HR and marketing — and leave technical choices unspecified."
           ]
         },
         {
           "id": "section-3",
           "title": "Scope and intended outcome",
           "paragraphs": [
-            "The project connected two routines that are often separate: applying from outside the company and managing submissions within HR. Collaboration with HR and marketing shaped the experience and its management needs. The record explains the purpose but does not specify technology, application volume, or hiring outcomes."
+            "The documented scope brought together résumé submission by people interested in open roles and application organization by HR. The intended outcome was to make these two activities easier to handle while keeping each application connected to its corresponding vacancy. This description preserves the project’s purpose without attributing unrecorded features such as automated screening, filters, notifications, interview scheduling, or reports.",
+            "The main result I can state is that the Gente Forlogic project was carried out during the recorded period, with development performed alongside the HR and marketing teams. The public description identifies the solution’s purpose, and the local case records the flow from résumé submission to internal application management. No figures were published for applicants, résumés received, time saved, vacancies filled, or hires. I therefore do not present adoption or impact metrics that are not documented.",
+            "The available project material also does not clarify the technology, architecture, access model, whether accounts were involved, or the steps in the selection process. These points remain open, and they are not needed to explain the need that shaped the work. What is clear is the relationship between a public action — submitting a résumé for a vacancy — and the internal routine of keeping applications organized by opportunity. That relationship frames the case and precisely defines what can be attributed to the project."
           ]
         }
       ],
@@ -7712,7 +7879,19 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/gente-forlogic.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Current ForLogic careers portal",
+          "url": "https://gente.forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Wayback capture from 18 Sep 2016",
+          "url": "https://web.archive.org/web/20160918151332/http://gente.forlogic.net/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Gente Forlogic",
@@ -7739,23 +7918,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto",
           "paragraphs": [
-            "Forlogic necesitaba un flujo para recibir postulaciones y ayudar al equipo de Recursos Humanos a organizar candidaturas."
+            "Entre agosto y septiembre de 2016 desarrollé el proyecto Gente Forlogic para Forlogic Software. El equipo necesitaba recibir los currículums de las personas interesadas en las vacantes y ayudar a Recursos Humanos a organizar las candidaturas. La necesidad unía dos partes del mismo proceso: quienes se interesaban por una oportunidad debían poder enviar su currículum, y el equipo de RR. HH. necesitaba encontrar y organizar las candidaturas por vacante. El objetivo registrado era facilitar esas tareas, sin atribuir al proyecto automatizaciones ni funciones de selección que no están descritas.",
+            "El nombre del proyecto aparece en el registro público de mi trabajo, que indica el periodo de agosto a septiembre de 2016 y describe la colaboración con los equipos de RR. HH. y marketing de Forlogic Software. Este alcance ayuda a situar el caso: no era una herramienta genérica de contratación, sino una iniciativa centrada en la necesidad interna de recibir currículums para las oportunidades de la propia empresa. El registro local lo clasifica como plataforma de contratación, en el contexto del Grupo Forlogic Software y del sector del software.",
+            "El reto central consistía en conectar una experiencia externa de candidatura con una necesidad interna de gestión. Por un lado estaban las personas interesadas en las vacantes, que necesitaban una vía para enviar sus currículums. Por otro, el equipo de RR. HH. debía gestionar las candidaturas asociadas a cada vacante. Esa conexión es el problema documentado. No hay información sobre el número de vacantes, el volumen de currículums, los perfiles de las personas candidatas ni las etapas concretas de selección, así que este relato no presupone esos detalles."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Desarrollé el flujo junto con los equipos de RR. HH. y marketing: las personas enviaban su currículum y el equipo interno necesitaba organizar las candidaturas por vacante. La solución conectaba la inscripción pública con el proceso de selección. El registro no identifica framework ni sistema de gestión."
+            "Desarrollé el flujo junto con los equipos de RR. HH. y marketing de Forlogic Software. El registro público describe todo el desarrollo como un trabajo realizado en colaboración con esos equipos. Por tanto, mi contribución queda documentada como desarrollo colaborativo orientado a facilitar el envío de currículums por parte de las personas interesadas en las vacantes y la gestión de esos currículums por parte de RR. HH. No consta un reparto de tareas por persona o departamento, así que no atribuyo decisiones concretas de contenido, diseño o selección a ninguno de los equipos.",
+            "El flujo debía atender a las dos partes que aparecen en la descripción del proyecto. Para quien buscaba una oportunidad, la finalidad era enviar un currículum a Forlogic. Para Recursos Humanos, era disponer de una forma de organizar las candidaturas por vacante. Considerar ambas necesidades a la vez mantenía el problema completo dentro del alcance: el envío externo no terminaba al recibir el currículum, y la gestión interna no se describía por separado de la candidatura que la originaba. El material disponible no explica cómo se dividían las pantallas ni qué campos o pasos se utilizaban.",
+            "El trabajo con RR. HH. y marketing también sitúa el desarrollo en un contexto de colaboración con las áreas implicadas en la necesidad. El registro confirma ese trabajo conjunto, pero no aclara si hubo entrevistas, prototipos, talleres, ciclos de validación o una metodología concreta. Tampoco identifica lenguaje de programación, framework, alojamiento, base de datos ni sistema de gestión. Por eso describo mi contribución a partir de lo documentado —el desarrollo del flujo junto a RR. HH. y marketing— y dejo sin especificar las decisiones técnicas."
           ]
         },
         {
           "id": "section-3",
           "title": "Alcance y resultado esperado",
           "paragraphs": [
-            "El proyecto conectaba dos rutinas que suelen estar separadas: la candidatura externa y la gestión interna de Recursos Humanos. El trabajo conjunto con RH y marketing ayudó a definir la experiencia y las necesidades de administración. El registro explica el propósito, pero no especifica tecnología, volumen de candidaturas ni resultados de contratación."
+            "El alcance descrito reunía el envío de currículums por parte de personas interesadas en las vacantes y la organización de las candidaturas por parte de RR. HH. El resultado esperado era facilitar ambas tareas y mantener cada candidatura vinculada a su vacante correspondiente. Esta descripción conserva el propósito del proyecto sin atribuirle funciones no registradas, como selección automática, filtros, notificaciones, programación de entrevistas o informes.",
+            "El principal resultado que puedo afirmar es la realización del proyecto Gente Forlogic durante el periodo registrado, con el desarrollo llevado a cabo junto a los equipos de RR. HH. y marketing. La descripción pública identifica la finalidad de la solución, y el caso local registra el flujo entre el envío del currículum y la gestión interna de las candidaturas. No se publicaron cifras de personas candidatas, currículums recibidos, tiempo ahorrado, vacantes cubiertas ni contrataciones. Por eso no presento métricas de adopción o impacto que no estén documentadas.",
+            "El material disponible tampoco aclara la tecnología, la arquitectura, el modelo de acceso, si había cuentas o cuáles eran las etapas del proceso de selección. Estos puntos siguen siendo incógnitas y no hacen falta para explicar la necesidad que guio el trabajo. Lo que sí está claro es la relación entre una acción pública —enviar un currículum para una vacante— y la rutina interna de mantener las candidaturas organizadas por oportunidad. Esa relación enmarca el caso y delimita con precisión qué puede atribuirse al proyecto."
           ]
         }
       ],
@@ -7765,7 +7950,19 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/gente-forlogic.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Portal actual de empleo de ForLogic",
+          "url": "https://gente.forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Captura de Wayback del 18/09/2016",
+          "url": "https://web.archive.org/web/20160918151332/http://gente.forlogic.net/",
+          "external": true
+        }
+      ]
     }
   },
   "grupo-forlogic": {
@@ -7796,23 +7993,58 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Um portal institucional em transição",
           "paragraphs": [
-            "O portal precisava de uma apresentação mais atual e de uma estrutura mais leve para ser encontrada em buscas."
+            "O registro profissional lista o projeto entre março e abril de 2017 e descreve a reformulação do site do Grupo Forlogic. O portal precisava apresentar a empresa de forma mais atual e ter uma estrutura mais leve para ser encontrada em buscas. O contexto é um site institucional de uma empresa de software, não um produto ou uma aplicação de gestão. Essa distinção mantém o case no seu escopo: comunicar a empresa por meio do portal público. O material não inclui o briefing completo nem inventário da versão anterior, então não detalho problemas de navegação, conteúdo ou marca além das necessidades descritas."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Da solução em .NET ao WordPress",
           "paragraphs": [
-            "Migrei e reformulei o portal de .NET para WordPress, reorganizando conteúdo, layout e estrutura de SEO. O registro profissional aponta uma indexação melhor no Google e carregamento mais leve após a mudança. Como não há medidas comparativas publicadas, descrevo esses resultados qualitativamente."
+            "A mudança central documentada foi a migração da solução existente em .NET para WordPress. O perfil profissional do Diego informa que a versão anterior havia sido desenvolvida em .NET e que o redesign usou a plataforma WordPress; o registro local descreve a contribuição como migração e reformulação do portal. Essa passagem também alterou a base de publicação, e o registro de evidências afirma que ela facilitou atualizações de conteúdo pela equipe. Não há descrição de importadores, tema, plugins, modelos de página ou código sob medida. Sem esses dados, o relato preserva a decisão de plataforma e evita inventar como ela foi implementada."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Conteúdo e estrutura do portal",
           "paragraphs": [
-            "A descrição profissional aponta melhora de carregamento e indexação, mas não inclui medidas de velocidade, posições ou período de comparação. Como a migração veio acompanhada de redesign e ajustes de SEO, não atribuo toda a mudança a uma tecnologia isolada."
+            "O case registra a reorganização do conteúdo, do layout e da estrutura de SEO como partes do trabalho. Isso descreve um redesenho mais amplo do que apenas instalar outro CMS: a apresentação e a forma de publicar também foram revistas. As fontes, porém, não enumeram páginas, menus, categorias de conteúdo ou componentes específicos. Não posso afirmar que uma seção de produtos, uma área de carreiras, formulários, integrações ou páginas de campanha tenham feito parte do portal. A descrição fica no nível confirmado e deixa em aberto quais mudanças concretas podem ser acrescentadas depois que o inventário ou as imagens originais forem recuperados."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Uma publicação mais simples de manter",
+          "paragraphs": [
+            "O registro técnico associa o WordPress a uma base de publicação que tornava mais simples para a equipe atualizar o conteúdo. Esse ponto é diferente de alegar autonomia total ou descrever uma rotina editorial específica. O material não informa quem publicava, quantas pessoas editavam, quais permissões eram usadas, nem se houve treinamento ou documentação. Também não quantifica o tempo gasto em atualizações antes e depois. Ainda assim, a capacidade de manter informações de um portal institucional é relevante para o escopo: o trabalho combinou uma nova base de publicação com a reorganização do site, sem que isso autorize atribuir resultados operacionais que não foram medidos."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO e descoberta em buscas",
+          "paragraphs": [
+            "A estrutura de SEO aparece tanto no case local quanto no relato profissional. A intenção documentada era tornar o portal mais fácil de encontrar, e o perfil de Diego descreve uma indexação melhor no Google depois da mudança. Esse é um resultado qualitativo relatado no portfólio, não uma medição externa com série histórica. O registro não identifica palavras-chave, títulos, metadados, redirecionamentos, links internos, dados estruturados ou ajustes técnicos. Também não apresenta posições, impressões, tráfego orgânico ou datas de comparação. Por isso, o texto pode relatar o trabalho em SEO e o resultado descrito, sem prometer aumento de visibilidade em termos numéricos."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Carregamento e resultado qualitativo",
+          "paragraphs": [
+            "O perfil também relata que o novo site carregava de forma mais leve após a mudança. O case conserva essa formulação qualitativa, mas não há testes de velocidade, ambiente de medição, dispositivos, páginas avaliadas ou números que permitam comparar a versão antiga com a nova. A migração de plataforma aconteceu junto do redesenho e dos ajustes de SEO; portanto, não atribuo a percepção de carregamento a um único componente ou à troca de CMS isoladamente. O resultado verificável no registro é a reformulação do portal em WordPress e o relato de melhora em indexação e carregamento, sempre com a ressalva de que não existem métricas publicadas."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "O que as versões arquivadas preservam",
+          "paragraphs": [
+            "O Internet Archive conserva uma página inicial de dezembro de 2016, anterior ao projeto, e outra de 12 de maio de 2017, aproximadamente um mês depois do período listado no perfil. O HTML bruto da captura de maio foi recuperado e traz o título Página Inicial - Grupo Forlogic e marcadores associados a WordPress. Isso ajuda a confirmar que uma versão pública posterior existia, mas não substitui uma captura de lançamento. Durante esta consulta, o replay visual do Internet Archive apresentou sua própria tela de indisponibilidade, então não há um print histórico confiável salvo nesta proposta. O site oficial atual, em forlogic.net, também não deve ser apresentado como a versão de 2017."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Escopo confirmado e perguntas em aberto",
+          "paragraphs": [
+            "A entrega que posso afirmar é a reformulação do portal institucional, com mudança de .NET para WordPress e reorganização de conteúdo, layout e SEO. O perfil lista o trabalho entre março e abril de 2017 e relata qualitativamente indexação melhor no Google e carregamento mais leve; o registro local acrescenta que atualizar conteúdo ficou mais fácil para a equipe. Não existem dados públicos de velocidade, posições de busca, visitas, contatos, conversões ou receita. Para transformar esse case em um relato mais específico sem extrapolar, faltam a lista de páginas, exemplos das decisões de estrutura, detalhes da migração e evidências que expliquem como as melhorias foram observadas."
           ]
         }
       ],
@@ -7821,6 +8053,21 @@
           "label": "Ferramentas da Qualidade",
           "url": "/projetos/ferramentas-qualidade/",
           "external": false
+        },
+        {
+          "label": "Site oficial atual da ForLogic",
+          "url": "https://forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Página inicial arquivada em 02/12/2016 (anterior ao projeto)",
+          "url": "https://web.archive.org/web/20161202223941/http://www.forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Página inicial arquivada em 12/05/2017 (posterior ao projeto)",
+          "url": "https://web.archive.org/web/20170512203117/http://www.forlogic.net/",
+          "external": true
         }
       ],
       "next_case": {
@@ -7855,23 +8102,58 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "An institutional portal in transition",
           "paragraphs": [
-            "The portal needed a more current presentation and a lighter structure that could be found more easily through search."
+            "The professional project listing dates this work from March to April 2017 and describes a redesign of the Forlogic Group website. The portal needed a more current presentation and a lighter structure that would be easier to find through search. The context is an institutional website for a software company, not a product or a management application. That distinction keeps the case within scope: communicating the company through its public portal. The available material does not include the full brief or an inventory of the previous version, so I do not add navigation, content, or branding problems beyond the needs that were recorded."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "From .NET to WordPress",
           "paragraphs": [
-            "I migrated and rebuilt the portal from .NET to WordPress, reorganizing content, layout, and SEO structure. The professional record reports better Google indexing and lighter loading after the change. Since no comparative measurements were published, I describe these outcomes qualitatively."
+            "The central documented change was moving the existing .NET solution to WordPress. Diego's professional profile says the previous website had been developed in .NET and that the redesign used WordPress; the local case describes the contribution as migrating and rebuilding the portal. This also changed the publishing base, and the evidence record says it made content updates easier for the team. The sources do not describe an importer, theme, plugins, page templates, or custom code. Without those details, this account records the platform decision without inventing how it was implemented."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "Portal content and structure",
           "paragraphs": [
-            "The professional description reports better loading and indexing but includes no speed measurements, rankings, or comparison period. Since the migration also included a redesign and SEO work, I do not attribute the change to a single technology."
+            "The case records content, layout, and SEO structure as areas that were reorganized. That describes a broader redesign than installing a different CMS: the presentation and publishing approach were also revisited. The sources do not list pages, menus, content categories, or specific components. I cannot claim that product sections, a careers area, forms, integrations, or campaign pages were part of this portal. The description stays at the confirmed level and leaves room to add concrete changes if the original page inventory or project screenshots are recovered."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "A publishing base that was easier to maintain",
+          "paragraphs": [
+            "The technical record connects WordPress to a publishing base that made content updates easier for the team. That is distinct from claiming complete editorial autonomy or describing a specific publishing routine. The material does not say who published, how many people edited pages, what permissions they used, or whether training or documentation was provided. It also does not measure update time before and after. Still, maintaining information on an institutional portal is relevant to the scope: the work combined a new publishing base with a restructured website, without implying operational outcomes that were never measured."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO and search discovery",
+          "paragraphs": [
+            "SEO structure appears in both the local case and the professional project description. The documented goal was to make the portal easier to find, and Diego's profile reports better Google indexing after the change. This is a qualitative outcome reported in a portfolio entry, not an independent measurement with a time series. The record does not identify search terms, titles, metadata, redirects, internal links, structured data, or technical adjustments. It also provides no rankings, impressions, organic visits, or comparison dates. The case can describe SEO work and the reported result without promising a numerical increase in visibility."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Loading and qualitative outcome",
+          "paragraphs": [
+            "The profile also reports that the new website loaded more lightly after the change. The case preserves that qualitative description, but there are no speed tests, measurement conditions, devices, evaluated pages, or figures comparing the previous and new versions. The platform migration happened alongside the redesign and SEO adjustments, so I do not attribute the loading observation to one component or to the CMS switch alone. The verifiable result in the record is the WordPress portal redesign and the reported improvement in indexing and loading, with the clear limitation that no public measurements are available."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "What the archived versions preserve",
+          "paragraphs": [
+            "The Internet Archive preserves a December 2016 homepage from before the project and another from May 12, 2017, about one month after the period listed in the profile. The raw HTML for the May capture was retrieved and includes the title Página Inicial - Grupo Forlogic and WordPress-related markers. This helps confirm that a later public version existed, but it is not a launch-day record. During this research, the Internet Archive's visual replay showed its own temporary-offline page, so this proposal does not contain a reliable historical site screenshot. The current official site at forlogic.net should not be presented as the 2017 version either."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Confirmed scope and open questions",
+          "paragraphs": [
+            "The delivery I can confirm is a redesign of the institutional portal, moving from .NET to WordPress and reorganizing content, layout, and SEO. The profile dates the work from March to April 2017 and qualitatively reports better Google indexing and lighter loading; the local record adds that updating content became easier for the team. There are no public figures for speed, search rankings, visits, contacts, conversions, or revenue. To make this case more specific without overreaching, we still need the page list, examples of structural decisions, migration details, and evidence explaining how the reported improvements were observed."
           ]
         }
       ],
@@ -7881,7 +8163,24 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/grupo-forlogic.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Current official ForLogic website",
+          "url": "https://forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Homepage archived on 2 Dec 2016 (before the project)",
+          "url": "https://web.archive.org/web/20161202223941/http://www.forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Homepage archived on 12 May 2017 (after the project)",
+          "url": "https://web.archive.org/web/20170512203117/http://www.forlogic.net/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Portal del Grupo Forlogic",
@@ -7908,23 +8207,58 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Un portal institucional en transición",
           "paragraphs": [
-            "El portal necesitaba una presentación más actual y una estructura más ligera para facilitar su visibilidad en búsquedas."
+            "El registro profesional sitúa este proyecto entre marzo y abril de 2017 y describe el rediseño del sitio del Grupo Forlogic. El portal necesitaba una presentación más actual y una estructura más ligera para facilitar que las personas lo encontraran en búsquedas. El contexto es un sitio institucional de una empresa de software, no un producto ni una aplicación de gestión. Esa distinción mantiene el case dentro de su alcance: comunicar la empresa a través de su portal público. El material disponible no incluye el briefing completo ni un inventario de la versión anterior, por lo que no añado problemas de navegación, contenido o marca más allá de las necesidades registradas."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "De .NET a WordPress",
           "paragraphs": [
-            "Migré y reformulé el portal de .NET a WordPress, reorganizando contenido, diseño y estructura SEO. El registro profesional señala una mejor indexación en Google y una carga más ligera tras el cambio. Como no se publicaron medidas comparativas, describo estos resultados de forma cualitativa."
+            "El cambio central documentado fue pasar de la solución existente en .NET a WordPress. El perfil profesional de Diego indica que el sitio anterior se había desarrollado en .NET y que el rediseño utilizó WordPress; el case local describe la contribución como migración y reconstrucción del portal. Esto también cambió la base de publicación, y el registro de evidencias afirma que facilitó las actualizaciones de contenido para el equipo. Las fuentes no detallan importadores, tema, plugins, plantillas de páginas ni código personalizado. Sin esos datos, el relato conserva la decisión de plataforma y no inventa cómo se implementó."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Contenido y estructura del portal",
           "paragraphs": [
-            "La descripción profesional señala una mejora en carga e indexación, pero no incluye medidas de velocidad, posiciones ni período de comparación. Como la migración también incluyó rediseño y trabajo SEO, no atribuyo todo el cambio a una tecnología aislada."
+            "El case registra la reorganización del contenido, el diseño y la estructura SEO como partes del trabajo. Esto describe un rediseño más amplio que instalar otro CMS: también se revisaron la presentación y la forma de publicar. Las fuentes no enumeran páginas, menús, categorías de contenido ni componentes específicos. No puedo afirmar que hubiera secciones de productos, un área de empleo, formularios, integraciones o páginas de campaña. La descripción se mantiene en el nivel confirmado y deja abierta la posibilidad de añadir cambios concretos si se recuperan el inventario original de páginas o las imágenes del proyecto."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Una base de publicación más fácil de mantener",
+          "paragraphs": [
+            "El registro técnico relaciona WordPress con una base de publicación que facilitaba las actualizaciones de contenido al equipo. Esto es distinto de afirmar que existía autonomía editorial total o describir una rutina específica de publicación. El material no indica quién publicaba, cuántas personas editaban las páginas, qué permisos utilizaban ni si hubo formación o documentación. Tampoco mide el tiempo de actualización antes y después. Aun así, mantener información en un portal institucional es relevante para el alcance: el trabajo combinó una nueva base de publicación con la reorganización del sitio, sin insinuar resultados operativos que nunca se midieron."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO y descubrimiento en búsquedas",
+          "paragraphs": [
+            "La estructura SEO aparece tanto en el case local como en la descripción profesional del proyecto. El objetivo documentado era facilitar que se encontrara el portal, y el perfil de Diego señala una mejor indexación en Google después del cambio. Este es un resultado cualitativo informado en un portfolio, no una medición independiente con una serie temporal. El registro no identifica términos de búsqueda, títulos, metadatos, redirecciones, enlaces internos, datos estructurados ni ajustes técnicos. Tampoco presenta posiciones, impresiones, visitas orgánicas o fechas de comparación. El case puede describir el trabajo SEO y el resultado mencionado sin prometer un aumento numérico de visibilidad."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Carga y resultado cualitativo",
+          "paragraphs": [
+            "El perfil también indica que el nuevo sitio cargaba de forma más ligera después del cambio. El case conserva esa descripción cualitativa, pero no hay pruebas de velocidad, condiciones de medición, dispositivos, páginas evaluadas ni cifras para comparar las versiones anterior y nueva. La migración de plataforma se realizó junto con el rediseño y los ajustes SEO, así que no atribuyo la percepción de carga a un componente concreto ni solo al cambio de CMS. El resultado verificable en el registro es el rediseño del portal en WordPress y la mejora comunicada en indexación y carga, con la limitación clara de que no existen mediciones públicas."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Qué conservan las versiones archivadas",
+          "paragraphs": [
+            "Internet Archive conserva una página inicial de diciembre de 2016, anterior al proyecto, y otra del 12 de mayo de 2017, aproximadamente un mes después del periodo indicado en el perfil. Se recuperó el HTML original de la captura de mayo, que incluye el título Página Inicial - Grupo Forlogic y marcadores relacionados con WordPress. Esto ayuda a confirmar que existía una versión pública posterior, pero no es un registro del día de lanzamiento. Durante esta investigación, la reproducción visual de Internet Archive mostró su propia página temporalmente fuera de servicio, así que esta propuesta no incluye una captura histórica fiable del sitio. El sitio oficial actual en forlogic.net tampoco debe presentarse como la versión de 2017."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Alcance confirmado y preguntas abiertas",
+          "paragraphs": [
+            "La entrega que puedo confirmar es el rediseño del portal institucional, con el paso de .NET a WordPress y la reorganización de contenido, diseño y SEO. El perfil sitúa el trabajo entre marzo y abril de 2017 e informa cualitativamente de una mejor indexación en Google y una carga más ligera; el registro local añade que el equipo podía actualizar el contenido con más facilidad. No hay cifras públicas de velocidad, posiciones en búsquedas, visitas, contactos, conversiones ni ingresos. Para concretar este case sin exceder la evidencia, faltan la lista de páginas, ejemplos de decisiones estructurales, detalles de la migración y pruebas que expliquen cómo se observaron las mejoras mencionadas."
           ]
         }
       ],
@@ -7934,7 +8268,24 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/grupo-forlogic.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Sitio oficial actual de ForLogic",
+          "url": "https://forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Página de inicio archivada el 02/12/2016 (anterior al proyecto)",
+          "url": "https://web.archive.org/web/20161202223941/http://www.forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Página de inicio archivada el 12/05/2017 (posterior al proyecto)",
+          "url": "https://web.archive.org/web/20170512203117/http://www.forlogic.net/",
+          "external": true
+        }
+      ]
     }
   },
   "imobiliaria-domingues": {
@@ -9867,6 +10218,11 @@
           "label": "Recriar Pedagógico",
           "url": "/projetos/recriar-pedagogico/",
           "external": false
+        },
+        {
+          "label": "Site atual da New Plastic (linha atual de utilidades para cozinha)",
+          "url": "http://newplasticbrasil.com/",
+          "external": true
         }
       ],
       "next_case": {
@@ -9955,7 +10311,14 @@
         "pt-BR": "Captura original não localizada",
         "en-US": "Original capture not located",
         "es-ES": "Captura original no localizada"
-      }
+      },
+      "resources": [
+        {
+          "label": "Current New Plastic website (current kitchenware range)",
+          "url": "http://newplasticbrasil.com/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "New Plastic",
@@ -10036,7 +10399,14 @@
         "pt-BR": "Captura original não localizada",
         "en-US": "Original capture not located",
         "es-ES": "Captura original no localizada"
-      }
+      },
+      "resources": [
+        {
+          "label": "Sitio actual de New Plastic (línea actual de utensilios de cocina)",
+          "url": "http://newplasticbrasil.com/",
+          "external": true
+        }
+      ]
     }
   },
   "novaxd": {
@@ -10643,6 +11013,11 @@
           "label": "Produto arquivado · ago. 2022",
           "url": "https://web.archive.org/web/20220813192841/https://www.placas.autos/placas/placa-de-colecionador-de-carros",
           "external": true
+        },
+        {
+          "label": "Produto arquivado · abr. 2021",
+          "url": "https://web.archive.org/web/20210413080940/https://www.placas.autos/placas/conjunto-com-2-placas-automoveis-1-par",
+          "external": true
         }
       ],
       "next_case": {
@@ -10872,23 +11247,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e objetivo",
           "paragraphs": [
-            "O Qualicast estava começando e precisava de uma presença online e de configurações para distribuir episódios e suportar seus downloads."
+            "O Qualicast é um podcast sobre qualidade, excelência e gestão criado pela ForLogic Software. No registro do projeto, ele aparece no contexto do Grupo Forlogic e estava começando quando Diego participou do trabalho. A descrição pública de Diego situa sua atuação entre dezembro de 2016 e março de 2017. O próprio relato diz que ele trabalhou no projeto logo no início e ficou responsável pelas configurações de servidor necessárias ao lançamento do podcast. Assim, o case trata de uma iniciativa da empresa e da infraestrutura digital preparada para colocá-la em circulação, não de um podcast criado individualmente por Diego.",
+            "A necessidade documentada combinava um site orientado a podcast com configurações para distribuir episódios e suportar seus downloads. Isso dá ao case um recorte específico: além de apresentar o programa, a página precisava participar da publicação e do acesso aos arquivos dos episódios. O material local descreve a configuração de servidor web para comportar downloads, sem informar detalhes da arquitetura ou do volume de arquivos. A narrativa deve preservar essa fronteira entre a função relatada e uma implementação técnica que as fontes não detalham.",
+            "O projeto também deve ser lido dentro da janela histórica registrada. A tarefa aconteceu entre 2016 e 2017, quando o Qualicast estava em sua fase inicial. O site atual continua apresentando o podcast como uma iniciativa liderada pela ForLogic desde 2016, mas também informa uma fase e identidade renovadas. Essa página contemporânea ajuda a confirmar a continuidade do programa e sua relação com a empresa; ela não comprova como eram a marca, o layout ou os recursos da primeira versão. A distinção evita misturar o projeto histórico com a presença digital atual."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "A implantação juntou site WordPress, SEO, distribuição por iTunes Podcasts e Blubrry e configuração do servidor para os arquivos dos episódios. O foco técnico era tornar a publicação acessível e manter os downloads funcionando, não apenas criar uma página sobre o programa. O registro não informa números de reprodução."
+            "A contribuição registrada por Diego inclui a criação de um site voltado a podcasts usando WordPress. A documentação complementar confirma WordPress como parte da estrutura de publicação. Não há informação suficiente para nomear tema, plugins, componentes, personalizações de código, integrações adicionais ou a organização exata das páginas. O texto, portanto, descreve a plataforma que está registrada e a função geral do site, sem completar a história com uma stack ou decisões técnicas presumidas.",
+            "Para a distribuição, Diego registra configurações com iTunes Podcasts e Blubrry Podcasting. No conjunto, essas atividades aparecem ao lado da configuração do servidor web para permitir os downloads dos episódios. É razoável descrevê-las como partes da estrutura necessária ao lançamento e à distribuição do programa porque essa relação está explícita no case. Não há, porém, detalhes sobre URLs de feed, formato de áudio, armazenamento, mecanismos de entrega, automações ou procedimentos de publicação. Esses elementos não devem ser apresentados como tarefas do projeto sem confirmação.",
+            "Também foram feitos ajustes de SEO com o objetivo declarado de melhorar o posicionamento no Google. O registro não identifica palavras-chave, marcações, conteúdo otimizado, ferramentas, auditorias ou alterações técnicas específicas. Não há relatório que demonstre posições alcançadas ou crescimento orgânico. Por isso, a descrição pode dizer que houve trabalho de SEO voltado a buscadores, mantendo o objetivo como intenção documentada. Ela não deve afirmar que o podcast passou a ter maior audiência, que os episódios ganharam alcance ou que uma ação específica produziu determinado resultado."
           ]
         },
         {
           "id": "section-3",
-          "title": "Escopo e resultado esperado",
+          "title": "Escopo documentado e lacunas",
           "paragraphs": [
-            "O perfil documenta as configurações necessárias ao lançamento do podcast e à distribuição dos episódios. Não informa número de episódios, audiência ou volume de downloads, portanto não atribuo alcance ao site ou a um diretório específico."
+            "Com as evidências disponíveis, o escopo pode ser apresentado como uma combinação de site WordPress, configurações com iTunes Podcasts e Blubrry, ajustes de SEO e configuração do servidor web para os downloads dos episódios. O perfil descreve essa preparação como necessária para o lançamento do podcast e indica que Diego trabalhou no projeto desde o começo. A entrega se insere numa iniciativa liderada pela ForLogic; a formulação preserva esse contexto coletivo e delimita a atuação individual às atividades que aparecem no registro.",
+            "Não estão documentados o número de episódios publicados no período, a quantidade de downloads, as reproduções, o tamanho da audiência, as posições de busca, o tráfego do site ou qualquer impacto comercial. Também faltam a lista de responsabilidades de outros participantes, a hospedagem utilizada, a configuração específica de servidor, a plataforma de armazenamento dos arquivos e os indicadores de disponibilidade. O case não deve transformar o propósito de suportar downloads em prova de disponibilidade contínua nem atribuir crescimento a SEO ou a um diretório de podcast. Essas perguntas só podem ser respondidas com registros adicionais ou confirmação dos envolvidos.",
+            "Há evidência visual histórica mais próxima do lançamento que em muitos cases: o Internet Archive preserva páginas do domínio qualicast.com.br em dezembro de 2016 e março de 2017. A captura de dezembro mostra o episódio #001 e a de março lista os episódios #001, #002 e #003. Elas podem servir como referências do site naquela época, desde que a legenda informe a data e diga “captura arquivada no Internet Archive”, sem sugerir que sejam telas atuais. A página oficial atual é https://qualicast.com.br/; ela pode ser capturada como referência da versão atual, mas não como registro visual da entrega de 2016–2017."
           ]
         }
       ],
@@ -10897,6 +11278,21 @@
           "label": "Software de Calibração",
           "url": "/projetos/software-calibracao/",
           "external": false
+        },
+        {
+          "label": "Site atual do Qualicast",
+          "url": "https://qualicast.com.br/",
+          "external": true
+        },
+        {
+          "label": "Captura arquivada em 30/12/2016",
+          "url": "https://web.archive.org/web/20161230205737/http://www.qualicast.com.br/",
+          "external": true
+        },
+        {
+          "label": "Captura arquivada em 28/03/2017",
+          "url": "https://web.archive.org/web/20170328133403/http://www.qualicast.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -10931,23 +11327,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Project context and goal",
           "paragraphs": [
-            "Qualicast was starting out and needed a website and a setup for distributing episodes and supporting downloads."
+            "Qualicast is a podcast about quality, excellence, and management created by ForLogic Software. The project record places it in the Forlogic Group context and says the podcast was just starting when Diego joined the work. Diego’s public project entry dates his involvement from December 2016 to March 2017. He says he worked on the project from its early stage and was responsible for the server configurations needed to launch the podcast. This case therefore concerns a company initiative and the digital setup prepared to put it into circulation, rather than a podcast created by Diego alone.",
+            "The documented need combined a podcast-oriented website with setup for distributing episodes and supporting downloads. That gives the case a specific scope: besides introducing the program, the site needed to take part in publishing and providing access to episode files. The local record describes web-server configuration to accommodate downloads, without giving details about the architecture or file volume. The account should preserve this boundary between the reported function and a technical implementation that the sources do not explain.",
+            "The project should also be read within its documented time period. The work took place between 2016 and 2017, when Qualicast was in its early stage. The current site still presents the podcast as an initiative led by ForLogic since 2016, while also describing a renewed identity and a new phase. That contemporary page helps confirm the program’s continuity and company context; it does not prove what the first version’s brand, layout, or features looked like. Keeping the two periods distinct avoids treating today’s digital presence as the historical project."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "Implementation combined a WordPress site, SEO, distribution through iTunes Podcasts and Blubrry, and server setup for episode files. The technical focus was to make publication accessible and keep downloads working, not merely create a page about the show. The record provides no playback figures."
+            "Diego’s project entry lists the creation of a podcast website using WordPress. The supplementary project record also confirms WordPress as part of the publishing setup. There is not enough information to name a theme, plugins, components, custom code, additional integrations, or the exact page structure. This account therefore describes the recorded platform and the site’s general role without filling in a presumed technology stack or technical decisions.",
+            "For distribution, Diego lists configurations with iTunes Podcasts and Blubrry Podcasting. These activities appear alongside web-server setup to support episode downloads. It is reasonable to describe them as parts of the setup required to launch and distribute the program because that relationship is explicit in the project record. The sources do not, however, give details about feed URLs, audio formats, storage, delivery mechanisms, automation, or publishing procedures. Those elements should not be presented as project tasks without confirmation.",
+            "SEO adjustments were also made with the stated aim of improving Google ranking. The record does not identify keywords, markup, optimized content, tools, audits, or particular technical changes. No report documents search positions or organic growth. The case can say that SEO work was undertaken for search visibility, keeping its purpose as a documented intention. It should not claim that the podcast gained a larger audience, that episodes reached more listeners, or that a specific action produced a particular result."
           ]
         },
         {
           "id": "section-3",
-          "title": "Scope and intended outcome",
+          "title": "Documented scope and gaps",
           "paragraphs": [
-            "The profile documents the setup required to launch and distribute the podcast episodes. It gives no episode count, audience, or download volume, so I do not attribute reach to the site or a specific directory."
+            "Based on the available evidence, the scope can be presented as a combination of a WordPress website, configurations with iTunes Podcasts and Blubrry, SEO adjustments, and web-server setup for episode downloads. Diego’s profile describes this preparation as necessary to launch the podcast and says he worked on the project from its beginning. The delivery belongs to an initiative led by ForLogic; this wording preserves the collective context and limits Diego’s individual contribution to the activities listed in the record.",
+            "The record does not provide the number of episodes published during the period, downloads, plays, audience size, search rankings, website traffic, or commercial impact. It also does not list the responsibilities of other participants, the hosting provider, specific server settings, the file-storage platform, or availability indicators. The case should not turn the goal of supporting downloads into proof of continuous availability or attribute growth to SEO or a podcast directory. These questions require additional records or confirmation from the people involved.",
+            "There is useful visual evidence from close to the launch period: the Internet Archive preserves pages from qualicast.com.br in December 2016 and March 2017. The December capture shows episode #001, and the March capture lists episodes #001, #002, and #003. They can serve as references for the website at that time if the caption gives the date and says “archived capture from the Internet Archive,” without implying that the pages are current. The current official website is https://qualicast.com.br/; it can be captured as a reference to the present version, but not as a visual record of the 2016–2017 delivery."
           ]
         }
       ],
@@ -10957,7 +11359,24 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/qualicast.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Current Qualicast website",
+          "url": "https://qualicast.com.br/",
+          "external": true
+        },
+        {
+          "label": "Snapshot archived on 30 Dec 2016",
+          "url": "https://web.archive.org/web/20161230205737/http://www.qualicast.com.br/",
+          "external": true
+        },
+        {
+          "label": "Snapshot archived on 28 Mar 2017",
+          "url": "https://web.archive.org/web/20170328133403/http://www.qualicast.com.br/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Qualicast · Pódcast sobre gestión de calidad",
@@ -10984,23 +11403,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto y objetivo del proyecto",
           "paragraphs": [
-            "Qualicast estaba comenzando y necesitaba un sitio y una configuración para distribuir episodios y permitir descargas."
+            "Qualicast es un pódcast sobre calidad, excelencia y gestión creado por ForLogic Software. El registro del proyecto lo sitúa en el contexto del Grupo Forlogic e indica que el pódcast estaba empezando cuando Diego participó en el trabajo. La ficha pública de Diego fecha su participación entre diciembre de 2016 y marzo de 2017. Él explica que trabajó en el proyecto desde sus comienzos y que fue responsable de las configuraciones de servidor necesarias para lanzar el pódcast. Por tanto, este caso trata de una iniciativa de la empresa y de la estructura digital preparada para ponerla en circulación, no de un pódcast creado individualmente por Diego.",
+            "La necesidad documentada combinaba un sitio orientado a pódcast con configuraciones para distribuir episodios y permitir sus descargas. Esto define un alcance concreto: además de presentar el programa, el sitio debía formar parte de la publicación y del acceso a los archivos de los episodios. El registro local menciona la configuración del servidor web para soportar las descargas, pero no detalla la arquitectura ni el volumen de archivos. El relato debe mantener ese límite entre la función registrada y una implementación técnica que las fuentes no explican.",
+            "También conviene leer el proyecto dentro del periodo documentado. El trabajo se realizó entre 2016 y 2017, cuando Qualicast estaba en su fase inicial. El sitio actual sigue presentando el pódcast como una iniciativa liderada por ForLogic desde 2016, aunque también describe una identidad renovada y una nueva etapa. Esa página contemporánea ayuda a confirmar la continuidad del programa y su relación con la empresa; no demuestra cómo eran la marca, el diseño o las funciones de la primera versión. Mantener separados ambos periodos evita confundir la presencia digital actual con el proyecto histórico."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "La implementación combinó un sitio WordPress, SEO, distribución por iTunes Podcasts y Blubrry y configuración del servidor para los episodios. El foco técnico era facilitar la publicación y mantener las descargas, no solo crear una página sobre el programa. El registro no ofrece cifras de reproducción."
+            "La ficha de Diego registra la creación de un sitio para pódcast con WordPress. El registro complementario del proyecto también confirma WordPress como parte de la estructura de publicación. No hay información suficiente para identificar tema, plugins, componentes, código personalizado, otras integraciones o la estructura exacta de las páginas. Por eso, esta descripción se limita a la plataforma documentada y a la función general del sitio, sin completar el relato con una pila tecnológica o decisiones técnicas supuestas.",
+            "Para la distribución, Diego enumera configuraciones con iTunes Podcasts y Blubrry Podcasting. Estas actividades aparecen junto con la configuración del servidor web para admitir las descargas de episodios. Se pueden describir como partes de la estructura necesaria para lanzar y distribuir el programa, porque esa relación está expresada en el registro del proyecto. Sin embargo, las fuentes no detallan URLs de feeds, formatos de audio, almacenamiento, mecanismos de entrega, automatizaciones ni procedimientos de publicación. No conviene presentar esos elementos como tareas del proyecto sin confirmación.",
+            "También se realizaron ajustes de SEO con el objetivo declarado de mejorar el posicionamiento en Google. El registro no identifica palabras clave, marcado, contenido optimizado, herramientas, auditorías ni cambios técnicos concretos. Tampoco hay informes que documenten posiciones en buscadores o crecimiento orgánico. El caso puede indicar que hubo trabajo de SEO orientado a la visibilidad en buscadores, manteniendo ese propósito como intención documentada. No debe afirmar que el pódcast consiguió una audiencia mayor, que los episodios alcanzaron a más oyentes ni que una acción concreta produjo un resultado determinado."
           ]
         },
         {
           "id": "section-3",
-          "title": "Alcance y resultado esperado",
+          "title": "Alcance documentado y lagunas",
           "paragraphs": [
-            "El perfil documenta la configuración necesaria para lanzar y distribuir episodios del podcast. No informa el número de episodios, audiencia ni descargas, por lo que no atribuyo alcance al sitio ni a un directorio concreto."
+            "Según la evidencia disponible, el alcance puede presentarse como una combinación de sitio WordPress, configuraciones con iTunes Podcasts y Blubrry, ajustes de SEO y configuración del servidor web para las descargas de episodios. El perfil de Diego describe esta preparación como necesaria para lanzar el pódcast e indica que trabajó en el proyecto desde el principio. La entrega forma parte de una iniciativa liderada por ForLogic; esta formulación conserva el contexto colectivo y limita la contribución individual de Diego a las actividades que aparecen en el registro.",
+            "El registro no informa cuántos episodios se publicaron durante ese periodo, descargas, reproducciones, tamaño de audiencia, posiciones en buscadores, tráfico del sitio ni impacto comercial. Tampoco detalla las responsabilidades de otros participantes, el proveedor de alojamiento, los ajustes específicos del servidor, la plataforma de almacenamiento de archivos o indicadores de disponibilidad. El caso no debe convertir el objetivo de admitir descargas en prueba de disponibilidad continua ni atribuir crecimiento al SEO o a un directorio de pódcast. Para responder a esas preguntas se necesitan registros adicionales o la confirmación de las personas involucradas.",
+            "Hay evidencia visual histórica cercana al lanzamiento: Internet Archive conserva páginas del dominio qualicast.com.br de diciembre de 2016 y marzo de 2017. La captura de diciembre muestra el episodio #001 y la de marzo incluye los episodios #001, #002 y #003. Pueden servir como referencia del sitio de aquella época si el pie indica la fecha y dice “captura archivada en Internet Archive”, sin insinuar que las páginas sean actuales. El sitio oficial actual es https://qualicast.com.br/; se puede capturar como referencia de la versión presente, pero no como registro visual de la entrega de 2016–2017."
           ]
         }
       ],
@@ -11010,7 +11435,24 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/qualicast.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Sitio actual de Qualicast",
+          "url": "https://qualicast.com.br/",
+          "external": true
+        },
+        {
+          "label": "Captura archivada el 30/12/2016",
+          "url": "https://web.archive.org/web/20161230205737/http://www.qualicast.com.br/",
+          "external": true
+        },
+        {
+          "label": "Captura archivada el 28/03/2017",
+          "url": "https://web.archive.org/web/20170328133403/http://www.qualicast.com.br/",
+          "external": true
+        }
+      ]
     }
   },
   "recriar-pedagogico": {
@@ -12363,22 +12805,28 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "O site anterior havia sido desenvolvido em .NET e precisava de uma apresentação mais moderna e intuitiva."
+            "O projeto Software de Calibração consistiu na reformulação do site institucional do produto do Grupo Forlogic Software. O site anterior havia sido desenvolvido em .NET e, no período registrado no perfil profissional, de agosto a novembro de 2016, precisava de uma apresentação mais atual e intuitiva. A necessidade estava na forma como o produto era apresentado na web. O escopo documentado é o site; não se trata de uma mudança no funcionamento do software de calibração.",
+            "Um site de produto é uma camada pública de informação: ele ajuda visitantes a entender o que está sendo apresentado e a percorrer os conteúdos disponíveis. Quando a estrutura fica difícil de navegar ou a apresentação já não parece atual, mesmo um produto estabelecido pode ser mais trabalhoso de conhecer. O objetivo registrado para este case foi reorganizar o site e adotar um layout mais intuitivo e moderno. Essa leitura explica a função do trabalho sem supor páginas, público ou recursos específicos que o registro não menciona.",
+            "O registro público situa o projeto no contexto da Forlogic e descreve a passagem do site anterior em .NET para WordPress. A decisão de reformular a presença digital respondeu à necessidade de evolução do portal. Não há documentação pública sobre a arquitetura do site anterior, a quantidade de páginas, o conteúdo migrado ou as pessoas envolvidas em cada parte do projeto. A narrativa se mantém nos pontos confirmados: site de produto, mudança de plataforma, apresentação reorganizada e navegação mais intuitiva."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Reformulei o site usando WordPress e reorganizei sua apresentação.",
-            "O SEO também fez parte da reformulação, junto com a reorganização das páginas do produto, para que a nova apresentação atendesse tanto à navegação quanto à descoberta em buscas."
+            "Reformulei o site usando WordPress, substituindo a estrutura anterior desenvolvida em .NET. Essa mudança de tecnologia diz respeito ao site institucional do produto, não ao software de calibração. O registro local descreve o trabalho como uma reformulação, e o perfil profissional de Diego identifica WordPress como plataforma do novo site. Não detalha importação de dados, código personalizado, tema, plugins ou outros componentes técnicos; por isso, nenhum desses itens é atribuído ao projeto.",
+            "A apresentação também foi reorganizada para tornar a navegação mais intuitiva e o layout mais moderno. Esse objetivo conduz o relato do trabalho: a reformulação precisava tornar a visita ao site mais fácil de percorrer e oferecer uma apresentação mais atual do produto. As fontes não identificam a identidade visual adotada, os elementos de interface ou a lista de páginas alteradas. Assim, o case descreve a reorganização em termos do resultado pretendido, sem atribuir decisões visuais ou funcionalidades específicas.",
+            "SEO fez parte do escopo, junto com a reorganização das páginas do produto. No registro local, esses ajustes aparecem relacionados à descoberta em buscas e à navegação. Isso permite afirmar que a estrutura do conteúdo foi considerada tanto para consulta quanto para ser encontrada, mas não quais técnicas foram aplicadas. Não há lista de palavras-chave, alterações de metadados, pesquisa de termos, auditoria, ferramentas ou dados de posicionamento que sustentem um nível maior de detalhe.",
+            "O trabalho reuniu, portanto, uma transição de .NET para WordPress, a atualização do layout, a reorganização da apresentação e ajustes de SEO. Esses elementos descrevem uma reformulação do portal, não uma reconstrução do software de calibração nem uma declaração sobre suas funcionalidades. O perfil público registra as entregas centrais e o período do projeto; não atribui números de acessos, resultados comerciais ou indicadores de busca."
           ]
         },
         {
           "id": "section-3",
           "title": "Escopo e resultado esperado",
           "paragraphs": [
-            "A reformulação migrou o site do produto de .NET para WordPress e atualizou a apresentação para tornar a navegação mais intuitiva. A mudança respondeu a uma necessidade de evolução do portal, não a uma alteração do software de calibração em si. Não há indicadores publicados para medir uso, conversão ou desempenho."
+            "O resultado registrado foi um site do produto com estrutura WordPress, apresentação atualizada e navegação pensada para ser mais intuitiva. A reformulação respondeu à necessidade de evoluir o portal e organizar suas páginas, mantendo o foco em apresentar informações sobre o Software de Calibração. Esse é o alcance sustentado pelas fontes: a presença web foi atualizada, enquanto o produto de software ficou fora do escopo descrito.",
+            "Não há indicadores publicados de uso do site, tráfego orgânico, conversão, tempo de carregamento ou desempenho comercial. Também não é possível afirmar que a reformulação tenha aumentado a procura pelo software ou melhorado posições específicas em mecanismos de busca. O case registra o trabalho realizado e seu objetivo de navegação e apresentação; não transforma essa intenção em um resultado medido. Essa distinção é importante porque a descrição não oferece dados para estabelecer causalidade ou magnitude de impacto.",
+            "A mudança de .NET para WordPress dá ao projeto um recorte claro: uma estrutura anterior foi substituída e a comunicação do produto foi reorganizada. O objetivo de modernizar e facilitar a navegação orientou a entrega, enquanto o SEO apoiou o trabalho com as páginas. Com as fontes disponíveis, a contribuição pode ser entendida como a reformulação da presença institucional de um produto de software, sem extrapolar para resultados técnicos ou comerciais não documentados."
           ]
         }
       ],
@@ -12387,6 +12835,16 @@
           "label": "Gente Forlogic",
           "url": "/projetos/gente-forlogic/",
           "external": false
+        },
+        {
+          "label": "Página atual da Metroex sobre metrologia e calibração",
+          "url": "https://metroex.com.br/metrologia-controle/",
+          "external": true
+        },
+        {
+          "label": "Domínio antigo do projeto, que hoje redireciona para a Metroex",
+          "url": "https://softwaredecalibracao.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -12421,24 +12879,30 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Context",
           "paragraphs": [
-            "The previous site had been developed in .NET and needed a more current, intuitive presentation."
+            "The Calibration Software project involved redesigning the product’s institutional website for Forlogic Software Group. The previous site had been developed in .NET and, during the period listed in the professional profile from August to November 2016, needed a more current and intuitive presentation. The need concerned how the product was presented on the web. The documented scope is the website; it was not a change to how the calibration software itself worked.",
+            "A product website is a public information layer: it helps visitors understand what is being presented and navigate the available content. When the structure is difficult to browse or the presentation no longer feels current, even an established product can be harder to learn about. The documented goal for this case was to reorganize the website and adopt a more intuitive, modern layout. This explains the role of the work without assuming pages, audiences, or features that the record does not mention.",
+            "The public record places the project in the Forlogic context and describes a move from the previous .NET site to WordPress. The redesign addressed the need to evolve the portal’s digital presence. There is no public documentation of the previous site’s architecture, page count, migrated content, or who worked on each part. This account stays with the confirmed points: a product website, a platform change, a reorganized presentation, and more intuitive navigation."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I redesigned the site using WordPress and reorganized its presentation.",
-            "SEO was also part of the redesign, alongside restructuring the product pages, so the new presentation supported both navigation and search discovery."
+            "I redesigned the website using WordPress, replacing the previous structure developed in .NET. This technology change applied to the product’s institutional website, not the calibration software. The local record describes the work as a redesign, and Diego’s professional profile identifies WordPress as the new site’s platform. The sources do not detail data import, custom code, a theme, plugins, or other technical components, so none are attributed to the project.",
+            "The presentation was also reorganized to make navigation more intuitive and the layout more modern. That goal guides the account of the work: the redesign needed to make the website easier to browse and give the product a more current presentation. The sources do not identify the visual identity, interface elements, or list of pages changed. The case therefore describes the reorganization in terms of its intended outcome without assigning specific visual decisions or features.",
+            "SEO was part of the scope, alongside reorganizing the product pages. In the local record, these adjustments are linked to search discovery and navigation. This supports saying that content structure was considered both for browsing and for being found, but it does not identify the techniques used. There is no list of keywords, metadata changes, search research, audit, tools, or ranking data to support more detail.",
+            "The work therefore brought together a move from .NET to WordPress, a layout update, a reorganized presentation, and SEO adjustments. These elements describe a portal redesign, not a rebuild of the calibration software or a claim about its features. The public profile records the central deliverables and project period; it gives no traffic, commercial outcome, or search performance figures."
           ]
         },
         {
           "id": "section-3",
           "title": "Scope and intended outcome",
           "paragraphs": [
-            "The redesign moved the product site from .NET to WordPress and updated its presentation for more intuitive navigation. The change addressed the portal’s evolution, not the calibration software itself. No published indicators measure site usage, conversion, or performance."
+            "The recorded outcome was a product website with a WordPress structure, an updated presentation, and navigation intended to be more intuitive. The redesign addressed the need to evolve the portal and organize its pages while keeping the focus on presenting information about Calibration Software. This is the scope supported by the sources: the web presence was updated, while the software product itself remained outside the described work.",
+            "There are no published indicators for site use, organic traffic, conversion, load time, or commercial performance. It is also not possible to say that the redesign increased demand for the software or improved specific search rankings. The case records the work and its navigation and presentation goals; it does not turn those intentions into a measured outcome. This distinction matters because the description provides no data to establish causality or the size of an impact.",
+            "The move from .NET to WordPress gives the project a clear scope: an earlier structure was replaced and the product’s communication was reorganized. The goal of modernizing the site and making it easier to navigate guided the delivery, while SEO supported the work on its pages. Based on the available sources, the contribution can be understood as redesigning the institutional presence of a software product, without extending the story to undocumented technical or commercial outcomes."
           ]
         }
       ],
@@ -12448,7 +12912,19 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/software-calibracao.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Current Metroex metrology and calibration page",
+          "url": "https://metroex.com.br/metrologia-controle/",
+          "external": true
+        },
+        {
+          "label": "Former project domain, which now redirects to Metroex",
+          "url": "https://softwaredecalibracao.com.br/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Software de Calibración",
@@ -12475,24 +12951,30 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto",
           "paragraphs": [
-            "El sitio anterior se había desarrollado en .NET y necesitaba una presentación más actual e intuitiva."
+            "El proyecto Software de Calibración consistió en reformular el sitio institucional del producto del Grupo Forlogic Software. El sitio anterior se había desarrollado en .NET y, durante el periodo que indica el perfil profesional, de agosto a noviembre de 2016, necesitaba una presentación más actual e intuitiva. La necesidad se refería a cómo se presentaba el producto en la web. El alcance documentado es el sitio; no se trataba de un cambio en el funcionamiento del software de calibración.",
+            "Un sitio de producto es una capa pública de información: ayuda a quienes lo visitan a entender lo que se presenta y a recorrer el contenido disponible. Cuando la estructura es difícil de navegar o la presentación deja de parecer actual, incluso un producto establecido puede resultar más difícil de conocer. El objetivo documentado de este caso era reorganizar el sitio y adoptar un diseño más intuitivo y moderno. Esta lectura explica la función del trabajo sin suponer páginas, públicos o recursos que no menciona el registro.",
+            "El registro público sitúa el proyecto en el contexto de Forlogic y describe el paso del sitio anterior en .NET a WordPress. La reformulación respondió a la necesidad de evolucionar la presencia digital del portal. No hay documentación pública sobre la arquitectura anterior, el número de páginas, el contenido migrado ni quién participó en cada parte. El relato se mantiene en los puntos confirmados: un sitio de producto, un cambio de plataforma, una presentación reorganizada y una navegación más intuitiva."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Reformulé el sitio con WordPress y organicé su presentación.",
-            "El SEO también formó parte del rediseño, junto con la reorganización de las páginas del producto, para que la nueva presentación apoyara tanto la navegación como el descubrimiento en búsquedas."
+            "Reformulé el sitio con WordPress, sustituyendo la estructura anterior desarrollada en .NET. Este cambio tecnológico se aplicó al sitio institucional del producto, no al software de calibración. El registro local describe el trabajo como una reformulación, y el perfil profesional de Diego identifica WordPress como plataforma del nuevo sitio. Las fuentes no detallan importación de datos, código personalizado, tema, plugins ni otros componentes técnicos, así que no se atribuye ninguno de estos elementos al proyecto.",
+            "También se reorganizó la presentación para que la navegación fuera más intuitiva y el diseño más moderno. Ese objetivo guía el relato del trabajo: la reformulación debía facilitar el recorrido por el sitio y ofrecer una presentación más actual del producto. Las fuentes no identifican la identidad visual adoptada, los elementos de interfaz ni la lista de páginas modificadas. Por eso, el caso describe la reorganización en términos del resultado buscado, sin atribuir decisiones visuales o funciones concretas.",
+            "El SEO formó parte del alcance, junto con la reorganización de las páginas del producto. En el registro local, estos ajustes aparecen relacionados con la posibilidad de encontrar el contenido en las búsquedas y con la navegación. Esto permite afirmar que se tuvo en cuenta la estructura del contenido tanto para consultarlo como para que pudiera encontrarse, pero no qué técnicas se aplicaron. No hay una lista de palabras clave, cambios de metadatos, investigación de términos, auditoría, herramientas ni datos de posicionamiento que permitan añadir más detalle.",
+            "El trabajo reunió, por tanto, el paso de .NET a WordPress, la actualización del diseño, la reorganización de la presentación y los ajustes de SEO. Estos elementos describen la reformulación del portal, no una reconstrucción del software de calibración ni una afirmación sobre sus funciones. El perfil público registra las entregas centrales y el periodo del proyecto; no publica cifras de visitas, resultados comerciales ni indicadores de búsqueda."
           ]
         },
         {
           "id": "section-3",
           "title": "Alcance y resultado esperado",
           "paragraphs": [
-            "El rediseño migró el sitio del producto de .NET a WordPress y actualizó su presentación para facilitar la navegación. El cambio respondió a la evolución del portal, no del software de calibración. No hay indicadores publicados para medir uso, conversión o rendimiento."
+            "El resultado registrado fue un sitio del producto con una estructura WordPress, una presentación actualizada y una navegación pensada para ser más intuitiva. La reformulación respondió a la necesidad de evolucionar el portal y organizar sus páginas, manteniendo el foco en presentar información sobre Software de Calibración. Ese es el alcance que respaldan las fuentes: se actualizó la presencia web, mientras que el propio producto de software quedó fuera del trabajo descrito.",
+            "No hay indicadores publicados sobre uso del sitio, tráfico orgánico, conversión, tiempo de carga ni rendimiento comercial. Tampoco se puede afirmar que la reformulación aumentara el interés por el software o mejorara posiciones concretas en los buscadores. El caso registra el trabajo realizado y sus objetivos de navegación y presentación; no convierte esas intenciones en un resultado medido. Esta distinción es importante porque la descripción no proporciona datos para establecer causalidad ni la magnitud del impacto.",
+            "El paso de .NET a WordPress da al proyecto un alcance claro: se sustituyó una estructura anterior y se reorganizó la comunicación del producto. El objetivo de modernizar el sitio y facilitar la navegación orientó la entrega, mientras que el SEO apoyó el trabajo en sus páginas. Con las fuentes disponibles, la contribución puede entenderse como la reformulación de la presencia institucional de un producto de software, sin extrapolar a resultados técnicos o comerciales no documentados."
           ]
         }
       ],
@@ -12502,7 +12984,19 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/software-calibracao.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Página actual de Metroex sobre metrología y calibración",
+          "url": "https://metroex.com.br/metrologia-controle/",
+          "external": true
+        },
+        {
+          "label": "Antiguo dominio del proyecto, que ahora redirige a Metroex",
+          "url": "https://softwaredecalibracao.com.br/",
+          "external": true
+        }
+      ]
     }
   },
   "somos-leve": {
@@ -13266,23 +13760,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Identificação e período",
           "paragraphs": [
-            "O perfil profissional registra a Wiki Qualiex como projeto ligado à Forlogic, sem uma descrição pública complementar."
+            "O registro profissional de Diego identifica a Wiki Qualiex como um projeto associado ao Grupo Forlogic Software e informa o período de março a maio de 2016. Esse é o dado mais preciso sobre a participação que a fonte pessoal oferece: nome e intervalo de trabalho. A entrada não descreve o produto, não lista atividades e não explica qual foi a responsabilidade individual de Diego. O registro local do case mantém esse mesmo limite e classifica o contexto como documentação de software. Assim, é possível situar o projeto no tempo e na empresa, mas não reconstruir uma sequência de decisões, entregas ou etapas de desenvolvimento.",
+            "Uma segunda referência pública, no perfil profissional de uma colaboradora da Forlogic, lista a Wiki Qualiex em março de 2016 e a descreve como “Central de Ajuda para clientes”. Isso ajuda a compreender o tipo geral de iniciativa associado ao nome: um recurso de apoio a quem usava o Qualiex. A referência não fornece páginas, funcionalidades, tecnologias ou autoria individual, e não detalha a contribuição de Diego. O texto deste case conserva essa separação entre o que a entrada profissional registra e o contexto que outra fonte pública acrescenta."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Uma central de ajuda para clientes",
           "paragraphs": [
-            "Não há material público suficiente para explicar as funcionalidades da Wiki Qualiex ou minha participação individual. O nome e a associação à Forlogic são os únicos dados confirmados. Por isso, esta página não apresenta uma arquitetura, tecnologias, decisões ou resultados que não possam ser sustentados pelo registro disponível."
+            "A descrição de “Central de Ajuda para clientes” permite apresentar a Wiki Qualiex como um trabalho ligado à documentação e ao suporte do produto, sem afirmar como a experiência era organizada em 2016. Em termos gerais, uma base de ajuda serve para que as pessoas encontrem explicações relacionadas ao serviço que utilizam. Essa função é contexto para o leitor entender por que uma Wiki pode ser relevante em um produto de software; não é uma declaração de que a versão de 2016 tinha busca, categorias, tutoriais específicos ou qualquer outro recurso. As fontes consultadas não preservam esse inventário nem a estrutura visual daquele período.",
+            "A distinção também evita transformar uma descrição breve em um relato técnico que não existe nas evidências. Não há registro público confirmado sobre levantamento de dúvidas, organização editorial, desenho de navegação, produção de artigos, integração com o software ou manutenção da base. Tampouco há informação sobre quem definiu o conteúdo ou como as equipes da Forlogic colaboraram. Por isso, o case pode explicar a finalidade geral de uma central de ajuda para clientes, mas deve deixar em aberto as escolhas de produto e de implementação que o nome do projeto, sozinho, não esclarece."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado e alcance",
+          "title": "O que as fontes atuais esclarecem",
           "paragraphs": [
-            "A referência disponível identifica a Wiki Qualiex como projeto associado à Forlogic, mas não apresenta funcionalidades, tecnologia ou tarefas individuais. Por isso, o case preserva apenas esse dado de contexto. Para descrevê-lo com mais profundidade sem especular, seriam necessários materiais do projeto ou uma descrição de escopo e participação."
+            "A Central de Conhecimento pública atual do Qualiex ajuda a reconhecer a continuidade do tema de documentação, mas não comprova que a interface de hoje reproduz o projeto de 2016. A página atual oferece a pergunta “Como podemos ajudá-lo?”, um campo para procurar respostas e áreas de conteúdo que cobrem diferentes partes do Qualiex. Um artigo oficial atualizado em 2024 descreve a base de conhecimento como um lugar com artigos orientativos sobre módulos e funcionalidades do sistema, acessível por links dentro do produto. Essa informação caracteriza o serviço atual no momento descrito pelo próprio Qualiex; não deve ser retroagida para a entrega de Diego.",
+            "Também existe documentação oficial de uso do produto que chama a Wiki de base de conhecimento e direciona clientes ao endereço atual. O domínio antigo wiki.qualiex.com redireciona hoje para qualiex.forlogic.net. Em conjunto, essas fontes confirmam o endereço e a função pública da central no presente. Elas não datam uma migração, não mostram a versão original e não provam que o projeto registrado em 2016 tinha os mesmos artigos, categorias, mecanismo de acesso ou aparência. A versão atual serve para contextualização contemporânea, desde que identificada como tal."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Contribuição e limites do relato",
+          "paragraphs": [
+            "A participação individual é a principal lacuna deste registro. No perfil de Diego, a entrada da Wiki Qualiex apresenta o título, as datas e uma chamada para ver o projeto, mas não descreve o papel exercido. O material local também marca a tecnologia como não documentada. Portanto, não há base para atribuir a Diego a arquitetura, a programação, a configuração de uma plataforma, a publicação de artigos, a direção visual ou a gestão do conteúdo. A menção de outra colaboradora à Central de Ajuda ajuda a identificar o contexto da iniciativa, mas não substitui uma descrição de autoria ou responsabilidades.",
+            "As fontes tampouco informam resultados mensuráveis: não há dados de acesso, redução de solicitações, satisfação, adoção, velocidade de atendimento ou qualquer comparação antes e depois. Não existe uma descrição pública de funcionalidades lançadas nem uma lista de entregáveis. A informação geral de que Diego trabalha com SEO e desempenho em projetos web também não comprova que esses trabalhos tenham feito parte desta iniciativa específica; não foi localizada documentação de otimização, métricas ou infraestrutura da Wiki em 2016. O case deve manter esses temas como perguntas em aberto, em vez de apresentá-los como realizações."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Endereço, imagens e próxima confirmação",
+          "paragraphs": [
+            "Foi possível renderizar uma captura da página inicial atual em 15 de dezembro de 2026. Ela mostra a marca Qualiex, a busca de respostas, os cartões de áreas de conhecimento e o acesso ao atendimento. Essa imagem documenta somente a Central de Conhecimento pública observada agora; não é uma captura do projeto de 2016 nem evidência de uma contribuição individual. A legenda segura é: “Central de Conhecimento Qualiex, página atual capturada em 15/12/2026; não representa a interface histórica da Wiki Qualiex de 2016”. A captura foi salva como /tmp/case-expansions/wiki-qualiex-current.png.",
+            "Não foi obtida uma captura histórica confiável de 2016. As consultas ao arquivo da web não produziram uma página renderizável, e a tentativa direta de abrir uma captura antiga não carregou. Por isso, não se deve fabricar uma tela antiga a partir do site atual nem usar uma página de erro como se fosse evidência visual do projeto. Para tornar o relato mais específico, seria necessário confirmar com Diego o papel que desempenhou, os materiais ou telas preservados, o endereço usado na época e quais entregáveis foram efetivamente publicados. Até lá, o registro verificável é o período, a associação à Forlogic e o contexto de central de ajuda para clientes."
           ]
         }
       ],
@@ -13291,6 +13804,16 @@
           "label": "Famintoo",
           "url": "/projetos/famintoo/",
           "external": false
+        },
+        {
+          "label": "Central de Conhecimento Qualiex atual",
+          "url": "https://qualiex.forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Artigo atual: como acessar a base de conhecimento",
+          "url": "https://qualiex.forlogic.net/perguntas-frequentes/saiba-como-acessar-a-nossa-base-de-conhecimento-chat-e-seu-historico-anterior",
+          "external": true
         }
       ],
       "next_case": {
@@ -13325,23 +13848,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Identification and timeframe",
           "paragraphs": [
-            "The professional profile lists Wiki Qualiex as a project associated with Forlogic but gives no additional public description."
+            "Diego’s professional profile identifies Wiki Qualiex as a project associated with Forlogic Software Group and gives the period from March to May 2016. That is the most precise information the personal source provides about his involvement: a project name and a time range. The entry does not describe the product, list tasks, or explain Diego’s individual responsibility. The local case record keeps the same boundary and classifies the context as software documentation. The project can therefore be placed in time and at the company, but the available record cannot reconstruct a sequence of decisions, deliverables, or development stages.",
+            "A second public reference, on a Forlogic colleague’s professional profile, lists Wiki Qualiex in March 2016 and describes it as a “Help Center for clients.” This helps explain the broad type of initiative associated with the name: a resource supporting people who used Qualiex. The reference does not provide pages, features, technologies, or individual authorship, and it does not detail Diego’s contribution. This case preserves the distinction between what Diego’s entry records and the context another public source adds."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "A client help center",
           "paragraphs": [
-            "There is not enough public material to explain Wiki Qualiex’s features or my individual involvement. The name and association with Forlogic are the only confirmed facts. This page therefore does not describe architecture, technologies, decisions, or outcomes that the available record cannot support."
+            "The description “Help Center for clients” makes it possible to present Wiki Qualiex as work related to product documentation and support, without claiming how the experience was organized in 2016. In general, a help base lets people find explanations related to a service they use. That is context for understanding why a Wiki can matter within a software product; it is not a claim that the 2016 version included search, categories, particular tutorials, or any other feature. The sources consulted preserve neither an inventory nor the visual structure from that period.",
+            "This distinction also prevents a brief description from becoming a technical account unsupported by evidence. There is no confirmed public record of question research, editorial organization, navigation design, article production, integration with the software, or maintenance of the help base. Nor is there information about who defined the content or how Forlogic’s teams collaborated. The case can explain the general purpose of a client help center, while leaving product and implementation choices open where the project name alone cannot clarify them."
           ]
         },
         {
           "id": "section-3",
-          "title": "Outcome and scope",
+          "title": "What current sources clarify",
           "paragraphs": [
-            "The available reference identifies Wiki Qualiex as a project associated with Forlogic but does not describe features, technology, or individual tasks. This case therefore preserves only that context. A deeper account without speculation would require project materials or a description of scope and involvement."
+            "Qualiex’s current public Knowledge Center helps establish the ongoing documentation context, but it does not prove that today’s interface reproduces the 2016 project. The current page asks “How can we help?”, offers a field for searching answers, and presents content areas covering different parts of Qualiex. An official article updated in 2024 describes the knowledge base as a place with guidance articles about the system’s modules and features, accessible through links inside the product. This describes the current service at the time stated by Qualiex; it should not be projected backward onto Diego’s 2016 work.",
+            "Official product documentation also calls the Wiki a knowledge base and directs customers to the current address. The former domain, wiki.qualiex.com, now redirects to qualiex.forlogic.net. Together, these sources confirm the present address and public function of the help center. They do not date a migration, show the original version, or prove that the project recorded in 2016 had the same articles, categories, access method, or appearance. The current version can provide contemporary context as long as it is labeled accordingly."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Contribution and limits of the account",
+          "paragraphs": [
+            "Individual involvement is the main gap in this record. Diego’s profile entry for Wiki Qualiex provides the title, dates, and a prompt to view the project, but does not describe his role. The local evidence also marks technology as undocumented. There is therefore no basis for attributing architecture, programming, platform configuration, article publishing, visual direction, or content management to Diego. A colleague’s reference to the Help Center helps identify the initiative’s context, but does not replace a description of authorship or responsibilities.",
+            "The sources also provide no measurable outcomes: there are no figures for visits, fewer support requests, satisfaction, adoption, response times, or any before-and-after comparison. No public description of released features or list of deliverables was found. The general information that Diego works on SEO and performance in web projects does not establish that those activities were part of this specific initiative; no record of optimization, metrics, or Wiki infrastructure in 2016 was located. The case should leave these topics open as questions rather than present them as accomplishments."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Address, images, and next confirmation",
+          "paragraphs": [
+            "A screenshot of the current homepage was rendered on December 15, 2026. It shows the Qualiex brand, answer search, knowledge-area cards, and access to support. This image documents only the public Knowledge Center observed today; it is not a screenshot of the 2016 project or evidence of an individual contribution. A safe caption is: “Qualiex Knowledge Center, current page captured on Dec. 15, 2026; it does not represent the historical 2016 Wiki Qualiex interface.” The screenshot was saved at /tmp/case-expansions/wiki-qualiex-current.png.",
+            "No reliable historical screenshot from 2016 was obtained. Searches of the web archive did not produce a renderable page, and a direct attempt to open an older capture failed to load. The current site should not be used to fabricate an old screen, and an error page should not be presented as visual evidence of the project. To make the account more specific, Diego would need to confirm his role, any preserved materials or screens, the address used at the time, and which deliverables were actually published. Until then, the verifiable record is the timeframe, association with Forlogic, and client help-center context."
           ]
         }
       ],
@@ -13351,7 +13893,19 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/wiki-qualiex.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Current Qualiex Knowledge Center",
+          "url": "https://qualiex.forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Current article: how to access the Knowledge Center",
+          "url": "https://qualiex.forlogic.net/perguntas-frequentes/saiba-como-acessar-a-nossa-base-de-conhecimento-chat-e-seu-historico-anterior",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Wiki Qualiex",
@@ -13378,23 +13932,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Identificación y periodo",
           "paragraphs": [
-            "El perfil profesional incluye Wiki Qualiex como un proyecto asociado a Forlogic, pero no ofrece una descripción pública adicional."
+            "El perfil profesional de Diego identifica Wiki Qualiex como un proyecto asociado al Grupo Forlogic Software e indica el periodo de marzo a mayo de 2016. Ese es el dato más preciso que la fuente personal ofrece sobre su participación: un nombre y un intervalo de trabajo. La entrada no describe el producto, no enumera tareas ni explica la responsabilidad individual de Diego. El registro local del caso mantiene ese mismo límite y clasifica el contexto como documentación de software. Por tanto, es posible situar el proyecto en el tiempo y en la empresa, pero no reconstruir una secuencia de decisiones, entregables o etapas de desarrollo.",
+            "Una segunda referencia pública, en el perfil profesional de una colaboradora de Forlogic, incluye Wiki Qualiex en marzo de 2016 y la describe como “Central de Ayuda para clientes”. Esto ayuda a entender el tipo general de iniciativa asociado al nombre: un recurso de apoyo para quienes utilizaban Qualiex. La referencia no ofrece páginas, funciones, tecnologías ni autoría individual, y tampoco detalla la contribución de Diego. Este caso conserva la diferencia entre lo que registra la entrada de Diego y el contexto que aporta otra fuente pública."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Una central de ayuda para clientes",
           "paragraphs": [
-            "No hay material público suficiente para explicar las funciones de Wiki Qualiex ni mi participación individual. El nombre y la relación con Forlogic son los únicos datos confirmados. Por eso, esta página no presenta arquitectura, tecnologías, decisiones o resultados que el registro disponible no pueda respaldar."
+            "La descripción “Central de Ayuda para clientes” permite presentar Wiki Qualiex como un trabajo vinculado a la documentación y al soporte del producto, sin afirmar cómo se organizaba la experiencia en 2016. En general, una base de ayuda permite encontrar explicaciones relacionadas con el servicio que se utiliza. Este contexto ayuda al lector a entender por qué una Wiki puede ser relevante en un producto de software; no afirma que la versión de 2016 tuviera búsqueda, categorías, tutoriales concretos u otra función. Las fuentes consultadas no conservan un inventario ni la estructura visual de aquel periodo.",
+            "La distinción también evita convertir una descripción breve en un relato técnico sin respaldo documental. No existe un registro público confirmado sobre investigación de dudas, organización editorial, diseño de navegación, producción de artículos, integración con el software o mantenimiento de la base de ayuda. Tampoco hay información sobre quién definió el contenido o cómo colaboraron los equipos de Forlogic. Por eso, el caso puede explicar la finalidad general de una central de ayuda para clientes y dejar abiertas las decisiones de producto e implementación que el nombre del proyecto, por sí solo, no aclara."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado y alcance",
+          "title": "Qué aclaran las fuentes actuales",
           "paragraphs": [
-            "La referencia disponible identifica Wiki Qualiex como un proyecto asociado a Forlogic, pero no describe funciones, tecnología ni tareas individuales. Por eso, el caso conserva únicamente ese contexto. Para ampliarlo sin especular, harían falta materiales del proyecto o una descripción del alcance y la participación."
+            "La actual Central de Conocimiento pública de Qualiex ayuda a reconocer la continuidad del contexto de documentación, pero no demuestra que la interfaz de hoy reproduzca el proyecto de 2016. La página actual pregunta “¿Cómo podemos ayudarte?”, ofrece un campo para buscar respuestas y presenta áreas de contenido sobre distintas partes de Qualiex. Un artículo oficial actualizado en 2024 describe la base de conocimiento como un espacio con artículos orientativos sobre módulos y funciones del sistema, accesible desde enlaces dentro del producto. Esa información describe el servicio actual en el momento indicado por Qualiex; no debe trasladarse al trabajo de Diego en 2016.",
+            "La documentación oficial del producto también llama Wiki a la base de conocimiento y dirige a los clientes a la dirección actual. El dominio anterior, wiki.qualiex.com, redirige hoy a qualiex.forlogic.net. En conjunto, estas fuentes confirman la dirección y la función pública actual de la central. No indican la fecha de una migración, no muestran la versión original ni prueban que el proyecto registrado en 2016 tuviera los mismos artículos, categorías, forma de acceso o apariencia. La versión actual sirve como contexto contemporáneo, siempre que se identifique como tal."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Contribución y límites del relato",
+          "paragraphs": [
+            "La participación individual es la principal laguna de este registro. La entrada de Wiki Qualiex en el perfil de Diego incluye el título, las fechas y una invitación para ver el proyecto, pero no describe su papel. La evidencia local también indica que la tecnología no está documentada. Por ello, no hay base para atribuirle la arquitectura, la programación, la configuración de una plataforma, la publicación de artículos, la dirección visual o la gestión del contenido. La mención de otra colaboradora sobre la Central de Ayuda ayuda a identificar el contexto de la iniciativa, pero no sustituye una descripción de autoría o responsabilidades.",
+            "Las fuentes tampoco informan resultados cuantificables: no hay datos de visitas, reducción de solicitudes de soporte, satisfacción, adopción, tiempos de respuesta ni comparación antes y después. No se encontró una descripción pública de funciones publicadas ni una lista de entregables. La información general de que Diego trabaja con SEO y rendimiento en proyectos web no demuestra que esas actividades formaran parte de esta iniciativa concreta; no se encontró documentación de optimización, métricas o infraestructura de Wiki en 2016. El caso debe dejar estos temas como preguntas abiertas, en lugar de presentarlos como logros."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Dirección, imágenes y próxima confirmación",
+          "paragraphs": [
+            "Fue posible renderizar una captura de la página inicial actual el 15 de diciembre de 2026. Muestra la marca Qualiex, la búsqueda de respuestas, tarjetas de áreas de conocimiento y el acceso a soporte. Esta imagen documenta únicamente la Central de Conocimiento pública observada hoy; no es una captura del proyecto de 2016 ni evidencia de una contribución individual. Una leyenda segura sería: “Central de Conocimiento Qualiex, página actual capturada el 15/12/2026; no representa la interfaz histórica de Wiki Qualiex de 2016”. La captura se guardó en /tmp/case-expansions/wiki-qualiex-current.png.",
+            "No se obtuvo una captura histórica fiable de 2016. Las consultas al archivo web no produjeron una página que pudiera renderizarse y el intento directo de abrir una captura antigua no cargó. No se debe usar el sitio actual para fabricar una pantalla antigua ni presentar una página de error como evidencia visual del proyecto. Para hacer el relato más específico, Diego tendría que confirmar su papel, los materiales o pantallas conservados, la dirección usada en aquel momento y qué entregables llegaron a publicarse. Hasta entonces, el registro verificable es el periodo, la asociación con Forlogic y el contexto de una central de ayuda para clientes."
           ]
         }
       ],
@@ -13404,7 +13977,19 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/wiki-qualiex.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Central de Conocimiento Qualiex actual",
+          "url": "https://qualiex.forlogic.net/",
+          "external": true
+        },
+        {
+          "label": "Artículo actual: cómo acceder a la base de conocimiento",
+          "url": "https://qualiex.forlogic.net/perguntas-frequentes/saiba-como-acessar-a-nossa-base-de-conhecimento-chat-e-seu-historico-anterior",
+          "external": true
+        }
+      ]
     }
   }
 }
