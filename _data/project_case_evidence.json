@@ -700,6 +700,24 @@
         },
         "width": 1920,
         "height": 998
+      },
+      {
+        "src": "/assets/images/cases/evidence/bellbird-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-4",
+        "alt": {
+          "pt": "Página inicial atual do Bellbird com apresentação do aplicativo, etapas de uso e link para download.",
+          "en": "Current Bellbird homepage showing the application overview, workflow steps, and download link.",
+          "es": "Página de inicio actual de Bellbird con presentación de la aplicación, pasos de uso y enlace de descarga."
+        },
+        "caption": {
+          "pt": "Captura do site atual consultado em 16/12/2026; a página anuncia a versão 0.5.0. Ela mostra o site do projeto e não a interface de versões anteriores do aplicativo.",
+          "en": "Screenshot of the current website checked on 16 Dec 2026; the page advertises version 0.5.0. It shows the project website, not the interface of earlier application versions.",
+          "es": "Captura del sitio actual consultado el 16/12/2026; la página anuncia la versión 0.5.0. Muestra el sitio del proyecto, no la interfaz de versiones anteriores de la aplicación."
+        },
+        "source_url": "https://diegopn.github.io/bellbird-site/",
+        "captured_on": "2026-12-16"
       }
     ],
     "technology_context": {
