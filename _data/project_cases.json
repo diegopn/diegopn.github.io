@@ -4577,21 +4577,27 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "O projeto reuniu duas presenças digitais e precisava destacar convites e demais produtos da empresa, além de abrir espaço para notícias."
+            "Este case reúne dois sites relacionados: Alpha Convites e Alpha Ultrapress. O registro do projeto situa o trabalho no contexto da NovaMCP e na área de eventos, e descreve o redesenho das duas presenças digitais. Em vez de tratar as marcas como uma única página indiferenciada, a necessidade documentada era apresentar convites, outros produtos e serviços com mais clareza. A descrição disponível não detalha uma árvore de navegação nem atribui páginas específicas a cada marca; por isso, o relato se concentra no papel que os sites precisavam cumprir: explicar o que as empresas ofereciam e criar um espaço próprio para notícias.",
+            "Essa combinação define um desafio de apresentação. As duas marcas fazem parte do mesmo projeto, mas o site de cada uma precisava conservar uma identidade reconhecível e tornar compreensível sua oferta. No caso da Alpha Convites, convites estão no centro do nome e do contexto de eventos; no da Alpha Ultrapress, o registro fala em produtos e serviços sem especificar um catálogo. É possível entender que o redesenho precisava organizar a informação para que a pessoa visitante encontrasse uma explicação clara, mas não há material suficiente para afirmar como menus, filtros ou páginas foram estruturados.",
+            "O blog simples tinha uma finalidade adicional e bem delimitada: abrir espaço para notícias da empresa. A escolha por uma estrutura editorial enxuta está expressa no registro, que diz que o blog não deveria exigir uma organização complexa. Não foram informados a frequência prevista de publicação, os responsáveis pelo conteúdo ou os temas das notícias. Esse limite ajuda a manter o case fiel: trata-se de duas presenças institucionais redesenhadas para apresentar a oferta e comportar atualizações, sem atribuir ao projeto uma estratégia editorial mais ampla que não está documentada."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Trabalhei com o designer nos layouts de Alpha Convites e Alpha Ultrapress, construí os sites e cuidei do SEO. As páginas apresentavam convites, produtos e serviços; um blog simples abriu espaço para notícias sem exigir uma estrutura editorial complexa."
+            "Trabalhei em parceria com o designer nos layouts de Alpha Convites e Alpha Ultrapress. Depois, construí os dois sites e cuidei do SEO. Esse é o núcleo verificável da minha contribuição: colaboração no desenho das páginas, implementação das presenças digitais e atenção à descoberta orgânica. O registro não informa nomes de ferramentas, plataforma, linguagem, sistema de publicação ou decisões específicas de interface. Por isso, o case não atribui uma tecnologia ao projeto nem descreve componentes ou funcionalidades que não estão comprovados.",
+            "A relação entre layout e construção é importante porque a entrega precisava atender duas marcas dentro de um mesmo projeto. A parceria com o designer permitiu trabalhar as apresentações visuais, enquanto a construção dos sites levou os layouts para duas presenças digitais destinadas a comunicar produtos, serviços e convites. Não há um relato de etapas, número de revisões ou critérios de aprovação, então não cabe transformar essa colaboração em um processo detalhado que não foi registrado. O que posso afirmar é que participei tanto do trabalho nos layouts quanto da construção dos sites.",
+            "O SEO também consta explicitamente no registro, mas sem uma lista de ações ou dados de desempenho. Assim, descrevo essa frente pelo seu escopo documentado, sem inventar palavras-chave, configurações técnicas, marcações, relatórios ou resultados de busca. Em projetos web, trabalho com atenção a SEO e desempenho e acompanho o ciclo entre servidor e publicação; para este case, a evidência disponível confirma a construção dos sites e o cuidado com SEO, não detalha intervenções de infraestrutura ou medições. Essa distinção permite apresentar minha atuação de forma concreta sem dar a entender que existe um relatório técnico ou uma métrica arquivada."
           ]
         },
         {
           "id": "section-3",
           "title": "Escopo e resultado esperado",
           "paragraphs": [
-            "O trabalho precisou acomodar duas marcas relacionadas sem transformar os sites em cópias indistintas: convites e produtos deveriam ser apresentados com clareza, e o blog oferecia um lugar simples para notícias da empresa. O registro documenta o redesign e a construção, mas não informa medidas de visitas, pedidos ou conversão."
+            "O objetivo descrito era melhorar a clareza com que convites, produtos e serviços eram apresentados nos dois sites. O blog completava esse escopo ao oferecer um lugar simples para notícias, sem impor uma estrutura editorial complexa à equipe. Em termos de comunicação, o redesenho precisava fazer caber as necessidades de duas marcas relacionadas e manter a leitura do conteúdo objetiva. Essa é uma leitura do objetivo registrado, não uma afirmação sobre uma arquitetura de informação, um fluxo de orçamento ou uma jornada de compra específicos, pois esses detalhes não aparecem na documentação.",
+            "O resultado que posso registrar é a construção dos sites Alpha Convites e Alpha Ultrapress, o trabalho de layout em conjunto com o designer e a inclusão do SEO no escopo. A descrição do projeto também registra páginas para apresentar convites, produtos e serviços e um blog simples para notícias. Ela não traz números de visitas, posições de busca, pedidos, leads, conversões ou velocidade. Por isso, não atribuo ao redesenho um crescimento quantificado, nem afirmo que alguma métrica de negócio mudou.",
+            "Sem dados de tráfego ou conversão, o impacto precisa ser descrito com cautela. Este case apresenta os entregáveis comprovados e o propósito registrado: dar mais clareza ao conteúdo das marcas e adicionar um canal simples para notícias. Assim, o trabalho pode ser entendido pelo que foi efetivamente produzido, sem associar ao projeto resultados que não foram medidos ou preservados."
           ]
         }
       ],
@@ -4600,6 +4606,16 @@
           "label": "Liloca Fotografia",
           "url": "/projetos/liloca-fotografia/",
           "external": false
+        },
+        {
+          "label": "Alpha Convites: captura arquivada em 07/12/2021",
+          "url": "https://web.archive.org/web/20211207053433/https://alphaconvites.com.br/",
+          "external": true
+        },
+        {
+          "label": "Alpha Ultrapress: captura arquivada em 04/12/2021",
+          "url": "https://web.archive.org/web/20211204110429/https://alphaultrapress.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -4634,23 +4650,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Context",
           "paragraphs": [
-            "The project brought together two digital presences. It needed to highlight invitations and other products while making room for news."
+            "This case brings together two related websites: Alpha Convites and Alpha Ultrapress. The project record places the work in the NovaMCP context and the events area, and describes a redesign of both digital presences. Rather than treating the brands as one undifferentiated page, the documented need was to present invitations, other products, and services more clearly. The available description does not provide a navigation tree or assign specific pages to each brand, so this account focuses on the role the websites needed to play: explaining what the companies offered and providing a dedicated place for news.",
+            "That combination defines a presentation challenge. The two brands belong to the same project, yet each website needed to retain a recognizable identity and make its offering understandable. Invitations are central to Alpha Convites' name and events context; for Alpha Ultrapress, the record refers to products and services without specifying a catalog. It is reasonable to understand that the redesign needed to organize information so visitors could find a clear explanation, but there is not enough material to claim how menus, filters, or pages were structured.",
+            "The simple blog had an additional, well-defined purpose: to make room for company news. The choice of a lightweight editorial structure is stated in the record, which says the blog should not require a complex publishing setup. The planned publishing frequency, content owners, and news topics are not documented. That limit helps keep the case accurate: it concerns two institutional websites redesigned to present an offering and accommodate updates, without assigning the project a broader editorial strategy that the available evidence does not support."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I worked with the designer on the Alpha Convites and Alpha Ultrapress layouts, built the websites, and handled SEO. The pages presented invitations, products, and services; a simple blog added room for news without requiring a complex editorial system."
+            "I worked with the designer on the layouts for Alpha Convites and Alpha Ultrapress. I then built both websites and handled SEO. That is the verifiable core of my contribution: collaboration on the page layouts, implementation of the digital presences, and attention to organic discovery. The record does not identify tools, a platform, a programming language, a publishing system, or specific interface decisions. For that reason, this case does not assign a technology to the project or describe components and features that have not been substantiated.",
+            "The relationship between layout and implementation matters because the delivery had to serve two brands within one project. Working with the designer made it possible to shape their visual presentations, while building the websites brought those layouts into two digital presences intended to communicate products, services, and invitations. There is no account of project stages, revision counts, or approval criteria, so it would be inaccurate to turn the collaboration into a detailed process that was never recorded. What I can say is that I took part both in the layout work and in building the websites.",
+            "SEO is also explicitly listed in the project record, but no action list or performance data is provided. I therefore describe that part only at the level the evidence supports, without inventing keywords, technical settings, markup, reports, or search results. Across my web projects, I work with SEO and performance in mind and follow the cycle from server operations through publication; for this case, the available evidence confirms that I built the websites and handled SEO, but it does not describe infrastructure interventions or measurements. This distinction makes my role concrete without suggesting that a technical report or archived metric exists."
           ]
         },
         {
           "id": "section-3",
           "title": "Scope and intended outcome",
           "paragraphs": [
-            "The work had to accommodate two related brands without making the sites indistinguishable copies: invitations and products needed clear presentation, while a simple blog provided a place for company news. The record documents the redesign and implementation but gives no figures for visits, orders, or conversions."
+            "The stated goal was to make invitations, products, and services clearer across the two websites. The blog completed that scope by providing a simple place for news without imposing a complex editorial structure on the team. From a communication perspective, the redesign had to accommodate the needs of two related brands and keep the content easy to understand. This is an interpretation of the documented goal, not a claim about a particular information architecture, quote-request flow, or customer journey, since those details do not appear in the project record.",
+            "The outcome I can record is the construction of the Alpha Convites and Alpha Ultrapress websites, layout work in collaboration with the designer, and SEO as part of the scope. The project description also documents pages to present invitations, products, and services, plus a simple blog for news. It includes no figures for visits, search rankings, orders, leads, conversions, or speed. I therefore do not attribute quantified growth to the redesign or claim that a business metric changed.",
+            "Without traffic or conversion data, the impact needs to be described carefully. This case presents the documented deliverables and purpose: to make the brands’ content clearer and add a simple channel for news. That keeps the account grounded in what was actually produced, without attaching results to the project that were neither measured nor preserved."
           ]
         }
       ],
@@ -4660,7 +4682,19 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/alpha-convites.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Alpha Convites: snapshot archived on 7 Dec 2021",
+          "url": "https://web.archive.org/web/20211207053433/https://alphaconvites.com.br/",
+          "external": true
+        },
+        {
+          "label": "Alpha Ultrapress: snapshot archived on 4 Dec 2021",
+          "url": "https://web.archive.org/web/20211204110429/https://alphaultrapress.com.br/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Alpha Convites",
@@ -4687,23 +4721,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto",
           "paragraphs": [
-            "El proyecto reunió dos presencias digitales. Necesitaba destacar invitaciones y otros productos, además de abrir espacio para noticias."
+            "Este caso reúne dos sitios relacionados: Alpha Convites y Alpha Ultrapress. El registro del proyecto sitúa el trabajo en el contexto de NovaMCP y en el área de eventos, y describe el rediseño de ambas presencias digitales. En lugar de tratar las marcas como una sola página indiferenciada, la necesidad documentada era presentar con más claridad las invitaciones, otros productos y servicios. La descripción disponible no incluye un árbol de navegación ni asigna páginas concretas a cada marca; por eso, este relato se centra en la función que debían cumplir los sitios: explicar qué ofrecían las empresas y crear un espacio propio para las noticias.",
+            "Esa combinación define un reto de presentación. Las dos marcas forman parte del mismo proyecto, pero cada sitio debía conservar una identidad reconocible y hacer comprensible su oferta. Las invitaciones ocupan un lugar central en el nombre de Alpha Convites y en el contexto de eventos; para Alpha Ultrapress, el registro habla de productos y servicios sin especificar un catálogo. Es razonable entender que el rediseño debía organizar la información para que las personas visitantes encontraran una explicación clara, pero no hay material suficiente para afirmar cómo se estructuraron los menús, filtros o páginas.",
+            "El blog sencillo tenía una finalidad adicional y bien delimitada: abrir espacio para las noticias de la empresa. La elección de una estructura editorial ligera aparece en el registro, que señala que el blog no debía exigir una organización compleja. No constan la frecuencia prevista de publicación, las personas responsables del contenido ni los temas de las noticias. Este límite ayuda a mantener el caso fiel: se trata de dos sitios institucionales rediseñados para presentar la oferta y admitir actualizaciones, sin atribuir al proyecto una estrategia editorial más amplia que no está documentada."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Trabajé con el diseñador en los diseños de Alpha Convites y Alpha Ultrapress, construí los sitios y me ocupé del SEO. Las páginas presentaban invitaciones, productos y servicios; un blog sencillo abrió espacio para noticias sin exigir una estructura editorial compleja."
+            "Trabajé junto al diseñador en los diseños de Alpha Convites y Alpha Ultrapress. Después, construí los dos sitios y me ocupé del SEO. Ese es el núcleo verificable de mi contribución: colaboración en los diseños de página, implementación de las presencias digitales y atención a la visibilidad orgánica. El registro no identifica herramientas, plataforma, lenguaje de programación, sistema de publicación ni decisiones concretas de interfaz. Por ese motivo, este caso no asigna una tecnología al proyecto ni describe componentes o funciones que no estén respaldados.",
+            "La relación entre diseño e implementación importa porque la entrega debía atender a dos marcas dentro de un mismo proyecto. El trabajo con el diseñador permitió definir sus presentaciones visuales, mientras que la construcción de los sitios llevó esos diseños a dos presencias digitales destinadas a comunicar productos, servicios e invitaciones. No hay información sobre las etapas del proyecto, el número de revisiones o los criterios de aprobación, así que no sería preciso convertir esta colaboración en un proceso detallado que nunca se registró. Lo que sí puedo afirmar es que participé tanto en el trabajo de diseño como en la construcción de los sitios.",
+            "El SEO también figura expresamente en el registro, aunque no se proporciona una lista de acciones ni datos de rendimiento. Por ello, describo esta parte solo en el nivel que permiten las pruebas, sin inventar palabras clave, ajustes técnicos, marcado, informes ni resultados de búsqueda. En mis proyectos web, trabajo teniendo en cuenta el SEO y el rendimiento y sigo el ciclo desde las operaciones del servidor hasta la publicación; para este caso, la información disponible confirma que construí los sitios y me ocupé del SEO, pero no detalla intervenciones de infraestructura ni mediciones. Esta distinción permite explicar mi papel de forma concreta sin sugerir que exista un informe técnico o una métrica archivada."
           ]
         },
         {
           "id": "section-3",
           "title": "Alcance y resultado esperado",
           "paragraphs": [
-            "El trabajo debía atender dos marcas relacionadas sin convertir los sitios en copias indistintas: las invitaciones y los productos necesitaban una presentación clara, y el blog ofrecía un espacio sencillo para noticias de la empresa. El registro documenta el rediseño y la implementación, pero no aporta cifras de visitas, pedidos o conversiones."
+            "El objetivo descrito era mejorar la claridad con la que se presentaban las invitaciones, los productos y los servicios en ambos sitios. El blog completaba ese alcance al ofrecer un lugar sencillo para las noticias, sin imponer al equipo una estructura editorial compleja. Desde el punto de vista de la comunicación, el rediseño debía atender las necesidades de dos marcas relacionadas y mantener el contenido fácil de entender. Esta es una interpretación del objetivo registrado, no una afirmación sobre una arquitectura de información, un flujo de solicitud de presupuesto o un recorrido de compra concretos, ya que esos detalles no aparecen en la documentación.",
+            "El resultado que puedo registrar es la construcción de los sitios de Alpha Convites y Alpha Ultrapress, el trabajo de diseño en colaboración con el diseñador y la inclusión del SEO en el alcance. La descripción del proyecto también documenta páginas para presentar invitaciones, productos y servicios, además de un blog sencillo para las noticias. No aporta cifras de visitas, posiciones en buscadores, pedidos, contactos, conversiones ni velocidad. Por eso, no atribuyo al rediseño un crecimiento cuantificado ni afirmo que haya cambiado alguna métrica de negocio.",
+            "Sin datos de tráfico o conversión, el impacto debe describirse con cautela. Este caso presenta los entregables comprobados y el propósito registrado: dar más claridad al contenido de las marcas y añadir un canal sencillo para las noticias. Así, el trabajo se entiende a partir de lo que realmente se produjo, sin atribuir al proyecto resultados que no se midieron ni se conservaron."
           ]
         }
       ],
@@ -4713,7 +4753,19 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/alpha-convites.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Alpha Convites: captura archivada el 07/12/2021",
+          "url": "https://web.archive.org/web/20211207053433/https://alphaconvites.com.br/",
+          "external": true
+        },
+        {
+          "label": "Alpha Ultrapress: captura archivada el 04/12/2021",
+          "url": "https://web.archive.org/web/20211204110429/https://alphaultrapress.com.br/",
+          "external": true
+        }
+      ]
     }
   },
   "bau-missionario": {
@@ -5206,23 +5258,43 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "O projeto e seu recorte",
           "paragraphs": [
-            "O site existente foi completamente reformulado para apresentar a empresa de forma mais atual e apoiar sua comunicação internacional."
+            "O registro profissional situa este trabalho entre setembro e novembro de 2018 e descreve o site da Bebidas Conquista como completamente redesenhado. As fontes não incluem briefing detalhado, metas comerciais ou pesquisa com usuários. Por isso, o case se limita ao que pode ser sustentado: uma presença institucional existente passou por redesign, migração de plataforma e publicação de conteúdo em quatro idiomas.",
+            "A marca usa Bebidas Conquista no singular, enquanto o slug local do portfólio é bebidas-conquistas. Esta proposta segue a grafia da marca e mantém o slug como identificador do projeto. A página oficial consultada hoje tem conteúdo e apresentação atuais; ela não descreve a interface de 2018 nem serve para comprovar como o site ficou logo após o lançamento."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Redesign e migração de plataforma",
           "paragraphs": [
-            "Além do redesign, implementei a migração para WordPress, configurei hospedagem e integração com Mautic e trabalhei o SEO. Também preparei as versões em português, espanhol, inglês e chinês. A entrega uniu operação editorial e comunicação por e-mail em uma presença internacional, sem afirmar que a tradução por si só gerou alcance."
+            "Segundo o perfil de Diego, o site anterior estava no Wix e foi substituído por uma implantação em WordPress. O redesign e a migração são partes documentadas da mesma entrega: mudou a apresentação e mudou o sistema de publicação. O material não especifica quais páginas foram reconstruídas, que conteúdos foram migrados, se os endereços mudaram ou como foi feita a passagem entre plataformas.",
+            "O perfil também registra desenvolvimento em WordPress, mas não identifica quem definiu a identidade visual, escreveu o conteúdo ou aprovou cada página. Assim, o relato associa Diego às tarefas que a fonte lista sem reivindicar autoria exclusiva de design ou de textos. Tampouco há evidência para afirmar que a migração foi motivada por custo, autonomia editorial, velocidade ou outra necessidade específica."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Hospedagem, SEO e publicação",
           "paragraphs": [
-            "A entrega contemplou publicação, automação de e-mails e conteúdo em quatro idiomas. O perfil não informa audiência, resultados de campanhas ou desempenho separados por idioma; por isso, a tradução é descrita como cobertura editorial, não como crescimento internacional comprovado."
+            "O registro associa a hospedagem do projeto à Hostinger e registra ajustes de SEO com o objetivo de melhorar o posicionamento no Google. Diego confirmou que, em seus projetos web, acompanha o ciclo do servidor à publicação e trabalha SEO e desempenho. Isso oferece contexto para o escopo profissional, mas não documenta configurações de servidor, rotina de deploy ou uma técnica de otimização específica deste projeto.",
+            "A fonte não enumera palavras-chave, metadados, redirecionamentos, estrutura de páginas ou conteúdo otimizado. Também não apresenta posições, impressões, cliques, visitas orgânicas, velocidade ou indicadores antes e depois. O case pode afirmar que houve trabalho de SEO, mas não prometer rankings nem atribuir ganhos mensuráveis. Desempenho faz parte da atuação geral confirmada por Diego; para esta entrega, faltam detalhes que permitam nomear uma mudança ou resultado nessa frente."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Conteúdo em quatro idiomas e Mautic",
+          "paragraphs": [
+            "O perfil afirma que três idiomas foram adicionados ao português original: espanhol, inglês e chinês. O total, portanto, é de quatro versões linguísticas. Capturas do Internet Archive confirmam páginas em português, inglês, espanhol e chinês em 21 de dezembro de 2018. Essas páginas são evidência visual datada próxima ao projeto; as rotas que o site oferece hoje mostram somente a estrutura atual.",
+            "As fontes não informam quem traduziu os textos, como foram revisados ou se cada versão recebeu adaptação editorial. Também não sustentam uma alegação de alcance fora do Brasil. O registro ainda menciona a integração do site com Mautic, descrito como ferramenta de automação de e-mails de marketing. Não há detalhes de formulários, listas, jornadas, campanhas ou mensagens, então o case deve limitar-se à integração e à finalidade geral indicada."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Entrega registrada e limites dos resultados",
+          "paragraphs": [
+            "O conjunto documentado reúne redesign, desenvolvimento em WordPress, hospedagem Hostinger, ajustes de SEO, integração com Mautic e conteúdo em quatro idiomas. A página inicial arquivada em 21 de dezembro de 2018 é uma referência visual útil, cerca de três semanas depois do período de trabalho registrado. Sua legenda precisa indicar a data do arquivo: ela não prova a data exata de publicação nem o estado do site em cada etapa.",
+            "Não há números documentados sobre tráfego, campanhas, e-mails, posicionamento, desempenho ou resultados por idioma. A conclusão segura é qualitativa: foi redesenhada e migrada uma presença institucional, com hospedagem, SEO, automação de e-mails e conteúdo multilíngue registrados. Uma captura atual também é possível, pois o domínio oficial responde hoje, mas deve ser identificada como versão de 2026, não como screenshot do projeto de 2018.",
+            "Na página oficial atual, a navegação disponibiliza versões em português, inglês, espanhol e chinês e um link para “Onde encontrar?”. Esses elementos ajudam a escolher capturas contextualizadas, mas pertencem ao estado verificado em 2026. Em uma sequência de imagens, identifique cada data e separe a captura Wayback, como evidência histórica, da página oficial, como referência visual atual."
           ]
         }
       ],
@@ -5231,6 +5303,16 @@
           "label": "Codornas Vicami",
           "url": "/projetos/codornas-vicami/",
           "external": false
+        },
+        {
+          "label": "Site atual da Bebidas Conquista",
+          "url": "https://www.bebidasconquista.com.br/",
+          "external": true
+        },
+        {
+          "label": "Página inicial arquivada em 21/12/2018",
+          "url": "https://web.archive.org/web/20181221121537/http://bebidasconquista.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -5265,23 +5347,43 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "The project and its scope",
           "paragraphs": [
-            "The existing site was fully redesigned to present the company more clearly and support international communication."
+            "The professional record places this work between September and November 2018 and describes the Bebidas Conquista website as completely redesigned. The sources do not include a detailed brief, commercial targets, or user research. This case therefore stays with what can be supported: an existing institutional presence was redesigned, its platform was migrated, and content was published in four languages.",
+            "The brand uses Bebidas Conquista in the singular, while the local portfolio slug is bebidas-conquistas. This proposal follows the brand spelling and keeps the slug as the project identifier. The official page checked today has current content and presentation; it does not describe the 2018 interface or prove how the website looked immediately after launch."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "Redesign and platform migration",
           "paragraphs": [
-            "Alongside the redesign, I moved the site to WordPress, configured hosting and the Mautic integration, and worked on SEO. I also prepared Portuguese, Spanish, English, and Chinese versions. Delivery connected editorial operations and email communication in a multilingual presence without claiming that translation alone produced reach."
+            "According to Diego’s profile, the previous website was on Wix and was replaced with a WordPress implementation. Redesign and migration are documented parts of the same delivery: the presentation changed, and so did the publishing system. The record does not specify which pages were rebuilt, what content was migrated, whether URLs changed, or how the transition between platforms was handled.",
+            "The profile also lists WordPress development, but does not identify who defined the visual identity, wrote the content, or approved each page. This account therefore attributes to Diego the work listed in the source without claiming sole authorship of design or copy. There is also no evidence that cost, editorial autonomy, speed, or another specific need motivated the migration."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "Hosting, SEO, and publication",
           "paragraphs": [
-            "The delivery covered publishing, email automation, and content in four languages. The profile gives no audience, campaign, or performance results by language, so translation is described as editorial coverage rather than proven international growth."
+            "The record associates the project hosting with Hostinger and lists SEO adjustments intended to improve Google rankings. Diego confirmed that his web projects generally run from server operations through publication and include SEO and performance work. This gives context to his professional scope, but it does not document server settings, a deployment routine, or a specific optimization technique for this project.",
+            "The source does not list keywords, metadata, redirects, page structure, or optimized content. It also provides no rankings, impressions, clicks, organic visits, speed figures, or before-and-after indicators. The case can state that SEO work took place, but cannot promise rankings or claim measured gains. Performance belongs to Diego’s confirmed general practice; project-specific details are missing, so no particular change or outcome in that area can be named."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Four languages and Mautic",
+          "paragraphs": [
+            "The profile says three languages were added to the original Portuguese: Spanish, English, and Chinese. The total is therefore four language versions. Internet Archive captures confirm pages in Portuguese, English, Spanish, and Chinese on December 21, 2018. These pages are dated visual evidence close to the project; the routes offered by the website today show only its current structure.",
+            "The sources do not say who translated the texts, how they were reviewed, or whether each version received editorial adaptation. They also do not support a claim of reach outside Brazil. The record additionally mentions integrating the website with Mautic, described as a marketing email automation platform. Forms, lists, journeys, campaigns, and messages are not documented, so the case should name only the integration and its stated general purpose."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Recorded delivery and limits of the results",
+          "paragraphs": [
+            "The documented delivery combines redesign, WordPress development, Hostinger hosting, SEO adjustments, Mautic integration, and content in four languages. The homepage archived on December 21, 2018 is a useful visual reference, about three weeks after the recorded project period. Its caption should state the archive date: it does not prove the exact publication date or the website’s state at every project stage.",
+            "There are no documented figures for traffic, campaigns, email, rankings, performance, or outcomes by language. The safe conclusion is qualitative: an institutional presence was redesigned and migrated, with hosting, SEO, email automation, and multilingual content recorded. A current screenshot is also possible because the official domain responds today, but it must be identified as the 2026 version, not as a screenshot of the 2018 project.",
+            "The current official page exposes Portuguese, English, Spanish, and Chinese versions, as well as a “Where to find” link. These elements help select contextual screenshots, but they belong to the state verified in 2026. In a sequence of images, label each date and distinguish the Wayback capture as historical evidence from the official page as a current visual reference."
           ]
         }
       ],
@@ -5291,7 +5393,19 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/bebidas-conquistas.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Current Bebidas Conquista website",
+          "url": "https://www.bebidasconquista.com.br/",
+          "external": true
+        },
+        {
+          "label": "Homepage archived on 21 Dec 2018",
+          "url": "https://web.archive.org/web/20181221121537/http://bebidasconquista.com.br/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Bebidas Conquistas",
@@ -5318,23 +5432,43 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "El proyecto y su alcance",
           "paragraphs": [
-            "El sitio existente se rediseñó por completo para presentar la empresa con más claridad y apoyar su comunicación internacional."
+            "El registro profesional sitúa este trabajo entre septiembre y noviembre de 2018 y describe el sitio de Bebidas Conquista como completamente rediseñado. Las fuentes no incluyen un briefing detallado, objetivos comerciales ni investigación con usuarios. Por eso, este caso se limita a lo que puede sostenerse: se rediseñó una presencia institucional existente, se migró su plataforma y se publicó contenido en cuatro idiomas.",
+            "La marca usa Bebidas Conquista en singular, mientras que el slug local del portafolio es bebidas-conquistas. Esta propuesta sigue la grafía de la marca y conserva el slug como identificador del proyecto. La página oficial consultada hoy tiene contenido y presentación actuales; no describe la interfaz de 2018 ni demuestra cómo se veía el sitio inmediatamente después del lanzamiento."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Rediseño y migración de plataforma",
           "paragraphs": [
-            "Además del rediseño, migré el sitio a WordPress, configuré el alojamiento y la integración con Mautic y trabajé el SEO. También preparé las versiones en portugués, español, inglés y chino. La entrega unió operación editorial y comunicación por correo en una presencia multilingüe, sin atribuir alcance a la traducción por sí sola."
+            "Según el perfil de Diego, el sitio anterior estaba en Wix y se sustituyó por una implementación en WordPress. El rediseño y la migración son partes documentadas de la misma entrega: cambió la presentación y también el sistema de publicación. El registro no especifica qué páginas se reconstruyeron, qué contenidos se migraron, si cambiaron las URL ni cómo se realizó el paso entre plataformas.",
+            "El perfil también registra desarrollo en WordPress, pero no identifica quién definió la identidad visual, redactó el contenido o aprobó cada página. Por ello, este relato atribuye a Diego las tareas que enumera la fuente, sin reivindicar autoría exclusiva del diseño o los textos. Tampoco hay evidencia de que la migración respondiera al coste, la autonomía editorial, la velocidad u otra necesidad concreta."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Alojamiento, SEO y publicación",
           "paragraphs": [
-            "La entrega incluyó publicación, automatización de correos y contenido en cuatro idiomas. El perfil no informa audiencia, campañas ni rendimiento por idioma; por eso, la traducción se describe como cobertura editorial, no como crecimiento internacional comprobado."
+            "El registro asocia el alojamiento del proyecto con Hostinger y menciona ajustes de SEO destinados a mejorar el posicionamiento en Google. Diego confirmó que, en sus proyectos web, acompaña el ciclo desde el servidor hasta la publicación y trabaja SEO y rendimiento. Esto da contexto a su alcance profesional, pero no documenta configuraciones de servidor, rutinas de despliegue ni una técnica de optimización concreta para este proyecto.",
+            "La fuente no enumera palabras clave, metadatos, redirecciones, estructura de páginas ni contenido optimizado. Tampoco ofrece posiciones, impresiones, clics, visitas orgánicas, velocidad o indicadores anteriores y posteriores. El caso puede afirmar que hubo trabajo de SEO, pero no prometer rankings ni atribuir mejoras medidas. El rendimiento forma parte de la práctica general confirmada por Diego; faltan detalles del proyecto para nombrar un cambio o resultado concreto en esa área."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Cuatro idiomas y Mautic",
+          "paragraphs": [
+            "El perfil afirma que se añadieron tres idiomas al portugués original: español, inglés y chino. El total es, por tanto, de cuatro versiones lingüísticas. Las capturas del Internet Archive confirman páginas en portugués, inglés, español y chino el 21 de diciembre de 2018. Son evidencia visual fechada cercana al proyecto; las rutas que ofrece el sitio hoy solo muestran su estructura actual.",
+            "Las fuentes no indican quién tradujo los textos, cómo se revisaron ni si cada versión tuvo adaptación editorial. Tampoco respaldan una afirmación de alcance fuera de Brasil. El registro también menciona la integración del sitio con Mautic, descrito como una plataforma de automatización de correos de marketing. No constan formularios, listas, recorridos, campañas ni mensajes, así que el caso debe limitarse a la integración y al propósito general indicado."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Entrega registrada y límites de los resultados",
+          "paragraphs": [
+            "La entrega documentada reúne rediseño, desarrollo en WordPress, alojamiento en Hostinger, ajustes de SEO, integración con Mautic y contenido en cuatro idiomas. La página de inicio archivada el 21 de diciembre de 2018 es una referencia visual útil, unas tres semanas después del periodo registrado. El pie de imagen debe indicar la fecha del archivo: no demuestra la fecha exacta de publicación ni el estado del sitio en cada etapa.",
+            "No hay cifras documentadas de tráfico, campañas, correos, posicionamiento, rendimiento ni resultados por idioma. La conclusión segura es cualitativa: se rediseñó y migró una presencia institucional, con alojamiento, SEO, automatización de correos y contenido multilingüe registrados. También es posible capturar el sitio oficial actual porque el dominio responde hoy, pero la imagen debe identificarse como versión de 2026, no como captura del proyecto de 2018.",
+            "La página oficial actual ofrece versiones en portugués, inglés, español y chino, además de un enlace «Dónde encontrar». Estos elementos ayudan a elegir capturas contextuales, pero pertenecen al estado verificado en 2026. En una secuencia de imágenes, indica cada fecha y distingue la captura Wayback como evidencia histórica de la página oficial como referencia visual actual."
           ]
         }
       ],
@@ -5344,7 +5478,19 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/bebidas-conquistas.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Sitio actual de Bebidas Conquista",
+          "url": "https://www.bebidasconquista.com.br/",
+          "external": true
+        },
+        {
+          "label": "Página de inicio archivada el 21/12/2018",
+          "url": "https://web.archive.org/web/20181221121537/http://bebidasconquista.com.br/",
+          "external": true
+        }
+      ]
     }
   },
   "bioin": {
@@ -6076,21 +6222,28 @@
           "id": "section-1",
           "title": "Contexto",
           "paragraphs": [
-            "A clínica precisava publicar sua oferta de serviços e tratamentos em uma estrutura intuitiva."
+            "A Clínica Botter precisava de um site institucional que apresentasse seus serviços e tratamentos de forma intuitiva. O projeto aparece no perfil profissional no contexto da NovaMCP, com período indicado entre setembro e outubro de 2018. A necessidade era reunir em uma presença digital informações que ajudassem as pessoas a conhecer a clínica e a consultar o que ela oferecia. O case trata de organização e publicação de conteúdo institucional, sem entrar em aconselhamento médico ou detalhar dados de pacientes.",
+            "Para uma clínica, uma página institucional é frequentemente um dos primeiros pontos de contato com alguém que ainda está entendendo quais serviços estão disponíveis. Se a informação fica dispersa ou difícil de percorrer, o visitante pode não encontrar o que procura. O objetivo registrado para a Clínica Botter era publicar os serviços e tratamentos em uma estrutura simples de consultar. Isso orientou o foco no layout e na organização das páginas, não em funcionalidades de agendamento ou em resultados de aquisição que não aparecem no histórico.",
+            "O escopo documentado posiciona o trabalho como a criação e o lançamento de um site que reunia a oferta da clínica. O material não informa a quantidade de páginas, os textos ou a lista de tratamentos, nem identifica um domínio atual confirmado. Por isso, o relato permanece próximo da necessidade declarada: tornar a apresentação institucional mais clara e disponibilizar a informação em uma estrutura intuitiva."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "Construí o site em WordPress e organizei a apresentação dos serviços e tratamentos para que pacientes encontrassem informações com facilidade. O trabalho também incluiu SEO, hospedagem e contas de e-mail, cobrindo a publicação e a operação básica da presença digital."
+            "Construí e publiquei o site usando WordPress. A plataforma foi usada para estruturar a apresentação dos serviços e tratamentos, com a intenção de permitir que pacientes encontrassem informações com facilidade. O registro descreve o layout como intuitivo, mas não especifica tema, plugins, componentes visuais ou como as páginas eram organizadas. Assim, a contribuição pode ser apresentada com segurança como desenvolvimento do site e organização da informação, sem atribuir decisões de interface que não estão documentadas.",
+            "O trabalho também incluiu ajustes de SEO. Nesse contexto, o propósito registrado era preparar o conteúdo para que pudesse ser encontrado. Não há uma lista de palavras-chave, alterações de metadados, dados de ranqueamento ou ferramentas usadas neste projeto. O texto não afirma que o site alcançou posições específicas no Google nem que passou a gerar um número maior de contatos. SEO faz parte do escopo confirmado, enquanto os efeitos quantitativos permanecem desconhecidos.",
+            "Além do desenvolvimento, configurei a hospedagem na Hostinger e criei e configurei contas de e-mail para a clínica. Esses pontos ampliaram o trabalho para além da montagem de páginas: o site precisava ser publicado e contar com os canais digitais básicos associados ao projeto. O material não apresenta o nome de domínio, os endereços de e-mail, configurações técnicas ou detalhes do plano de hospedagem; por isso, eles não são reproduzidos neste case.",
+            "Reunidas, as frentes formam uma entrega institucional delimitada: site em WordPress, apresentação dos serviços e tratamentos, preparação de SEO, hospedagem e contas de e-mail. O relato público não identifica se outras pessoas participaram do design ou da produção de conteúdo, então não atribuo autoria de textos nem decisões visuais específicas. O foco aqui é registrar as atividades técnicas e de organização descritas no perfil."
           ]
         },
         {
           "id": "section-3",
           "title": "Escopo e resultado esperado",
           "paragraphs": [
-            "O resultado foi uma presença digital em que pacientes podiam consultar tratamentos e encontrar os canais da clínica. O perfil não informa agendamentos ou aquisição de pacientes; por isso, o efeito fica no escopo informativo."
+            "O resultado informado foi uma presença digital em que pacientes podiam consultar tratamentos e encontrar os canais de contato da clínica. A utilidade imediata do site era informativa: apresentar a oferta da Clínica Botter em um formato intuitivo, apoiado por páginas publicadas em WordPress e por canais de e-mail configurados para o projeto. Essa descrição não pressupõe que todo visitante tenha agendado uma consulta ou entrado em contato.",
+            "O perfil não publica dados de tráfego, posicionamento orgânico, quantidade de mensagens, consultas marcadas ou novos pacientes. Não há base para atribuir aquisição de pacientes ao site, afirmar crescimento ou dizer que SEO gerou determinado resultado. O case também não descreve uma integração com agenda ou prontuário. O alcance registrado fica na publicação de informações e na criação de canais digitais básicos, sem converter o resultado esperado em uma métrica que não foi divulgada.",
+            "O valor deste projeto está em responder a uma necessidade informacional com uma presença digital básica bem delimitada. A apresentação dos serviços e tratamentos foi organizada no site; WordPress serviu de base documentada; SEO preparou o conteúdo para ser encontrado; hospedagem e contas de e-mail completaram a publicação e a operação básica. Esse encadeamento resume o escopo confirmado sem extrapolar para resultados clínicos ou comerciais que não foram publicados."
           ]
         }
       ],
@@ -6133,23 +6286,30 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Context",
           "paragraphs": [
-            "The clinic needed an intuitive structure for publishing its services and treatments."
+            "Botter Clinic needed an institutional website that presented its services and treatments in an intuitive way. The project appears in the professional profile in the context of NovaMCP, with dates listed from September to October 2018. The need was to bring together, in a digital presence, information that would help people learn about the clinic and review what it offered. This case is about organizing and publishing institutional content, without offering medical advice or discussing patient information.",
+            "For a clinic, an institutional page is often one of the first contact points for someone still trying to understand what services are available. If information is scattered or hard to navigate, visitors may not find what they need. The documented goal for Botter Clinic was to publish its services and treatments in an easy-to-browse structure. That shaped the focus on layout and page organization, rather than appointment-booking features or acquisition outcomes that do not appear in the history.",
+            "The documented scope describes the work as creating and launching a website that brought together the clinic’s offering. The material does not state the number of pages, the copy, or a list of treatments, and it does not identify a confirmed current domain. This account therefore stays close to the stated need: make the institutional presentation clearer and publish the information in an intuitive structure."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "I built the WordPress site and organized its services and treatments so patients could find information easily. The work also included SEO, hosting, and email accounts, covering publication and the basic operation of the clinic’s digital presence."
+            "I built and launched the website using WordPress. The platform was used to structure the presentation of the services and treatments, with the intention of helping patients find information easily. The record describes the layout as intuitive, but does not specify a theme, plugins, visual components, or how the pages were organized. My contribution can therefore be described accurately as website development and information organization, without assigning undocumented interface decisions.",
+            "The work also included SEO adjustments. In this context, the stated purpose was to prepare the content to be discoverable. There is no list of keywords, metadata changes, ranking data, or tools used for this project. The account does not say that the site achieved specific Google positions or began generating more inquiries. SEO is part of the confirmed scope, while its quantitative effects remain unknown.",
+            "In addition to development, I configured hosting with Hostinger and created and configured email accounts for the clinic. These tasks extended beyond assembling pages: the site needed to be published and have the basic digital channels associated with the project. The material does not provide the domain name, email addresses, technical settings, or hosting plan details, so those are not reproduced in this case.",
+            "Together, these parts form a defined institutional delivery: a WordPress website, presentation of services and treatments, SEO preparation, hosting, and email accounts. The public account does not identify whether others contributed to design or content production, so I do not claim authorship of copy or specific visual decisions. The focus here is on the technical and organizational work described in the profile."
           ]
         },
         {
           "id": "section-3",
           "title": "Scope and intended outcome",
           "paragraphs": [
-            "The outcome was a digital presence where patients could review treatments and find the clinic’s contact channels. The profile gives no appointment or patient-acquisition data, so the documented effect remains informational."
+            "The reported outcome was a digital presence where patients could review treatments and find the clinic’s contact channels. The site’s immediate purpose was informational: present Botter Clinic’s offering in an intuitive format, supported by pages published in WordPress and email channels configured for the project. This description does not assume that every visitor booked an appointment or made contact.",
+            "The profile provides no traffic, organic ranking, message, appointment, or new-patient figures. There is no basis for attributing patient acquisition to the website, claiming growth, or saying SEO produced a particular result. The case also does not describe an integration with an appointment system or patient records. The documented scope remains the publication of information and setup of basic digital channels, without turning an intended outcome into an unpublished metric.",
+            "The value of this project lies in addressing an information need through a clearly defined basic digital presence. Services and treatments were organized on the website; WordPress was the documented foundation; SEO prepared the content to be discoverable; hosting and email accounts completed publication and basic operations. This sequence summarizes the confirmed scope without extending the story to clinical or commercial outcomes that were not published."
           ]
         }
       ],
@@ -6186,23 +6346,30 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto",
           "paragraphs": [
-            "La clínica necesitaba una estructura intuitiva para publicar sus servicios y tratamientos."
+            "La Clínica Botter necesitaba un sitio institucional que presentara sus servicios y tratamientos de forma intuitiva. El proyecto aparece en el perfil profesional dentro del contexto de NovaMCP, con fechas indicadas entre septiembre y octubre de 2018. La necesidad era reunir en una presencia digital información que ayudara a las personas a conocer la clínica y consultar lo que ofrecía. Este caso trata sobre la organización y publicación de contenido institucional, sin ofrecer consejos médicos ni comentar información de pacientes.",
+            "Para una clínica, una página institucional suele ser uno de los primeros puntos de contacto para quien todavía está tratando de entender qué servicios están disponibles. Si la información está dispersa o cuesta recorrerla, la persona puede no encontrar lo que busca. El objetivo documentado para la Clínica Botter era publicar sus servicios y tratamientos en una estructura fácil de consultar. Esto orientó el trabajo hacia el diseño y la organización de las páginas, no hacia funciones de reserva ni resultados de captación que no aparecen en el historial.",
+            "El alcance documentado describe la creación y el lanzamiento de un sitio que reuniera la oferta de la clínica. El material no indica cuántas páginas tenía, cuáles eran sus textos ni una lista de tratamientos, y tampoco identifica un dominio actual confirmado. Por eso, este relato se mantiene cerca de la necesidad indicada: hacer más clara la presentación institucional y publicar la información en una estructura intuitiva."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "Construí el sitio en WordPress y organicé la presentación de servicios y tratamientos para que pacientes encontraran la información con facilidad. El trabajo también incluyó SEO, alojamiento y cuentas de correo, cubriendo la publicación y la operación básica de la presencia digital."
+            "Construí y publiqué el sitio en WordPress. La plataforma se utilizó para organizar la presentación de los servicios y tratamientos, con la intención de que los pacientes encontraran información con facilidad. El registro describe el diseño como intuitivo, pero no especifica tema, plugins, componentes visuales ni la organización de las páginas. Por tanto, mi contribución se puede describir con precisión como desarrollo del sitio y organización de la información, sin atribuir decisiones de interfaz que no estén documentadas.",
+            "El trabajo también incluyó ajustes de SEO. En este contexto, el propósito registrado era preparar el contenido para que pudiera encontrarse. No hay una lista de palabras clave, cambios de metadatos, datos de posicionamiento ni herramientas utilizadas en este proyecto. El relato no afirma que el sitio alcanzara posiciones concretas en Google ni que empezara a generar más consultas. El SEO forma parte del alcance confirmado, mientras que sus efectos cuantitativos siguen siendo desconocidos.",
+            "Además del desarrollo, configuré el alojamiento en Hostinger y creé y configuré cuentas de correo para la clínica. Estas tareas ampliaron el trabajo más allá del montaje de páginas: había que publicar el sitio y contar con los canales digitales básicos asociados al proyecto. El material no incluye el nombre de dominio, las direcciones de correo, ajustes técnicos ni detalles del plan de alojamiento, así que no los reproduzco en este caso.",
+            "En conjunto, estos frentes forman una entrega institucional delimitada: un sitio en WordPress, la presentación de servicios y tratamientos, la preparación de SEO, el alojamiento y las cuentas de correo. El relato público no indica si otras personas participaron en el diseño o en la producción de contenidos, así que no atribuyo la autoría de textos ni decisiones visuales concretas. El foco aquí es registrar el trabajo técnico y de organización descrito en el perfil."
           ]
         },
         {
           "id": "section-3",
           "title": "Alcance y resultado esperado",
           "paragraphs": [
-            "El resultado fue una presencia digital donde los pacientes podían consultar tratamientos y encontrar los canales de contacto de la clínica. El perfil no informa citas ni captación de pacientes; por eso, el efecto documentado es informativo."
+            "El resultado descrito fue una presencia digital donde los pacientes podían consultar tratamientos y encontrar los canales de contacto de la clínica. La utilidad inmediata del sitio era informativa: presentar la oferta de la Clínica Botter en un formato intuitivo, con páginas publicadas en WordPress y canales de correo configurados para el proyecto. Esta descripción no presupone que todas las personas visitantes reservaran una consulta o se pusieran en contacto.",
+            "El perfil no publica cifras de tráfico, posicionamiento orgánico, mensajes, citas ni nuevos pacientes. No hay base para atribuir captación de pacientes al sitio, afirmar crecimiento ni decir que el SEO generó un resultado concreto. El caso tampoco describe una integración con una agenda o un historial clínico. El alcance registrado se limita a publicar información y configurar canales digitales básicos, sin convertir un resultado esperado en una métrica no divulgada.",
+            "El valor de este proyecto está en responder a una necesidad informativa mediante una presencia digital básica y bien delimitada. Los servicios y tratamientos se organizaron en el sitio; WordPress fue la base documentada; el SEO preparó el contenido para que pudiera encontrarse; el alojamiento y las cuentas de correo completaron la publicación y la operación básica. Esta secuencia resume el alcance confirmado sin extrapolar a resultados clínicos o comerciales que no se publicaron."
           ]
         }
       ],
@@ -6243,23 +6410,29 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e objetivo",
           "paragraphs": [
-            "O projeto era direto: colocar no ar um site que apresentasse a empresa de maneira coerente com seu público."
+            "O registro do projeto classifica Codornas Vicami como um site institucional do agronegócio, realizado no contexto da NovaMCP. A descrição pública de Diego situa o trabalho entre outubro e novembro de 2018 e o caracteriza como um projeto simples e rápido. O objetivo registrado era colocar no ar um site que apresentasse a empresa de maneira coerente com o público da marca. Esses dados definem a intenção geral da entrega, mas não detalham a estratégia comercial da empresa, seus segmentos de clientes ou a lista de informações que deveria aparecer em cada página.",
+            "O escopo documentado é mais específico que uma reconstrução completa da experiência. O case diz que a implementação seguiu o layout criado pelo designer em conjunto com a equipe da empresa e que a solução deveria falar bem com o público da marca. Não há registro de mapa do site, inventário de conteúdo, número de páginas, funcionalidades ou requisitos de interação. Por isso, este texto trata a apresentação institucional e a adequação ao público como objetivo declarado, sem supor quais necessidades individuais de produtores, compradores ou parceiros foram priorizadas.",
+            "O material disponível também não descreve a identidade visual, as mensagens de marca nem os elementos concretos do layout aprovado. É possível dizer que havia um layout produzido em colaboração pelo designer e pela equipe da empresa e que a implementação web deveria segui-lo. Não é possível atribuir ao trabalho decisões específicas de cor, navegação, fotografia, organização de produtos ou linguagem visual sem consultar as peças originais. Esse limite é importante porque separa o que o case comprova daquilo que só poderia ser conhecido por uma captura, um arquivo de design ou uma conversa com os participantes."
           ]
         },
         {
           "id": "section-2",
           "title": "Minha contribuição",
           "paragraphs": [
-            "A implementação em WordPress seguiu o layout criado pelo designer com a equipe da empresa. Além de organizar a apresentação para o público da marca, cuidei de SEO e da criação e configuração de contas de e-mail. O projeto mostra uma entrega de presença digital com aspectos editoriais e operacionais tratados em conjunto."
+            "Diego registra que desenvolveu o site em WordPress seguindo o layout construído pelo designer com a equipe da empresa. Essa formulação preserva a natureza coletiva da entrega: o desenho foi feito em colaboração, e sua parte documentada inclui implementar o site dentro da plataforma WordPress. O registro não identifica o tema, os plugins, componentes, integrações ou código adicional utilizados, então a contribuição não deve ser descrita com detalhes técnicos que não estão nas fontes disponíveis.",
+            "Além da implementação, a lista de atividades inclui ajustes de SEO voltados a melhorar o posicionamento no Google. Essa descrição informa o propósito do trabalho, mas não revela quais ajustes foram realizados, quais consultas foram consideradas, que ferramentas foram usadas ou como o resultado foi medido. Não há números de tráfego, posições de busca, comparações antes e depois nem comprovação de melhoria em rankings. O case pode registrar que houve trabalho de SEO com esse objetivo declarado, sem transformar a intenção em resultado mensurado.",
+            "Também foram criadas e configuradas várias contas de e-mail, conforme o registro local e a descrição profissional do projeto. As fontes não especificam o provedor, a quantidade exata de caixas, os endereços ou o processo técnico. Por isso, esta proposta registra somente a criação e a configuração de contas de e-mail como parte da entrega. Antes de publicar detalhes sobre a finalidade ou os destinatários dessas contas, vale confirmar esses dados com Diego."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Resultado registrado e limites",
           "paragraphs": [
-            "O perfil descreve boa adequação do site ao público da marca. Não há métricas de visitas, contatos ou resultados de SEO para quantificar esse ajuste."
+            "O resultado descrito no perfil de Diego é um site que “fala bem” com o público do cliente. É uma avaliação qualitativa atribuída à descrição do projeto, não um indicador independente de desempenho. Em conjunto com as outras evidências, ela permite apresentar o propósito do trabalho como a publicação de uma presença institucional implementada em WordPress, baseada em um layout colaborativo, com ajustes de SEO e configuração de contas de e-mail. O case não contém dados que permitam quantificar a adequação percebida ou associá-la a uma mudança no negócio.",
+            "Não há informação documentada sobre visitas, contatos recebidos, geração de oportunidades, vendas, desempenho técnico ou efeitos dos ajustes em mecanismos de busca. Também não há confirmação de hospedagem, servidor, domínio usado durante o projeto, plataforma de e-mail ou manutenção posterior. Esses pontos não devem ser preenchidos por inferência. A entrega pode ser descrita com clareza sem atribuir recursos ou resultados que não aparecem no registro.",
+            "A pesquisa atual localiza a presença oficial em https://www.vicami.com.br/, mas essa página divulga um site novo em 2026 e deve ser identificada como versão atual, não como captura do trabalho de 2018. O domínio histórico codornasvicami.com.br aparece em materiais públicos da época; as cópias da página inicial encontradas no arquivo da web para 2018 registram respostas de erro, e uma captura ainda mais antiga mostra conteúdo de agendamento sem relação demonstrada com o projeto. Assim, não há screenshot confiável da entrega de 2018 entre as fontes consultadas. Uma captura atual pode ser usada somente com a legenda “Site atual da VICAMI, consultado em 2026”; para ilustrar o case histórico, são necessárias imagens originais ou confirmação de Diego e da empresa."
           ]
         }
       ],
@@ -6268,6 +6441,11 @@
           "label": "Clínica Botter",
           "url": "/projetos/clinica-botter/",
           "external": false
+        },
+        {
+          "label": "Site atual da VICAMI",
+          "url": "https://www.vicami.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -6304,21 +6482,27 @@
           "id": "section-1",
           "title": "Context and goal",
           "paragraphs": [
-            "The goal was to launch a website presenting the company in a way that made sense to its audience."
+            "The project record classifies Codornas Vicami as an institutional website in agribusiness, created in the NovaMCP context. Diego’s public project entry dates the work from October to November 2018 and describes it as a simple, quick project. The recorded goal was to launch a website that presented the company in a way that made sense to its audience. These details define the delivery’s general intent, but they do not describe the company’s commercial strategy, customer segments, or the list of information that was meant to appear on each page.",
+            "The documented scope is narrower than a full reconstruction of the experience. The case says the implementation followed a layout created by the designer together with the company team and that the solution should speak well to the brand’s audience. There is no record of a site map, content inventory, page count, functionality, or interaction requirements. This account therefore treats the institutional presentation and audience fit as stated goals without assuming which needs of producers, buyers, or partners were prioritized.",
+            "The available material also does not describe the visual identity, brand messaging, or specific elements of the approved layout. It is possible to say that a layout was produced collaboratively by the designer and the company team and that the website implementation was to follow it. Without the original design files or a capture, it is not possible to attribute specific choices about color, navigation, photography, product organization, or visual language to the work. This limit separates what the case documents from details that would require original materials or confirmation from the people involved."
           ]
         },
         {
           "id": "section-2",
           "title": "My contribution",
           "paragraphs": [
-            "The WordPress implementation followed the layout created by the designer with the company team. Alongside presenting the business to its audience, I handled SEO and created and configured email accounts. The project combined the editorial and operational parts of establishing an online presence."
+            "Diego records that he developed the website in WordPress, following the layout created by the designer together with the company team. This wording preserves the collective nature of the delivery: the design was collaborative, and his documented part included implementing the site on WordPress. The record does not identify a theme, plugins, components, integrations, or custom code, so the contribution should not be described with technical details that are absent from the available sources.",
+            "Alongside implementation, the activity list includes SEO adjustments intended to improve the site’s Google ranking. This describes the purpose of the work but does not reveal which adjustments were made, which search queries were considered, what tools were used, or how the result was measured. There are no traffic figures, search-position data, before-and-after comparisons, or evidence of ranking gains. The case can state that SEO work was undertaken with that declared goal without turning an intention into a measured outcome.",
+            "Several email accounts were also created and configured, according to the local record and the professional project description. The sources do not specify the provider, exact number of mailboxes, addresses, or technical setup. This proposal therefore records only the creation and configuration of email accounts as part of the delivery. The intended use and recipients of those accounts should be confirmed with Diego before adding further detail."
           ]
         },
         {
           "id": "section-3",
-          "title": "Recorded outcome",
+          "title": "Recorded outcome and limits",
           "paragraphs": [
-            "The profile describes the site as a good fit for the brand’s audience. It provides no visit, inquiry, or SEO metrics to quantify that fit."
+            "The outcome described in Diego’s profile is a website that “speaks well” to the client’s audience. This is a qualitative assessment attributed to the project description, not an independent performance indicator. Together with the other evidence, it supports describing the work as an institutional website implemented in WordPress, based on a collaborative layout, with SEO adjustments and email-account setup. The case contains no data that would quantify perceived audience fit or connect it to a change in the business.",
+            "There is no documented information about visits, inquiries, lead generation, sales, technical performance, or the effects of the search adjustments. Hosting, the domain used during the project, the email provider, and later maintenance are also not confirmed. Those gaps should not be filled by inference. The delivery can be described clearly without assigning features or results that do not appear in the record.",
+            "Current research locates the official presence at https://www.vicami.com.br/, but that page announces a new website in 2026 and must be identified as the current version, not a capture of the 2018 work. The historical codornasvicami.com.br domain appears in public material from that period; the archived homepage copies located for 2018 record error responses, while an older capture shows scheduling content with no demonstrated connection to the project. There is therefore no reliable screenshot of the 2018 delivery among the sources consulted. A current capture may be used only with the caption “Current VICAMI website, checked in 2026”; original images or confirmation from Diego and the company are needed to illustrate the historical case."
           ]
         }
       ],
@@ -6328,7 +6512,14 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/codornas-vicami.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Current VICAMI website",
+          "url": "https://www.vicami.com.br/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Codornas Vicami",
@@ -6357,21 +6548,27 @@
           "id": "section-1",
           "title": "Contexto y objetivo",
           "paragraphs": [
-            "El objetivo era publicar un sitio que presentara la empresa de forma coherente con su público."
+            "El registro del proyecto clasifica Codornas Vicami como un sitio institucional del sector agroindustrial, realizado en el contexto de NovaMCP. La ficha pública de Diego sitúa el trabajo entre octubre y noviembre de 2018 y lo describe como un proyecto sencillo y rápido. El objetivo registrado era publicar un sitio que presentara la empresa de una manera coherente con su público. Estos datos definen la intención general de la entrega, pero no describen la estrategia comercial de la empresa, sus segmentos de clientes ni la lista de información que debía aparecer en cada página.",
+            "El alcance documentado es más acotado que una reconstrucción completa de la experiencia. El caso indica que la implementación siguió el diseño creado por el diseñador junto con el equipo de la empresa y que la solución debía comunicar bien con el público de la marca. No hay registro de mapa del sitio, inventario de contenido, número de páginas, funcionalidades ni requisitos de interacción. Por eso, este relato presenta la comunicación institucional y la adecuación al público como objetivos declarados, sin suponer qué necesidades de productores, compradores o socios se priorizaron.",
+            "El material disponible tampoco describe la identidad visual, los mensajes de marca ni los elementos concretos del diseño aprobado. Se puede afirmar que el diseñador y el equipo de la empresa crearon el diseño en colaboración y que la implementación web debía seguirlo. Sin los archivos originales de diseño o una captura, no se pueden atribuir al trabajo decisiones específicas sobre colores, navegación, fotografías, organización de productos o lenguaje visual. Este límite distingue lo que el caso documenta de los detalles que requerirían materiales originales o confirmación de las personas participantes."
           ]
         },
         {
           "id": "section-2",
           "title": "Mi contribución",
           "paragraphs": [
-            "La implementación en WordPress siguió el diseño creado por el diseñador junto con el equipo de la empresa. Además de presentar la actividad al público de la marca, trabajé el SEO y creé y configuré cuentas de correo. El proyecto combinó aspectos editoriales y operativos de la presencia digital."
+            "Diego registra que desarrolló el sitio en WordPress siguiendo el diseño creado por el diseñador junto con el equipo de la empresa. Esta formulación conserva el carácter colectivo de la entrega: el diseño fue colaborativo y su parte documentada incluyó implementar el sitio en WordPress. El registro no identifica tema, plugins, componentes, integraciones ni código personalizado, así que la contribución no debe describirse con detalles técnicos que no aparecen en las fuentes disponibles.",
+            "Además de la implementación, la lista de tareas incluye ajustes de SEO cuyo objetivo declarado era mejorar el posicionamiento del sitio en Google. Esa descripción explica el propósito del trabajo, pero no indica qué ajustes se hicieron, qué consultas de búsqueda se tuvieron en cuenta, qué herramientas se utilizaron ni cómo se midió el resultado. No hay cifras de tráfico, posiciones en buscadores, comparaciones antes y después ni pruebas de mejoras en el posicionamiento. El caso puede decir que se trabajó el SEO con ese objetivo declarado, sin convertir una intención en un resultado medido.",
+            "El registro local y la descripción profesional del proyecto también indican que se crearon y configuraron varias cuentas de correo electrónico. Las fuentes no especifican el proveedor, la cantidad exacta de buzones, las direcciones ni el proceso técnico. Por eso, esta propuesta solo registra la creación y configuración de cuentas de correo como parte de la entrega. Conviene confirmar con Diego el uso previsto y los destinatarios de esas cuentas antes de añadir más detalles."
           ]
         },
         {
           "id": "section-3",
-          "title": "Resultado registrado",
+          "title": "Resultado registrado y límites",
           "paragraphs": [
-            "El perfil describe el sitio como adecuado para el público de la marca. No hay métricas de visitas, contactos o SEO para cuantificar ese ajuste."
+            "El resultado descrito en el perfil de Diego es un sitio web que “comunica bien” con el público del cliente. Es una valoración cualitativa atribuida a la descripción del proyecto, no un indicador independiente de rendimiento. Junto con las demás evidencias, permite presentar el trabajo como un sitio institucional implementado en WordPress, basado en un diseño colaborativo, con ajustes de SEO y configuración de cuentas de correo. El caso no incluye datos para cuantificar la adecuación percibida ni relacionarla con un cambio en el negocio.",
+            "No existe información documentada sobre visitas, consultas recibidas, generación de oportunidades, ventas, rendimiento técnico ni efectos de los ajustes en buscadores. Tampoco se confirma el alojamiento, el dominio utilizado durante el proyecto, el proveedor de correo ni el mantenimiento posterior. No conviene completar esas lagunas mediante inferencias. La entrega se puede describir con claridad sin atribuir funciones o resultados ausentes del registro.",
+            "La investigación actual localiza la presencia oficial en https://www.vicami.com.br/, pero esa página anuncia un sitio nuevo en 2026 y debe identificarse como la versión actual, no como captura del trabajo de 2018. El dominio histórico codornasvicami.com.br aparece en materiales públicos de aquella época; las copias archivadas de la página de inicio localizadas para 2018 registran respuestas de error, mientras que una captura anterior muestra contenido de reservas sin conexión demostrada con el proyecto. Por tanto, entre las fuentes consultadas no hay una captura de pantalla fiable de la entrega de 2018. Una captura actual solo se puede usar con el pie “Sitio actual de VICAMI, consultado en 2026”; para ilustrar el caso histórico hacen falta imágenes originales o la confirmación de Diego y de la empresa."
           ]
         }
       ],
@@ -6381,7 +6578,14 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/codornas-vicami.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Sitio actual de VICAMI",
+          "url": "https://www.vicami.com.br/",
+          "external": true
+        }
+      ]
     }
   },
   "comunidade-restauracao": {
@@ -6412,23 +6616,58 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Uma presença digital para a iniciativa",
           "paragraphs": [
-            "A iniciativa atua no acolhimento e na recuperação de pessoas com dependência química e precisava atualizar sua presença digital."
+            "O registro profissional situa este trabalho entre novembro de 2018 e julho de 2019. O resumo do case descreve uma iniciativa de acolhimento e recuperação de pessoas com dependência química que precisava atualizar sua presença digital. O site oficial atual identifica a Comunidade Restauração e apresenta a Casa de Acolhida entre suas frentes. Esse contexto ajuda a entender o tipo de instituição que o site precisava representar, mas não substitui o briefing original nem revela quais públicos foram priorizados no projeto. Por isso, a narrativa separa a descrição institucional das decisões efetivamente documentadas sobre a entrega."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Redesenho em WordPress",
           "paragraphs": [
-            "Reconstruí o site em WordPress, configurei a hospedagem na Hostinger e trabalhei o SEO. Também preparei o conteúdo em português, espanhol e inglês. A apresentação precisava explicar a iniciativa de acolhimento e recuperação com cuidado, sem reduzir um tema sensível a uma chamada promocional."
+            "A contribuição registrada foi o redesenho do site, desenvolvido com o CMS WordPress. O case local confirma que reconstruí o site; meu perfil profissional identifica o projeto como um trabalho de redesign e registra o uso de WordPress. Essas fontes não descrevem o tema, os componentes, a estrutura de navegação, os plugins ou a existência de código personalizado. Também não documentam qual plataforma ou versão era usada antes. Assim, o que posso afirmar é a reconstrução do site em WordPress, sem chamar o trabalho de migração de uma plataforma específica ou atribuir decisões visuais que as fontes não sustentam."
           ]
         },
         {
           "id": "section-3",
-          "title": "Escopo e resultado esperado",
+          "title": "Hospedagem e publicação",
           "paragraphs": [
-            "O registro confirma a reconstrução e a publicação multilíngue, mas não informa alcance por idioma, encaminhamentos ou resultados de tratamento. Por se tratar de uma iniciativa sensível, o case descreve o trabalho digital sem transformar a entrega em afirmação sobre efeitos clínicos."
+            "A hospedagem na Hostinger aparece explicitamente no registro profissional e no contexto técnico local. Isso coloca a hospedagem junto do desenvolvimento como parte concreta do trabalho. O material disponível, porém, não lista as configurações feitas na conta, no servidor, no domínio, no DNS, no certificado, nas cópias de segurança ou no ambiente de publicação. Não vou transformar a menção à hospedagem em uma lista de tarefas que não foi registrada. O site atual também responde no domínio restauracao.org.br e usa infraestrutura que hoje identifica a Hostinger, mas essa constatação atual não prova que a configuração presente seja a mesma usada na entrega de 2019."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Conteúdo em três idiomas",
+          "paragraphs": [
+            "Outro aspecto confirmado é a preparação do conteúdo em português, inglês e espanhol. O perfil profissional diz que todo o conteúdo do site foi traduzido para mais dois idiomas; o case local apresenta a entrega como conteúdo acessível nos três idiomas. Isso amplia o escopo editorial além de uma implementação apenas em português e torna a apresentação coerente com a intenção multilíngue do site. As fontes não informam quem revisou as traduções, se todos os elementos de interface foram traduzidos, como foram tratadas atualizações posteriores ou quais páginas estavam incluídas no material final. Mantenho, portanto, a afirmação no nível documentado: conteúdo em três idiomas."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO como parte do escopo",
+          "paragraphs": [
+            "O perfil também registra ajustes de SEO com o objetivo de melhorar o posicionamento no Google. Esse é um trabalho de descoberta: ajuda a tratar a forma como o site apresenta suas páginas aos mecanismos de busca, mas a documentação não especifica as alterações feitas. Não há uma lista de títulos, descrições, palavras-chave, redirecionamentos, dados estruturados, links internos ou ajustes técnicos. Tampouco existe uma medição pública de posições, impressões ou tráfego orgânico antes e depois do redesign. O case pode registrar SEO como uma frente de trabalho, mas não deve converter a intenção de melhorar a visibilidade em uma promessa de resultado que não foi comprovada."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Comunicação cuidadosa",
+          "paragraphs": [
+            "A instituição atua em um contexto sensível, ligado à dependência química, ao acolhimento e à recuperação. O próprio registro do case observa que a apresentação precisava explicar a iniciativa com cuidado, sem reduzir o tema a uma chamada promocional. Essa orientação importa na maneira de narrar o projeto: o site serve para apresentar uma organização e seu trabalho, enquanto o case descreve uma entrega digital. Não há evidência de que o redesign tenha alterado o tratamento oferecido, aumentado o número de pessoas atendidas ou produzido qualquer efeito clínico. Também não atribuo ao site uma função de triagem ou aconselhamento que não esteja documentada."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "O que as capturas históricas mostram",
+          "paragraphs": [
+            "O Internet Archive conserva uma captura da página inicial em 9 de junho de 2019, dentro do período informado no perfil. Há ainda uma página inicial em inglês arquivada em 16 de julho de 2019 e uma versão em espanhol capturada em 19 de agosto, depois do mês final registrado. Esses arquivos tornam possível consultar versões públicas próximas ao projeto, mas cada um é um retrato em uma data específica: não prova o dia exato da publicação, o estado de todas as páginas nem a composição final entregue. Uma captura deve indicar claramente a data e a origem, especialmente quando for usada para representar a versão histórica."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Entrega e limites do registro",
+          "paragraphs": [
+            "O resultado que consigo sustentar é a reconstrução do site em WordPress, hospedagem na Hostinger, ajustes de SEO e preparação do conteúdo em português, inglês e espanhol, dentro do período de novembro de 2018 a julho de 2019. O domínio oficial segue disponível atualmente, mas a página que está no ar hoje não deve ser confundida com o redesign histórico. Não há métricas de busca, acessos, contatos, encaminhamentos ou resultados clínicos associados ao trabalho. Para contar mais sobre as decisões de interface e publicação sem inventar, seria importante recuperar o briefing, as páginas incluídas, exemplos de ajustes de SEO e eventuais imagens originais da entrega."
           ]
         }
       ],
@@ -6437,6 +6676,16 @@
           "label": "Bebidas Conquistas",
           "url": "/projetos/bebidas-conquistas/",
           "external": false
+        },
+        {
+          "label": "Site atual da Comunidade Restauração",
+          "url": "https://restauracao.org.br/",
+          "external": true
+        },
+        {
+          "label": "Página inicial arquivada em 09/06/2019",
+          "url": "https://web.archive.org/web/20190609095740/http://restauracao.org.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -6471,23 +6720,58 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "A digital presence for the initiative",
           "paragraphs": [
-            "The initiative supports people affected by substance dependence and needed to update its digital presence."
+            "My professional profile dates this work from November 2018 to July 2019. The project summary describes an initiative that welcomes and supports the recovery of people affected by substance dependence and needed to update its digital presence. The organization’s current official site identifies Comunidade Restauração and presents Casa de Acolhida among its activities. That context helps explain the kind of institution the website needed to represent, but it does not replace the original brief or tell us which audiences were prioritized in the project. This account therefore keeps institutional context separate from the documented delivery."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "A redesign built with WordPress",
           "paragraphs": [
-            "I rebuilt the site in WordPress, configured Hostinger hosting, and worked on SEO. I also prepared the content in Portuguese, Spanish, and English. The presentation needed to explain the recovery initiative with care, without reducing a sensitive subject to promotional messaging."
+            "The recorded contribution was a website redesign developed with the WordPress content management system. The local case confirms that I rebuilt the site, and my professional profile describes the work as a redesign using WordPress. The available sources do not identify the theme, components, navigation structure, plugins, or any custom code. They also do not document which platform or version the previous site used. I can confirm the rebuild in WordPress, but I should not describe it as a migration from a specific platform or assign visual decisions that the records do not support."
           ]
         },
         {
           "id": "section-3",
-          "title": "Scope and intended outcome",
+          "title": "Hosting and publication",
           "paragraphs": [
-            "The record confirms the rebuild and multilingual publication but provides no reach by language, referrals, or treatment outcomes. Given the sensitive nature of the initiative, this case describes the digital work without making claims about clinical effects."
+            "Hosting on Hostinger is named explicitly in my professional profile and the local technical record. This places hosting alongside development as a concrete part of the work. The available material does not list the settings applied to the account, server, domain, DNS, certificate, backups, or publication environment. I will not turn the hosting reference into a task list that was never recorded. The current website also responds at restauracao.org.br and currently identifies Hostinger infrastructure, but that present-day observation does not prove that the current setup is the same one used for the 2019 delivery."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Content in three languages",
+          "paragraphs": [
+            "Another confirmed part of the work is preparing content in Portuguese, English, and Spanish. My professional profile says the site's content was translated into two additional languages, while the local case describes the result as content in all three languages. This makes the editorial scope broader than a Portuguese-only implementation and records a multilingual presentation. The sources do not say who reviewed the translations, whether every interface element was translated, how later updates were handled, or which pages were included in the final material. I therefore keep the claim at the documented level: content prepared in three languages."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO as part of the scope",
+          "paragraphs": [
+            "My profile also records SEO adjustments intended to improve the site’s position on Google. This is a discoverability workstream, but the project record does not specify the changes that were made. There is no list of page titles, descriptions, search terms, redirects, structured data, internal links, or technical adjustments. Nor is there a public measurement of rankings, impressions, or organic traffic before and after the redesign. The case can state that SEO was part of the work, but it should not turn the goal of better visibility into an outcome claim that the available evidence cannot verify."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Careful communication",
+          "paragraphs": [
+            "The organization works in a sensitive context connected to substance dependence, welcoming people, and recovery. The local case notes that the presentation needed to explain the initiative carefully, without reducing the subject to promotional messaging. That consideration shapes how this project should be described: the website presents an organization and its work, while this case describes a digital delivery. There is no evidence that the redesign changed the treatment offered, increased the number of people served, or produced clinical effects. I also do not assign the site a screening or counseling role that the record does not document."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "What the historical captures show",
+          "paragraphs": [
+            "The Internet Archive preserves a homepage capture from June 9, 2019, within the period listed in my profile. It also preserves an English homepage from July 16, 2019, and a Spanish version captured on August 19, after the profile’s listed end month. These records make it possible to consult public versions near the project, but each is a snapshot from one date. It does not prove the exact publication day, the state of every page, or the final handoff. Any image used to represent the historical site should include its capture date and source."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Delivery and limits of the record",
+          "paragraphs": [
+            "The outcome I can support is the website rebuild in WordPress, hosting on Hostinger, SEO adjustments, and content prepared in Portuguese, English, and Spanish, during the period from November 2018 to July 2019. The official domain is still available today, but its current page should not be mistaken for the historical redesign. There are no search, visit, contact, referral, or clinical outcome metrics associated with this work. To describe the design and publishing decisions in more detail without guessing, it would help to recover the original brief, the page list, examples of the SEO work, and any original screenshots from delivery."
           ]
         }
       ],
@@ -6497,7 +6781,19 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/comunidade-restauracao.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Current Comunidade Restauração website",
+          "url": "https://restauracao.org.br/",
+          "external": true
+        },
+        {
+          "label": "Homepage archived on 9 Jun 2019",
+          "url": "https://web.archive.org/web/20190609095740/http://restauracao.org.br/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Comunidad Restauração",
@@ -6524,23 +6820,58 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Una presencia digital para la iniciativa",
           "paragraphs": [
-            "La iniciativa acompaña a personas con dependencia química y necesitaba actualizar su presencia digital."
+            "Mi perfil profesional sitúa este trabajo entre noviembre de 2018 y julio de 2019. El resumen del proyecto describe una iniciativa de acogida y recuperación de personas afectadas por la dependencia de sustancias que necesitaba actualizar su presencia digital. El sitio oficial actual identifica a Comunidade Restauração y presenta la Casa de Acolhida entre sus actividades. Ese contexto ayuda a entender el tipo de institución que debía representar el sitio, pero no sustituye el briefing original ni indica qué públicos tuvieron prioridad en el proyecto. Por eso, el relato separa el contexto institucional de la entrega documentada."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Un rediseño desarrollado en WordPress",
           "paragraphs": [
-            "Reconstruí el sitio en WordPress, configuré el alojamiento en Hostinger y trabajé el SEO. También preparé el contenido en portugués, español e inglés. La presentación debía explicar la iniciativa de acompañamiento y recuperación con cuidado, sin reducir un tema sensible a un mensaje promocional."
+            "La contribución registrada fue el rediseño del sitio, desarrollado con el gestor de contenidos WordPress. El case local confirma que reconstruí el sitio y mi perfil profesional describe el trabajo como un rediseño realizado con WordPress. Las fuentes disponibles no identifican el tema, los componentes, la estructura de navegación, los plugins ni el código personalizado. Tampoco documentan qué plataforma o versión utilizaba el sitio anterior. Puedo confirmar la reconstrucción en WordPress, pero no debo describirla como una migración desde una plataforma concreta ni atribuir decisiones visuales que los registros no respaldan."
           ]
         },
         {
           "id": "section-3",
-          "title": "Alcance y resultado esperado",
+          "title": "Alojamiento y publicación",
           "paragraphs": [
-            "El registro confirma la reconstrucción y publicación multilingüe, pero no informa alcance por idioma, derivaciones ni resultados de tratamiento. Por la sensibilidad de la iniciativa, el caso describe el trabajo digital sin hacer afirmaciones sobre efectos clínicos."
+            "El alojamiento en Hostinger aparece de forma explícita en mi perfil profesional y en el registro técnico local. Esto sitúa el hosting junto al desarrollo como una parte concreta del trabajo. El material disponible no enumera los ajustes realizados en la cuenta, el servidor, el dominio, el DNS, el certificado, las copias de seguridad o el entorno de publicación. No convertiré la referencia al alojamiento en una lista de tareas que nunca se registró. El sitio actual también responde en restauracao.org.br e identifica hoy infraestructura de Hostinger, pero esta observación presente no demuestra que la configuración actual sea la misma que se utilizó para la entrega de 2019."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Contenido en tres idiomas",
+          "paragraphs": [
+            "Otro aspecto confirmado es la preparación del contenido en portugués, inglés y español. Mi perfil profesional indica que el contenido del sitio se tradujo a dos idiomas adicionales, mientras que el case local describe el resultado como contenido en los tres idiomas. Esto amplía el alcance editorial más allá de una implementación solo en portugués y documenta una presentación multilingüe. Las fuentes no indican quién revisó las traducciones, si se tradujeron todos los elementos de interfaz, cómo se gestionaron las actualizaciones posteriores ni qué páginas se incluyeron en el material final. Mantengo, por tanto, la afirmación en el nivel documentado: contenido preparado en tres idiomas."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "SEO dentro del alcance",
+          "paragraphs": [
+            "Mi perfil también registra ajustes de SEO cuyo objetivo era mejorar la posición del sitio en Google. Se trata de una línea de trabajo orientada a la visibilidad, pero el registro del proyecto no especifica los cambios realizados. No hay una lista de títulos, descripciones, términos de búsqueda, redirecciones, datos estructurados, enlaces internos o ajustes técnicos. Tampoco existe una medición pública de posiciones, impresiones o tráfico orgánico antes y después del rediseño. El case puede registrar el SEO como parte del trabajo, pero no debe convertir el objetivo de mejorar la visibilidad en un resultado que las fuentes no permiten verificar."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Comunicación cuidadosa",
+          "paragraphs": [
+            "La institución trabaja en un contexto sensible relacionado con la dependencia de sustancias, la acogida y la recuperación. El case local señala que la presentación debía explicar la iniciativa con cuidado, sin reducir el tema a un mensaje promocional. Esta consideración influye en la forma de contar el proyecto: el sitio presenta una organización y su trabajo, mientras que este case describe una entrega digital. No hay pruebas de que el rediseño cambiara el tratamiento ofrecido, aumentara el número de personas atendidas o produjera efectos clínicos. Tampoco atribuyo al sitio una función de evaluación inicial o asesoramiento que el registro no documenta."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Qué muestran las capturas históricas",
+          "paragraphs": [
+            "Internet Archive conserva una captura de la página inicial del 9 de junio de 2019, dentro del periodo indicado en mi perfil. También conserva una página inicial en inglés del 16 de julio de 2019 y una versión en español capturada el 19 de agosto, después del mes final registrado. Estos archivos permiten consultar versiones públicas próximas al proyecto, pero cada uno es una imagen de una fecha concreta. No demuestra el día exacto de publicación, el estado de todas las páginas ni la entrega final. Toda imagen que represente el sitio histórico debe mostrar claramente su fecha de captura y su procedencia."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Entrega y límites del registro",
+          "paragraphs": [
+            "El resultado que puedo respaldar es la reconstrucción del sitio en WordPress, el alojamiento en Hostinger, los ajustes de SEO y la preparación del contenido en portugués, inglés y español, durante el periodo de noviembre de 2018 a julio de 2019. El dominio oficial sigue disponible, pero la página actual no debe confundirse con el rediseño histórico. No hay métricas de búsqueda, visitas, contactos, derivaciones ni resultados clínicos asociados a este trabajo. Para contar con más detalle las decisiones de diseño y publicación sin especular, sería útil recuperar el briefing original, la lista de páginas, ejemplos de los ajustes de SEO y cualquier captura original de la entrega."
           ]
         }
       ],
@@ -6550,7 +6881,19 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/comunidade-restauracao.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Sitio actual de Comunidade Restauração",
+          "url": "https://restauracao.org.br/",
+          "external": true
+        },
+        {
+          "label": "Página de inicio archivada el 09/06/2019",
+          "url": "https://web.archive.org/web/20190609095740/http://restauracao.org.br/",
+          "external": true
+        }
+      ]
     }
   },
   "empreiteira-rsoares": {
@@ -8320,23 +8663,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto",
+          "title": "Contexto e parceria",
           "paragraphs": [
-            "O projeto foi desenvolvido em parceria com a Agência de Campos, que criou o layout para apresentar o trabalho da fotógrafa."
+            "O perfil profissional registra o projeto Liloca Fotografia em abril de 2018 como um trabalho freelance feito em parceria com a Agência de Campos. A agência preparou o layout para apresentar o trabalho da fotógrafa; minha parte foi desenvolver esse layout na plataforma WordPress. O objetivo documentado é direto: criar um portfólio digital para mostrar a produção fotográfica da cliente. A colaboração importa para contar o case com precisão, porque a concepção visual e a implementação técnica aparecem como responsabilidades distintas.",
+            "Esse contexto não permite atribuir a mim a direção de arte, a identidade visual, a fotografia ou a autoria das imagens. O relato preserva o papel de cada participante: a Agência de Campos criou o layout, e eu implementei o site. A entrega precisava tornar o trabalho fotográfico o foco da presença digital. Não há registro de entrevistas, estratégia comercial detalhada, metas de contratação, perfis de visitantes ou testes de uso; por isso, a narrativa se concentra no propósito e nas decisões comprovadas."
           ]
         },
         {
           "id": "section-2",
-          "title": "Minha contribuição",
+          "title": "Implementação com a fotografia no centro",
           "paragraphs": [
-            "A construção em WordPress preservou a intenção visual da Agência de Campos e colocou as imagens no centro da navegação. Também trabalhei o SEO da presença digital. A divisão de responsabilidades está documentada: a agência preparou o layout e eu implementei o site, sem atribuir a mim a direção fotográfica ou a autoria das imagens."
+            "A implementação em WordPress manteve a intenção visual do layout desenvolvido pela Agência de Campos e colocou as fotografias no centro da navegação. Em um portfólio fotográfico, essa prioridade ajuda a apresentar o trabalho por meio das imagens, que são o conteúdo principal do projeto. O material disponível descreve a estrutura como simples e visual, adequada ao portfólio da profissional. Não especifica componentes, filtros, categorias, galerias técnicas, animações ou recursos de carregamento, então o case não atribui esses elementos ao site.",
+            "A tarefa foi transformar o layout recebido em um site funcional, mantendo o caminho visual que a agência havia criado. Essa descrição reconhece a implementação sem apagar a autoria do layout e sem sugerir que Diego fotografou as imagens. O case também registra trabalho de SEO para a presença online. Como não há documentação de ações específicas, o texto não afirma que houve pesquisa de palavras-chave, otimização de metadados, trabalho técnico, produção de conteúdo ou ferramenta determinada. A contribuição é relatada no nível que o registro sustenta."
           ]
         },
         {
           "id": "section-3",
-          "title": "Escopo e resultado esperado",
+          "title": "O que a captura histórica mostra",
           "paragraphs": [
-            "A contribuição foi implementar em WordPress o layout preparado pela Agência de Campos, mantendo a fotografia como foco da navegação. O case separa a concepção visual da execução técnica: o material disponível atribui o layout à agência e a implementação a mim. Não há dados publicados sobre consultas ou contratação de serviços."
+            "Há uma captura arquivada da página inicial em 12 de dezembro de 2018, cerca de oito meses depois da data de projeto indicada no perfil. A captura registra uma versão pública do site após o trabalho e permite observar a apresentação fotográfica daquela época. O menu visível inclui caminhos para “Quem é Liloca”, “Liloca na escola”, “Liloca na sua festa”, “Liloca e sua família”, contato, localização e apresentação das fotógrafas. Esses rótulos descrevem o que aparece nessa captura específica, não necessariamente a versão exata publicada em abril.",
+            "A página arquivada também contém uma apresentação da fotógrafa e várias imagens. Os arquivos visuais da página estão disponíveis no Internet Archive, embora algumas imagens possam carregar de capturas próximas em dezembro de 2018. A captura é, portanto, uma fonte visual útil e datada para mostrar uma versão histórica real, desde que a legenda traga a data de arquivo e não a apresente como screenshot do dia de lançamento. Ela oferece mais contexto do que a ilustração editorial que hoje acompanha o case no repositório."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "SEO, escopo e limites",
+          "paragraphs": [
+            "O registro local confirma que também trabalhei o SEO da presença digital, mas não detalha as ações realizadas. Não há palavras-chave, termos de busca, configurações, posições no Google, tráfego, impressões, consultas ou contratações publicadas. Por isso, o case não transforma a menção a SEO em uma alegação de crescimento, nem atribui aumento de procura ou novos clientes ao site. O objetivo verificável é apresentar o trabalho fotográfico em um portfólio online construído em WordPress sobre o layout da Agência de Campos.",
+            "Também não há informação registrada sobre a quantidade de sessões, vendas ou solicitações recebidas por meio do site. Sem esses dados, não é possível medir o efeito comercial da publicação. O texto pode explicar o papel do portfólio e a divisão de responsabilidades, mas não descrever resultados que não estão documentados. Essa fronteira mantém o relato útil para compreender o projeto e fiel ao que se sabe sobre o trabalho realizado em abril de 2018."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Endereço atual, versão histórica e imagens",
+          "paragraphs": [
+            "O domínio lilocafotografia.com.br aparece na captura arquivada de 2018 e está ativo hoje em https://www.lilocafotografia.com.br/. A página atual tem conteúdo e navegação diferentes e informa que foi feita com Alboom. Um portfólio público da DCPHouse também apresenta um projeto de identidade visual, logotipo e site para Liloca Fotografia, publicado recentemente em seu próprio portfólio e no Contra. Essas evidências indicam uma versão atualizada da presença digital, mas não estabelecem a data exata da mudança nem alteram a autoria documentada do layout e da implementação de 2018.",
+            "A imagem local assets/images/cases/liloca-fotografia.jpg está identificada como ilustração editorial, não como screenshot. Para ilustrar o case de 2018, use a captura da homepage arquivada com uma legenda como: “Página inicial da Liloca Fotografia, captura do Internet Archive em 12/12/2018; registro histórico posterior ao projeto de abril de 2018.” Para mostrar o estado presente, capture o site atual e identifique-o como versão consultada em dezembro de 2026. A tela atual não deve ser apresentada como a interface WordPress entregue em 2018."
           ]
         }
       ],
@@ -8345,6 +8707,16 @@
           "label": "Blog da Qualidade",
           "url": "/projetos/blog-da-qualidade/",
           "external": false
+        },
+        {
+          "label": "Site atual da Liloca Fotografia",
+          "url": "https://www.lilocafotografia.com.br/",
+          "external": true
+        },
+        {
+          "label": "Captura arquivada em 12/12/2018",
+          "url": "https://web.archive.org/web/20181212084633/http://lilocafotografia.com.br/",
+          "external": true
         }
       ],
       "next_case": {
@@ -8379,23 +8751,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Context and goal",
+          "title": "Context and collaboration",
           "paragraphs": [
-            "The project was developed with Agência de Campos, which created the layout to present the photographer’s work."
+            "Diego’s professional profile records the Liloca Fotografia project in April 2018 as freelance work done with Agência de Campos. The agency prepared the layout to present the photographer’s work; my contribution was to implement that layout using WordPress. The documented goal is straightforward: create a digital portfolio to show the client’s photography. The collaboration matters to an accurate account because visual conception and technical implementation are identified as separate responsibilities.",
+            "This context does not support attributing art direction, visual identity, photography, or image authorship to me. The account preserves each participant’s role: Agência de Campos created the layout, and I implemented the site. The delivery needed to make the photography the focus of the online presence. There is no record of interviews, a detailed commercial strategy, booking targets, visitor profiles, or usability testing, so the narrative stays with the documented purpose and decisions."
           ]
         },
         {
           "id": "section-2",
-          "title": "My contribution",
+          "title": "Implementation centered on photography",
           "paragraphs": [
-            "The WordPress implementation preserved Agência de Campos’ visual direction and put photographs at the center of navigation. I also handled SEO for the online presence. Responsibilities are documented: the agency prepared the layout and I implemented the site, without claiming the photography or image authorship."
+            "The WordPress implementation preserved the visual direction of the layout created by Agência de Campos and placed photographs at the center of navigation. For a photography portfolio, this priority lets images present the work, since they are the project’s main content. The available record describes the structure as simple and visual, suited to the professional portfolio. It does not specify components, filters, categories, technical gallery behavior, animations, or loading features, so the case does not assign those elements to the site.",
+            "The task was to turn the supplied layout into a working website while maintaining the visual path the agency had created. This describes the implementation without erasing the layout’s authorship or suggesting that Diego took the photographs. The case also records SEO work for the online presence. Because no specific actions are documented, the text does not claim keyword research, metadata optimization, technical SEO tasks, content production, or a particular tool. The contribution is described at the level the record supports."
           ]
         },
         {
           "id": "section-3",
-          "title": "Scope and intended outcome",
+          "title": "What the historical capture shows",
           "paragraphs": [
-            "My contribution was to implement the layout prepared by Agência de Campos in WordPress, keeping photography at the center of navigation. The case distinguishes visual design from technical implementation: the available record credits the agency with the layout and me with implementation. No inquiry or booking figures were published."
+            "An archived capture of the homepage is available from December 12, 2018, about eight months after the project date in the profile. It records a public version of the site after the work and provides a view of the photographic presentation at that time. The visible navigation includes paths for “Quem é Liloca,” “Liloca na escola,” “Liloca na sua festa,” “Liloca e sua família,” contact, location, and information about the photographers. These labels describe this specific capture, not necessarily the exact version published in April.",
+            "The archived page also includes an introduction to the photographer and several images. The page’s visual assets are available from the Internet Archive, although some images may load from nearby captures in December 2018. The capture is a useful, dated visual source for a real historical version, provided its caption gives the archive date and does not present it as a screenshot from launch day. It offers more context than the editorial illustration currently attached to the case in the repository."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "SEO, scope, and limits",
+          "paragraphs": [
+            "The local record confirms that I also worked on SEO for the online presence, but it does not detail the actions taken. There are no recorded keywords, search terms, settings, Google positions, traffic, impressions, inquiries, or bookings. The case therefore does not turn the mention of SEO into a growth claim or attribute more demand or new clients to the website. The verifiable goal is to present the photography in an online portfolio built with WordPress on top of the layout from Agência de Campos.",
+            "There is also no recorded information about sessions, sales, or inquiries received through the site. Without those data, the commercial effect of publication cannot be measured. The text can explain the portfolio’s role and the division of responsibilities, but it should not describe outcomes that are not documented. This boundary keeps the account useful for understanding the project and faithful to what is known about the work done in April 2018."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Current address, historical version, and images",
+          "paragraphs": [
+            "The lilocafotografia.com.br domain appears in the 2018 archived capture and is active today at https://www.lilocafotografia.com.br/. The current page has different content and navigation and identifies Alboom as its platform. A public DCPHouse portfolio also presents a visual identity, logo, and website project for Liloca Fotografia, published recently on its portfolio and Contra. This evidence points to an updated online presence, but it does not establish the exact date of the change or alter the documented authorship of the 2018 layout and implementation.",
+            "The local image assets/images/cases/liloca-fotografia.jpg is identified as an editorial illustration, not a screenshot. To illustrate the 2018 case, use the archived homepage capture with a caption such as: “Liloca Fotografia homepage, Internet Archive capture dated December 12, 2018; historical record after the April 2018 project.” To show the current state, capture the live site and label it as the version consulted in December 2026. The current screen should not be presented as the WordPress interface delivered in 2018."
           ]
         }
       ],
@@ -8405,7 +8796,19 @@
       "closing_label": "Project record",
       "closing_text": "This case stays within the scope described in the available project record.",
       "image": "/assets/images/cases/liloca-fotografia.jpg",
-      "repo_link_label": "Source code"
+      "repo_link_label": "Source code",
+      "resources": [
+        {
+          "label": "Current Liloca Fotografia website",
+          "url": "https://www.lilocafotografia.com.br/",
+          "external": true
+        },
+        {
+          "label": "Snapshot archived on 12 Dec 2018",
+          "url": "https://web.archive.org/web/20181212084633/http://lilocafotografia.com.br/",
+          "external": true
+        }
+      ]
     },
     "es-ES": {
       "title": "Liloca Fotografía",
@@ -8432,23 +8835,42 @@
       "sections": [
         {
           "id": "section-1",
-          "title": "Contexto y objetivo",
+          "title": "Contexto y colaboración",
           "paragraphs": [
-            "El proyecto se desarrolló junto con Agência de Campos, que creó el diseño para presentar el trabajo de la fotógrafa."
+            "El perfil profesional de Diego registra el proyecto Liloca Fotografia en abril de 2018 como un trabajo freelance realizado con Agência de Campos. La agencia preparó el diseño para presentar el trabajo de la fotógrafa; mi contribución fue implementarlo con WordPress. El objetivo documentado es directo: crear un portafolio digital para mostrar la fotografía de la clienta. La colaboración es importante para contar el caso con precisión porque la concepción visual y la implementación técnica aparecen como responsabilidades distintas.",
+            "Este contexto no permite atribuirme la dirección de arte, la identidad visual, la fotografía ni la autoría de las imágenes. El relato mantiene el papel de cada participante: Agência de Campos creó el diseño y yo implementé el sitio. La entrega debía poner el trabajo fotográfico en el centro de la presencia en línea. No hay registro de entrevistas, una estrategia comercial detallada, objetivos de contratación, perfiles de visitantes ni pruebas de usabilidad, por lo que la narración se centra en el propósito y las decisiones documentadas."
           ]
         },
         {
           "id": "section-2",
-          "title": "Mi contribución",
+          "title": "Implementación con la fotografía en el centro",
           "paragraphs": [
-            "La implementación en WordPress conservó la dirección visual de Agência de Campos y puso las fotografías en el centro de la navegación. También trabajé el SEO. Las responsabilidades están delimitadas: la agencia preparó el diseño y yo implementé el sitio, sin atribuirme la autoría de las fotos."
+            "La implementación en WordPress conservó la dirección visual del diseño creado por Agência de Campos y puso las fotografías en el centro de la navegación. En un portafolio fotográfico, esta prioridad permite que las imágenes presenten el trabajo, ya que son el contenido principal del proyecto. El registro disponible describe la estructura como sencilla y visual, adecuada para el portafolio profesional. No especifica componentes, filtros, categorías, funcionamiento técnico de galerías, animaciones ni funciones de carga, por lo que el caso no atribuye esos elementos al sitio.",
+            "La tarea consistió en convertir el diseño recibido en un sitio funcional y mantener el recorrido visual creado por la agencia. Esta descripción reconoce la implementación sin borrar la autoría del diseño ni sugerir que Diego tomó las fotografías. El caso también registra trabajo de SEO para la presencia en línea. Como no se documentan acciones concretas, el texto no afirma que hubiera investigación de palabras clave, optimización de metadatos, tareas técnicas de SEO, producción de contenido ni una herramienta determinada. La contribución se describe al nivel que respalda el registro."
           ]
         },
         {
           "id": "section-3",
-          "title": "Alcance y resultado esperado",
+          "title": "Lo que muestra la captura histórica",
           "paragraphs": [
-            "Mi contribución fue implementar en WordPress el diseño preparado por Agência de Campos, manteniendo la fotografía como eje de la navegación. El caso distingue el diseño visual de la ejecución técnica: el registro disponible atribuye el diseño a la agencia y la implementación a mí. No se publicaron datos de consultas o contrataciones."
+            "Hay una captura archivada de la página de inicio del 12 de diciembre de 2018, unos ocho meses después de la fecha del proyecto indicada en el perfil. Registra una versión pública del sitio posterior al trabajo y permite observar la presentación fotográfica de esa época. El menú visible incluye accesos a “Quem é Liloca”, “Liloca na escola”, “Liloca na sua festa”, “Liloca e sua família”, contacto, ubicación e información sobre las fotógrafas. Estos rótulos describen esa captura específica, no necesariamente la versión exacta publicada en abril.",
+            "La página archivada también incluye una presentación de la fotógrafa y varias imágenes. Los recursos visuales están disponibles en Internet Archive, aunque algunas imágenes pueden cargarse desde capturas cercanas de diciembre de 2018. La captura es una fuente visual útil y fechada para mostrar una versión histórica real, siempre que el pie incluya la fecha del archivo y no la presente como una captura del día del lanzamiento. Aporta más contexto que la ilustración editorial que hoy acompaña el caso en el repositorio."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "SEO, alcance y límites",
+          "paragraphs": [
+            "El registro local confirma que también trabajé el SEO de la presencia en línea, pero no detalla las acciones realizadas. No hay palabras clave, términos de búsqueda, configuraciones, posiciones en Google, tráfico, impresiones, consultas ni contrataciones publicadas. Por eso, el caso no convierte la mención del SEO en una afirmación de crecimiento ni atribuye más demanda o nuevos clientes al sitio. El objetivo verificable es presentar el trabajo fotográfico en un portafolio en línea implementado en WordPress sobre el diseño de Agência de Campos.",
+            "Tampoco hay información registrada sobre sesiones, ventas o solicitudes recibidas a través del sitio. Sin esos datos no es posible medir el efecto comercial de la publicación. El texto puede explicar la función del portafolio y la división de responsabilidades, pero no describir resultados que no están documentados. Este límite mantiene el relato útil para comprender el proyecto y fiel a lo que se sabe sobre el trabajo realizado en abril de 2018."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Dirección actual, versión histórica e imágenes",
+          "paragraphs": [
+            "El dominio lilocafotografia.com.br aparece en la captura archivada de 2018 y está activo hoy en https://www.lilocafotografia.com.br/. La página actual tiene contenido y navegación diferentes e indica que se creó con Alboom. Un portafolio público de DCPHouse también presenta un proyecto de identidad visual, logotipo y sitio para Liloca Fotografia, publicado recientemente en su propio portafolio y en Contra. Estas pruebas apuntan a una presencia en línea actualizada, pero no establecen la fecha exacta del cambio ni alteran la autoría documentada del diseño y la implementación de 2018.",
+            "La imagen local assets/images/cases/liloca-fotografia.jpg está identificada como ilustración editorial, no como captura. Para ilustrar el caso de 2018, utiliza la captura archivada de la página de inicio con un pie como: “Página de inicio de Liloca Fotografia, captura de Internet Archive del 12/12/2018; registro histórico posterior al proyecto de abril de 2018.” Para mostrar el estado actual, captura el sitio activo e identifícalo como la versión consultada en diciembre de 2026. La pantalla actual no debe presentarse como la interfaz WordPress entregada en 2018."
           ]
         }
       ],
@@ -8458,7 +8880,19 @@
       "closing_label": "Registro del proyecto",
       "closing_text": "Este caso se limita al alcance descrito en el registro disponible del proyecto.",
       "image": "/assets/images/cases/liloca-fotografia.jpg",
-      "repo_link_label": "Código fuente"
+      "repo_link_label": "Código fuente",
+      "resources": [
+        {
+          "label": "Sitio actual de Liloca Fotografia",
+          "url": "https://www.lilocafotografia.com.br/",
+          "external": true
+        },
+        {
+          "label": "Captura archivada el 12/12/2018",
+          "url": "https://web.archive.org/web/20181212084633/http://lilocafotografia.com.br/",
+          "external": true
+        }
+      ]
     }
   },
   "loja-cafe-jaguari": {
@@ -9977,7 +10411,7 @@
           "title": "The store in historical captures",
           "paragraphs": [
             "Pages preserved from 2024 show T-shirt and blouse categories, a best-sellers area, color and size filters, and options for sorting items. Product pages show garments with names tied to the brand’s Christian proposition, size and color options, prices, and purchase controls. These details help show the store’s public experience in that capture, but they do not identify who created, implemented, or configured each part.",
-            "The “Who We Are” capture also preserves links to frequently asked questions, contact, privacy, delivery, and returns policies. These touchpoints help put the online-store experience in context alongside its catalog. The sources do not say who wrote this information, organized it, or which parts fell within Diego’s contribution. I therefore describe what the archived pages show without attributing every element to him."
+            "The “Who We Are” capture also preserves links to frequently asked questions, contact, privacy, delivery, and returns policies. These touchpoints help put the online-store experience in context alongside its catalog. The sources do not say who wrote this information, organized it, or which parts fell within Diego’s contribution. I therefore describe what the archived pages show without attributing every element to him. Together, these pages show that the storefront exposed more than product listings, with support and policy information alongside the catalog."
           ]
         },
         {

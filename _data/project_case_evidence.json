@@ -183,7 +183,27 @@
       "en": "The move from Wix to WordPress renewed the publishing structure; Mautic supported email automation, and the site was hosted on Hostinger. Content in four languages extended its editorial reach across Portuguese, Spanish, English, and Chinese.",
       "es": "La migración de Wix a WordPress renovó la estructura de publicación; Mautic apoyó la automatización de correos y el alojamiento quedó en Hostinger. El contenido en cuatro idiomas amplió la cobertura editorial en portugués, español, inglés y chino."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/bebidas-conquista-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-5",
+        "alt": {
+          "pt": "Página inicial atual da Bebidas Conquista em inglês, com banner promocional e aviso de cookies aberto.",
+          "en": "Current Bebidas Conquista homepage in English, with a promotional banner and cookie notice open.",
+          "es": "Página de inicio actual de Bebidas Conquista en inglés, con un banner promocional y el aviso de cookies abierto."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 da versão atual do site. A página está em inglês e o aviso de cookies está aberto; esta imagem não representa a entrega de 2018.",
+          "en": "Screenshot of the current website captured on 16 Dec 2026. The page is in English and its cookie notice is open; this image does not represent the 2018 delivery.",
+          "es": "Captura de la versión actual del sitio tomada el 16/12/2026. La página está en inglés y el aviso de cookies está abierto; esta imagen no representa la entrega de 2018."
+        },
+        "source_url": "https://www.bebidasconquista.com.br/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "clinica-botter": {
     "technologies": [
@@ -206,7 +226,27 @@
       "en": "WordPress provided the publishing base for the site, where the designer’s layout was implemented to present the company to its audience. SEO adjustments and email setup completed the digital-presence work recorded for the project.",
       "es": "WordPress fue la base de publicación del sitio, donde se implementó el diseño creado por el diseñador para presentar la empresa a su público. Los ajustes de SEO y la configuración del correo completaron el trabajo de presencia digital registrado."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/codornas-vicami-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página inicial atual da VICAMI, com navegação institucional, conteúdo sobre genética de codornas e acesso comercial.",
+          "en": "Current VICAMI homepage, with institutional navigation, quail genetics content, and a commercial contact link.",
+          "es": "Página de inicio actual de VICAMI, con navegación institucional, contenido sobre genética de codornices y acceso comercial."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do site atual da VICAMI. A página foi redesenhada depois do projeto de 2018 e não documenta a entrega original.",
+          "en": "Screenshot captured on 16 Dec 2026 from VICAMI’s current website. The page was redesigned after the 2018 project and does not document the original delivery.",
+          "es": "Captura del 16/12/2026 del sitio actual de VICAMI. La página se rediseñó después del proyecto de 2018 y no documenta la entrega original."
+        },
+        "source_url": "https://www.vicami.com.br/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "comunidade-restauracao": {
     "technologies": [
@@ -300,7 +340,27 @@
       "en": "WordPress was used to implement the layout created by Agência de Campos. The structure prioritized photography and a simple visual presentation suited to the professional portfolio.",
       "es": "WordPress sirvió como plataforma para implementar el diseño creado por Agência de Campos. La estructura priorizó las fotografías y una presentación visual sencilla, adecuada al portafolio de la profesional."
     },
-    "technology_status": "documented"
+    "technology_status": "documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/liloca-fotografia-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-5",
+        "alt": {
+          "pt": "Página inicial atual da Liloca Fotografia, com menu lateral, apresentação de trabalhos e galerias fotográficas.",
+          "en": "Current Liloca Fotografia homepage, with a side menu, featured work, and photography galleries.",
+          "es": "Página de inicio actual de Liloca Fotografia, con menú lateral, trabajos destacados y galerías fotográficas."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do site atual. A navegação e as galerias refletem uma versão posterior; a imagem não representa a implementação WordPress de 2018.",
+          "en": "Screenshot of the current site captured on 16 Dec 2026. Its navigation and galleries reflect a later version; this image does not represent the 2018 WordPress implementation.",
+          "es": "Captura del sitio actual tomada el 16/12/2026. Su navegación y galerías corresponden a una versión posterior; esta imagen no representa la implementación en WordPress de 2018."
+        },
+        "source_url": "https://www.lilocafotografia.com.br/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "loja-crp": {
     "technologies": [
@@ -1013,7 +1073,45 @@
     ]
   },
   "alpha-convites": {
-    "technology_status": "not_documented"
+    "technology_status": "not_documented",
+    "screenshots": [
+      {
+        "src": "/assets/images/cases/evidence/alpha-convites-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página inicial atual da Alpha Convites, com navegação, categorias de produtos e aviso de cookies.",
+          "en": "Current Alpha Convites homepage, with navigation, product categories, and a cookie notice.",
+          "es": "Página de inicio actual de Alpha Convites, con navegación, categorías de productos y un aviso de cookies."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do site atual. O rodapé credita JuCamillo Web Co.; a imagem não deve ser atribuída ao redesign documentado neste case.",
+          "en": "Screenshot captured on 16 Dec 2026 from the current website. Its footer credits JuCamillo Web Co.; do not attribute this image to the redesign documented in this case.",
+          "es": "Captura del 16/12/2026 del sitio actual. El pie de página acredita a JuCamillo Web Co.; no atribuya esta imagen al rediseño documentado en este caso."
+        },
+        "source_url": "https://alphaconvites.com.br/",
+        "captured_on": "2026-12-16"
+      },
+      {
+        "src": "/assets/images/cases/evidence/alpha-ultrapress-current-2026-12.webp",
+        "width": 1400,
+        "height": 1400,
+        "section_id": "section-3",
+        "alt": {
+          "pt": "Página inicial atual da Alpha Ultrapress, com navegação de segmentos e apresentação da gráfica.",
+          "en": "Current Alpha Ultrapress homepage, with segment navigation and an overview of the printing company.",
+          "es": "Página de inicio actual de Alpha Ultrapress, con navegación por segmentos y presentación de la imprenta."
+        },
+        "caption": {
+          "pt": "Captura de 16/12/2026 do site atual. O site atual credita JuCamillo Web Co.; a captura não confirma a aparência da versão entregue por Diego.",
+          "en": "Screenshot captured on 16 Dec 2026 from the current website. The current site credits JuCamillo Web Co.; this capture does not confirm the appearance of Diego’s delivery.",
+          "es": "Captura del 16/12/2026 del sitio actual. El sitio actual acredita a JuCamillo Web Co.; la imagen no confirma cómo era la entrega de Diego."
+        },
+        "source_url": "https://alphaultrapress.com.br/",
+        "captured_on": "2026-12-16"
+      }
+    ]
   },
   "bau-missionario": {
     "technology_status": "not_documented"
