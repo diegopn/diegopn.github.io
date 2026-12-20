@@ -54,7 +54,7 @@
   --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --display: "Literata", Georgia, serif;
   --container-width: 1340px;
-  --reading-sidebar-width: clamp(200px, 19vw, 250px);
+  --reading-sidebar-width: clamp(240px, calc(19vw + 40px), 290px);
   --reading-column-gap: clamp(28px, 4vw, 56px);
   --gutter: 20px;
   --focus: 0 0 0 3px var(--page-bg), 0 0 0 6px var(--petrol);
@@ -130,8 +130,8 @@ picture { display: block; max-width: 100%; }
   transition: color .18s ease;
 }
 .back-to-top.is-visible { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0); }
-.back-to-top:hover::before { border-color: var(--riso-coral-action); background: var(--riso-cobalt); }
-.back-to-top:hover svg { color: #fff; }
+.back-to-top:hover::before { border-color: var(--riso-coral-action); background: var(--riso-wash); }
+.back-to-top:hover svg { color: var(--riso-cobalt-deep); }
 .back-to-top:focus-visible { outline: 3px solid var(--riso-coral); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) {
   .back-to-top,
