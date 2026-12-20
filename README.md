@@ -49,7 +49,7 @@
 - `_includes/` also contains shared metadata, structured data, social preview, and analytics components.
 - `assets/` contains site styles, scripts, the favicon, identity artwork, project images, and research and article illustrations.
 - `assets/site.css` is the canonical stylesheet. After editing its page-family sections, regenerate the route bundles with `python3 tools/build_css_bundles.py`; verify them with `python3 tools/build_css_bundles.py --check`.
-- The shared `.container` limits the outer content grid to 1340 CSS pixels, with responsive viewport gutters. Heroes, section navigation, content sections and footers use this same grid; side navigation and article/case content share it, with article and project-case body text using the full available reading column, aligned with its figures and tables. Blog and project-case reading layouts share a 240–290px sidebar and a 28–56px column gap; below 1040px they use one column.
+- The shared `.container` limits the outer content grid to 1340 CSS pixels, with responsive viewport gutters. Heroes, section navigation, content sections and footers use this same grid; side navigation and article/case content share it, with article and project-case body text using the full available reading column, aligned with its figures and tables. Blog and project-case reading layouts share a 260–310px sidebar and a 28–56px column gap; below 1040px they use one column.
 - `_config.yml` defines the site URL, author metadata, permalinks, schema defaults, and social preview image.
 - `contato/`, `trajetoria/`, and selected older article URLs remain as compatibility redirects.
 - `sitemap.xml` and `robots.txt` are served from the repository root.
