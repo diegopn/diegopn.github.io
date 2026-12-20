@@ -1705,72 +1705,9 @@ html[data-theme="dark"] .interior-page {
 .articles-page .page-intro,
 .curriculum-page .page-intro,
 .contact-page .page-intro { background: var(--riso-paper); }
-.projects-page .page-intro { border-top-color: var(--riso-coral); }
 .articles-page .page-intro { border-top-color: var(--riso-lilac); }
-.curriculum-page .page-intro { border-top-color: var(--riso-coral); }
 .contact-page .page-intro { border-top-color: var(--riso-cobalt); }
-.research-page .page-intro { background: var(--riso-wash); }
-.projects-page .projects-applications .catalog-heading { margin-bottom: 28px; }
-.projects-page .project-index-row { transition: background-color .18s ease; }
-.projects-page .project-index-row:hover { background: var(--riso-wash); }
-.projects-page .projects-work { border-block: 1px solid var(--riso-line); }
-.projects-page .projects-work .work-listing { gap: 12px; }
-.projects-page .projects-work .work-listing h3 { font-family: var(--display); font-size: 22px; }
-.projects-page .projects-work .work-listing-meta { font-size: 12px; }
-.projects-page .projects-research-bridge { background: var(--riso-wash); }
-.research-page .research-intro { border-top-color: var(--riso-cobalt); }
-.research-page .research-current { padding-top: 56px; }
-.research-page .research-limit { border-left-color: var(--riso-coral); }
-.research-page .research-section-heading { max-width: 810px; margin: 0 0 28px; }
-.research-page .research-section-heading h2 { max-width: 27ch; margin: 0 0 10px; font-size: clamp(1.9rem, 4.5vw, 2.7rem); }
-.research-page .research-section-heading > p:last-child { max-width: 68ch; margin: 0; color: var(--riso-body); font-size: 15px; line-height: 1.58; }
-.research-page .research-question-grid { display: grid; grid-template-columns: minmax(0, 1fr); border-block: 1px solid var(--riso-line); }
-.research-page .research-question { min-width: 0; padding: 18px 0 20px; border-bottom: 1px solid var(--riso-line); background: var(--riso-paper); }
-.research-page .research-question:last-child { border-bottom: 0; }
-.research-page .research-question-grid:not(.research-question-grid--two) > .research-question:nth-child(n) { border-top: 0; }
-.research-page .research-question-index { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 10px; margin: 0 0 13px; color: var(--riso-coral-text); font: 700 11px/1.35 var(--sans); letter-spacing: .06em; text-transform: uppercase; }
-.research-page .research-question-index span { color: var(--riso-muted); }
-.research-page .research-question h3 { max-width: 28ch; margin: 0 0 9px; font: 500 21px/1.2 var(--display); }
-.research-page .research-question > p:last-child { max-width: 42ch; margin: 0; color: var(--riso-body); font-size: 13px; line-height: 1.55; }
-.research-page .research-method { margin-top: 42px; padding-top: 22px; border-top: 1px solid var(--riso-line); }
-.research-page .research-method-heading { max-width: 690px; margin-bottom: 20px; }
-.research-page .research-method-heading h3 { margin: 0 0 7px; font: 500 clamp(1.45rem, 3vw, 1.8rem)/1.2 var(--display); }
-.research-page .research-method-heading > p:last-child { margin: 0; color: var(--riso-body); font-size: 14px; line-height: 1.55; }
-.research-page .research-method-steps { display: grid; grid-template-columns: minmax(0, 1fr); margin: 0; padding: 0; border-block: 1px solid var(--riso-line); list-style: none; }
-.research-page .research-method-steps li { min-width: 0; padding: 14px 0 16px; border-bottom: 1px solid var(--riso-line); }
-.research-page .research-method-steps li:last-child { border-bottom: 0; }
-.research-page .research-method-steps li > span { display: block; margin-bottom: 7px; color: var(--riso-coral-text); font: 700 11px/1.2 var(--sans); }
-.research-page .research-method-steps strong { display: block; margin-bottom: 4px; color: var(--riso-ink); font: 500 18px/1.2 var(--display); }
-.research-page .research-method-steps p { max-width: 35ch; margin: 0; color: var(--riso-body); font-size: 13px; line-height: 1.5; }
-.research-page .research-scope-row { display: grid; grid-template-columns: minmax(0, 1fr); margin-top: 26px; border-block: 1px solid var(--riso-line); }
-.research-page .research-scope-row > div { display: grid; gap: 4px; padding: 13px 0; border-bottom: 1px solid var(--riso-line); }
-.research-page .research-scope-row > div:last-child { border-bottom: 0; }
-.research-page .research-scope-row strong { color: var(--riso-cobalt-deep); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
-.research-page .research-scope-row span { color: var(--riso-body); font-size: 13px; line-height: 1.5; }
-.research-page .research-masters-link { margin-top: 24px; padding: 17px 19px; border-left: 4px solid var(--riso-coral); background: var(--riso-lilac-wash); }
-.research-page .research-masters-link .meta-label { margin-bottom: 6px; color: var(--riso-cobalt-deep); }
-.research-page .research-masters-link > p:not(.meta-label) { max-width: 75ch; margin: 0 0 10px; color: var(--riso-body); font-size: 14px; line-height: 1.55; }
-.research-page .research-masters-link .text-link { font-size: 13px; }
-.research-page .research-limit { margin-top: 22px; }
-.research-page .research-actions { display: flex; flex-wrap: wrap; gap: 10px 24px; }
-.research-page .research-related-study { max-width: 780px; padding: 17px 20px; border-left: 3px solid var(--riso-coral); background: var(--riso-paper); }
-.research-page .research-related-study p { margin: 0 0 12px; color: var(--riso-body); font-size: 14px; line-height: 1.6; }
-.research-page .research-related-study .text-link { font-size: 13px; }
-.research-page .research-contact { border-top: 4px solid var(--riso-cobalt); background: var(--riso-paper); }
 @media (min-width: 760px) {
-  .research-page .research-question-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .research-page .research-question { min-height: 218px; padding: 19px 18px 21px; border-bottom: 0; }
-  .research-page .research-question:first-child { padding-left: 0; }
-  .research-page .research-question + .research-question { border-left: 1px solid var(--riso-line); }
-  .research-page .research-question:last-child { padding-right: 0; }
-  .research-page .research-method-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .research-page .research-method-steps li { min-height: 132px; padding: 15px 16px 17px; border-right: 1px solid var(--riso-line); border-bottom: 0; }
-  .research-page .research-method-steps li:first-child { padding-left: 0; }
-  .research-page .research-method-steps li:last-child { padding-right: 0; border-right: 0; }
-  .research-page .research-scope-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .research-page .research-scope-row > div { padding: 14px 18px; border-right: 1px solid var(--riso-line); border-bottom: 0; }
-  .research-page .research-scope-row > div:first-child { padding-left: 0; }
-  .research-page .research-scope-row > div:last-child { padding-right: 0; border-right: 0; }
 }
 .articles-page .articles-index-section { padding-bottom: 22px; }
 .articles-page .article-list--editorial { border-top: 1px solid var(--riso-ink); }
@@ -1793,19 +1730,8 @@ html[data-theme="dark"] .interior-page {
 .potoo-article .potoo-article-mark { display: inline-flex; align-items: center; gap: 7px; color: var(--riso-ink); font-size: 12px; font-weight: 700; letter-spacing: .02em; white-space: nowrap; }
 .potoo-article .potoo-article-mark img { width: 24px; height: 24px; }
 .potoo-article .potoo-illustration-caption > span:last-child { color: var(--riso-muted); font-size: 13px; }
-.curriculum-page .curriculum-intro { border-top-color: var(--riso-coral); }
-.curriculum-page .curriculum-intro .lead { max-width: 58ch; }
-.curriculum-page .page-intro--with-art .page-hero-photo img { width: 100%; height: clamp(240px, 26vw, 330px); max-height: none; object-fit: cover; object-position: center top; }
-.curriculum-page .curriculum-experience { scroll-margin-top: 90px; }
-.curriculum-page .timeline::before { background: var(--riso-cobalt); }
-.curriculum-page .timeline-item::before { background: var(--riso-coral); }
 .curriculum-page .timeline-year,
 .curriculum-page .timeline-content .timeline-org,
-.curriculum-page .education-type { color: var(--riso-cobalt-deep); }
-.curriculum-page .curriculum-education { border-block: 1px solid var(--riso-line); }
-.curriculum-page .curriculum-education .education-list { border-top-color: var(--riso-ink); }
-.curriculum-page .curriculum-links { border-top: 4px solid var(--riso-coral); background: var(--riso-wash); }
-.curriculum-page .status-note { border-left-color: var(--riso-coral); }
 .contact-page .contact-intro-grid { align-items: center; }
 .contact-page .contact-email-card { background: var(--riso-wash); }
 .contact-page .contact-email-card p a { color: var(--riso-ink); text-decoration-thickness: 1px; }
@@ -1817,23 +1743,14 @@ html[data-theme="dark"] .interior-page {
 .contact-page .contact-first-message p { margin: 6px 0 0; color: var(--riso-body); font-size: 14px; }
 
 @media (min-width: 760px) {
-  .projects-page .project-index-row { grid-template-columns: minmax(230px, .7fr) minmax(0, 1fr); gap: 28px; padding-block: 22px; }
-  .projects-page .project-index-name img { width: 44px; height: 44px; }
-  .projects-page .project-index-summary { padding-top: 5px; font-size: 15px; }
-  .projects-page .projects-work .work-listing { grid-template-columns: minmax(0, 1fr) minmax(220px, .34fr); }
   .articles-page .article-list--editorial .article-item { grid-template-columns: minmax(180px, .42fr) minmax(0, 1fr); gap: 30px; padding: 24px 22px; }
   .articles-page .article-list--editorial .article-item--featured { padding: 32px 28px; }
   .articles-page .article-list--editorial .article-item:not(.article-item--featured) .article-item-copy { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(200px, .8fr); gap: 8px 28px; align-items: start; }
   .articles-page .article-list--editorial .article-item:not(.article-item--featured) .article-item-copy p { grid-column: 2; grid-row: 1 / span 2; margin-top: 3px; }
-  .curriculum-page .timeline-item { grid-template-columns: 96px minmax(0, 1fr); gap: 24px; padding-left: 25px; }
-  .curriculum-page .timeline::before { left: 0; }
-  .curriculum-page .timeline-item::before { left: -4px; }
-  .curriculum-page .education-item { grid-template-columns: 130px minmax(0, 1fr); gap: 22px; padding-block: 19px; }
   .contact-page .contact-grid { grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr); gap: clamp(35px, 6vw, 80px); }
   .contact-page .contact-intro-grid { grid-template-columns: minmax(0, 1fr) minmax(250px, .45fr); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .projects-page .project-index-row { transition: none; }
 }
 
 /* Home: personal trajectory timeline. */

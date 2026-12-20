@@ -1,5 +1,6 @@
 ---
 layout: localized-post
+body_class: "blog-article-page blog-article-page--coral"
 title: "What does a software engineer do? Work beyond code"
 description: "A practical guide to software engineering work: understanding needs, coordinating decisions, checking quality, and helping systems stay useful in operation."
 date: 2026-12-05

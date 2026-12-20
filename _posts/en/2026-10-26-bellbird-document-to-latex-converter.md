@@ -1,5 +1,6 @@
 ---
 layout: localized-post
+body_class: "blog-article-page"
 title: "Bellbird: convert documents to LaTeX on GNOME"
 description: "See how Bellbird converts local documents into structured LaTeX, applies academic templates, and makes clear what the conversion preserves."
 date: 2026-10-26

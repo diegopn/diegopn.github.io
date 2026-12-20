@@ -1,5 +1,6 @@
 ---
 layout: localized-post
+body_class: "blog-article-page blog-article-page--coral"
 title: "¿Qué hace un ingeniero de software? El trabajo más allá del código"
 description: "Una guía práctica del trabajo de ingeniería de software: comprender necesidades, coordinar decisiones, cuidar la calidad y mantener sistemas útiles en operación."
 date: 2026-12-05

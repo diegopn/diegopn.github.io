@@ -9,6 +9,7 @@ from collections import Counter
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 from html.parser import HTMLParser
+from build_css_bundles import PAGE_SCOPE_FAMILIES
 
 HOST = "https://diegopn.github.io"
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9", "x": "http://www.w3.org/1999/xhtml"}
@@ -122,6 +123,29 @@ def audit(root):
         langs = [a.get("lang") for tag, a, _ in page.tags if tag == "html"]
         lang = langs[0] if langs else None
         check(lang in LANG, url, "missing or unsupported document language")
+        stylesheet_families = []
+        for link in page.select("link", rel="stylesheet"):
+            match = re.fullmatch(r"/assets/site-([a-z]+)\.css", urlsplit(link.get("href", "")).path)
+            if match:
+                stylesheet_families.append(match.group(1))
+        check(len(stylesheet_families) == 1, url, "missing or multiple family stylesheets")
+        if stylesheet_families:
+            loaded_family = stylesheet_families[0]
+            for _, attrs, _ in page.tags:
+                owners = {PAGE_SCOPE_FAMILIES[token] for token in attrs.get("class", "").split()
+                          if token in PAGE_SCOPE_FAMILIES}
+                check(not owners or owners == {loaded_family}, url,
+                      f"page scope belongs to {owners}, but {loaded_family} stylesheet is loaded")
+            if any(tag == "main" and "blog-main" in attrs.get("class", "").split()
+                   for tag, attrs, _ in page.tags):
+                check(loaded_family == "blog", url, "article must load blog stylesheet")
+        icons = page.select("link", rel="icon")
+        check(len(icons) == 1 and icons[0].get("sizes") == "96x96", url, "missing optimized favicon")
+        if icons:
+            icon_path = file_for(urljoin(url, icons[0].get("href", "")))
+            check(icon_path.is_file() and icon_path.stat().st_size < 15000, url, "favicon exceeds performance budget")
+        check("G-ZDDZ53GLB8" in path.read_text(encoding="utf-8"), url, "analytics tracking missing")
+
         totals[lang] += 1
         check(len(page.select("title")) == 1 and bool(page.title), url, "title must occur exactly once in head")
         check(page.title not in title_usage, url, f"duplicate title: {title_usage.get(page.title)}")

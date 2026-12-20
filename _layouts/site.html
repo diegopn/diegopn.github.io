@@ -16,8 +16,7 @@
     } catch {}
   </script>
   {% include meta-tags.html %}
-  {% include structured-data.html %}
-  <link rel="icon" data-site-icon data-icon-light="{{ '/assets/icons/favicon-boina-risograph.png' | relative_url }}" data-icon-dark="{{ '/assets/icons/favicon-boina-risograph.png' | relative_url }}" href="{{ '/assets/icons/favicon-boina-risograph.png' | relative_url }}" type="image/png">
+  <link rel="icon" data-site-icon data-icon-light="{{ '/assets/icons/favicon-boina-risograph-96.png' | relative_url }}" data-icon-dark="{{ '/assets/icons/favicon-boina-risograph-96.png' | relative_url }}" href="{{ '/assets/icons/favicon-boina-risograph-96.png' | relative_url }}" type="image/png" sizes="96x96">
   <link rel="preload" href="{{ '/assets/fonts/ibm-plex-sans-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{{ '/assets/fonts/literata-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   {% include site-stylesheets.html %}
@@ -25,6 +24,7 @@
   <script src="{{ '/assets/site.min.js?v=20261208-minified' | relative_url }}" defer></script>
   {% if page.extra_js %}<script src="{{ page.extra_js | relative_url }}" defer></script>{% endif %}
   {% include analytics.html %}
+  {% include structured-data.html %}
 </head>
 <body class="interior-page {{ page.body_class }}">
   <a class="skip-link" href="#conteudo">{% if page.lang == 'es-ES' %}Saltar al contenido{% elsif page.lang == 'en-US' %}Skip to content{% else %}Pular para o conteúdo{% endif %}</a>

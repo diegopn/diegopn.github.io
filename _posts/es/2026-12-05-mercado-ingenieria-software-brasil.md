@@ -1,5 +1,6 @@
 ---
 layout: localized-post
+body_class: "blog-article-page blog-article-page--cobalt"
 title: "Ingeniería de software en Brasil: qué muestran los datos del mercado"
 description: "Una lectura cuidadosa del mercado brasileño de software y TIC, el empleo formal, la remuneración, la adopción digital y los límites de las estadísticas del sector."
 date: 2026-12-05

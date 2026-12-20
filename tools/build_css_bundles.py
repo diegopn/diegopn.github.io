@@ -36,6 +36,44 @@ SECTION_FAMILIES = {
 FAMILIES = ("core", "home", "curriculum", "projects", "blog", "research")
 SECTION_HEADER = re.compile(r"^/\* (.+?) \*/\s*$")
 
+# Only prune complete one-line rules whose *every* selector begins with an
+# explicit, mutually exclusive page-family class. Leave complex, multiline,
+# shared, and ambiguous rules alone; preserve cascade order and declarations.
+# These classes are assigned by the page templates, not by interactive JS.
+PAGE_SCOPE_FAMILIES = {
+    "home-page": "home",
+    "home-story-v2": "home",
+    "curriculum-page": "curriculum",
+    "curriculum-project-page": "curriculum",
+    "projects-page": "projects",
+    "project-case-page": "projects",
+    "blog-index-page": "blog",
+    "blog-article-page": "blog",
+    "research-page": "research",
+}
+COMPLETE_RULE = re.compile(r"^\s*([^{}]+)\{[^{}]*\}\s*$")
+PAGE_SCOPE = re.compile(r"^(?:body)?\.([a-z0-9-]+)(?=$|[\s.:#\[>+~])")
+
+
+def scoped_families(line):
+    rule = COMPLETE_RULE.fullmatch(line)
+    if not rule:
+        return None
+    owners = set()
+    for selector in rule.group(1).split(","):
+        scope = PAGE_SCOPE.match(selector.strip())
+        if not scope or scope.group(1) not in PAGE_SCOPE_FAMILIES:
+            return None
+        owners.add(PAGE_SCOPE_FAMILIES[scope.group(1)])
+    return owners
+
+
+def prune_other_page_rules(content, family):
+    return "".join(
+        line for line in content.splitlines(keepends=True)
+        if (owners := scoped_families(line)) is None or family in owners
+    )
+
 
 def divide_sections(source):
     lines = source.splitlines(keepends=True)
@@ -68,7 +106,7 @@ def outputs():
     source = SOURCE.read_text()
     sections = divide_sections(source)
     bundles = {
-        family: "".join(content for owner, content in sections if owner in ("core", family)).rstrip() + "\n"
+        family: prune_other_page_rules("".join(content for owner, content in sections if owner in ("core", family)), family).rstrip() + "\n"
         for family in FAMILIES
     }
     return {
