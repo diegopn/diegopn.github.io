@@ -4,7 +4,8 @@
 {%- assign schema_website_id = site.url | append: "/#website" -%}
 {%- assign schema_person_id = site.url | append: "/#person" -%}
 {%- assign schema_article_id = schema_page_url | append: "#article" -%}
-{%- assign schema_project_id = schema_page_url | append: "#project" -%}
+{%- assign schema_project_id = schema_page_url | append: "#case-study" -%}
+{%- assign schema_list_id = schema_page_url | append: "#items" -%}
 {%- assign schema_research_id = schema_page_url | append: "#research-project" -%}
 {%- assign schema_language = page.lang | default: "pt-BR" -%}
 {%- if schema_language == "en-US" -%}
@@ -37,7 +38,7 @@
 {%- assign schema_is_project = false -%}
 {%- if page.schema_kind == "project_case" -%}
   {%- assign schema_is_project = true -%}
-  {%- assign schema_page_name = page.title | replace: " — Projetos", "" | strip -%}
+  {%- assign schema_page_name = site.data.project_cases[page.case_id][schema_language].title | default: page.title -%}
 {%- endif -%}
 {%- assign schema_is_research = false -%}
 {%- if page.schema_kind == "research_project" -%}
@@ -65,6 +66,46 @@
   {%- endunless -%}
 {%- endif -%}
 {%- assign schema_entity_type = page.schema_entity_type | default: "Project" -%}
+{%- assign schema_is_collection = false -%}
+{%- if page.schema_kind == "project_collection" or page.schema_kind == "research_collection" -%}
+  {%- assign schema_is_collection = true -%}
+{%- endif -%}
+{%- assign schema_breadcrumb_id = schema_page_url | append: "#breadcrumbs" -%}
+{%- assign schema_home_path = "/" -%}
+{%- assign schema_home_name = "Início" -%}
+{%- assign schema_parent_path = "" -%}
+{%- if schema_language == "en-US" -%}
+  {%- assign schema_home_path = "/en/" -%}
+  {%- assign schema_home_name = "Home" -%}
+  {%- assign schema_projects_path = "/en/projects/" -%}
+  {%- assign schema_projects_name = "Projects" -%}
+  {%- assign schema_research_path = "/en/research/" -%}
+  {%- assign schema_research_name = "Research" -%}
+{%- elsif schema_language == "es-ES" -%}
+  {%- assign schema_home_path = "/es/" -%}
+  {%- assign schema_home_name = "Inicio" -%}
+  {%- assign schema_projects_path = "/es/proyectos/" -%}
+  {%- assign schema_projects_name = "Proyectos" -%}
+  {%- assign schema_research_path = "/es/investigacion/" -%}
+  {%- assign schema_research_name = "Investigación" -%}
+{%- else -%}
+  {%- assign schema_projects_path = "/projetos/" -%}
+  {%- assign schema_projects_name = "Projetos" -%}
+  {%- assign schema_research_path = "/pesquisa/" -%}
+  {%- assign schema_research_name = "Pesquisa" -%}
+{%- endif -%}
+{%- if schema_is_article -%}
+  {%- assign schema_parent_path = schema_blog_path -%}
+  {%- assign schema_parent_name = "Blog" -%}
+{%- elsif schema_is_project -%}
+  {%- assign schema_parent_path = schema_projects_path -%}
+  {%- assign schema_parent_name = schema_projects_name -%}
+{%- elsif schema_is_research -%}
+  {%- assign schema_parent_path = schema_research_path -%}
+  {%- assign schema_parent_name = schema_research_name -%}
+{%- endif -%}
+{%- assign schema_has_breadcrumb = false -%}
+{%- unless page.url == schema_home_path -%}{%- assign schema_has_breadcrumb = true -%}{%- endunless -%}
 {%- assign schema_entity_url = page.schema_entity_url | default: schema_page_url -%}
 {%- assign schema_main_entity_id = "" -%}
 {%- if schema_page_type == "ProfilePage" -%}
@@ -77,6 +118,8 @@
   {%- assign schema_main_entity_id = schema_research_id -%}
 {%- elsif schema_is_blog_index -%}
   {%- assign schema_main_entity_id = schema_blog_id -%}
+{%- elsif schema_is_collection -%}
+  {%- assign schema_main_entity_id = schema_list_id -%}
 {%- endif -%}
 <script type="application/ld+json">
 {
@@ -115,34 +158,54 @@
       "author": { "@id": {{ schema_person_id | jsonify }} },
       "publisher": { "@id": {{ schema_person_id | jsonify }} },
       "inLanguage": {{ schema_language | jsonify }},
-      "isPartOf": { "@id": {{ schema_blog_id | jsonify }} }{% if page.categories and page.categories.size > 0 %},
+      "isPartOf": { "@id": {{ schema_blog_id | jsonify }} }{% if page.translations.pt and schema_language != "pt-BR" %},
+      "translationOfWork": { "@id": {{ page.translations.pt | absolute_url | append: '#article' | jsonify }} }{% endif %}{% if page.categories and page.categories.size > 0 %},
       "articleSection": {{ page.categories | first | jsonify }}{% endif %}{% if schema_article_image != "" %},
       "image": [{{ schema_article_image | jsonify }}]{% endif %}{% if page.tags and page.tags.size > 0 %},
       "keywords": {{ page.tags | jsonify }}{% endif %}{% if page.last_modified_at %},
       "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %}
     }{% endif %}{% if schema_is_project %},
     {
-      "@type": {{ schema_entity_type | jsonify }},
+      "@type": "CreativeWork",
       "@id": {{ schema_project_id | jsonify }},
       "name": {{ schema_page_name | jsonify }},
       "description": {{ schema_description | jsonify }},
-      "url": {{ schema_entity_url | jsonify }},
+      "url": {{ schema_page_url | jsonify }},
+      "inLanguage": {{ schema_language | jsonify }},
+      "author": { "@id": {{ schema_person_id | jsonify }} },
       "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} }{% if page.date_created %},
       "dateCreated": {{ page.date_created | date_to_xmlschema | jsonify }}{% endif %}{% if page.last_modified_at %},
       "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %}{% if schema_project_image != "" %},
-      "image": {{ schema_project_image | jsonify }}{% endif %}{% if page.schema_application_category %},
-      "applicationCategory": {{ page.schema_application_category | jsonify }}{% endif %}
+      "image": {{ schema_project_image | jsonify }}{% endif %}{% if page.translations.pt and schema_language != "pt-BR" %},
+      "translationOfWork": { "@id": {{ page.translations.pt | absolute_url | append: '#case-study' | jsonify }} }{% endif %}{% if schema_entity_type == "SoftwareApplication" %},
+      "about": {
+        "@type": "SoftwareApplication",
+        "@id": {{ page.translations.pt | default: page.url | absolute_url | append: '#software' | jsonify }},
+        "name": {{ schema_project_data.title | jsonify }}{% if schema_project_data.project_url %},
+        "url": {{ schema_project_data.project_url | jsonify }}{% endif %}{% if schema_project_data.repo_url %},
+        "sameAs": {{ schema_project_data.repo_url | jsonify }}{% endif %}{% if page.schema_application_category %},
+        "applicationCategory": {{ page.schema_application_category | jsonify }}{% endif %}
+      }{% endif %}
     }{% endif %}{% if schema_is_research %},
     {
-      "@type": {{ schema_entity_type | jsonify }},
+      "@type": "CreativeWork",
       "@id": {{ schema_research_id | jsonify }},
       "name": {{ schema_page_name | jsonify }},
       "description": {{ schema_description | jsonify }},
-      "url": {{ schema_entity_url | jsonify }},
-      "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} }{% if page.date_created %},
+      "url": {{ schema_page_url | jsonify }},
+      "mainEntityOfPage": { "@id": {{ schema_page_id | jsonify }} },
+      "inLanguage": {{ schema_language | jsonify }},
+      "author": { "@id": {{ schema_person_id | jsonify }} },
+      "about": {
+        "@type": "ResearchProject",
+        "@id": {{ page.translations.pt | default: page.url | absolute_url | append: '#research' | jsonify }},
+        "name": {{ schema_page_name | jsonify }},
+        "description": {{ schema_description | jsonify }}
+      }{% if page.date_created %},
       "dateCreated": {{ page.date_created | date_to_xmlschema | jsonify }}{% endif %}{% if page.last_modified_at %},
       "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %}{% if schema_article_image != "" %},
-      "image": [{{ schema_article_image | jsonify }}]{% endif %}
+      "image": [{{ schema_article_image | jsonify }}]{% endif %}{% if page.translations.pt and schema_language != "pt-BR" %},
+      "translationOfWork": { "@id": {{ page.translations.pt | absolute_url | append: '#research-project' | jsonify }} }{% endif %}
     }{% endif %}{% if schema_is_blog_index %},
     {
       "@type": "Blog",
@@ -193,6 +256,37 @@
           }{% unless forloop.last %},{% endunless %}
         {%- endfor %}
       ]
+    }{% endif %}{% if schema_is_collection %},
+    {
+      "@type": "ItemList",
+      "@id": {{ schema_list_id | jsonify }},
+      "name": {{ schema_page_name | jsonify }},
+      {%- assign schema_item_kind = "project_case" -%}
+      {%- if page.schema_kind == "research_collection" -%}{%- assign schema_item_kind = "research_project" -%}{%- endif -%}
+      {%- assign schema_items = site.pages | where: "schema_kind", schema_item_kind | where: "lang", schema_language | sort: "title" %}
+      "numberOfItems": {{ schema_items.size }},
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {% for item in schema_items %}
+        {
+          "@type": "ListItem",
+          "position": {{ forloop.index }},
+          "name": {{ item.title | jsonify }},
+          "url": {{ item.url | absolute_url | jsonify }}
+        }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    }{% endif %}{% if schema_has_breadcrumb %},
+    {
+      "@type": "BreadcrumbList",
+      "@id": {{ schema_breadcrumb_id | jsonify }},
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": {{ schema_home_name | jsonify }}, "item": {{ schema_home_path | absolute_url | jsonify }}},
+        {% if schema_parent_path != "" %}
+        {"@type": "ListItem", "position": 2, "name": {{ schema_parent_name | jsonify }}, "item": {{ schema_parent_path | absolute_url | jsonify }}},
+        {% endif %}
+        {"@type": "ListItem", "position": {% if schema_parent_path != "" %}3{% else %}2{% endif %}, "name": {{ schema_page_name | jsonify }}, "item": {{ schema_page_url | jsonify }}}
+      ]
     }{% endif %},
     {
       "@type": {{ schema_page_type | jsonify }},
@@ -201,7 +295,8 @@
       "name": {{ schema_page_name | jsonify }},
       "description": {{ schema_description | jsonify }},
       "inLanguage": {{ schema_language | jsonify }},
-      "isPartOf": { "@id": {{ schema_website_id | jsonify }} }{% if page.date_created %},
+      "isPartOf": { "@id": {{ schema_website_id | jsonify }} }{% if schema_has_breadcrumb %},
+      "breadcrumb": { "@id": {{ schema_breadcrumb_id | jsonify }} }{% endif %}{% if page.date_created %},
       "dateCreated": {{ page.date_created | date_to_xmlschema | jsonify }}{% endif %}{% if page.last_modified_at %},
       "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %}{% if schema_main_entity_id != "" %},
       "mainEntity": { "@id": {{ schema_main_entity_id | jsonify }} }{% endif %}

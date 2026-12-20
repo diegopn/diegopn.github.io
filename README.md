@@ -76,3 +76,11 @@ Some Portuguese landing and index pages currently contain their own complete HTM
 - `sitemap.xml` and `robots.txt` support search indexing; keep both at the repository root.
 - `_config.yml` points social cards to `assets/images/social-preview.png`.
 - Keep the Search Console verification file at the root when reorganizing files.
+
+### Technical search validation
+
+- Only localized, indexable content is included in the XML sitemap, with canonical URLs, explicit content dates and reciprocal language alternatives. Public redirects, repository documentation and stylesheets are excluded.
+- The shared metadata and JSON-LD distinguish author profiles, articles, case-study reports, software/research entities, collections and breadcrumbs. Case-study authorship does not imply sole authorship of a team product.
+- Article bylines point to the appropriate language profile. Related reading is maintained in `_data/related_articles.yml`, and the multilingual `llms.txt` index is generated from the same content inventory as the sitemap. This index is supplementary, not a Google ranking signal.
+- After a Jekyll build, run `python3 tools/audit_seo.py _site` to validate every canonical URL, language cluster, metadata, JSON-LD graph, internal resource and anchor, and the machine-readable index. Linked project subsites are deployed independently and should be checked on their public URLs.
+- After deployment, verify the public sitemap response and Search Console's sitemap/indexing reports. Indexing and ranking remain search-engine decisions.

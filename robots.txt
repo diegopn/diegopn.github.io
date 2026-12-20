@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://diegopn.github.io/sitemap.xml
 Sitemap: https://diegopn.github.io/ovenbird-site/sitemap.xml
 Sitemap: https://diegopn.github.io/bellbird-site/sitemap.xml
+Sitemap: https://diegopn.github.io/potoo-site/sitemap.xml

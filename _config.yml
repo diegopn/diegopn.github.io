@@ -3,6 +3,14 @@ name: Diego Pereira do Nascimento
 description: Engenharia de Software aplicada a produtos digitais, aplicações desktop e pesquisa.
 url: "https://diegopn.github.io"
 permalink: pretty
+timezone: America/Sao_Paulo
+exclude:
+  - BLUEPRINT.md
+  - README.md
+  - CITATION.cff
+  - tests
+  - tools
+  - generated_images
 include:
   - .well-known
 defaults:

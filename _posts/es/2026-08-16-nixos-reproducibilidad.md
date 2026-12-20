@@ -50,7 +50,7 @@ La investigación sobre Nix comenzó en la Universidad de Utrecht alrededor de 2
 
 La trayectoria muestra un cambio de escala: desde el despliegue de componentes hasta la descripción del sistema completo y, más tarde, el apoyo de una organización comunitaria que mantiene la infraestructura del proyecto.
 
-<figure class="blog-figure"><img src="/assets/images/nixos-history-es.svg" alt="Línea de tiempo con hitos de 2003, 2004, 2008, 2013 y 2015 en la evolución de Nix y NixOS." loading="lazy"><figcaption>Los hitos muestran el paso de la investigación sobre despliegue a una distribución y su ecosistema.</figcaption></figure>
+<figure class="blog-figure"><img src="/assets/images/nixos-history-es.svg" width="960" height="250" alt="Línea de tiempo con hitos de 2003, 2004, 2008, 2013 y 2015 en la evolución de Nix y NixOS." loading="lazy"><figcaption>Los hitos muestran el paso de la investigación sobre despliegue a una distribución y su ecosistema.</figcaption></figure>
 
 | Año | Hito | Por qué importa |
 | --- | --- | --- |
