@@ -1,14 +1,14 @@
 {% assign css_body_class = page.body_class | default: '' %}
 {% if css_body_class contains 'home-page' %}
-<link rel="stylesheet" href="{{ '/assets/site-home.css?v=20261220-sidebar-hover' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site-home.css?v=20261220-sidebar-310' | relative_url }}">
 {% elsif css_body_class contains 'curriculum-page' or css_body_class contains 'curriculum-project-page' %}
-<link rel="stylesheet" href="{{ '/assets/site-curriculum.css?v=20261220-sidebar-hover' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site-curriculum.css?v=20261220-sidebar-310' | relative_url }}">
 {% elsif page.layout == 'project-case-localized' or css_body_class contains 'project-case-page' or css_body_class contains 'projects-page' %}
-<link rel="stylesheet" href="{{ '/assets/site-projects.css?v=20261220-sidebar-hover' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site-projects.css?v=20261220-sidebar-310' | relative_url }}">
 {% elsif page.layout == 'localized-post' or css_body_class contains 'blog-index-page' or css_body_class contains 'blog-article-page' %}
-<link rel="stylesheet" href="{{ '/assets/site-blog.css?v=20261220-sidebar-hover' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site-blog.css?v=20261220-sidebar-310' | relative_url }}">
 {% elsif css_body_class contains 'research-page' %}
-<link rel="stylesheet" href="{{ '/assets/site-research.css?v=20261220-sidebar-hover' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site-research.css?v=20261220-sidebar-310' | relative_url }}">
 {% else %}
-<link rel="stylesheet" href="{{ '/assets/site-core.css?v=20261220-sidebar-hover' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site-core.css?v=20261220-sidebar-310' | relative_url }}">
 {% endif %}

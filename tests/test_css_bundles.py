@@ -31,7 +31,7 @@ class CssBundleTests(unittest.TestCase):
 
     def test_blog_and_project_case_share_reading_sidebar_width_and_gap(self):
         css = (ROOT / "assets" / "site.css").read_text()
-        self.assertIn("--reading-sidebar-width: clamp(240px, calc(19vw + 40px), 290px);", css)
+        self.assertIn("--reading-sidebar-width: clamp(260px, calc(19vw + 60px), 310px);", css)
         self.assertIn("--reading-column-gap: clamp(28px, 4vw, 56px);", css)
         for selector in (".project-case-page .case-layout", ".blog-reading-layout"):
             rules = re.findall(re.escape(selector) + r"\s*\{([^{}]*)\}", css)
