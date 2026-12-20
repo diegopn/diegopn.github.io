@@ -1,5 +1,6 @@
 ---
 layout: localized-post
+body_class: "blog-article-page blog-article-page--nixos"
 title: "NixOS: reproducibilidad y gestión declarativa en Linux"
 description: "La historia de NixOS, desde la investigación sobre despliegue de software hasta la configuración declarativa de un sistema reconstruible."
 date: 2026-08-16

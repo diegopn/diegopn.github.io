@@ -160,11 +160,35 @@ class CssBundleTests(unittest.TestCase):
         self.assertNotIn(".research-case-hero-grid", home)
         self.assertNotIn(".home-v2-contact", research)
 
+    def test_only_unambiguous_page_scoped_rules_are_pruned(self):
+        ns = runpy.run_path(str(BUILD_SCRIPT), run_name="scope_test")
+        prune = ns["prune_other_page_rules"]
+        source = (
+            ".research-page .card { color: red; }\n"
+            ".blog-article-page .card { color: blue; }\n"
+            "body.home-page .card, .research-page .note { color: green; }\n"
+            ".research-page .card, .shared { color: purple; }\n"
+            "html[data-theme=dark] .research-page .card { color: white; }\n"
+            "@media (min-width: 760px) {\n"
+            "  .research-page .card { color: black; }\n"
+            "  .shared { color: gray; }\n"
+            "}\n"
+        )
+        self.assertEqual(prune(source, "blog"), (
+            ".blog-article-page .card { color: blue; }\n"
+            ".research-page .card, .shared { color: purple; }\n"
+            "html[data-theme=dark] .research-page .card { color: white; }\n"
+            "@media (min-width: 760px) {\n"
+            "  .shared { color: gray; }\n"
+            "}\n"
+        ))
+        self.assertIn("body.home-page .card, .research-page .note", prune(source, "research"))
+
     def test_each_bundle_preserves_the_source_section_order(self):
         namespace = runpy.run_path(str(BUILD_SCRIPT), run_name="css_bundle_test")
         sections = namespace["divide_sections"]((ROOT / "assets" / "site.css").read_text())
         for family in ("home", "curriculum", "projects", "blog", "research"):
-            expected = "".join(content for owner, content in sections if owner in ("core", family)).rstrip() + "\n"
+            expected = namespace["prune_other_page_rules"]("".join(content for owner, content in sections if owner in ("core", family)), family).rstrip() + "\n"
             actual = (ROOT / "assets" / f"site-{family}.css").read_text()
             with self.subTest(family=family):
                 self.assertEqual(actual, expected)

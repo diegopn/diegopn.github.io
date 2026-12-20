@@ -1,5 +1,6 @@
 ---
 layout: localized-post
+body_class: "blog-article-page"
 title: "Ovenbird: un espacio LaTeX nativo para GNOME"
 description: "Ovenbird reúne edición de código y visual, una biblioteca BibTeX local y compilación de PDF en una aplicación para GNOME."
 date: 2026-10-26

@@ -1,5 +1,6 @@
 ---
 layout: localized-post
+body_class: "blog-article-page blog-article-page--nixos"
 title: "NixOS: the revolution of reproducibility and declarative management in the Linux world"
 description: "How NixOS grew from research on software deployment into a Linux distribution with declarative, reviewable system configuration."
 date: 2026-08-16

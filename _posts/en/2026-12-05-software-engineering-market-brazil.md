@@ -1,5 +1,6 @@
 ---
 layout: localized-post
+body_class: "blog-article-page blog-article-page--cobalt"
 title: "Software engineering in Brazil: what the market data shows"
 description: "A careful reading of Brazil’s software and ICT market, formal employment, pay, digital adoption, and the limits of common industry statistics."
 date: 2026-12-05

@@ -1,5 +1,6 @@
 ---
 layout: localized-post
+body_class: "blog-article-page"
 title: "Bellbird: convertir documentos a LaTeX en GNOME"
 description: "Bellbird convierte documentos locales en archivos LaTeX estructurados, aplica plantillas académicas y deja claro qué conserva el proceso."
 date: 2026-10-26
