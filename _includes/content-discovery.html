@@ -1,0 +1,7 @@
+{%- assign discovery_key = page.translations.pt | default: page.url -%}
+{%- assign discovery = site.data.content_discovery.pages[discovery_key] -%}
+{%- assign discovery_topic = site.data.content_discovery.topics[discovery.topic] -%}
+{%- assign discovery_title = discovery.titles[page.lang] -%}
+{%- assign discovery_description = discovery.descriptions[page.lang] -%}
+{%- assign discovery_topic_name = discovery_topic.names[page.lang] -%}
+{%- assign discovery_sources = discovery.sources_by_language[page.lang] | default: discovery.sources -%}

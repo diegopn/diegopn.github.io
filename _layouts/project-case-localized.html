@@ -9,6 +9,7 @@ layout: site
         <p class="section-index">{{ project.kicker | escape }}</p>
         <h1>{{ project.title | escape }}</h1>
         <p class="lead">{{ project.lead | escape }}</p>
+        {% include content-byline.html %}
         <div class="hero-actions">
           {% if project.project_url %}<a class="button button-primary" href="{{ project.project_url | escape }}" target="_blank" rel="noreferrer">{{ project.project_link_label | escape }} <span aria-hidden="true">↗</span></a>{% endif %}
           {% if project.repo_url %}<a class="button button-outline" href="{{ project.repo_url | escape }}" target="_blank" rel="noreferrer">{{ project.repo_link_label | default: project.resource_link_label | escape }} <span aria-hidden="true">↗</span></a>{% endif %}
@@ -21,7 +22,7 @@ layout: site
       <figure class="case-image project-case-image">
         {% assign case_image_avif = project.image | replace: '.jpg', '.avif' | replace: '.jpeg', '.avif' | replace: '.png', '.avif' %}
         {% assign case_image_webp = project.image | replace: '.jpg', '.webp' | replace: '.jpeg', '.webp' | replace: '.png', '.webp' %}
-        <picture>{% include responsive-picture-sources.html avif=case_image_avif webp=case_image_webp src=project.image width=1200 sizes="(min-width: 1200px) 48vw, 100vw" %}<img src="{{ project.image | relative_url }}" width="1200" height="900" alt="{{ project.image_alt | escape }}" fetchpriority="high" decoding="async"></picture>
+        <picture>{% include responsive-picture-sources.html avif=case_image_avif webp=case_image_webp src=project.image width=1200 sizes="(min-width: 1200px) 48vw, 100vw" %}<img src="{{ project.image | relative_url }}" width="1200" height="800" alt="{{ project.image_alt | escape }}" fetchpriority="high" decoding="async"></picture>
       </figure>
     </div>
   </header>
@@ -47,6 +48,7 @@ layout: site
           </section>
         {% endfor %}
         {% include project-case-technologies.html case_id=page.case_id %}
+        {% include related-content.html class="case-callout" %}
         <div class="case-callout">
           <p class="meta-label">{% if project.next_case %}{{ project.next_case_label | escape }}{% else %}{{ project.catalog_label | escape }}{% endif %}</p>
           <a class="text-link" href="{% if project.next_case %}{{ project.next_case.url | relative_url }}{% else %}{{ project.catalog_url | relative_url }}{% endif %}">{% if project.next_case %}{{ project.next_case.title | escape }}{% else %}{{ project.catalog_label | escape }}{% endif %} <span aria-hidden="true">↗</span></a>

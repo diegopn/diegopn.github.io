@@ -1,0 +1,27 @@
+{% include indexable-content.html %}
+{% assign local_content = seo_content | where: "lang", page.lang %}
+<section class="catalog-section topic-navigation" aria-labelledby="topic-navigation-title">
+  <div class="container">
+    <header class="catalog-heading">
+      <h2 id="topic-navigation-title">{% case page.lang %}{% when 'en-US' %}Explore by topic{% when 'es-ES' %}Explora por tema{% else %}Explore por tema{% endcase %}</h2>
+    </header>
+    <div class="topic-grid">
+      {% for topic_entry in site.data.content_discovery.topics %}
+        {% assign topic_data = topic_entry[1] %}
+        <section class="topic-group">
+          <h3>{{ topic_data.names[page.lang] | escape }}</h3>
+          <ul>
+            {% for topic_key in topic_data.links %}
+              {% for topic_page in local_content %}
+                {% if topic_page.translations.pt == topic_key %}
+                  {% assign topic_link = site.data.content_discovery.pages[topic_key] %}
+                  <li><a class="text-link" href="{{ topic_page.url | relative_url }}">{{ topic_link.titles[page.lang] | default: topic_page.title | escape }}</a></li>
+                {% endif %}
+              {% endfor %}
+            {% endfor %}
+          </ul>
+        </section>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,1062 @@
+{
+  "topics": {
+    "engineering": {
+      "names": {
+        "pt-BR": "Engenharia de Software",
+        "en-US": "Software engineering",
+        "es-ES": "Ingeniería de software"
+      },
+      "links": [
+        "/blog/o-que-faz-engenheiro-software/",
+        "/blog/mercado-engenharia-software-brasil/",
+        "/projetos/defensoria-mg/",
+        "/projetos/gente-forlogic/"
+      ]
+    },
+    "ai": {
+      "names": {
+        "pt-BR": "Inteligência artificial",
+        "en-US": "Artificial intelligence",
+        "es-ES": "Inteligencia artificial"
+      },
+      "links": [
+        "/blog/ia-engenharia-software-global/",
+        "/blog/pesquisa-brasileira-ia-engenharia-software/",
+        "/blog/ia-consumo-agua-data-centers/"
+      ]
+    },
+    "privacy": {
+      "names": {
+        "pt-BR": "Privacidade e pesquisa empírica",
+        "en-US": "Privacy and empirical research",
+        "es-ES": "Privacidad e investigación empírica"
+      },
+      "links": [
+        "/pesquisa/documentacao-privacidade-gdpr/",
+        "/pesquisa/conversas-privacidade-ia-ml/"
+      ]
+    },
+    "open-source": {
+      "names": {
+        "pt-BR": "Software livre e ferramentas",
+        "en-US": "Open-source software and tools",
+        "es-ES": "Software libre y herramientas"
+      },
+      "links": [
+        "/blog/nixos-reprodutibilidade/",
+        "/projetos/potoo/",
+        "/blog/ovenbird-editor-latex/",
+        "/blog/bellbird-documentos-latex/"
+      ]
+    },
+    "web": {
+      "names": {
+        "pt-BR": "Engenharia Web e SEO",
+        "en-US": "Web engineering and SEO",
+        "es-ES": "Ingeniería web y SEO"
+      },
+      "links": [
+        "/projetos/inteli/",
+        "/projetos/neon/",
+        "/projetos/dootax-blog/",
+        "/projetos/somos-leve/"
+      ]
+    }
+  },
+  "pages": {
+    "/projetos/potoo/": {
+      "titles": {
+        "pt-BR": "Potoo IDE: programação educacional",
+        "en-US": "Potoo IDE: educational programming",
+        "es-ES": "Potoo IDE: programación educativa"
+      },
+      "topic": "open-source",
+      "related": [
+        "/projetos/ovenbird/",
+        "/projetos/bellbird/",
+        "/blog/o-que-faz-engenheiro-software/"
+      ]
+    },
+    "/projetos/ovenbird/": {
+      "titles": {
+        "pt-BR": "Ovenbird: escrita científica em LaTeX no GNOME",
+        "en-US": "Ovenbird: LaTeX editor for GNOME",
+        "es-ES": "Ovenbird: editor LaTeX para GNOME"
+      },
+      "topic": "open-source",
+      "related": [
+        "/projetos/bellbird/",
+        "/projetos/potoo/",
+        "/blog/ovenbird-editor-latex/",
+        "/blog/bellbird-documentos-latex/"
+      ]
+    },
+    "/projetos/bellbird/": {
+      "titles": {
+        "pt-BR": "Bellbird: conversão de documentos para LaTeX",
+        "en-US": "Bellbird: document conversion to LaTeX",
+        "es-ES": "Bellbird: conversión de documentos a LaTeX"
+      },
+      "topic": "open-source",
+      "related": [
+        "/projetos/ovenbird/",
+        "/projetos/potoo/",
+        "/blog/bellbird-documentos-latex/",
+        "/blog/ovenbird-editor-latex/"
+      ]
+    },
+    "/projetos/inteli/": {
+      "titles": {
+        "pt-BR": "Inteli: engenharia WordPress e performance",
+        "en-US": "Inteli: WordPress engineering and performance",
+        "es-ES": "Inteli: ingeniería WordPress y rendimiento"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/defensoria-mg/",
+        "/projetos/neon/",
+        "/blog/o-que-faz-engenheiro-software/"
+      ]
+    },
+    "/projetos/defensoria-mg/": {
+      "titles": {
+        "pt-BR": "Defensoria Pública MG: desenvolvimento do portal",
+        "en-US": "Minas Gerais Public Defender portal development",
+        "es-ES": "Defensoría Pública de Minas Gerais: desarrollo web"
+      },
+      "topic": "engineering",
+      "related": [
+        "/projetos/inteli/",
+        "/projetos/grupo-forlogic/",
+        "/blog/o-que-faz-engenheiro-software/"
+      ]
+    },
+    "/projetos/neon/": {
+      "titles": {
+        "pt-BR": "Neon Aprenda: SEO e engenharia web",
+        "en-US": "Neon Aprenda: SEO and web engineering",
+        "es-ES": "Neon Aprenda: SEO e ingeniería web"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/mei-facil/",
+        "/projetos/somos-leve/",
+        "/blog/o-que-faz-engenheiro-software/"
+      ]
+    },
+    "/projetos/mei-facil/": {
+      "titles": {
+        "pt-BR": "Blog MEI Fácil: SEO e evolução técnica",
+        "en-US": "MEI Fácil blog: SEO and technical evolution",
+        "es-ES": "Blog MEI Fácil: SEO y evolución técnica"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/neon/",
+        "/projetos/dootax-blog/"
+      ]
+    },
+    "/projetos/dootax/": {
+      "titles": {
+        "pt-BR": "Dootax: redesign do site e captação de leads",
+        "en-US": "Dootax: website redesign and lead capture",
+        "es-ES": "Dootax: rediseño web y captación de clientes"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/dootax-blog/",
+        "/projetos/jogo-tempo-dootax/"
+      ]
+    },
+    "/projetos/famintoo/": {
+      "titles": {
+        "pt-BR": "Famintoo: plataforma de cardápios online",
+        "en-US": "Famintoo: online menu platform",
+        "es-ES": "Famintoo: plataforma de menús digitales"
+      },
+      "topic": "engineering",
+      "related": [
+        "/projetos/temperos-tentacoes/",
+        "/projetos/loja-cafe-jaguari/"
+      ]
+    },
+    "/projetos/dootax-blog/": {
+      "titles": {
+        "pt-BR": "Blog Dootax: redesign, SEO e performance",
+        "en-US": "Dootax blog: redesign, SEO and performance",
+        "es-ES": "Blog Dootax: rediseño, SEO y rendimiento"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/dootax/",
+        "/projetos/mei-facil/",
+        "/blog/o-que-faz-engenheiro-software/"
+      ]
+    },
+    "/projetos/teologico/": {
+      "titles": {
+        "pt-BR": "Teológico: enciclopédia online em WordPress",
+        "en-US": "Teológico: online encyclopedia in WordPress",
+        "es-ES": "Teológico: enciclopedia en línea con WordPress"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/ferramentas-qualidade/",
+        "/projetos/blog-da-qualidade/"
+      ]
+    },
+    "/projetos/placas-autos/": {
+      "titles": {
+        "pt-BR": "Placas.Autos: migração de OpenCart para Tray",
+        "en-US": "Placas.Autos: OpenCart to Tray migration",
+        "es-ES": "Placas.Autos: migración de OpenCart a Tray"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/placas-autos-blog/",
+        "/projetos/bazar-sao-judas-tadeu/"
+      ]
+    },
+    "/projetos/blog-da-qualidade/": {
+      "titles": {
+        "pt-BR": "Blog da Qualidade: conteúdo e geração de leads",
+        "en-US": "Blog da Qualidade: content and lead generation",
+        "es-ES": "Blog da Qualidade: contenido y captación de clientes"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/ferramentas-qualidade/",
+        "/projetos/qualicast/"
+      ]
+    },
+    "/projetos/ctg-brasil-colaboradores/": {
+      "titles": {
+        "pt-BR": "CTG Brasil: plataforma interna de equipes",
+        "en-US": "CTG Brasil: internal team platform",
+        "es-ES": "CTG Brasil: plataforma interna de equipos"
+      },
+      "topic": "engineering",
+      "related": [
+        "/projetos/gente-forlogic/",
+        "/projetos/defensoria-mg/"
+      ]
+    },
+    "/projetos/innsite/": {
+      "titles": {
+        "pt-BR": "Innsite: redesign do site da agência",
+        "en-US": "Innsite: web agency website redesign",
+        "es-ES": "Innsite: rediseño del sitio de la agencia"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/novaxd/",
+        "/projetos/agro-sampaio/"
+      ]
+    },
+    "/projetos/acquamedic/": {
+      "titles": {
+        "pt-BR": "Acquamedic: redesign e SEO institucional",
+        "en-US": "Acquamedic: institutional redesign and SEO",
+        "es-ES": "Acquamedic: rediseño y SEO institucional"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/clinica-botter/",
+        "/projetos/instituto-dilly-troy/"
+      ]
+    },
+    "/projetos/agro-sampaio/": {
+      "titles": {
+        "pt-BR": "Agro Sampaio: site de página única",
+        "en-US": "Agro Sampaio: one-page website",
+        "es-ES": "Agro Sampaio: sitio web de una sola página"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/militao-engenharia/",
+        "/projetos/temperos-tentacoes/"
+      ]
+    },
+    "/projetos/aimes/": {
+      "titles": {
+        "pt-BR": "AIMES: site institucional de educação",
+        "en-US": "AIMES: educational institution website",
+        "es-ES": "AIMES: sitio web de una institución educativa"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/recriar-pedagogico/",
+        "/projetos/inteli/"
+      ]
+    },
+    "/projetos/alpha-convites/": {
+      "titles": {
+        "pt-BR": "Alpha Convites: redesign de sites de eventos",
+        "en-US": "Alpha Convites: event website redesign",
+        "es-ES": "Alpha Convites: rediseño de sitios de eventos"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/loja-crp/",
+        "/projetos/bebidas-conquistas/"
+      ]
+    },
+    "/projetos/bau-missionario/": {
+      "titles": {
+        "pt-BR": "Baú Missionário: site de iniciativa social",
+        "en-US": "Baú Missionário: social initiative website",
+        "es-ES": "Baú Missionário: sitio de iniciativa social"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/comunidade-restauracao/",
+        "/projetos/teologico/"
+      ]
+    },
+    "/projetos/bazar-sao-judas-tadeu/": {
+      "titles": {
+        "pt-BR": "Bazar São Judas Tadeu: migração para Tray",
+        "en-US": "Bazar São Judas Tadeu: migration to Tray",
+        "es-ES": "Bazar São Judas Tadeu: migración a Tray"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/placas-autos/",
+        "/projetos/smash-online/"
+      ]
+    },
+    "/projetos/bebidas-conquistas/": {
+      "titles": {
+        "pt-BR": "Bebidas Conquistas: site em quatro idiomas",
+        "en-US": "Bebidas Conquistas: four-language website",
+        "es-ES": "Bebidas Conquistas: sitio en cuatro idiomas"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/comunidade-restauracao/",
+        "/projetos/garen-institucional/"
+      ]
+    },
+    "/projetos/bioin/": {
+      "titles": {
+        "pt-BR": "BioIn: site de startup de biotecnologia",
+        "en-US": "BioIn: biotechnology startup website",
+        "es-ES": "BioIn: sitio de startup de biotecnología"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/agro-sampaio/",
+        "/projetos/codornas-vicami/"
+      ]
+    },
+    "/projetos/blog-garen/": {
+      "titles": {
+        "pt-BR": "Blog Garen: redesign e SEO de conteúdo",
+        "en-US": "Garen blog: redesign and content SEO",
+        "es-ES": "Blog Garen: rediseño y SEO de contenido"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/garen-institucional/",
+        "/projetos/dootax-blog/"
+      ]
+    },
+    "/projetos/casa-bella/": {
+      "titles": {
+        "pt-BR": "Casa Bella: reconstrução de loja virtual",
+        "en-US": "Casa Bella: rebuilding an online store",
+        "es-ES": "Casa Bella: reconstrucción de tienda online"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/bazar-sao-judas-tadeu/",
+        "/projetos/new-plastic/"
+      ]
+    },
+    "/projetos/clinica-botter/": {
+      "titles": {
+        "pt-BR": "Clínica Botter: site de serviços de saúde",
+        "en-US": "Clínica Botter: healthcare services website",
+        "es-ES": "Clínica Botter: sitio de servicios sanitarios"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/acquamedic/",
+        "/projetos/instituto-dilly-troy/"
+      ]
+    },
+    "/projetos/codornas-vicami/": {
+      "titles": {
+        "pt-BR": "Codornas Vicami: implementação de site",
+        "en-US": "Codornas Vicami: website implementation",
+        "es-ES": "Codornas Vicami: implementación web"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/agro-sampaio/",
+        "/projetos/bioin/"
+      ]
+    },
+    "/projetos/comunidade-restauracao/": {
+      "titles": {
+        "pt-BR": "Comunidade Restauração: site trilíngue",
+        "en-US": "Comunidade Restauração: trilingual website",
+        "es-ES": "Comunidade Restauração: sitio trilingüe"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/bebidas-conquistas/",
+        "/projetos/bau-missionario/"
+      ]
+    },
+    "/projetos/empreiteira-rsoares/": {
+      "titles": {
+        "pt-BR": "Empreiteira R'Soares: site de construção",
+        "en-US": "R'Soares: construction company website",
+        "es-ES": "R'Soares: sitio de empresa constructora"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/militao-engenharia/",
+        "/projetos/mb-transportes/"
+      ]
+    },
+    "/projetos/ferramentas-qualidade/": {
+      "titles": {
+        "pt-BR": "Ferramentas da Qualidade: glossário online",
+        "en-US": "Ferramentas da Qualidade: online glossary",
+        "es-ES": "Ferramentas da Qualidade: glosario en línea"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/blog-da-qualidade/",
+        "/projetos/wiki-qualiex/"
+      ]
+    },
+    "/projetos/garen-institucional/": {
+      "titles": {
+        "pt-BR": "Garen: site institucional em WordPress",
+        "en-US": "Garen: corporate WordPress website",
+        "es-ES": "Garen: sitio corporativo en WordPress"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/blog-garen/",
+        "/projetos/bebidas-conquistas/"
+      ]
+    },
+    "/projetos/gente-forlogic/": {
+      "titles": {
+        "pt-BR": "Gente Forlogic: plataforma de recrutamento",
+        "en-US": "Gente Forlogic: recruitment platform",
+        "es-ES": "Gente Forlogic: plataforma de reclutamiento"
+      },
+      "topic": "engineering",
+      "related": [
+        "/projetos/ctg-brasil-colaboradores/",
+        "/projetos/grupo-forlogic/"
+      ]
+    },
+    "/projetos/grupo-forlogic/": {
+      "titles": {
+        "pt-BR": "Grupo Forlogic: migração .NET para WordPress",
+        "en-US": "Grupo Forlogic: .NET to WordPress migration",
+        "es-ES": "Grupo Forlogic: migración de .NET a WordPress"
+      },
+      "topic": "engineering",
+      "related": [
+        "/projetos/gente-forlogic/",
+        "/projetos/software-calibracao/",
+        "/blog/o-que-faz-engenheiro-software/"
+      ]
+    },
+    "/projetos/imobiliaria-domingues/": {
+      "titles": {
+        "pt-BR": "Imobiliária Domingues: site responsivo e SEO",
+        "en-US": "Imobiliária Domingues: responsive site and SEO",
+        "es-ES": "Imobiliária Domingues: web adaptable y SEO"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/mb-transportes/",
+        "/projetos/agro-sampaio/"
+      ]
+    },
+    "/projetos/instituto-dilly-troy/": {
+      "titles": {
+        "pt-BR": "Instituto Dilly Troy: site e identidade visual",
+        "en-US": "Instituto Dilly Troy: website and visual identity",
+        "es-ES": "Instituto Dilly Troy: sitio e identidad visual"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/clinica-botter/",
+        "/projetos/acquamedic/"
+      ]
+    },
+    "/projetos/jogo-tempo-dootax/": {
+      "titles": {
+        "pt-BR": "Dootax: experiência interativa no Fórum SPED",
+        "en-US": "Dootax: interactive experience at Fórum SPED",
+        "es-ES": "Dootax: experiencia interactiva en Fórum SPED"
+      },
+      "topic": "engineering",
+      "related": [
+        "/projetos/dootax/",
+        "/projetos/tictax/"
+      ]
+    },
+    "/projetos/liloca-fotografia/": {
+      "titles": {
+        "pt-BR": "Liloca Fotografia: portfólio digital",
+        "en-US": "Liloca Fotografia: digital portfolio",
+        "es-ES": "Liloca Fotografia: portafolio digital"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/innsite/",
+        "/projetos/simone-silva-personal-trainer/"
+      ]
+    },
+    "/projetos/loja-cafe-jaguari/": {
+      "titles": {
+        "pt-BR": "Café Jaguari: integração de site e loja virtual",
+        "en-US": "Café Jaguari: website and online store integration",
+        "es-ES": "Café Jaguari: integración web y tienda online"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/loja-crp/",
+        "/projetos/placas-autos/"
+      ]
+    },
+    "/projetos/loja-crp/": {
+      "titles": {
+        "pt-BR": "Loja CRP: e-commerce e marketplaces",
+        "en-US": "CRP Store: e-commerce and marketplaces",
+        "es-ES": "Tienda CRP: comercio electrónico y marketplaces"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/smash-online/",
+        "/projetos/loja-cafe-jaguari/"
+      ]
+    },
+    "/projetos/mb-transportes/": {
+      "titles": {
+        "pt-BR": "MB Transportes: site responsivo e SEO local",
+        "en-US": "MB Transportes: responsive website and local SEO",
+        "es-ES": "MB Transportes: sitio adaptable y SEO local"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/imobiliaria-domingues/",
+        "/projetos/empreiteira-rsoares/"
+      ]
+    },
+    "/projetos/militao-engenharia/": {
+      "titles": {
+        "pt-BR": "Militão Engenharia: site de página única",
+        "en-US": "Militão Engenharia: one-page website",
+        "es-ES": "Militão Engenharia: sitio de una página"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/agro-sampaio/",
+        "/projetos/empreiteira-rsoares/"
+      ]
+    },
+    "/projetos/new-plastic/": {
+      "titles": {
+        "pt-BR": "New Plastic: loja virtual B2B",
+        "en-US": "New Plastic: B2B online store",
+        "es-ES": "New Plastic: tienda online B2B"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/casa-bella/",
+        "/projetos/loja-cafe-jaguari/"
+      ]
+    },
+    "/projetos/novaxd/": {
+      "titles": {
+        "pt-BR": "NovaXD: desenvolvimento de site de lançamento",
+        "en-US": "NovaXD: launch website development",
+        "es-ES": "NovaXD: desarrollo de sitio de lanzamiento"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/innsite/",
+        "/projetos/grupo-forlogic/"
+      ]
+    },
+    "/projetos/peregrinos/": {
+      "titles": {
+        "pt-BR": "Peregrinos: e-commerce de moda cristã",
+        "en-US": "Peregrinos: Christian fashion e-commerce",
+        "es-ES": "Peregrinos: comercio electrónico de moda cristiana"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/casa-bella/",
+        "/projetos/smash-online/"
+      ]
+    },
+    "/projetos/placas-autos-blog/": {
+      "titles": {
+        "pt-BR": "Placas Autos: integração de blog e e-commerce",
+        "en-US": "Placas Autos: blog and e-commerce integration",
+        "es-ES": "Placas Autos: integración de blog y tienda"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/placas-autos/",
+        "/projetos/dootax-blog/"
+      ]
+    },
+    "/projetos/qualicast/": {
+      "titles": {
+        "pt-BR": "Qualicast: site e publicação de podcast",
+        "en-US": "Qualicast: podcast website and publishing",
+        "es-ES": "Qualicast: sitio y publicación de pódcast"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/blog-da-qualidade/",
+        "/projetos/ferramentas-qualidade/"
+      ]
+    },
+    "/projetos/recriar-pedagogico/": {
+      "titles": {
+        "pt-BR": "Recriar Pedagógico: site de conteúdo educacional",
+        "en-US": "Recriar Pedagógico: educational content website",
+        "es-ES": "Recriar Pedagógico: web de contenido educativo"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/aimes/",
+        "/projetos/inteli/"
+      ]
+    },
+    "/projetos/sahao-sabiao-advogados/": {
+      "titles": {
+        "pt-BR": "Sahão Sabião Advogados: ajustes de SEO e código",
+        "en-US": "Sahão Sabião Advogados: SEO and code updates",
+        "es-ES": "Sahão Sabião Advogados: mejoras de SEO y código"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/imobiliaria-domingues/",
+        "/projetos/acquamedic/"
+      ]
+    },
+    "/projetos/simone-silva-personal-trainer/": {
+      "titles": {
+        "pt-BR": "Simone Silva: site e blog de personal trainer",
+        "en-US": "Simone Silva: personal trainer website and blog",
+        "es-ES": "Simone Silva: sitio y blog de entrenamiento"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/smash-center/",
+        "/projetos/liloca-fotografia/"
+      ]
+    },
+    "/projetos/smash-center/": {
+      "titles": {
+        "pt-BR": "Smash Center: site de academia de tênis",
+        "en-US": "Smash Center: tennis academy website",
+        "es-ES": "Smash Center: sitio de academia de tenis"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/smash-online/",
+        "/projetos/simone-silva-personal-trainer/"
+      ]
+    },
+    "/projetos/smash-online/": {
+      "titles": {
+        "pt-BR": "Smash Online: loja Tray e marketplaces",
+        "en-US": "Smash Online: Tray store and marketplaces",
+        "es-ES": "Smash Online: tienda Tray y marketplaces"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/smash-center/",
+        "/projetos/loja-crp/"
+      ]
+    },
+    "/projetos/software-calibracao/": {
+      "titles": {
+        "pt-BR": "Software de Calibração: redesign do site",
+        "en-US": "Calibration Software: website redesign",
+        "es-ES": "Software de Calibración: rediseño web"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/grupo-forlogic/",
+        "/projetos/wiki-qualiex/",
+        "/blog/o-que-faz-engenheiro-software/"
+      ]
+    },
+    "/projetos/somos-leve/": {
+      "titles": {
+        "pt-BR": "Somos Leve: adequação WordPress e SEO",
+        "en-US": "Somos Leve: WordPress and SEO updates",
+        "es-ES": "Somos Leve: ajustes de WordPress y SEO"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/neon/",
+        "/projetos/mei-facil/"
+      ]
+    },
+    "/projetos/temperos-tentacoes/": {
+      "titles": {
+        "pt-BR": "Temperos & Tentações: site de produtos",
+        "en-US": "Temperos & Tentações: product website",
+        "es-ES": "Temperos & Tentações: sitio de productos"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/famintoo/",
+        "/projetos/agro-sampaio/"
+      ]
+    },
+    "/projetos/tictax/": {
+      "titles": {
+        "pt-BR": "TicTax: portal de tributos e tecnologia",
+        "en-US": "TicTax: tax and technology news portal",
+        "es-ES": "TicTax: portal de tributos y tecnología"
+      },
+      "topic": "web",
+      "related": [
+        "/projetos/dootax-blog/",
+        "/projetos/jogo-tempo-dootax/"
+      ]
+    },
+    "/projetos/wiki-qualiex/": {
+      "titles": {
+        "pt-BR": "Wiki Qualiex: documentação de software",
+        "en-US": "Wiki Qualiex: software documentation",
+        "es-ES": "Wiki Qualiex: documentación de software"
+      },
+      "topic": "engineering",
+      "related": [
+        "/projetos/ferramentas-qualidade/",
+        "/projetos/software-calibracao/"
+      ]
+    },
+    "/blog/ia-consumo-agua-data-centers/": {
+      "titles": {
+        "pt-BR": "Consumo de água da IA: mitos e data centers",
+        "en-US": "AI water consumption: myths and data centers",
+        "es-ES": "Consumo de agua de la IA: mitos y centros de datos"
+      },
+      "descriptions": {
+        "pt-BR": "Entenda o consumo de água da IA, circuitos fechados, torres evaporativas, efeitos indiretos e impactos ambientais de data centers.",
+        "en-US": "Learn how AI water use depends on closed-loop cooling, evaporative towers, indirect impacts and data center infrastructure.",
+        "es-ES": "Entiende el consumo de agua de la IA, los circuitos cerrados, las torres evaporativas y los impactos ambientales de los centros de datos."
+      },
+      "topic": "ai",
+      "related": [
+        "/blog/ia-engenharia-software-global/",
+        "/blog/pesquisa-brasileira-ia-engenharia-software/"
+      ],
+      "sources": [
+        "https://www.microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling/",
+        "https://mn.water.usgs.gov/infodata/wateruseconcepts.html",
+        "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf",
+        "https://arxiv.org/html/2304.03271v5"
+      ]
+    },
+    "/blog/ia-engenharia-software-global/": {
+      "titles": {
+        "pt-BR": "IA na Engenharia de Software: pesquisas e evidências",
+        "en-US": "AI in software engineering: research and evidence",
+        "es-ES": "IA en ingeniería de software: investigación y evidencia"
+      },
+      "descriptions": {
+        "pt-BR": "Panorama global da IA na Engenharia de Software: produtividade, qualidade, segurança, bases acadêmicas e métodos de pesquisa.",
+        "en-US": "Explore global AI research in software engineering, including productivity, quality, security, literature databases and research methods.",
+        "es-ES": "Panorama global de la IA en ingeniería de software: productividad, calidad, seguridad, bases académicas y métodos de investigación."
+      },
+      "topic": "ai",
+      "related": [
+        "/blog/pesquisa-brasileira-ia-engenharia-software/",
+        "/pesquisa/documentacao-privacidade-gdpr/",
+        "/pesquisa/conversas-privacidade-ia-ml/",
+        "/blog/ia-consumo-agua-data-centers/",
+        "/blog/o-que-faz-engenheiro-software/"
+      ],
+      "sources": [
+        "https://doi.org/10.1145/3695988",
+        "https://doi.org/10.1002/spe.70005",
+        "https://doi.org/10.1007/s10664-026-10921-4",
+        "https://doi.org/10.1007/s10515-025-00551-3",
+        "https://doi.org/10.1145/3708519",
+        "https://doi.org/10.1145/3722108"
+      ]
+    },
+    "/blog/pesquisa-brasileira-ia-engenharia-software/": {
+      "titles": {
+        "pt-BR": "Pesquisa de IA em Engenharia de Software no Brasil",
+        "en-US": "AI software engineering research in Brazil",
+        "es-ES": "Investigación de IA en ingeniería de software en Brasil"
+      },
+      "descriptions": {
+        "pt-BR": "Mapeamento da pesquisa brasileira em IA e Engenharia de Software, com método de busca, universidades, pesquisadores e limites da amostra.",
+        "en-US": "A mapping of Brazilian AI and software engineering research, with a search method, universities, researchers and sampling limits.",
+        "es-ES": "Mapeo de la investigación brasileña sobre IA e ingeniería de software, con método de búsqueda, universidades, investigadores y límites."
+      },
+      "topic": "ai",
+      "related": [
+        "/blog/ia-engenharia-software-global/",
+        "/pesquisa/documentacao-privacidade-gdpr/",
+        "/pesquisa/conversas-privacidade-ia-ml/",
+        "/blog/ia-consumo-agua-data-centers/"
+      ],
+      "sources": [
+        "https://docs.openalex.org/",
+        "https://doi.org/10.1145/3658271.3658342",
+        "https://doi.org/10.5753/ise.2025.14892",
+        "https://doi.org/10.1145/3674805.3690746",
+        "https://doi.org/10.1109/wsese66602.2025.00013",
+        "https://doi.org/10.5753/sbqs.2025.13875"
+      ]
+    },
+    "/blog/mercado-engenharia-software-brasil/": {
+      "titles": {
+        "pt-BR": "Mercado de Engenharia de Software no Brasil",
+        "en-US": "Software engineering job market in Brazil",
+        "es-ES": "Mercado de ingeniería de software en Brasil"
+      },
+      "descriptions": {
+        "pt-BR": "Conheça dados e fontes sobre o mercado brasileiro de software: investimentos, demanda, empregos, formação e remuneração.",
+        "en-US": "Explore data on Brazil’s software market: investment, demand, jobs, training and compensation, with sources and limitations.",
+        "es-ES": "Explora datos del mercado brasileño de software: inversión, demanda, empleo, formación y remuneración, con fuentes y límites."
+      },
+      "topic": "engineering",
+      "related": [
+        "/blog/o-que-faz-engenheiro-software/",
+        "/blog/ia-engenharia-software-global/",
+        "/projetos/inteli/"
+      ],
+      "sources": [
+        "https://abes.org.br/evolucao-e-maturidade-abes-revela-novos-dados-do-estudo-mercado-brasileiro-de-software-2026/",
+        "https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf",
+        "https://brasscom.org.br/novo-relatorio-da-brasscom-aponta-avanco-de-polos-de-empregos-em-tic-fora-do-eixo-sudeste/"
+      ]
+    },
+    "/blog/o-que-faz-engenheiro-software/": {
+      "titles": {
+        "pt-BR": "O que faz um engenheiro de software?",
+        "en-US": "What does a software engineer do?",
+        "es-ES": "¿Qué hace un ingeniero de software?"
+      },
+      "descriptions": {
+        "pt-BR": "Conheça as responsabilidades da Engenharia de Software: requisitos, arquitetura, desenvolvimento, qualidade, operação e manutenção.",
+        "en-US": "Understand software engineering responsibilities: requirements, architecture, development, quality, operations and maintenance.",
+        "es-ES": "Conoce las responsabilidades de la ingeniería de software: requisitos, arquitectura, desarrollo, calidad, operación y mantenimiento."
+      },
+      "topic": "engineering",
+      "related": [
+        "/blog/mercado-engenharia-software-brasil/",
+        "/blog/ia-engenharia-software-global/",
+        "/projetos/inteli/",
+        "/projetos/defensoria-mg/",
+        "/projetos/potoo/"
+      ],
+      "sources": [
+        "https://www.iso.org/standard/90219.html",
+        "https://www.computer.org/education/bodies-of-knowledge/software-engineering",
+        "https://arxiv.org/abs/2403.00955"
+      ]
+    },
+    "/blog/ovenbird-editor-latex/": {
+      "titles": {
+        "pt-BR": "Ovenbird: editor LaTeX e BibTeX para GNOME",
+        "en-US": "Ovenbird: LaTeX and BibTeX editor for GNOME",
+        "es-ES": "Ovenbird: editor LaTeX y BibTeX para GNOME"
+      },
+      "descriptions": {
+        "pt-BR": "Entenda como o Ovenbird integra escrita em LaTeX, referências BibTeX, compilação e revisão de PDF em um aplicativo desktop.",
+        "en-US": "Discover how Ovenbird combines LaTeX writing, BibTeX references, compilation and PDF review in a desktop application.",
+        "es-ES": "Descubre cómo Ovenbird integra escritura LaTeX, referencias BibTeX, compilación y revisión de PDF en una aplicación de escritorio."
+      },
+      "topic": "open-source",
+      "related": [
+        "/projetos/ovenbird/",
+        "/blog/bellbird-documentos-latex/",
+        "/projetos/bellbird/"
+      ],
+      "sources_by_language": {
+        "pt-BR": [
+          "https://diegopn.github.io/ovenbird-site/manual/"
+        ],
+        "en-US": [
+          "https://diegopn.github.io/ovenbird-site/",
+          "https://github.com/diegopn/ovenbird"
+        ],
+        "es-ES": [
+          "https://diegopn.github.io/ovenbird-site/",
+          "https://github.com/diegopn/ovenbird"
+        ]
+      }
+    },
+    "/blog/bellbird-documentos-latex/": {
+      "titles": {
+        "pt-BR": "Bellbird: converter documentos para LaTeX",
+        "en-US": "Bellbird: convert documents to LaTeX",
+        "es-ES": "Bellbird: convertir documentos a LaTeX"
+      },
+      "descriptions": {
+        "pt-BR": "Veja como o Bellbird converte documentos localmente em arquivos LaTeX editáveis, seus limites e como revisar a conversão.",
+        "en-US": "Learn how Bellbird converts local documents into editable LaTeX files, its limitations and how to review the output.",
+        "es-ES": "Aprende cómo Bellbird convierte documentos locales en archivos LaTeX editables, sus límites y cómo revisar el resultado."
+      },
+      "topic": "open-source",
+      "related": [
+        "/projetos/bellbird/",
+        "/blog/ovenbird-editor-latex/",
+        "/projetos/ovenbird/"
+      ],
+      "sources_by_language": {
+        "pt-BR": [
+          "https://diegopn.github.io/bellbird-site/manual/"
+        ],
+        "en-US": [
+          "https://diegopn.github.io/bellbird-site/",
+          "https://github.com/diegopn/bellbird"
+        ],
+        "es-ES": [
+          "https://diegopn.github.io/bellbird-site/",
+          "https://github.com/diegopn/bellbird"
+        ]
+      }
+    },
+    "/blog/nixos-reprodutibilidade/": {
+      "titles": {
+        "pt-BR": "NixOS: reprodutibilidade e configuração declarativa",
+        "en-US": "NixOS: reproducibility and declarative configuration",
+        "es-ES": "NixOS: reproducibilidad y configuración declarativa"
+      },
+      "descriptions": {
+        "pt-BR": "Explore a história do NixOS, o gerenciamento declarativo e como ambientes reproduzíveis ajudam a lidar com dependências de software.",
+        "en-US": "Explore the history of NixOS, declarative management and how reproducible environments address software dependencies.",
+        "es-ES": "Explora la historia de NixOS, la gestión declarativa y cómo los entornos reproducibles ayudan a gestionar dependencias."
+      },
+      "topic": "open-source",
+      "related": [
+        "/blog/o-que-faz-engenheiro-software/"
+      ],
+      "sources": [
+        "https://nixos.org/research/",
+        "https://nixos.org/~eelco/pubs/nspfssd-lisa2004-final.pdf",
+        "https://nixos.org/~eelco/pubs/nixos-icfp2008-final.pdf"
+      ]
+    },
+    "/pesquisa/documentacao-privacidade-gdpr/": {
+      "titles": {
+        "pt-BR": "Privacidade em repositórios de IA/ML antes e após o GDPR",
+        "en-US": "Privacy in AI/ML repositories before and after GDPR",
+        "es-ES": "Privacidad en repositorios de IA/ML antes y después del RGPD"
+      },
+      "descriptions": {
+        "pt-BR": "Estudo documental de 473 repositórios públicos de IA/ML, com snapshots antes e depois do GDPR, método, evidências e limites.",
+        "en-US": "A documentary study of 473 public AI/ML repositories before and after GDPR, with paired snapshots, method, evidence and limitations.",
+        "es-ES": "Estudio documental de 473 repositorios públicos de IA/ML antes y después del RGPD, con instantáneas pareadas, método y límites."
+      },
+      "topic": "privacy",
+      "related": [
+        "/pesquisa/conversas-privacidade-ia-ml/",
+        "/blog/ia-engenharia-software-global/",
+        "/blog/pesquisa-brasileira-ia-engenharia-software/"
+      ],
+      "sources": [
+        "https://github.com/diegopn/github-ai-ml-privacy-documentation-gdpr"
+      ]
+    },
+    "/pesquisa/conversas-privacidade-ia-ml/": {
+      "titles": {
+        "pt-BR": "Privacidade nas discussões de desenvolvimento de IA/ML",
+        "en-US": "Privacy in AI/ML development discussions",
+        "es-ES": "Privacidad en debates de desarrollo de IA/ML"
+      },
+      "descriptions": {
+        "pt-BR": "Protocolo de pesquisa em andamento sobre direitos, princípios e preocupações de privacidade em discussões públicas de IA/ML.",
+        "en-US": "An ongoing research protocol on privacy rights, principles and concerns in public AI/ML development discussions.",
+        "es-ES": "Protocolo de investigación en curso sobre derechos, principios y preocupaciones de privacidad en debates públicos de IA/ML."
+      },
+      "topic": "privacy",
+      "related": [
+        "/pesquisa/documentacao-privacidade-gdpr/",
+        "/blog/ia-engenharia-software-global/",
+        "/blog/pesquisa-brasileira-ia-engenharia-software/"
+      ],
+      "sources": [
+        "https://github.com/diegopn/msr-oss-privacy-legislation-ai-ml-gh-hf"
+      ]
+    },
+    "/": {
+      "titles": {
+        "pt-BR": "Diego Pereira do Nascimento | Engenheiro de Software",
+        "en-US": "Diego Pereira do Nascimento | Software Engineer",
+        "es-ES": "Diego Pereira do Nascimento | Ingeniero de Software"
+      },
+      "descriptions": {
+        "pt-BR": "Portfólio de Diego Pereira do Nascimento: Engenharia de Software, liderança técnica, aplicações abertas, projetos web e pesquisa aplicada.",
+        "en-US": "Diego Pereira do Nascimento’s portfolio: software engineering, technical leadership, open-source applications, web projects and applied research.",
+        "es-ES": "Portafolio de Diego Pereira do Nascimento: ingeniería de software, liderazgo técnico, aplicaciones abiertas, proyectos web e investigación."
+      }
+    },
+    "/curriculo/": {
+      "titles": {
+        "pt-BR": "Currículo de Engenharia de Software",
+        "en-US": "Software engineering resume",
+        "es-ES": "Currículum de ingeniería de software"
+      },
+      "descriptions": {
+        "pt-BR": "Experiência profissional, formação, competências e projetos de Diego Pereira do Nascimento em Engenharia de Software e liderança técnica.",
+        "en-US": "Diego Pereira do Nascimento’s software engineering resume, featuring professional experience, education, skills and projects.",
+        "es-ES": "Experiencia profesional, formación, competencias y proyectos de Diego Pereira do Nascimento en ingeniería de software."
+      }
+    },
+    "/projetos/": {
+      "titles": {
+        "pt-BR": "Projetos de Engenharia de Software",
+        "en-US": "Software engineering projects",
+        "es-ES": "Proyectos de ingeniería de software"
+      },
+      "descriptions": {
+        "pt-BR": "Explore estudos de caso de Engenharia de Software, aplicações desktop, sites, e-commerce, plataformas e pesquisa aplicada.",
+        "en-US": "Explore software engineering case studies, desktop applications, websites, e-commerce, platforms and applied research.",
+        "es-ES": "Explora estudios de caso de ingeniería de software, aplicaciones de escritorio, sitios web, comercio electrónico e investigación."
+      }
+    },
+    "/pesquisa/": {
+      "titles": {
+        "pt-BR": "Pesquisa em Engenharia de Software e privacidade",
+        "en-US": "Software engineering and privacy research",
+        "es-ES": "Investigación en ingeniería de software y privacidad"
+      },
+      "descriptions": {
+        "pt-BR": "Pesquisa empírica em Engenharia de Software sobre privacidade em projetos de IA/ML, documentação, discussões e protocolos reproduzíveis.",
+        "en-US": "Empirical software engineering research on privacy in AI/ML projects, documentation, development discussions and reproducible protocols.",
+        "es-ES": "Investigación empírica en ingeniería de software sobre privacidad en proyectos de IA/ML, documentación, debates y protocolos reproducibles."
+      }
+    },
+    "/blog/": {
+      "titles": {
+        "pt-BR": "Blog de Engenharia de Software",
+        "en-US": "Software engineering blog",
+        "es-ES": "Blog de ingeniería de software"
+      },
+      "descriptions": {
+        "pt-BR": "Artigos de Engenharia de Software sobre IA, pesquisa acadêmica, mercado de tecnologia, software livre, ferramentas e escrita científica.",
+        "en-US": "Software engineering articles on AI, academic research, the technology job market, open-source tools and scientific writing.",
+        "es-ES": "Artículos de ingeniería de software sobre IA, investigación académica, mercado tecnológico, software libre y escritura científica."
+      }
+    }
+  }
+}

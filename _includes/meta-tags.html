@@ -1,23 +1,10 @@
-{%- assign meta_title = page.meta_title | default: page.schema_name | default: page.title | default: site.name -%}
-{%- if page.schema_kind == "project_case" and page.case_id -%}
-  {%- assign case_title = site.data.project_cases[page.case_id][page.lang].title -%}
-  {%- case page.lang -%}
-    {%- when "en-US" -%}{%- assign meta_title = case_title | append: " — Case study" -%}
-    {%- when "es-ES" -%}{%- assign meta_title = case_title | append: " — Estudio de caso" -%}
-    {%- else -%}{%- assign meta_title = case_title | append: " — Estudo de caso" -%}
-  {%- endcase -%}
-{%- elsif page.schema_kind == "blog_index" -%}
-  {%- case page.lang -%}
-    {%- when "en-US" -%}{%- assign meta_title = "Software Engineering Blog" -%}
-    {%- when "es-ES" -%}{%- assign meta_title = "Blog de Ingeniería de Software" -%}
-    {%- else -%}{%- assign meta_title = "Blog de Engenharia de Software" -%}
-  {%- endcase -%}
-{%- endif -%}
+{%- include content-discovery.html -%}
+{%- assign meta_title = discovery_title | default: page.meta_title | default: page.schema_name | default: page.title | default: site.name -%}
 {%- assign document_title = meta_title -%}
 {%- unless meta_title contains site.name -%}
-  {%- assign document_title = meta_title | append: " | " | append: site.name -%}
+  {%- assign document_title = meta_title | append: " | " | append: site.short_name -%}
 {%- endunless -%}
-{%- assign meta_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 320 -%}
+{%- assign meta_description = discovery_description | default: page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 320 -%}
 {%- assign canonical_url = page.url | absolute_url -%}
 {%- assign social_locale = page.lang | default: "pt-BR" | replace: "-", "_" -%}
 {%- assign social_image = page.image | default: page.featured_image -%}

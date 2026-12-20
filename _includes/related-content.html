@@ -1,0 +1,19 @@
+{%- include content-discovery.html -%}
+{%- assign related_keys = discovery.related -%}
+{% if related_keys and related_keys.size > 0 %}
+  {% include indexable-content.html %}
+  {% assign local_content = seo_content | where: "lang", page.lang %}
+  <section class="related-content {{ include.class }}" aria-labelledby="related-content-title">
+    <h2 id="related-content-title">{% case page.lang %}{% when 'es-ES' %}Contenido relacionado{% when 'en-US' %}Related reading and projects{% else %}Leituras e projetos relacionados{% endcase %}</h2>
+    <ul>
+    {% for key in related_keys %}
+      {% for related in local_content %}
+        {% if related.translations.pt == key and related.url != page.url %}
+          {% assign linked_discovery = site.data.content_discovery.pages[key] %}
+          <li><a class="text-link" href="{{ related.url | relative_url }}">{{ linked_discovery.titles[page.lang] | default: related.title | escape }}</a></li>
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+    </ul>
+  </section>
+{% endif %}

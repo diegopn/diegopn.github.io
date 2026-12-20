@@ -37,10 +37,11 @@ last_modified_at: 2026-12-08
         <p class="section-index"><a href="/pesquisa/">Pesquisa</a> · Estudo concluído</p>
         <h1>O que os repositórios de IA/ML registram sobre privacidade?</h1>
         <p class="lead">Comparei a documentação pública dos mesmos projetos em dois snapshots históricos. A pergunta é o que ficou registrado nos arquivos versionados, não se o software aplicava essas práticas.</p>
+        {% include content-byline.html %}
         <p class="research-case-status research-case-status--published"><span class="research-status-dot" aria-hidden="true"></span> Comparação concluída · 473 pares completos</p>
       </div>
       <figure class="research-case-art">
-        <img src="/assets/images/research-documentation-featured.svg" width="900" height="620" alt="Cada repositório aparece em dois snapshots históricos, e os documentos são observados por sete critérios de privacidade.">
+        <img src="/assets/images/research-documentation-featured.svg" width="900" height="620" fetchpriority="high" decoding="async" alt="Cada repositório aparece em dois snapshots históricos, e os documentos são observados por sete critérios de privacidade.">
         <figcaption>Os mesmos projetos, observados antes e depois do início de vigência do GDPR.</figcaption>
       </figure>
     </div>
@@ -152,4 +153,7 @@ last_modified_at: 2026-12-08
       <div class="research-resource-links"><a class="text-link" href="https://github.com/diegopn/github-ai-ml-privacy-documentation-gdpr" target="_blank" rel="noreferrer">Repositório, protocolo e artefatos <span aria-hidden="true">↗</span></a><a class="text-link" href="https://diegopn.github.io/github-ai-ml-privacy-documentation-gdpr/" target="_blank" rel="noreferrer">Abrir a publicação do estudo <span aria-hidden="true">↗</span></a><a class="text-link" href="/pesquisa/conversas-privacidade-ia-ml/">Ver a pesquisa em andamento <span aria-hidden="true">↗</span></a></div>
     </div>
   </section>
+  <div class="container research-case-reading">
+    {% include related-content.html %}
+  </div>
 </main>

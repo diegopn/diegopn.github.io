@@ -25,9 +25,22 @@ This index lists canonical public pages in Portuguese (pt-BR), English (en), and
 ## {% case language %}{% when 'pt-BR' %}Português{% when 'en-US' %}English{% when 'es-ES' %}Español{% endcase %}
 
 {% assign language_entries = seo_content | where: 'lang', language %}
+### {% case language %}{% when 'pt-BR' %}Páginas principais{% when 'en-US' %}Main pages{% when 'es-ES' %}Páginas principales{% endcase %}
+
 {% for entry in language_entries -%}
-{% if entry.title and entry.sitemap != false and entry.layout != 'redirect' -%}
-- [{{ entry.title | strip_html | replace: '[', '(' | replace: ']', ')' }}]({{ entry.url | absolute_url }}): {{ entry.description | strip_html | normalize_whitespace }}
+{% assign entry_discovery = site.data.content_discovery.pages[entry.translations.pt] -%}
+{% if entry.title and entry.sitemap != false and entry.layout != 'redirect' and entry_discovery.topic == nil -%}
+- [{{ entry_discovery.titles[language] | default: entry.title | strip_html | replace: '[', '(' | replace: ']', ')' }}]({{ entry.url | absolute_url }}): {{ entry_discovery.descriptions[language] | default: entry.description | strip_html | normalize_whitespace }}
 {% endif -%}
+{% endfor %}
+{% for topic_entry in site.data.content_discovery.topics %}
+### {{ topic_entry[1].names[language] }}
+
+{% for entry in language_entries -%}
+{% assign entry_discovery = site.data.content_discovery.pages[entry.translations.pt] -%}
+{% if entry.title and entry.sitemap != false and entry.layout != 'redirect' and entry_discovery.topic == topic_entry[0] -%}
+- [{{ entry_discovery.titles[language] | default: entry.title | strip_html | replace: '[', '(' | replace: ']', ')' }}]({{ entry.url | absolute_url }}): {{ entry_discovery.descriptions[language] | default: entry.description | strip_html | normalize_whitespace }}
+{% endif -%}
+{% endfor %}
 {% endfor %}
 {% endfor %}
