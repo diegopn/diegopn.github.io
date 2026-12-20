@@ -41,7 +41,11 @@ class CssBundleTests(unittest.TestCase):
     def test_back_to_top_uses_red_progress_and_soft_theme_hover(self):
         css = (ROOT / "assets" / "site.css").read_text()
         self.assertIn("conic-gradient(var(--riso-coral-action) 0deg var(--scroll-progress)", css)
+        self.assertIn(".back-to-top:hover { background: var(--riso-line); }", css)
         self.assertIn(".back-to-top:hover::before { background: var(--riso-wash); }", css)
+        inner = re.search(r"\.back-to-top::before\s*\{([^{}]*)\}", css)
+        self.assertIsNotNone(inner)
+        self.assertIn("border: 0;", inner.group(1))
         self.assertIn(".back-to-top:hover svg { color: var(--riso-cobalt-deep); }", css)
 
     def test_home_hero_uses_shared_container_in_every_language(self):

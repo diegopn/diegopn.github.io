@@ -112,11 +112,11 @@ picture { display: block; max-width: 100%; }
 .back-to-top::before {
   position: absolute;
   inset: 3px;
-  border: 1px solid var(--riso-line);
+  border: 0;
   border-radius: inherit;
   background: var(--riso-paper);
   content: "";
-  transition: background-color .18s ease, border-color .18s ease;
+  transition: background-color .18s ease;
 }
 .back-to-top svg {
   position: relative;
@@ -130,6 +130,7 @@ picture { display: block; max-width: 100%; }
   transition: color .18s ease;
 }
 .back-to-top.is-visible { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0); }
+.back-to-top:hover { background: var(--riso-line); }
 .back-to-top:hover::before { background: var(--riso-wash); }
 .back-to-top:hover svg { color: var(--riso-cobalt-deep); }
 .back-to-top:focus-visible { outline: 3px solid var(--riso-coral); outline-offset: 4px; }
