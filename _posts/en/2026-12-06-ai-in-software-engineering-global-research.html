@@ -1,0 +1,493 @@
+---
+layout: localized-post
+title: 'Artificial intelligence in Software Engineering: research, evidence and global challenges'
+description: 'An academic guide on AI applied to Software Engineering: lines of research, methods, bibliographical bases, productivity studies, quality, security, training and questions for master''s and doctorate degrees.'
+date: 2026-12-06
+date_label: Dec 6, 2026
+lang: en-US
+permalink: /en/blog/ai-in-software-engineering-global-research/
+body_class: interior-page blog-article-page blog-article-page--cobalt
+categories:
+- Artificial intelligence
+- Software Engineering
+tags:
+- AI in Software Engineering
+- software research
+- master's degree
+- doctorate
+- systematic review
+image: /assets/images/blog-cover-global-ai-research.jpg
+featured_image: /assets/images/blog-cover-global-ai-research.jpg
+featured_image_alt: Editorial illustration of a researcher analyzing documents next to a computer and abstract shapes that refer to AI.
+featured_image_caption: Research on AI in software considers people, evidence, tools, and effects across the lifecycle.
+featured_image_style: cover
+translations:
+  pt: /blog/ia-engenharia-software-global/
+  en: /en/blog/ai-in-software-engineering-global-research/
+  es: /es/blog/ia-en-ingenieria-software-investigacion-global/
+toc:
+- id: resumo
+  label: Summary and central conclusion
+- id: escopo
+  label: What does AI mean in Software Engineering
+- id: panorama
+  label: How literature grew
+- id: linhas
+  label: Lines of research by stage
+- id: metodos
+  label: Academic methods and bases
+- id: avaliar
+  label: How to evaluate results
+- id: produtividade
+  label: Productivity and divergent evidence
+- id: qualidade
+  label: Quality, safety and maintenance
+- id: pessoas
+  label: People, teams and organization
+- id: mestrado-doutorado
+  label: Master's, doctorate and research agenda
+- id: agenda
+  label: Questions that can guide new studies
+- id: aplicacao
+  label: How to take evidence into practice
+- id: validade
+  label: Threats to validity
+- id: conclusao
+  label: Summary and frequently asked questions
+- id: fontes
+  label: Sources and method
+schema_kind: blog_post
+schema_headline: 'Artificial intelligence in Software Engineering: research, evidence and global challenges'
+sitemap: true
+image_alt: Editorial illustration of a researcher analyzing documents next to a computer and abstract shapes that refer to AI.
+date_created: 2026-12-06
+last_modified_at: 2026-12-08
+---
+
+<p class="blog-opening">Artificial intelligence already participates in Software Engineering tasks, from searching for information to generating code snippets. The academic question, however, goes beyond knowing whether a solution seems correct: it is important to understand how systems, teams and processes change when these capabilities enter the work.</p>
+<p>This article organizes global research on this relationship, explains the main lines of investigation, discusses bibliographical bases and compares empirical results. It also shows how to turn a broad topic into master's or doctoral questions that can be answered with evidence.</p>
+<p>The central argument is simple: artificial intelligence can support specific activities, but Software Engineering involves context, decisions, integration, quality, responsibility and maintenance. Gains observed in a task do not automatically prove improvement in the product or replace professional judgment.</p>
+
+<h2 id="resumo">Summary and central conclusion</h2>
+<p>Recent literature has grown at a rapid pace. A systematic review that examined works published between 2017 and January 2024 selected 395 studies on language models in Software Engineering. The sample included peer-reviewed articles and preprints, as the field advanced faster than traditional publication cycles. <a href="#fonte-1">[1]</a></p>
+<p>The cut is important: 395 is the size of that review, with its terms, bases and criteria, not a universal count of everything that has already been researched. Other surveys may identify different sets because they use different years, tasks, languages, bases, and quality requirements.</p>
+<p>Despite the diversity, some questions are repeated. What tasks do the systems help with? How do you measure the quality of the result? What about time, review and learning? What risks arise when an incorrect suggestion makes its way into a real product?</p>
+<p>Current answers are conditional. There are positive results in delimited tasks, but there are also experiments in which use increased time. Studies differ in experience, familiarity with the project, task type, tool, context, and metrics; therefore, there is no single productivity rate applicable to everyone.</p>
+<p>An international agenda built with literature review and focus groups brought together 78 open questions in 11 areas of Software Engineering. It highlights concentration on implementation, quality and maintenance, and points out gaps in requirements, design, education, industrial evidence, reliability, transparency and sustainability. <a href="#fonte-2">[2]</a></p>
+<div class="blog-callout"><strong>Main reading:</strong> the most valuable scientific contribution is not repeating that AI “accelerates” or “threatens” the profession. It is about specifying task and context, measuring relevant consequences and showing where the result is no longer valid.</div>
+
+<h2 id="escopo">What does artificial intelligence mean in Software Engineering</h2>
+<p>“AI in Software Engineering” brings together two directions that are related, but are not the same. In the first, artificial intelligence techniques support the construction and evolution of software. In the second, Software Engineering helps to build systems that use artificial intelligence as part of the product.</p>
+<p>This distinction avoids mixing the study of a programming assistant with the study of an application that contains a classification, recommendation or generation model. The first case asks how to support engineering work; the second asks how to design, test and operate software whose behavior depends on probabilistic components.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Direction</th><th>Object of study</th><th>Typical question</th><th>Examples of evidence</th></tr></thead><tbody>
+<tr><th>AI for Software Engineering</th><td>Use of AI methods in development and maintenance activities</td><td>How to support review, testing, estimation, understanding or implementation?</td><td>Experiments, field studies, task sets, and repository analyzes</td></tr>
+<tr><th>Software Engineering for AI</th><td>Processes, architecture and quality of products that incorporate AI components</td><td>How to specify data, behavior, security and evolution of a model-based system?</td><td>Industrial studies, requirements methods, architectures, audits and operation reports</td></tr>
+<tr><th>Interaction between the two</th><td>Generative tools integrated into the lifecycle of AI systems</td><td>How to support the team without hiding risks from the probabilistic component?</td><td>Team experiments, failure analysis, observability and longitudinal evaluation</td></tr>
+</tbody></table></div>
+<h3>Why the field name is disputed</h3>
+<p>Articles use expressions such as artificial intelligence for Software Engineering, machine learning for Software Engineering, language models in Software Engineering, and machine learning systems engineering. Labels help you find studies, but they don't guarantee that two articles are answering the same question.</p>
+<p>A review needs to define the unit of analysis. It can investigate a technique, a task, an interaction between person and system, an organization, a class of software or a life cycle stage. If everything is grouped under “AI and software”, conclusions about simple tasks may end up described as if they were conclusions about complete processes.</p>
+<h3>The life cycle as a map, not a rigid border</h3>
+<p>Development rarely happens in a clean sequence. Requirements change during implementation; tests reveal problems in understanding; operations change priorities; and maintenance exposes old decisions. Therefore, classifying studies by stage helps to organize the literature, but must allow for relationships and overlaps between phases.</p>
+<figure class="blog-figure"><img src="/assets/images/ia-engenharia-software-global-en.svg" width="920" height="640" alt="Flow of requirements, implementation, verification and use traversed by context, evidence and human review" loading="lazy" decoding="async"><figcaption>The life cycle organizes questions; context and verification go through the steps. The image is a concept map, not a mandatory flow.</figcaption></figure>
+<h4>What changes when the software includes a template</h4>
+<p>A traditional component is often evaluated by explicit rules and predicted inputs. A learning model can vary with data, version, distribution, and context. The final product needs to coordinate this component with interfaces, databases, services, people, business rules and monitoring mechanisms.</p>
+<p>Therefore, an improvement in the model's internal metrics may not improve the system experience. The analysis may need to consider rare errors, latency, cost, privacy, explainability, data updates, fallback behavior, and effects on different groups of users.</p>
+<h5>A Better Opening Question</h5>
+<p>Instead of asking “does AI improve development?”, ask: “for which task, team, system, stage and time horizon, which intervention changes which outcome, compared to which reference practice?” This sentence already reveals the necessary research design.</p>
+
+<h2 id="panorama">How literature grew — and what a review can show</h2>
+<p>The review of 395 studies is a useful snapshot of an expansion phase. The search covered January 2017 to January 2024, including works in different publication types. The sample grew a lot in 2023, when the public availability of generative systems stimulated research, replications, prototypes and methodological debates. <a href="#fonte-1">[1]</a></p>
+<p>This acceleration should not be read as a precise curve of scientific quality. The year 2023 brings together peer-reviewed articles and preprints; some works were published in more than one stage; and the review ends its observation in January 2024. The count reports localized volume, not accumulated maturity.</p>
+<figure class="blog-figure">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 390" role="img" aria-labelledby="global-chart-title global-chart-desc">
+    <title id="global-chart-title">Publications included in the global review by year</title>
+    <desc id="global-chart-desc">The review selected 7 studies in 2020, 13 in 2021, 56 in 2022, 273 in 2023 and 46 until January 2024.</desc>
+    <rect width="780" height="390" fill="var(--riso-wash)"/><text x="34" y="42" fill="var(--riso-muted)" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">ARTICLES SELECTED IN THE REVIEW · COUNT</text>
+    <g stroke="var(--riso-line)" stroke-width="1"><line x1="86" y1="95" x2="744" y2="95"/><line x1="86" y1="155" x2="744" y2="155"/><line x1="86" y1="215" x2="744" y2="215"/><line x1="86" y1="275" x2="744" y2="275"/></g>
+    <g fill="var(--riso-muted)" font-family="Arial,sans-serif" font-size="14" text-anchor="end"><text x="72" y="100">300</text><text x="72" y="160">200</text><text x="72" y="220">100</text><text x="72" y="280">0</text></g>
+    <g fill="var(--riso-cobalt)"><rect x="132" y="270" width="70" height="5"/><rect x="254" y="267" width="70" height="8"/><rect x="376" y="241" width="70" height="34"/><rect x="498" y="111" width="70" height="164"/><rect x="620" y="247" width="70" height="28" fill="var(--riso-violet)"/></g>
+    <g fill="var(--riso-ink)" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle"><text x="167" y="255">7</text><text x="289" y="252">13</text><text x="411" y="226">56</text><text x="533" y="96">273</text><text x="655" y="232">46</text></g>
+    <g fill="var(--riso-muted)" font-family="Arial,sans-serif" font-size="14" text-anchor="middle"><text x="167" y="310">2020</text><text x="289" y="310">2021</text><text x="411" y="310">2022</text><text x="533" y="310">2023</text><text x="655" y="310">until Jan. 2024</text></g>
+    <text x="34" y="356" fill="var(--riso-muted)" font-family="Arial,sans-serif" font-size="13">Excerpt from the review by Hou et al. (2024); 2024 is partial and totals depend on selection criteria. [1]</text>
+  </svg>
+  <figcaption>The jump indicates production growth located in the review. It does not represent a complete series of all published works nor an assessment of the quality of each study.</figcaption>
+</figure>
+<h3>Preprints and peer-reviewed articles serve different roles</h3>
+<p>Among the 395 works selected, the review classified 154 as peer-reviewed sources and 241 as preprints. This composition reflects the speed of the field: results appeared in public servants before passing through conferences or journals. A preprint can be informative, but its editorial status must be visible.</p>
+<p>Peer review does not eliminate error, bias, or experimental weakness. It records which experts evaluated a submission within a modality and within a deadline. The researcher still needs to read methods, samples, baselines, artifacts, limitations and conflicts of interest.</p>
+<p>The reverse movement is also important. Deleting every preprint may leave out emerging evidence; Accepting any preprint without evaluation may mix preliminary results with more consolidated conclusions. Responsible reviews separately record publication status and perform sensitivity analysis when this changes the synthesis.</p>
+<h3>Specialized conferences, journals and symposiums</h3>
+<p>In Software Engineering, selective conferences are central vehicles for research publication, alongside journals. A review can locate studies at general events, industrial experience symposiums, empirical journals, requirements conferences, security, testing, human-computer interaction, and education.</p>
+<p>The review by Hou and collaborators pointed to the international Software Engineering conference as the place with the most peer-reviewed works in their sample, followed by journals and conferences in the area. This standard reflects the review criteria and interval; does not mean that other communities are irrelevant. <a href="#fonte-1">[1]</a></p>
+<p>There is also work in Computer Science, computational linguistics, human-computer interaction, security, education and organizational studies. A search limited to Software Engineering conferences will miss contributions in neighboring areas; too broad a search will gather articles with no real focus on the software life cycle.</p>
+<h3>A classification that helps without oversimplifying</h3>
+<p>A practical way of organizing literature crosses four dimensions: the life cycle stage; the concrete task; the person or group that interacts with the system; and the type of evidence used to evaluate the outcome. This classification shows both where there is concentration and which questions remain open.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Dimension</th><th>Category examples</th><th>Question that guides reading</th></tr></thead><tbody>
+<tr><th>Step</th><td>Requirements, design, implementation, testing, operation, maintenance</td><td>At what point in the cycle does the intervention appear?</td></tr>
+<tr><th>Task</th><td>Generation, review, search, prediction, explanation, classification</td><td>What concrete action is supported or automated?</td></tr>
+<tr><th>Participants</th><td>Students, professionals, teams, evaluators, users</td><td>Who provides context, validation, and accountability?</td></tr>
+<tr><th>Evidence</th><td>Benchmark, experiment, interview, repository, deployment</td><td>What does the drawing allow us to conclude, and under what conditions?</td></tr>
+</tbody></table></div>
+<p>This matrix avoids using a single word — “automation” — for different tasks. Generating an isolated function, explaining a module, suggesting test cases and completing a workflow do not require the same context, present different risks and must be evaluated with their own criteria.</p>
+
+<h2 id="linhas">Lines of research by stage of Software Engineering</h2>
+<p>The global research agenda combines technical tasks with human and organizational questions. The 2025 agenda article brought together 78 open questions in 11 areas from review and focus groups, indicating that the debate already went beyond code generation. <a href="#fonte-2">[2]</a></p>
+<p>The following sections are a map for navigating the field, not an official taxonomy. The same contribution can go through several stages. A system that suggests requirements, for example, also affects design, validation, communication with users and change management.</p>
+<h3>1. Requirements engineering: from natural language to a verifiable need</h3>
+<p>Requirements appear in interviews, user stories, support requests, regulatory documents, discussions, and existing systems. Artificial intelligence can support summarization, classification, entity extraction, duplicate detection, ambiguity analysis, and linking between requirements and technical artifacts.</p>
+<p>The scientific challenge is not just to produce a well-written sentence. A requirement needs to represent a need, distinguish actors and conditions, record restrictions, maintain traceability and allow validation with the people involved. A fluent paraphrase can also omit exceptions or transform a hypothesis into an obligation.</p>
+<p>Research questions include: How to detect conflicting requirements? How to preserve uncertainty and origin? Which user groups fail to appear in the data? How to measure usefulness beyond subjective acceptance? And how can we prevent an automatic suggestion from acquiring authority because it appears formal?</p>
+<p>A recent systematic review of requirements research identified applications in elicitation, analysis, prioritization, specification, and validation, but highlighted gaps in practical implementation and contextual assessment. This recommends studies with real cases and users, rather than relying solely on synthetic examples or short tasks. <a href="#fonte-3">[3]</a></p>
+<h4>Possible empirical designs</h4>
+<p>A study can compare requirements prepared by teams with and without generative support, but needs to define “quality” before analysis. Possible criteria include completeness, consistency, verifiability, coverage of exceptions, and effort to resolve disagreements with participants.</p>
+<p>Another approach tracks changes throughout the project. The researcher records which suggestions were accepted, rejected or reformulated, and checks whether the tool preserved the connection with original sources. Interviews help explain decisions; artifact metrics show what actually changed.</p>
+<h3>2. Design, architecture and modeling</h3>
+<p>In the design phase, studies explore diagram generation or transformation, architecture description, style analysis, domain modeling, service decomposition and text translation into formal structures. The difficulty is maintaining coherence between different views of the same system.</p>
+<p>An architecture involves quality constraints, risks, dependencies, teams, cost and long-term commitments. A seemingly plausible description may ignore availability, privacy, compatibility, or operation requirements. The evaluation needs to verify consequences and not just textual similarity with an expected example.</p>
+<p>Research in model-driven engineering highlights the concentration on model generation, while tasks such as migration, domain-specific languages, and metamodeling remain less explored. A review of 86 studies also points to the lack of baseline in some of the studies and infrequent reporting of costs. <a href="#fonte-4">[4]</a></p>
+<p>Open-ended questions include how to synchronize text, diagrams, and code; how to track architectural decisions; how to detect a mismatch in large models; and how to include tacit knowledge from those who maintain the system. It is also necessary to evaluate whether a proposal is actually more useful than the methods already used by the team.</p>
+<h3>3. Implementation and understanding of programs</h3>
+<p>Code generation and completion are the most visible activities. The research analyzes everything from short functions to changes in repositories, migration between libraries, refactoring, language translation, documentation, code explanation and intent reconstruction from existing artifacts.</p>
+<p>There is a big difference between producing a solution to a small specification and changing a system that has been maintained for years. In the first scenario, the task and tests may be complete. In the second, the developer needs to discover conventions, dependencies, implicit behavior, compatibility, failure history and operational limits.</p>
+<p>Automatic generation studies vary in task size, language, system version, context access, interaction mode, and execution strategy. A review of 76 code generation studies recommends greater methodological rigor and identifies opportunities to evaluate techniques with reproducible configurations. <a href="#fonte-5">[5]</a></p>
+<h4>Understanding is part of the result</h4>
+<p>A suggestion that compiles may not represent the correct need. The engineer needs to understand the behavior, predict side effects, adapt the solution and be able to maintain it afterwards. Therefore, surveys must measure understanding, ability to explain changes, detection of introduced defects and subsequent cost of revision.</p>
+<p>Generation evaluation cannot rely solely on textual correspondence with a reference response. Two solutions can solve the same problem using different ways; a solution identical in appearance may still fail in untested cases. Execution, testing, inspection and qualitative analysis complement each other.</p>
+<h3>4. Testing, Verification and Debugging</h3>
+<p>Testing research examines case generation, synthetic data, oracles, unit testing, regression, interfaces, acceptance testing, failure analysis, defect location, and program repair. It also investigates the quality of the generated tests, as a weak test can pass without detecting incorrect behavior.</p>
+<p>A useful test case needs to exert relevant behavior and distinguish a correct implementation from a faulty one. Line coverage does not equate to requirements coverage; number of tests does not measure the ability to reveal flaws; and an incorrect oracle may approve a regression.</p>
+<p>Research needs to examine scenario coverage, detected mutations, false alarm rate, execution cost, cross-version stability, and maintenance effort. For interfaces, you need to consider state, reachability, locality, and actions that depend on time or network.</p>
+<p>Debugging involves forming hypotheses, relating symptoms to causes, and distinguishing localized failure from systemic consequences. An automatic explanation should be judged by its ability to lead to a correction that passes relevant tests, not by the persuasiveness of the text or its coincidence with the already known cause.</p>
+
+<h3>5. Code review, quality and maintenance</h3>
+<p>Review tools can summarize changes, point out risks, compare decisions, and suggest comments. These capabilities hold promise for major changes, but can produce redundant observations, false alarms, or silence in the face of critical defects. It is essential to study calibrated trust and consequences in the review flow.</p>
+<p>Maintenance is more than editing lines. It includes preserving compatibility, understanding technical debt, planning migrations, tracking dependencies, recovering knowledge, and reducing complexity. Research can compare whether a suggestion solves the immediate request without degrading the architecture or increasing the cost of future change.</p>
+<p>A review of automatic programming discusses code generation along with quality, security, testing and the responsibility of those who approve changes. The synthesis highlights that comprehension and maintenance tasks do not disappear when code production becomes faster. <a href="#fonte-6">[6]</a></p>
+<h3>6. Security, privacy and security of the software chain</h3>
+<p>Security requires thinking about hostile input, authentication, authorization, data handling, dependencies, secrets, configuration failures and functionality abuse. An output that satisfies the happy path may fail in the face of malicious input or permission limits.</p>
+<p>Research on secure generation investigates the influence of context, instructions, examples, static analysis, execution tools, and human review. A systematic review of instructional techniques for secure code concludes that assessment needs to consider vulnerabilities and usage conditions, not just functional success. <a href="#fonte-7">[7]</a></p>
+<p>There are also infrastructure risks: content sent for processing may contain personal data, trade secrets, proprietary code or regulated information. Applied research should describe data flows, retention, access control, vendors, and institutional policy without assuming that “the model” is an isolated box.</p>
+<p>Responsibility continues to be distributed among those who design the process, approve changes, integrate components and operate the product. An organization needs to decide what data can be shared, who reviews the output, how incidents are detected, and how a change can be rolled back.</p>
+<h3>7. Project estimation, management and coordination</h3>
+<p>Other work uses models to support planning, effort estimation, risk analysis, documentation of decisions, identification of dependencies, and communication between teams. Interest is greater when information is dispersed across tasks, meetings, repositories and delivery systems.</p>
+<p>Estimates are especially sensitive to the data set and organizational context. A model trained on old projects may reflect different teams, practices, and technologies than current ones. Small average error can hide very large flaws in high-risk projects or in underrepresented groups.</p>
+<p>In management, an automatic suggestion can change how teams distribute attention and negotiate priorities. This must be studied as a socio-technical intervention: the decision depends not only on the accuracy of the prediction, but on who can challenge it, what data supports the result and who is responsible for the impact.</p>
+<h3>8. Software engineering of AI-based systems</h3>
+<p>When models enter the product, engineers need to deal with training data, distribution changes, continuous evaluation, monitoring, explanation, drift, updating, and probabilistic behavior. Traditional functional requirements alone do not describe what a reliable system over time means.</p>
+<p>A review of Software Engineering for machine learning systems maps practices for developing applications that incorporate models, with data, experimentation, reproducibility and quality challenges. The object is to design software with learning components, not just use a tool to produce code. <a href="#fonte-8">[8]</a></p>
+<p>Lines of research include data architecture, training pipelines, model versioning, property-based testing, monitoring, incident response, traceability, and collaboration between data scientists and software teams. The common point is to treat models as parts of systems that need to be maintained.</p>
+<p>It is a particularly useful boundary for graduate projects because it connects requirements engineering, quality, operations, security, data, and human interaction. A contribution may study a documentation method, a form of testing, an approval process, or a monitoring strategy in a defined domain.</p>
+<h3>9. Interaction, learning and inclusion</h3>
+<p>The use of a generative system depends on interface, repertoire, task, accessibility, language, team culture and professional experience. Human-computer interaction research examines how people formulate requests, explore alternatives, perceive limits, verify responses, and recover from errors.</p>
+<p>A classroom study may observe immediate learning, but not necessarily transfer to new problems. Assessment needs to distinguish quick completion from lasting understanding, consider prior knowledge and monitor whether the student can solve tasks without assistance.</p>
+<p>Inclusion involves coverage of languages, communication styles, assistive technology and different access conditions. A system can improve the productivity of those who already master the subject and, simultaneously, exclude those who need contextualized explanations or face accessibility barriers.</p>
+<h3>10. Sustainability, cost and scale effects</h3>
+<p>The cost of a call may seem small and increase with continued use, volume of context, repetition and infrastructure. The research must look at cost per useful result, computational consumption, latency, energy, local operating capacity, dependence on services and impact of updates.</p>
+<p>Efficiency cannot be reduced to tokens or response time. If a tool creates a failure that requires investigation, the team may expend more energy later. If it automates a repetitive task, it can free up capacity for other activities. Long-cycle studies help reveal the full account.</p>
+<p>A comparative design should record the model version, configuration, environment, number of attempts, execution tool, context policy, and review costs. Without these details, replicating or comparing results becomes difficult, even if the article reports an accuracy metric.</p>
+<h3>Composite systems: researching the flow, not just the answer</h3>
+<p>Many applications combine a model with information search, code execution, file reading, integration with services and review cycles. In this case, the final answer is the product of a chain of decisions, permissions, data and calls that needs to be studied as a system.</p>
+<p>An error may arise before generation: the search retrieves incomplete context, the plan chooses an inappropriate action, or a permission allows too broad a change. Evaluating only the final text makes it difficult to locate the failure mechanism and choose an effective intervention.</p>
+<p>The design must record intermediate steps that are relevant, without collecting private information beyond what is necessary. Researchers can define observable events, limit sensitive data recording, and create test cases that show whether each step contributed to the result.</p>
+<p>A useful comparison separates components. You can evaluate a baseline without search, one with context retrieval, and another with independent verification, keeping the task and criteria the same. The goal is to find out which component changes performance, cost and error types.</p>
+<p>Repeated interactions complicate comparison. A system can try again, change the plan, read tests, or receive corrections from a person. The article needs to declare the number of attempts and stopping criteria, because the result of one execution is not comparable to that of an unlimited cycle.</p>
+<p>It is also necessary to count human interventions. A person can correct the question, select files, approve a change, or stop an action. These decisions are part of the process and can explain more of the result than automatic generation alone.</p>
+<p>The autonomy of an application is not binary. A flow can only suggest text, prepare a change for review, run tests in a limited environment, or publish changes without approval. Each level exposes risks and requires different rollback mechanisms.</p>
+<p>Software Engineering studies can compare permission policies and approval points: what actions require confirmation, what information is recorded and how a team recovers a previous state. These results are as relevant as the success rate of a task.</p>
+<p>Failures need to be classified by stage and severity. An incorrect response that a person detects before integrating has a different consequence than a change that goes through testing, reaches production and affects data or users.</p>
+<p>An assessment set should include common cases, edge cases, and outage situations. The system needs to be tested when a service is unavailable, files contain conflicting instructions, or the context received does not authorize the intended action.</p>
+<p>Execution reports should include each component's version, data retrieved, permission limits, tool configuration, cost, and error behavior. Without a minimal trail, authors cannot explain why the same task produced another result.</p>
+<p>When studying composite flows, the question is no longer just “is the answer right?” It goes on to include “what steps produced this output, what control prevented or allowed the error, and what part of the process can be verified?”</p>
+<p>This framework connects generation, architecture, security, testing and interaction. It also makes the contribution more durable: a discovery about authorization, context retrieval, or verification can remain useful even when a specific component changes.</p>
+
+<h2 id="metodos">Research methods and academic bases</h2>
+<p>The type of question should determine the bibliographic search. A literature review maps published work; an experiment compares interventions; a field study tracks actual use; interviews investigate perceptions and practices; repository analysis observes artifacts; and a case study explains a specific organizational context.</p>
+<p>Combining methods often helps. Metrics can indicate a pattern, while interviews clarify why it occurred. Repository data shows concrete changes, but does not explain intent without other sources. Rigorous research explains what each source contributes and how divergences will be interpreted.</p>
+<h3>How to select bases for a review</h3>
+<p>ACM Digital Library and IEEE Xplore cover most Computing and Software Engineering events and journals. Scopus and Web of Science expand multidisciplinary indexing, but use their own criteria. DBLP is useful for discovering bibliographic production in Computing; does not replace citation indexes or a systematic search.</p>
+<p>OpenAlex allows you to query metadata, authors, institutions, concepts and citations via interface and API. It is valuable for exploration and reproducible analyses, as long as you record query, filters and date. Its coverage and automatic disambiguation differ from other bases; grouping by institution can assign a work to multiple affiliations. <a href="#fonte-9">[9]</a></p>
+<p>Preprint servers help keep track of recent results, but they need to be identified as such. Data repositories, dissertations and theses can reveal research that does not appear in international journals. For training, it is useful to check institutional repositories and academic catalogs, in addition to article bases.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Source</th><th>Proper use</th><th>Care</th></tr></thead><tbody>
+<tr><th>ACM Digital Library</th><td>Search computing community publications</td><td>Part of the collection may require institutional access; indexing does not represent the entire field</td></tr>
+<tr><th>IEEE XPlore</th><td>Conferences and technical journals</td><td>Terms and metadata vary; complement with external sources</td></tr>
+<tr><th>Scopus/Web of Science</th><td>Cross-sectional search, citations and bibliometric analysis</td><td>Coverage, subscription period and indexing criteria differ</td></tr>
+<tr><th>DBLP</th><td>Discovery of references in Computing</td><td>It is not a substitute for a full-text search in multiple databases</td></tr>
+<tr><th>OpenAlex</th><td>Open exploration by works, authors and institutions</td><td>Requires validation of affiliation, duplicates and query terms</td></tr>
+<tr><th>arXiv and repositories</th><td>Rapid monitoring of preprints and artifacts</td><td>Register editorial status and avoid treating every publication as validated</td></tr>
+</tbody></table></div>
+<h3>Build a reproducible search strategy</h3>
+<p>A broad question might use terms for the technology, the tasks, and the discipline. For example: generative or language models, combined with Software Engineering terms and a step such as testing, requirements, architecture or maintenance. The query must be adjusted to the syntax of each database and tested with known articles.</p>
+<p>Document the literal expression, date, fields searched, ranges, languages, publication types, and inclusion and exclusion criteria. Save the original exports, list of duplicates, and screening decisions. If two people select articles, report how disagreements were handled.</p>
+<p>For systematic review, published protocols help plan search, selection, extraction and synthesis. A review review should also avoid using guidelines as an automatic formula: the protocol needs to match the question, and each decision should be explained in the report.</p>
+<h4>Broad search, focused search and snowballing</h4>
+<p>The broad search increases the chance of finding different labels, but it also brings up data science jobs that don't study engineering. A focused search reduces noise and runs the risk of missing studies that adopt other terminology. The search for cited references and works that cite key studies complements the bases.</p>
+<p>Snowballing requires declaring which studies were seeds, how many rounds were done, and when the process ended. Without these details, “we look for related references” is not reproducible. The discovery of a relevant study can reveal missing terms and guide a new round of documentation.</p>
+<h3>Types of study and what they answer</h3>
+<p>Controlled experiments help compare interventions on defined tasks, but they can lose realism. Field studies show situated use, but face confounding factors and simultaneous changes. Interviews deepen meanings; surveys describe accessible groups; Repository analytics measure available traces, not all work.</p>
+<p>Qualitative studies can compare decisions, processes and perceptions by thematic coding. Trustworthiness depends on clear protocol, reflexivity, data examples, audit trail, and careful interpretation. Counting mentions in interviews does not automatically transform a finding into a population estimate.</p>
+<p>Quantitative studies must plan sample size, verify assumptions, report measures of effect and uncertainty, and consider heterogeneity. An isolated significance value does not indicate practical magnitude, replicability or importance of the result for those who use the system.</p>
+<p>Mixed method studies need to explain the integration between the parts. It is not enough to present a table of numbers and some independent quotes. A coherent strategy uses one source to clarify, confirm, or contradict another, and discusses disagreements.</p>
+<h3>How to synthesize evidence without fabricating a universal average</h3>
+<p>A review may map the field, compare results, or estimate a combined effect. These tasks are different. A map shows which questions were studied; a synthesis compares methods and findings; a meta-analysis calculates an aggregate effect when measures and designs are sufficiently compatible.</p>
+<p>If one study measures time in a short function, another counts tasks completed in a quarter, and another evaluates correctness in a repository, their results do not automatically share a unit. Converting them all to a single percentage would give an appearance of precision and erase drawing differences.</p>
+<p>A quantitative synthesis needs to inform how it converted metrics, which studies were combined, how it assessed heterogeneity and which models it used. Results should include an uncertainty range and sensitivity analysis, not just a central number highlighted in the summary.</p>
+<p>When studies are not comparable, narrative synthesis can be more honest. It organizes evidence by task, population, setting, measure, and methodological risk. This choice does not reduce rigor; requires explaining why numerical grouping would be inappropriate.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Type of synthesis</th><th>When it helps</th><th>Question that answers</th></tr></thead><tbody>
+<tr><th>Scope map</th><td>The field uses varying terms, tasks, and methods</td><td>Where are there studies and which areas are underexamined?</td></tr>
+<tr><th>Thematic synthesis</th><td>Results include explanations, experiences and mechanisms</td><td>How do people and teams understand or use the intervention?</td></tr>
+<tr><th>Structured comparison</th><td>There are different measurements, but related dimensions</td><td>Under what conditions do the findings agree or diverge?</td></tr>
+<tr><th>Meta-analysis</th><td>Designs, populations and measurements are comparable</td><td>What is the combined estimate and its uncertainty?</td></tr>
+</tbody></table></div>
+<p>A review also needs to take care of the publishing unit. The same experiment may appear first as an abstract, then as a conference paper, and later as an expanded version. A corpus that counts each version as independent evidence overestimates the number of studies.</p>
+<p>Preprints are important in a field that publishes quickly, but they have not necessarily gone through the same editorial process as peer-reviewed articles. A synthesis can include and classify them separately, or exclude them according to criteria defined before the search.</p>
+<p>The time window deserves the same care. A search done in 2024 captures a different stage of the literature than a review done two years later. The update should say which years, sources and criteria were added, rather than presenting the new total as a simple correction of the old one.</p>
+<p>Researchers can still consult conference proceedings, repositories and reference lists, but each source adds coverage rules. The protocol should record the function of each complementary search and the way in which it changes the set of eligible studies.</p>
+<p>The product of a good synthesis is not just a table of articles. It is a map of what we know, what was measured, where there are contradictions, and what decisions prevent a stronger conclusion. This way of reporting helps you choose the next experiment.</p>
+
+<h2 id="avaliar">How to evaluate results without confusing success with usefulness</h2>
+<p>A good assessment starts from the objective of the task. For code generation, running tests can verify observed behavior. For summarization, evaluators can check coverage and fidelity. For review, experts can classify real defects. For learning, later tasks can measure transfer. No metric works equally for everyone.</p>
+<p>Benchmark is an operationalized sample of problems. It makes comparisons possible, but each set favors specific abilities. Short issues with full description test capability other than changing a large repository with history, incomplete instructions, dependencies, and unstable tests.</p>
+<h3>Function and repository benchmarks</h3>
+<p>Isolated function benchmarks typically include a specification and tests that evaluate the output. They are useful for studying synthesis and functional correction in delimited tasks. They do not directly measure requirements discovery, orientation in an unfamiliar system, collaboration, architecture review, or multi-year maintenance.</p>
+<p>Repository benchmarks bring the problem closer to actual changes. A known set brings together 2,294 issues based on issues and changes from public projects in 12 Python repositories. The task requires understanding the context and producing a change that satisfies tests. Still, the selection of repositories and the quality of tests limit what can be learned. <a href="#fonte-10">[10]</a></p>
+<p>For real projects, the environment needs to be reproducible. Versions of dependencies, test commands, external services, variables, sample data, and concurrent changes influence the result. If the environment fails before running the solution, the article needs to separate agent failure, infrastructure failure, and assessment failure.</p>
+<h4>Task set validity</h4>
+<p>A published task may have already been circulated on the internet or included in training data. This contamination makes it difficult to know whether the system generalized or recognized a response. Researchers use recent tasks, private sets, temporal resampling, and similarity analysis, each with its own limitations.</p>
+<p>A test kept secret reduces exposure, but makes public replication difficult. An open test allows auditing, but can become part of the development material. Research should declare the conflict and periodically renew assessments, rather than promising a permanent set of “novel tasks.”</p>
+<h3>Metrics that complement each other</h3>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Result</th><th>Measurement examples</th><th>Risk of narrow reading</th></tr></thead><tbody>
+<tr><th>Correction</th><td>Tests passed, defects found, compliance with requirements</td><td>Passing tests does not demonstrate the absence of untested defects</td></tr>
+<tr><th>Effort</th><td>Time, edits, interactions, review effort</td><td>Task time can ignore preparation, maintenance and rework</td></tr>
+<tr><th>Quality</th><td>Security, readability, performance, coupling, compatibility</td><td>One quality can improve while another gets worse</td></tr>
+<tr><th>Human use</th><td>Acceptance, calibrated trust, understanding, autonomy</td><td>Stated preference does not prove lasting gain or result</td></tr>
+<tr><th>Product impact</th><td>Incidents, support, satisfaction, reliability and operating cost</td><td>Requires time and can reflect many simultaneous changes</td></tr>
+</tbody></table></div>
+<p>A composite metric can help summarize results, but it can hide compromises. If a team completes more tasks and introduces more defects, a weighted average depends on normative choices about the cost of each outcome. Reporting separate measures keeps these decisions visible.</p>
+<p>It is useful to distinguish three levels. The output may satisfy a local criterion; the workflow may change; and the product may improve or worsen in operation. Evidence at the first level does not prove the following, although it may justify them being studied.</p>
+<h3>Reproducibility and reporting</h3>
+<p>An article that does not provide version, prompt, context, parameters, repetition strategy and auxiliary tools makes comparison difficult. If systems are updated without warning, results obtained today may differ from those published. Logging configuration and saving artifacts helps interpret this instability.</p>
+<p>Not every artifact can be shared: private data, proprietary code, or credentials create legitimate restrictions. Still, researchers can publish protocol, analysis code, synthetic data, criteria, written examples, and explanation of unavailable parts. Transparency is compatible with protection.</p>
+
+<h2 id="produtividade">Productivity: why studies find different results</h2>
+<p>“Productivity” can mean less time, more tasks completed, better quality per hour, lower coordination costs or greater ability to learn. A study that measures one of these things does not automatically answer the others. Before comparing numbers, it is necessary to define the unit and what remained constant.</p>
+<p>A controlled experiment with developers and a delimited task of implementing an HTTP server in JavaScript found 55.8% faster completion among participants with access to the studied assistant. The task and experiment allow for a causal comparison in that scenario; they do not represent a quarter of work in a production system. <a href="#fonte-11">[11]</a></p>
+<p>Three field experiments with 4,867 developers in enterprise contexts reported a combined 26.08% increase in tasks completed, with a standard error of 10.3%. The effect size varied between experiments; counted tasks do not directly equate to delivered value, quality or defect reduction. <a href="#fonte-12">[12]</a></p>
+<p>An experiment in a large company, with 96 professionals and specific business tasks, estimated a reduction of approximately 21% in the time to complete tasks. The sample and context extend the evidence beyond school exercises, but still describe a company, a set of resources, and a selection of tasks. <a href="#fonte-13">[13]</a></p>
+<p>In contrast, an experiment with 16 experienced open source maintainers and 246 issues in projects they had known for years found an estimated 19% increase in time with available tools by early 2025. Participants believed they were faster. The result does not prove general slowness; shows how context and perception can diverge. <a href="#fonte-14">[14]</a></p>
+<figure class="blog-figure">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" role="img" aria-labelledby="effects-title effects-desc">
+    <title id="effects-title">Results from four productivity studies not directly comparable</title>
+    <desc id="effects-desc">Four studies report 55.8 percent time reduction, 26.08 percent more tasks completed, around 21 percent less time and 19 percent more time in different contexts.</desc>
+    <rect width="820" height="430" fill="var(--riso-wash)"/><text x="34" y="42" fill="var(--riso-muted)" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">REPORTED EFFECTS · RESULTS OF DIFFERENT OUTCOMES</text>
+    <line x1="410" y1="82" x2="410" y2="342" stroke="var(--riso-line)" stroke-width="2"/>
+    <g font-family="Arial,sans-serif">
+      <text x="34" y="106" fill="var(--riso-ink)" font-size="17" font-weight="700">Task controlled · time</text><rect x="34" y="120" width="338" height="28" rx="4" fill="var(--riso-cobalt)"/><text x="362" y="141" text-anchor="end" fill="#fff" font-size="15" font-weight="700">55.8% lower</text>
+      <text x="34" y="190" fill="var(--riso-ink)" font-size="17" font-weight="700">Field experiments · tasks</text><rect x="34" y="204" width="158" height="28" rx="4" fill="var(--riso-violet)"/><text x="182" y="225" text-anchor="end" fill="#fff" font-size="15" font-weight="700">+26,08%</text>
+      <text x="448" y="106" fill="var(--riso-ink)" font-size="17" font-weight="700">Company · time</text><rect x="448" y="120" width="210" height="28" rx="4" fill="var(--riso-cobalt)"/><text x="648" y="141" text-anchor="end" fill="#fff" font-size="15" font-weight="700">~21% smaller</text>
+      <text x="448" y="190" fill="var(--riso-ink)" font-size="17" font-weight="700">OSS maintainers · time</text><rect x="448" y="204" width="144" height="28" rx="4" fill="var(--riso-coral-action)"/><text x="582" y="225" text-anchor="end" fill="#fff" font-size="15" font-weight="700">+19% higher</text>
+      <rect x="34" y="270" width="752" height="66" rx="8" fill="#fff" stroke="var(--riso-line)"/><text x="56" y="298" fill="var(--riso-ink)" font-size="15" font-weight="700">Not a meta-analysis</text><text x="56" y="320" fill="var(--riso-muted)" font-size="14">Task, sample, population, period and outcome differ; the bars do not form a common scale.</text>
+      <text x="34" y="378" fill="var(--riso-muted)" font-size="13">Sources: controlled experiment [11], field [12], business study [13] and OSS maintenance [14].</text>
+    </g>
+  </svg>
+  <figcaption>Signals vary because drawings measure different things in different contexts. Bars are a visual comparison of published results, not interchangeable estimates.</figcaption>
+</figure>
+<h3>What might explain the divergence?</h3>
+<p>A new, delimited task can be well served by a quick suggestion. A family project may require historical knowledge that the tool does not have. A business change may depend on internal documentation; an open repository can have fragile tests. Familiarity and quality of context change the relationship between assistance and effort.</p>
+<p>It also matters who participates. Beginning professionals can gain speed in activities that they have not yet mentally automated, but they may not notice errors. Experts can recognize limits faster and reject bad exits; At the same time, the cost of explaining context and reviewing a suggestion may outweigh the benefit in tasks that already perform quickly.</p>
+<p>The instrument changes the intervention. Some studies offer completion, others chat, test generation or repository editing. The person can accept, adapt, reject or request new versions. Measuring access alone does not explain the usage strategy or the amount of rework.</p>
+<p>Finally, the effect may appear on different margins. One person finishes first, but the team needs to review more. A developer responds to more requests, but the system receives less consistent changes. A company can reduce repetitive work without changing total deliverables because priorities and dependencies limit production capacity.</p>
+<h3>How to design a new productivity survey</h3>
+<p>The study must previously declare the population, tasks, intervention, comparison and main result. For professional work, recording time, rework, review, defects, and satisfaction helps avoid a narrative based on just one metric. In small samples, ranges and individual cases matter.</p>
+<p>It is desirable to follow users long enough to observe learning, behavior changes, and maintenance. The study should also record previous experience, familiarity with the system, available permissions, tasks attempted and those abandoned.</p>
+<p>Publishing null or negative results improves the field. If a study only publishes cases in which the tool helped, the literature presents a biased picture. Preregistered protocols, reanalyses, independent replications, and evidence syntheses help distinguish stable effect from chance or example selection.</p>
+
+<h2 id="qualidade">Quality, safety, maintenance and responsibility</h2>
+<p>Software quality is multidimensional. Functional correctness is essential, but the product also needs to be safe, affordable, reliable, efficient, compatible, understandable and maintainable. The appropriate combination depends on the context, the users, and the potential harm of a failure.</p>
+<p>An exit can pass tests and still introduce a vulnerable dependency, expose data, reduce accessibility or make migration difficult. Therefore, code evaluation should not treat compilation as a synonym for overall quality. Tests are evidence, never complete proof of suitability.</p>
+<h3>Quality needs to have context of use</h3>
+<p>The same defect has different impacts on a prototype, an internal tool and a critical service. The article needs to describe who uses the system, what decisions depend on it, what data circulates and how a failure will be detected and recovered. This allows us to interpret the practical relevance of the result.</p>
+<p>Maintainability metrics are also approximations. Complexity, duplication, patch size, coverage, and comments may indicate local properties, but are not a substitute for design review or maintenance experience. A short change may hide a broad conceptual change, while a long change may be mechanical and traceable.</p>
+<h3>Security is not an attribute that is added at the end</h3>
+<p>A security analysis must begin with defining threats and trust boundaries. What can be provided as input? What information is sensitive? What actions are privileged? What dependencies can be changed? The review flow needs to include these risks before a change is accepted.</p>
+<p>Automated testing and static analysis can detect known patterns, but may not recognize a logic vulnerability or incorrect policy. Human reviewers make mistakes too, especially under pressure. A robust policy combines technical controls, training, permission segregation, human review and incident response.</p>
+<p>NIST has published a risk management profile for generative systems that organizes governance, mapping, measurement, and management considerations. The document does not certify products or resolve local decisions; offers vocabulary and actions that researchers can adapt and evaluate. <a href="#fonte-15">[15]</a></p>
+<h3>Privacy, ownership and data flow</h3>
+<p>An experiment on professional use should inform what content leaves the local environment, what terms govern the service, how records are retained, and what control options exist. Even when data doesn't identify people, code and history can reveal strategy, vulnerabilities, or operational structure.</p>
+<p>Academic studies may contain student code, interviews, business records, or incidents. Consent, minimization, anonymization, retention, access and disposal need to appear in the protocol. An open source suite is not automatically free of personal data, accidental secrets, or incompatible licenses.</p>
+<p>Intellectual property does not admit a simplified answer. A team needs to verify entry and exit licenses, provenance, attribution, institutional policy, and relevant jurisdiction. Research can compare policies, study workflow, or analyze risks, but it should not promise universal legal interpretation.</p>
+<h3>Responsibility and supervision</h3>
+<p>“Human-in-the-loop” is a weak expression if it does not describe the person's real power. Someone may be formally present and not have the time, knowledge, information, or authority to challenge the suggestion. The research must observe who reviews, with what criteria, at what stage and with what possibility of reversal.</p>
+<p>An effective review needs sufficient context, clear criteria, test data, decision attribution, and a record of what changed. A second system that repeats the same hypothesis is no substitute for independent validation. The responsibility for approving a change must remain explicit in organizational processes.</p>
+<h3>Long-term impacts</h3>
+<p>Intensive use can change the way people learn, document, discuss solutions and recognize authorship. These changes are not automatically positive or negative. Longitudinal studies can monitor quality, autonomy, task distribution, entry into the profession, confidence, satisfaction and evolution of skills.</p>
+<p>The system can also shift work. An automated task can reduce individual effort and increase review, or shift costs to support and operations. A survey that only follows the person typing does not necessarily see the effects on those who validate, receive incidents and maintain the product.</p>
+
+<h2 id="pessoas">People, teams and work organization</h2>
+<p>Adoption happens within organizations that already have roles, incentives, standards, deadlines and power inequalities. A tool does not replace these elements; she interacts with them. To understand effects, researchers need to study the entire practice and the affected participants.</p>
+<h3>Calibrated trust rather than maximum trust</h3>
+<p>Adequate confidence means using an exit when evidence and risk permit, and stopping or verifying when they do not. A system that appears convincing may induce excessive confidence; a useful but difficult to explain system may be rejected even in low-risk tasks.</p>
+<p>Surveys can measure confidence before and after an outcome, compare stated judgment with behavior, and examine whether people detect experimentally inserted errors. Interviews help reveal how experience, urgency and responsibility influence the decision to accept a suggestion.</p>
+<h3>Division of tasks and collaboration</h3>
+<p>Team flow can change when one person quickly generates alternatives, another reviews, and a third responds to security standards. This arrangement can reduce waiting, but also create bottlenecks, conflicts over authorship and loss of context between those who produce and those who validate.</p>
+<p>An individual unit of analysis does not show the quality of collaboration. Searches can look at meetings, reviews, conversations, and change history; analyze dependency networks; or compare the roles participants assign to themselves and systems.</p>
+<p>It is also necessary to study people who do not use the intervention. Professionals may not have access due to policy, privacy, infrastructure or preference. This choice must be recorded, without automatically classifying the lack of use as resistance or delay.</p>
+<h3>Learning and professional development</h3>
+<p>Immediate support does not equal learning. To study education, use transfer tasks, retention after break, explanation of solutions, and independent debugging ability. Compare conditions with different teaching resources and record participants' prior knowledge.</p>
+<p>The system can offer examples, step-by-step clues, reflective questions, and error explanations. The assessment should verify whether the person understands why a solution works, can adapt it to another situation and recognizes when it does not apply. Self-assessment alone does not measure these skills.</p>
+<p>For experienced professionals, training includes new review, security, and flow design practices. It is not enough to teach how to formulate requests. Teams need to develop competence to define tasks, provide necessary context, recognize failures, record decisions and verify impacts.</p>
+<h3>Bias and accessibility</h3>
+<p>Data and interfaces can favor more represented languages, code styles, languages ​​and profiles. Research should test differences between contexts and participants, publish disaggregated results when ethically and statistically appropriate, and explain sample limitations.</p>
+<p>An average improvement can hide a regression in a given group. Assessing accessibility requires relevant tasks and participants, compatible standards, assistive technologies, and inclusion by design. It is not enough to infer accessibility from an automated score or visual inspection.</p>
+
+<h2 id="mestrado-doutorado">How to turn the field into master's or doctoral research</h2>
+<p>A broad topic is a starting point, not a research question. A dissertation needs to delimit contribution, context, method, participants or artifacts, evaluation criteria and deadline. A doctoral thesis typically needs to build a deeper contribution, with validation and implications beyond a single case.</p>
+<p>When choosing a topic, the researcher must align interest, available guidance, access to data, ethical authorization, infrastructure, skills and time. A sophisticated but unobservable question yields less knowledge than a modest, well-studied question.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Level</th><th>Possible contribution</th><th>Plausible scope</th><th>Evidence needed</th></tr></thead><tbody>
+<tr><th>Scientific initiation</th><td>Map evidence, reproduce study, characterize a set of tasks</td><td>A defined stage, population or corpus</td><td>Protocol, revised extraction, transparent analysis</td></tr>
+<tr><th>Master's degree</th><td>Investigate a practice, evaluate a method or explain a delimited phenomenon</td><td>A domain, context, or group with explicit boundaries</td><td>Consistent empirical study, validation and limits</td></tr>
+<tr><th>Doctorate</th><td>Propose generalizable theory, method, process or instrument</td><td>Study program with multiple contexts and iterations</td><td>Original contribution, accumulated evidence and replicability</td></tr>
+</tbody></table></div>
+<h3>Survey Question Templates</h3>
+<p>“How do professionals identify changes that require human review in partially generated changes?” it can lead to observation, interviews and analysis of pull requests. The study needs to define risk categories, sampling criteria, consent and how to differentiate declared use from registered use.</p>
+<p>“What properties of a user story are preserved by a watched process?” can compare input and output documents, with independent evaluators and discussion of disagreements. The method must include criteria for ambiguity, omission, traceability and appropriateness to the domain.</p>
+<p>“What types of failures appear in suggested tests for a specific domain system?” it can combine execution, mutation, expert inspection, and qualitative analysis. A clear failure protocol allows you to compare task types without reducing the evaluation to the percentage of lines covered.</p>
+<p>“How do teams maintain quality when the frequency of changes increases?” requires longitudinal monitoring. The study can integrate metrics from delivery, review, incidents and interviews, treating concomitant organizational changes as part of the context and not as disposable noise.</p>
+<p>“How does a documentation method make model-based systems requirements verifiable?” You can use action research or case study in partnership with an organization. The contribution needs to demonstrate use and appropriateness, without concluding that a document model works in all domains.</p>
+<h3>Master's degree: delimiting without reducing too much</h3>
+<p>A master's degree can carry out a systematic review, map an emerging task, reproduce a result, interview professionals, analyze a set of artifacts or create and evaluate a method. The important thing is that the academic objective is clear, and that the contribution does not depend on a vague promise to “automate development”.</p>
+<p>A dissertation plan should check access before beginning. If the question depends on business records, authorization and anonymization must be negotiated. If you depend on participants, you must plan for recruitment and ethics approval. If you depend on a benchmark, you need to examine license, version, environment and validity.</p>
+<p>A master's degree research may also produce an open-ended assessment protocol, revised taxonomy, replication, validated interview instrument, set of annotated examples, or analysis tool. Scientific contributions do not always need to be a new algorithm.</p>
+<h3>PhD: building cumulative evidence</h3>
+<p>A doctorate can be organized as a program with progressive studies: mapping evidence, building a theory or intervention, evaluating under controlled conditions, collaborating with teams and observing implementation. The steps must share a coherent issue, without becoming disconnected articles united only by theme.</p>
+<p>Originality may lie in explaining a mechanism, creating an evaluation approach, demonstrating an intervention in multiple contexts or revealing impacts that traditional metrics leave invisible. The contribution must be compared to the state of the art and explained in terms that researchers can reproduce or challenge.</p>
+<p>A doctoral program can include negative outcomes. A refuted hypothesis, when the design is valid, still restricts possible explanations and guides further research. Scientific value depends on how the question was formulated, the evidence constructed, and the limitations discussed.</p>
+<h3>Where to look for guidance and topics</h3>
+<p>Start with the pages for groups, laboratories and postgraduate programs. Read recent dissertations and theses, observe ongoing projects, check publications from advisors and talk about data availability, deadlines and success criteria. The title of a group rarely represents all the work done there.</p>
+<p>Software Engineering conferences, industrial experience symposiums, artificial intelligence workshops, requirements, testing, security, interaction and education events offer different cuts. The appropriate community depends on the question; a sociotechnical study may have a different audience than a program analysis method.</p>
+<p>Review articles are good entry points, but their gap lists should not be copied without evaluation. A research opportunity arises when a gap is relevant, viable, supported by sources and linked to a contribution that a method can actually demonstrate.</p>
+
+<h3>How to differentiate master's project and doctoral project</h3>
+<p>A master's degree can map a line, develop an instrument, reproduce a result or study an intervention in a domain. The limit is not “doing little research”; is to focus the contribution on a question that can be answered with rigor, accessible data and a method compatible with the time available.</p>
+<p>A doctoral thesis must offer an original contribution supported by accumulated evidence. This may involve an explanatory theory, a process, a method, a taxonomy, an assessment infrastructure, or a set of studies that investigate mechanisms under different conditions.</p>
+<p>The difference is not just in the size of the code or the number of participants. A doctorate can delve deeper into a phenomenon in few organizations; a master's degree can produce robust replication across multiple sets. Contribution, risks and validation must be defined with guidance from the beginning.</p>
+<p>When the topic changes rapidly, scientific stability comes from the question, not the tool version. A thesis about how teams evaluate suggestions remains relevant even when the interface changes. A study on the accuracy of a specific version needs to record that version and make its time horizon clear.</p>
+<h3>Examples of viable academic selections</h3>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Delimited question</th><th>Candidate method</th><th>Possible contribution</th><th>Methodological risk</th></tr></thead><tbody>
+<tr><th>What omissions persist when requirements are summarized?</th><td>Controlled study with annotated corpus and evaluation by experts</td><td>Taxonomy of omissions and validation protocol</td><td>Rubric can privilege a domain or writing style</td></tr>
+<tr><th>How does assisted change review change?</th><td>Experiment with reviewers and patch analysis</td><td>Cost, detection and trust model</td><td>Laboratory task may not represent a routine for the team</td></tr>
+<tr><th>What errors appear in suggested tests?</th><td>Experiment with known mutations and defects</td><td>Fault classification and coverage criteria</td><td>Mutants do not account for all production failures</td></tr>
+<tr><th>How do teams record provenance of a change?</th><td>Field study, observation and interviews</td><td>Traceability process and organizational implications</td><td>Access to internal records can limit replication</td></tr>
+<tr><th>How to monitor systems with learned components?</th><td>Longitudinal case study and incident analysis</td><td>Monitoring model or testing strategy</td><td>Rare events require a long period of time and multiple systems</td></tr>
+</tbody></table></div>
+<h3>How to search for groups, dissertations and advisors globally</h3>
+<p>A global search should combine postgraduate program pages, institutional repositories, national thesis services, bibliographic bases and group pages. Coverage varies by country; one national catalog may include all of a system's defenses and another may accept only voluntary submissions.</p>
+<p>OpenAlex helps you discover authors and institutions, while DBLP makes it easier to find publications in Computing. ACM Digital Library, IEEE Xplore, Scopus, and Web of Science offer different editorial coverage and search engines. University repositories remain essential for theses and dissertations.</p>
+<p>Use topic terms and step terms: requirements, architecture, testing, code review, maintenance, project management, Software Engineering education, trustworthy AI systems, and empirical Software Engineering. Look for variations in more than one language and keep track of recent revision references.</p>
+<p>When finding a group, read recent dissertations and note who guides, what data is used, what methods are repeated and whether there is a partnership with industry or government. A generic lab page does not tell you whether a mentoring position is available or whether a topic fits into the program.</p>
+<p>Talk to potential advisors about the question, deadline, supervision, co-supervision, ethics, data access, authorship, and completion criteria. These details avoid choosing a project based on an attractive description that does not correspond to a real research possibility.</p>
+<h3>Academic infrastructure and project sustainability</h3>
+<p>Extensive research depends on conditions that rarely appear in the title: access to databases, data license, execution environment, participants, methodological guidance and time to monitor effects. The design must fit the actual conditions of the program and state which dependencies remain fragile.</p>
+<p>Studies with organizations require negotiation, protection of information and trust between academic staff and participants. The partnership needs to clarify objectives, publication rights, confidentiality limits, and how aggregated results will be presented before collection begins.</p>
+<p>A project based on public repositories may have lower access costs, but it depends on project selection, quality of records and stability of the environment. It should explain why these projects answer the question and what type of software remains out of the sample.</p>
+<p>Collaborations between universities can bring together expertise in methods, domain, infrastructure, and evaluation. For collaboration to produce comparable evidence, groups need to align definitions, instruments, training, and recording decisions before dividing the collection.</p>
+<p>A thesis can preserve useful material for future research: versioned protocol, rubrics, scripts, corpus documentation, threat analysis, and synthetic examples. Openness must respect rights, privacy and security, clearly explaining which parts cannot be shared.</p>
+<p>Long projects benefit from milestones that produce knowledge even if an intervention doesn't work. A review can map the question; a pilot tests the procedure; a main study estimates or explains the phenomenon; a replication checks its limits.</p>
+<p>The plan must also provide for what services and libraries change. Archive allowed configurations, versions and dates; If the original run cannot be repeated, preserve the data and describe which components have become unavailable.</p>
+<p>Guidance is part of the scientific infrastructure. Regular meetings, writing review, ethics monitoring, and access to experts help identify problems before they become roadblocks. A proposal must be ambitious in the question and realistic in the dependencies.</p>
+<p>A durable academic result allows someone else to understand the reasoning, identify the limits, and decide how to reuse the method. This quality depends as much on documentation and supervision as on the technical intervention studied.</p>
+
+<h2 id="agenda">Questions that can guide new studies</h2>
+<p>A useful agenda combines technical tasks with process and long-term issues. The questions below can be converted into primary studies, as long as each is narrowed down to a specific population, context, and assessment criteria.</p>
+<h3>Requirements and design</h3>
+<p>How do you preserve the uncertainty of a discovery conversation when it is turned into a requirement? Under what conditions does an automatic description omit user groups or non-functional restrictions? What form of traceability helps the team get back to the original source?</p>
+<p>How to evaluate architectural alternatives without rewarding only the similarity with a known solution? What quality criteria need to be included to avoid an architecture that is plausible but impossible to operate in the project context?</p>
+<h3>Implementation and quality</h3>
+<p>Which changes are easiest to evaluate by testing and which require expert inspection? How does a team identify a change that compiles, passes through the suite, and still introduces complexity, unsafe behavior, or inappropriate dependency?</p>
+<p>What happens to understanding the system when a person approves changes they did not produce? What interfaces show source, tests, diffs, and uncertainty in a way that improves the review, rather than just increasing its speed?</p>
+<h3>Security and data</h3>
+<p>How to design secure flows for an organization that cannot send code to external services? What methods allow you to evaluate code suggestions without publishing vulnerable information? How do you measure whether the correction removes the risk and does not create another?</p>
+<p>What types of content are needed for a task and which can be minimized? How to record the provenance of examples, training data, outputs and review decisions without increasing information exposure?</p>
+<h3>Organizations and society</h3>
+<p>How do responsibilities change when multiple people interact with different systems during a task? What activity starts to consume more time when generation becomes faster? How do process changes affect beginners, experts, support teams, and end users?</p>
+<p>What costs appear outside the development team's budget? How do service dependencies, power consumption, latency, and data policy change technical autonomy, sustainability, and ability to respond to incidents?</p>
+<h3>Education and training</h3>
+<p>What teaching activities develop critical thinking and debugging when an automatic suggestion is available? How to distinguish pedagogical assistance from dependence? How to measure retention, transfer and ability to explain decisions after the end of the course?</p>
+<p>How can Software Engineering courses teach how to evaluate requirements, architecture, security and operations, without turning the curriculum into a sequence of rapidly changing product interfaces? This question requires collaboration between teachers, researchers, students and professionals.</p>
+<h3>Replication and scientific infrastructure</h3>
+<p>What minimum artifacts need to be shared before an experiment can be reproduced? How to keep tasks up to date without losing historical comparability? How to support replications in more than one country, language, domain and type of organization?</p>
+<p>An infrastructure agenda can create renewable assessment suites, versioned protocols, taxonomies, rubrics, and isolated environments. To be sustainable, these resources need maintenance, governance, documentation, licensing, financing and an error reporting process.</p>
+
+<h2 id="aplicacao">How to bring evidence to engineering practice</h2>
+<p>A team considering adopting generative assistance can treat the change as an operational experiment. First, choose a frequent, low-risk task; records current practice; defines results that matter; and combines criteria to interrupt or expand the pilot.</p>
+<p>The pilot should not be evaluated only by the number of suggestions accepted. Record preparation time, review time, rework, defects, support questions, security, understanding of the change, and effect on the team. Compare with a similar task without assistance, where feasible.</p>
+<p>The context needs to be controlled without creating a false equivalence. If one task had complete documentation and another required investigation, the raw time is not comparable. Describe complexity, familiarity, dependencies, size of change, and people's experience.</p>
+<h3>Start with a task, not a promise</h3>
+<p>An operational hypothesis might say that assistance reduces the effort to produce test drafts for a class of functions, without reducing requirements coverage or increasing false alarms. This claim can be tested, revised, and abandoned without making promises about the entire development process.</p>
+<p>Starting low risk does not mean ignoring security. The pilot must use permitted data, isolated environment, minimal access and review before any integration. A public documentation activity may have different risk than a change in authentication or data processing.</p>
+<h3>Measure the complete flow</h3>
+<p>A well-designed test tracks the task from preparation to revised completion. Include context discovery, instructions, iterations, execution, review, and corrections. If the tool saves time in one step and transfers it to someone else, the team needs to see this transfer.</p>
+<p>The effect may vary between people and tasks. A pilot average does not explain differences in experience, job type, or familiarity. Reporting distribution and cases helps identify who benefits, who faces more work, and what conditions need additional support.</p>
+<p>Quality needs several dimensions. In addition to functional defects, evaluate readability, security, compatibility, dependencies, performance, accessibility, maintainability, and author clarity. Not every project needs the same battery, but high-risk criteria need to be made clear before testing.</p>
+<h3>Review policy and governance</h3>
+<p>Organizations must define what data can circulate, how to record assistance, who approves changes, how to audit dependencies and how to report incidents. The policy should distinguish between experimentation, internal development, customer-facing products and regulated systems.</p>
+<p>A generic rule can be difficult to apply. Concrete examples, blacklists, access levels, threat models, and exception paths help teams. Periodic reviews are necessary because interfaces, services and contracts can change.</p>
+<p>Controls should be evaluated by observed behavior, not by the existence of a document. A policy can be clear and little followed; an informal practice can work well until the team grows. Organizational research can compare intent, usage, review, and failure response.</p>
+<h3>Decide whether the result deserves expansion</h3>
+<p>A pilot can justify continuation when it presents consistent benefit, sustainable review, mitigable risks and acceptance from those who maintain the product. A small time benefit may be valuable in a repetitive task; a high gain does not justify data exposure or uncontrolled risk.</p>
+<p>If results are mixed, refine the hypothesis. Maybe the intervention works for draft but not for approval; for new documentation, but not for legacy code; for one team but not for another. Clear segmentation yields a more useful policy than a corporate average.</p>
+<p>Sometimes the best decision is not to adopt. If review costs more than manual production, context cannot be shared securely, or the result is unstable, the team can wait for evidence and test another flow. Experimentation includes the possibility of rejecting the intervention.</p>
+<p>Recording your reasoning helps you relearn. Save the initial question, configuration, results, incidents, decisions and limitations. A team that can explain why it adopted or rejected a practice is more likely to revisit that decision when technology and needs change.</p>
+
+<h2 id="validade">Threats to the validity and limits of conclusions</h2>
+<p>Every study answers a question under specific conditions. Internal validity examines whether the intervention, rather than a parallel change, explains the outcome. Construct validity asks whether the measure represents the concept. External validity considers the possibility of application in other contexts.</p>
+<p>In programming tasks, participants may differ in experience, familiarity with the language, or knowledge of the repository. Random distribution helps, but small samples can maintain important differences. Recording characteristics and analyzing subgroups carefully improves interpretation.</p>
+<p>A metric can measure the wrong thing. Delivery time ignores review; number of tests ignores quality; evaluation by preference ignores correction; success rate ignores severity of failure. Each measure must be justified and accompanied by complementary results.</p>
+<p>It is common to test many tasks, criteria, and settings. If the article publishes only the best result, its conclusion may reflect selection. Preregistered protocols, analysis of all conditions, correction for multiple comparisons, and reporting of null results reduce this risk.</p>
+<p>Rapid publishing creates a specific risk of contamination between benchmark and training data. A task may already appear in documentation, code, forum or article. The cutoff date, public exposure, and update policy need to keep up with the score.</p>
+<p>Publication bias exists when positive results are more likely to be submitted or accepted. A review can mitigate it when searching for preprints and reports, but it should separate publication conditions. The field also needs replications that test known results, not just new prototypes.</p>
+<p>Open data is an advantage for reproducing experiments, but public projects do not represent all software. They may have different review processes, accessible documentation, volunteer maintainers, and popular languages. Inference to business, government, or critical systems requires caution.</p>
+<p>Field studies gain realism and lose experimental control. A change in policy, manager, deadline, or architecture may coincide with the adoption of assistance. The article needs to describe the context and consider alternative explanations rather than attributing all variation to the tool.</p>
+<p>Results obtained with one version are not guarantees about another. Interface, model, configuration, documentation and permissions may change. A temporal protocol records the version and, if possible, re-executes key tasks at different periods to distinguish specific effect from trend.</p>
+<p>A good conclusion names its boundary: task, participants, system, period, and measured outcome. It can be important without being universal. Science advances by accumulating evidence with compatible boundaries, recognizing contradictions, and adjusting explanations when a new context produces another result.</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>Risk</th><th>How it appears</th><th>Possible answer</th></tr></thead><tbody>
+<tr><th>Selection</th><td>Corpus or participants represent only accessible tasks</td><td>Explain criteria, analyze absences and replicate in another scenario</td></tr>
+<tr><th>Inappropriate metric</th><td>Speed is treated as synonymous with quality</td><td>Combine timing, correction, review, security and after-effects</td></tr>
+<tr><th>Contamination</th><td>Assessment tasks are known before the experiment</td><td>Record dates, renew tasks, and test independent sets</td></tr>
+<tr><th>Publication bias</th><td>Favorable results appear more than null or negative results</td><td>Pre-registration, replication, materials and disclosure of all conditions</td></tr>
+<tr><th>Temporal drift</th><td>Configuration or service changes during collection</td><td>Version environment, repeat samples and document changes</td></tr>
+</tbody></table></div>
+
+<h2 id="conclusao">Summary and frequently asked questions</h2>
+<h3>Is the field replacing Software Engineering?</h3>
+<p>The evidence gathered does not allow this conclusion. Systems can support or automate tasks, while engineering involves specification, decisions, coordination, verification, operation and responsibility. The effect on professional roles depends on the context, technology, organizations and the observed horizon.</p>
+<h3>What is the most promising line?</h3>
+<p>There is no universally superior line. Requirements, design, implementation, quality, security, maintenance, education and integration of systems with AI raise relevant questions. The strongest opportunity is the one that combines a real problem, a demonstrable gap, an appropriate method and feasible access to evidence.</p>
+<h3>Do productivity studies prove that AI works?</h3>
+<p>Some studies find benefits in specific conditions; others don't. The design, population, task, and metric need to track any outcome. Average time or tasks completed does not replace quality, safety, sustainability and product monitoring.</p>
+<h3>How to avoid a superficial study?</h3>
+<p>Define the unit of analysis, justify the question, describe the intervention, compare with real practice, validate measurements and disclose limitations. Whenever possible, combine evidence, track consequences and publish materials that allow for reanalysis.</p>
+<h3>Conclusion</h3>
+<p>Global research on artificial intelligence and Software Engineering is growing and diversifying its questions. Its advancement depends on moving from isolated demonstrations to contextualized, cumulative and transparent assessments that include people, systems, organizations and long-term consequences.</p>
+<p>For those who want to research, the path is to define a question, look for primary and secondary studies, check where each result was published, select a method that fits the context and produce evidence capable of guiding decisions without promising more than what is measured.</p>
+
+<h2 id="fontes">Sources and method</h2>
+<p>This overview was prepared based on systematic reviews, empirical studies, research proposals and academic-based documentation. The findings were described according to the scope of each source; I did not do a meta-analysis, nor a quantitative classification of all universities or researchers in the world.</p>
+<p>A literature review is a portrait constructed by specific queries, criteria and dates. Recent growth makes counts especially sensitive to the inclusion of preprints, duplicates, new vocabulary, and ongoing updates. Consult primary studies before reusing results.</p>
+<ol class="blog-sources">
+<li id="fonte-1"><a href="https://doi.org/10.1145/3695988" target="_blank" rel="noreferrer">Systematic review of 395 studies on language models and Software Engineering, 2017–January 2024.</a></li>
+<li id="fonte-2"><a href="https://doi.org/10.1002/spe.70005" target="_blank" rel="noreferrer">Generative artificial intelligence research agenda for Software Engineering: review, focus groups and 78 open questions.</a></li>
+<li id="fonte-3"><a href="https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1519437/full" target="_blank" rel="noreferrer">Systematic review of lines of research on software requirements supported by language models.</a></li>
+<li id="fonte-4"><a href="https://doi.org/10.1007/s10664-026-10921-4" target="_blank" rel="noreferrer">Systematic mapping of 86 studies on language models in model-driven engineering.</a></li>
+<li id="fonte-5"><a href="https://doi.org/10.1007/s10515-025-00551-3" target="_blank" rel="noreferrer">Systematic review of automatic code generation techniques in Software Engineering.</a></li>
+<li id="fonte-6"><a href="https://doi.org/10.1145/3708519" target="_blank" rel="noreferrer">Historical and technical review of automatic programming, quality, security, testing and liability.</a></li>
+<li id="fonte-7"><a href="https://doi.org/10.1145/3722108" target="_blank" rel="noreferrer">Systematic investigation of strategies for generating secure code.</a></li>
+<li id="fonte-8"><a href="https://arxiv.org/abs/2011.03751" target="_blank" rel="noreferrer">Review of Software Engineering practices for machine learning systems.</a></li>
+<li id="fonte-9"><a href="https://docs.openalex.org/" target="_blank" rel="noreferrer">Documentation of the open bibliographic database and its query and grouping API.</a></li>
+<li id="fonte-10"><a href="https://arxiv.org/abs/2310.06770" target="_blank" rel="noreferrer">Benchmark changes based on real issues and requests from software repositories.</a></li>
+<li id="fonte-11"><a href="https://doi.org/10.48550/arXiv.2302.06590" target="_blank" rel="noreferrer">Controlled experiment on time to implement a defined programming task.</a></li>
+<li id="fonte-12"><a href="https://doi.org/10.1287/mnsc.2025.00535" target="_blank" rel="noreferrer">Three field experiments with developers in business contexts.</a></li>
+<li id="fonte-13"><a href="https://doi.org/10.1109/ICSE-SEIP66354.2025.00060" target="_blank" rel="noreferrer">Controlled testing on Software Engineering tasks at a large company.</a></li>
+<li id="fonte-14"><a href="https://arxiv.org/abs/2507.09089" target="_blank" rel="noreferrer">Experiment with experienced maintainers on open source project issues.</a></li>
+<li id="fonte-15"><a href="https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf" target="_blank" rel="noreferrer">Generative Artificial Intelligence Systems Risk Management Profile, published by NIST.</a></li>
+</ol>
