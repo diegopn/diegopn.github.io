@@ -91,10 +91,10 @@ picture { display: block; max-width: 100%; }
   right: clamp(16px, 2.4vw, 32px);
   bottom: clamp(16px, 2.4vw, 32px);
   display: grid;
-  width: 60px;
-  height: 60px;
+  width: 48px;
+  height: 48px;
   place-items: center;
-  padding: 4px;
+  padding: 3px;
   border: 0;
   border-radius: 50%;
   background: conic-gradient(var(--riso-cobalt) 0deg var(--scroll-progress), var(--riso-line) var(--scroll-progress) 360deg);
@@ -109,7 +109,7 @@ picture { display: block; max-width: 100%; }
 }
 .back-to-top::before {
   position: absolute;
-  inset: 4px;
+  inset: 3px;
   border: 1px solid var(--riso-line);
   border-radius: inherit;
   background: var(--riso-paper);
@@ -118,18 +118,18 @@ picture { display: block; max-width: 100%; }
 }
 .back-to-top svg {
   position: relative;
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 2.5;
-  transition: color .18s ease, transform .18s ease;
+  transition: color .18s ease;
 }
 .back-to-top.is-visible { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0); }
-.back-to-top:hover::before { border-color: var(--riso-cobalt); background: var(--riso-cobalt); }
-.back-to-top:hover svg { color: #fff; transform: translateY(-2px); }
+.back-to-top:hover::before { border-color: var(--riso-cobalt); background: var(--riso-coral-action); }
+.back-to-top:hover svg { color: #fff; }
 .back-to-top:focus-visible { outline: 3px solid var(--riso-coral); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) {
   .back-to-top,
