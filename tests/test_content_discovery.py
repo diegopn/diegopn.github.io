@@ -12,6 +12,14 @@ class ContentDiscoveryTests(unittest.TestCase):
         self.inventory = json.loads((ROOT / "_data/content_discovery.json").read_text())
         self.pages = self.inventory["pages"]
 
+    def test_current_inteli_role_appears_first_in_each_resume(self):
+        for page in ("curriculo/index.html", "en/resume/index.html", "es/curriculum/index.html"):
+            with self.subTest(page=page):
+                source = (ROOT / page).read_text()
+                leadership = source.split('curriculum-role-list--featured">', 1)[1].split("</ol>", 1)[0]
+                first_role = leadership.split('<li class="curriculum-role">', 1)[1].split("</li>", 1)[0]
+                self.assertIn('Inteli —', first_role)
+
     def test_all_project_cases_have_editorial_entries(self):
         cases = json.loads((ROOT / "_data/project_cases.json").read_text())
         expected = {f"/projetos/{case}/" for case in cases}

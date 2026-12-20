@@ -22,6 +22,28 @@ class CssBundleTests(unittest.TestCase):
             if re.search(r"\." + outer_classes + r"\s*$", selector.strip()) and selector.strip() != ".container":
                 self.assertNotRegex(declarations, r"(?m)(?:^|;)\s*(?:max-)?width\s*:", selector)
 
+    def test_blog_and_project_case_body_text_fills_the_reading_column(self):
+        css = (ROOT / "assets" / "site.css").read_text()
+        for selector, declarations in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
+            selectors = [part.strip() for part in selector.split(",")]
+            if any(re.search(r"\.(?:blog-article|case-section-copy|case-content)\s+(?:>\s*)?(?:p|ul|ol)$", part) for part in selectors):
+                self.assertNotRegex(declarations, r"(?m)(?:^|;)\s*(?:max-)?width\s*:", selector)
+
+    def test_blog_and_project_case_share_reading_sidebar_width_and_gap(self):
+        css = (ROOT / "assets" / "site.css").read_text()
+        self.assertIn("--reading-sidebar-width: clamp(200px, 19vw, 250px);", css)
+        self.assertIn("--reading-column-gap: clamp(28px, 4vw, 56px);", css)
+        for selector in (".project-case-page .case-layout", ".blog-reading-layout"):
+            rules = re.findall(re.escape(selector) + r"\s*\{([^{}]*)\}", css)
+            self.assertTrue(any("grid-template-columns: var(--reading-sidebar-width) minmax(0, 1fr);" in rule
+                                and "gap: var(--reading-column-gap);" in rule for rule in rules), selector)
+
+    def test_back_to_top_uses_red_progress_and_blue_hover(self):
+        css = (ROOT / "assets" / "site.css").read_text()
+        self.assertIn("conic-gradient(var(--riso-coral-action) 0deg var(--scroll-progress)", css)
+        self.assertIn(".back-to-top:hover::before { border-color: var(--riso-coral-action); background: var(--riso-cobalt); }", css)
+        self.assertIn(".back-to-top:hover svg { color: #fff; }", css)
+
     def test_home_hero_uses_shared_container_in_every_language(self):
         for page in ("index.html", "en/index.html", "es/index.html"):
             with self.subTest(page=page):
