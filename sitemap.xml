@@ -4,21 +4,19 @@ permalink: /sitemap.xml
 sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{% assign sitemap_pages = site.pages | sort: "url" %}
-{% for page in sitemap_pages %}
-{% unless page.url == "/google61e14b48ea7499e3.html" or page.url == "/404.html" or page.sitemap == false %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- include indexable-content.html -%}
+{% for entry in seo_content %}
+{%- if entry.lang and entry.title and entry.sitemap != false and entry.layout != 'redirect' -%}
   <url>
-    <loc>{{ page.url | absolute_url | xml_escape }}</loc>
+    <loc>{{ entry.url | absolute_url | xml_escape }}</loc>
+    {%- assign entry_modified = entry.last_modified_at | default: entry.published_at | default: entry.date | default: entry.date_created -%}
+    {% if entry_modified %}<lastmod>{{ entry_modified | date: "%Y-%m-%d" }}</lastmod>{% endif %}
+    {% if entry.translations.pt %}<xhtml:link rel="alternate" hreflang="pt-BR" href="{{ entry.translations.pt | absolute_url | xml_escape }}" />{% endif %}
+    {% if entry.translations.en %}<xhtml:link rel="alternate" hreflang="en" href="{{ entry.translations.en | absolute_url | xml_escape }}" />{% endif %}
+    {% if entry.translations.es %}<xhtml:link rel="alternate" hreflang="es" href="{{ entry.translations.es | absolute_url | xml_escape }}" />{% endif %}
+    {% if entry.translations.pt %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ entry.translations.pt | absolute_url | xml_escape }}" />{% endif %}
   </url>
-{% endunless %}
-{% endfor %}
-{% assign sitemap_posts = site.posts | sort: "url" %}
-{% for post in sitemap_posts %}
-{% unless post.sitemap == false %}
-  <url>
-    <loc>{{ post.url | absolute_url | xml_escape }}</loc>
-  </url>
-{% endunless %}
-{% endfor %}
+{% endif %}
+{%- endfor %}
 </urlset>

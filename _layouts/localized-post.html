@@ -10,7 +10,10 @@ layout: site
         <h1>{{ page.title | escape }}</h1>
         {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
         <div class="blog-post-meta">
-          <time datetime="{{ page.date | date_to_xmlschema }}">{% if page.date_label %}{{ page.date_label }}{% elsif page.lang == 'es-ES' %}{{ page.date | date: "%d/%m/%Y" }}{% elsif page.lang == 'pt-BR' %}{{ page.date | date: "%d/%m/%Y" }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}</time>
+          {% assign article_author_path = '/' %}
+          {% if page.lang == 'en-US' %}{% assign article_author_path = '/en/' %}{% elsif page.lang == 'es-ES' %}{% assign article_author_path = '/es/' %}{% endif %}
+          <span>{% if page.lang == 'es-ES' %}Por{% elsif page.lang == 'pt-BR' %}Por{% else %}By{% endif %} <a rel="author" href="{{ article_author_path | relative_url }}">{{ site.author.name | escape }}</a></span>
+          <time datetime="{{ page.published_at | default: page.date | date_to_xmlschema }}">{% if page.date_label %}{{ page.date_label }}{% elsif page.lang == 'es-ES' %}{{ page.date | date: "%d/%m/%Y" }}{% elsif page.lang == 'pt-BR' %}{{ page.date | date: "%d/%m/%Y" }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}</time>
           <span>{% if page.lang == 'es-ES' %}{{ reading_minutes }} min de lectura{% elsif page.lang == 'pt-BR' %}{{ reading_minutes }} min de leitura{% else %}{{ reading_minutes }} min read{% endif %}</span>
         </div>
       </div>
@@ -19,7 +22,7 @@ layout: site
           {% assign featured_image_avif = page.featured_image | replace: '.jpg', '.avif' | replace: '.jpeg', '.avif' | replace: '.png', '.avif' %}
           {% assign featured_image_webp = page.featured_image | replace: '.jpg', '.webp' | replace: '.jpeg', '.webp' | replace: '.png', '.webp' %}
           {% assign featured_image_width = page.featured_image_width | default: 1200 | plus: 0 %}
-          <picture>{% include responsive-picture-sources.html avif=featured_image_avif webp=featured_image_webp src=page.featured_image width=featured_image_width sizes="(min-width: 1200px) 48vw, 100vw" %}<img src="{{ page.featured_image | relative_url }}" width="{{ featured_image_width }}" height="{{ page.featured_image_height }}" alt="{{ page.featured_image_alt | default: page.image_alt | default: page.title | escape }}" fetchpriority="high" decoding="async"></picture>
+          <picture>{% include responsive-picture-sources.html avif=featured_image_avif webp=featured_image_webp src=page.featured_image width=featured_image_width sizes="(min-width: 1200px) 48vw, 100vw" %}<img src="{{ page.featured_image | relative_url }}" width="{{ featured_image_width }}" {% if page.featured_image_height %}height="{{ page.featured_image_height }}"{% endif %} alt="{{ page.featured_image_alt | default: page.image_alt | default: page.title | escape }}" fetchpriority="high" decoding="async"></picture>
           {% if page.featured_image_caption %}<figcaption>{{ page.featured_image_caption | escape }}</figcaption>{% endif %}
         </figure>
       {% endif %}
@@ -43,6 +46,23 @@ layout: site
           </nav>
         {% endif %}
         {% for section in article_sections offset: 1 %}<h2{{ section }}{% endfor %}
+        {% assign related_keys = site.data.related_articles[page.translations.pt] %}
+        {% if related_keys and related_keys.size > 0 %}
+          {% include indexable-content.html %}
+          {% assign local_articles = seo_content | where: "lang", page.lang %}
+          <aside class="blog-callout" aria-labelledby="related-articles-title">
+            <h2 id="related-articles-title">{% if page.lang == 'es-ES' %}Artículos relacionados{% elsif page.lang == 'pt-BR' %}Artigos relacionados{% else %}Related articles{% endif %}</h2>
+            <ul>
+              {% for key in related_keys %}
+                {% for related in local_articles %}
+                  {% if related.translations.pt == key %}
+                    <li><a href="{{ related.url | relative_url }}">{{ related.title | escape }}</a></li>
+                  {% endif %}
+                {% endfor %}
+              {% endfor %}
+            </ul>
+          </aside>
+        {% endif %}
       </article>
     </div>
   </section>

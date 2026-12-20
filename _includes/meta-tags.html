@@ -1,4 +1,18 @@
 {%- assign meta_title = page.meta_title | default: page.schema_name | default: page.title | default: site.name -%}
+{%- if page.schema_kind == "project_case" and page.case_id -%}
+  {%- assign case_title = site.data.project_cases[page.case_id][page.lang].title -%}
+  {%- case page.lang -%}
+    {%- when "en-US" -%}{%- assign meta_title = case_title | append: " — Case study" -%}
+    {%- when "es-ES" -%}{%- assign meta_title = case_title | append: " — Estudio de caso" -%}
+    {%- else -%}{%- assign meta_title = case_title | append: " — Estudo de caso" -%}
+  {%- endcase -%}
+{%- elsif page.schema_kind == "blog_index" -%}
+  {%- case page.lang -%}
+    {%- when "en-US" -%}{%- assign meta_title = "Software Engineering Blog" -%}
+    {%- when "es-ES" -%}{%- assign meta_title = "Blog de Ingeniería de Software" -%}
+    {%- else -%}{%- assign meta_title = "Blog de Engenharia de Software" -%}
+  {%- endcase -%}
+{%- endif -%}
 {%- assign document_title = meta_title -%}
 {%- unless meta_title contains site.name -%}
   {%- assign document_title = meta_title | append: " | " | append: site.name -%}
@@ -21,7 +35,7 @@
 {%- endif -%}
 {%- assign social_image_alt = social_image_alt | default: page.title | default: site.author.name -%}
 {%- assign social_type = "website" -%}
-{%- if page.layout == "post" or page.layout == "localized-post" -%}
+{%- if page.schema_kind == "blog_post" or page.layout == "post" or page.layout == "localized-post" -%}
   {%- assign social_type = "article" -%}
 {%- endif -%}
 <title>{{ document_title | escape }}</title>
@@ -29,9 +43,16 @@
 <meta name="author" content="{{ site.author.name | escape }}">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="{{ canonical_url | escape }}">
-<link rel="author" href="{{ '/humans.txt' | absolute_url }}" type="text/plain">
-<link rel="describedby" href="{{ '/llms.txt' | absolute_url }}" type="text/markdown">
+<link rel="author" href="{{ site.author.url | escape }}">
+{% if page.translations.pt %}<link rel="alternate" hreflang="pt-BR" href="{{ page.translations.pt | absolute_url }}">{% endif %}
+{% if page.translations.en %}<link rel="alternate" hreflang="en" href="{{ page.translations.en | absolute_url }}">{% endif %}
+{% if page.translations.es %}<link rel="alternate" hreflang="es" href="{{ page.translations.es | absolute_url }}">{% endif %}
+{% if page.translations.pt %}<link rel="alternate" hreflang="x-default" href="{{ page.translations.pt | absolute_url }}">{% endif %}
+<link rel="describedby" href="{{ '/llms.txt' | absolute_url }}" type="text/plain">
 <meta property="og:locale" content="{{ social_locale | escape }}">
+{% if page.translations.pt and social_locale != 'pt_BR' %}<meta property="og:locale:alternate" content="pt_BR">{% endif %}
+{% if page.translations.en and social_locale != 'en_US' %}<meta property="og:locale:alternate" content="en_US">{% endif %}
+{% if page.translations.es and social_locale != 'es_ES' %}<meta property="og:locale:alternate" content="es_ES">{% endif %}
 <meta property="og:type" content="{{ social_type }}">
 <meta property="og:title" content="{{ document_title | escape }}">
 <meta property="og:description" content="{{ meta_description | escape }}">
@@ -39,7 +60,7 @@
 <meta property="og:site_name" content="{{ site.name | escape }}">
 <meta property="og:image" content="{{ social_image_url | escape }}">
 <meta property="og:image:alt" content="{{ social_image_alt | escape }}">
-{% if page.layout == "post" or page.layout == "localized-post" %}
+{% if page.schema_kind == "blog_post" or page.layout == "post" or page.layout == "localized-post" %}
   {% assign article_published_date = page.published_at | default: page.date %}
   <meta property="article:published_time" content="{{ article_published_date | date_to_xmlschema }}">
   <meta property="article:author" content="{{ site.author.url | escape }}">

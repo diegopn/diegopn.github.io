@@ -64,7 +64,7 @@ NixOS did not begin as a list of system options. Its history starts with a quest
 
 The project moved from research on software deployment to a Linux distribution whose configuration describes the system as a whole, then to a community organization supporting its infrastructure.
 
-<figure class="blog-figure"><img src="/assets/images/nixos-history-en.svg" alt="Timeline of milestones in 2003, 2004, 2008, 2013, and 2015 in the evolution of Nix and NixOS." loading="lazy"><figcaption>These milestones trace the path from deployment research to a distribution and its wider ecosystem.</figcaption></figure>
+<figure class="blog-figure"><img src="/assets/images/nixos-history-en.svg" width="960" height="250" alt="Timeline of milestones in 2003, 2004, 2008, 2013, and 2015 in the evolution of Nix and NixOS." loading="lazy"><figcaption>These milestones trace the path from deployment research to a distribution and its wider ecosystem.</figcaption></figure>
 
 | Year | Milestone | Why it matters |
 | --- | --- | --- |
