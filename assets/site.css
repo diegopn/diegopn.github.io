@@ -3050,3 +3050,14 @@ html[data-theme="dark"] .research-page {
   .context-nav { width: 100%; gap: 16px; }
   .context-nav a:first-child { margin-left: 0; }
 }
+
+/* Contextual reading and author attribution */
+.content-byline { margin: 12px 0; font-size: .9rem; }
+.related-content { margin-block: 28px; padding: 18px; border-left: 3px solid var(--coral); background: var(--soft); }
+.related-content h2 { margin: 0 0 12px; font-size: clamp(1.2rem, 2.2vw, 1.5rem); line-height: 1.35; }
+.related-content ul, .topic-group ul { display: grid; gap: 8px; margin: 0; padding-inline-start: 1.15rem; }
+.related-content .text-link, .topic-group .text-link { display: inline; line-height: 1.55; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: 3px; }
+.topic-navigation { padding-block: clamp(28px, 5vw, 60px); }
+.topic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 22px; }
+.topic-group { border-top: 1px solid var(--riso-line); padding-top: 16px; }
+.topic-group h3 { margin: 0 0 12px; font-size: 1.15rem; line-height: 1.35; }

@@ -37,10 +37,11 @@ last_modified_at: 2026-12-08
         <p class="section-index"><a href="/pesquisa/">Pesquisa</a> · Estudo em andamento</p>
         <h1>O que as conversas de desenvolvimento revelam sobre privacidade em IA/ML?</h1>
         <p class="lead">Investigo como direitos, princípios e preocupações de privacidade aparecem quando equipes discutem projetos públicos de inteligência artificial e aprendizado de máquina.</p>
+        {% include content-byline.html %}
         <p class="research-case-status"><span class="research-status-dot" aria-hidden="true"></span> Estudo em construção · sem resultados finais publicados</p>
       </div>
       <figure class="research-case-art">
-        <img src="/assets/images/research-conversations-featured.svg" width="900" height="620" alt="Mensagens de projetos passam por seleção e análise e são organizadas por temas e etapas de desenvolvimento.">
+        <img src="/assets/images/research-conversations-featured.svg" width="900" height="620" fetchpriority="high" decoding="async" alt="Mensagens de projetos passam por seleção e análise e são organizadas por temas e etapas de desenvolvimento.">
         <figcaption>Da conversa pública à evidência que pode ser analisada.</figcaption>
       </figure>
     </div>
@@ -119,4 +120,7 @@ last_modified_at: 2026-12-08
       <div class="research-resource-links"><a class="text-link" href="https://github.com/diegopn/msr-oss-privacy-legislation-ai-ml-gh-hf" target="_blank" rel="noreferrer">Protocolo, código e estado da coleta <span aria-hidden="true">↗</span></a><a class="text-link" href="/pesquisa/">Ver os dois estudos de pesquisa <span aria-hidden="true">↗</span></a></div>
     </div>
   </section>
+  <div class="container research-case-reading">
+    {% include related-content.html %}
+  </div>
 </main>

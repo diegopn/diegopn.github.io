@@ -1,0 +1,7 @@
+{% assign byline_path = page.translations.pt | default: '/' %}
+{% case page.lang %}
+  {% when 'en-US' %}{% assign byline_path = '/en/' %}
+  {% when 'es-ES' %}{% assign byline_path = '/es/' %}
+  {% else %}{% assign byline_path = '/' %}
+{% endcase %}
+<p class="content-byline">{% case page.lang %}{% when 'en-US' %}Report by{% when 'es-ES' %}Informe de{% else %}Relato de{% endcase %} <a class="text-link" rel="author" href="{{ byline_path | relative_url }}">{{ site.author.name | escape }}</a></p>

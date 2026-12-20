@@ -46,23 +46,7 @@ layout: site
           </nav>
         {% endif %}
         {% for section in article_sections offset: 1 %}<h2{{ section }}{% endfor %}
-        {% assign related_keys = site.data.related_articles[page.translations.pt] %}
-        {% if related_keys and related_keys.size > 0 %}
-          {% include indexable-content.html %}
-          {% assign local_articles = seo_content | where: "lang", page.lang %}
-          <aside class="blog-callout" aria-labelledby="related-articles-title">
-            <h2 id="related-articles-title">{% if page.lang == 'es-ES' %}Artículos relacionados{% elsif page.lang == 'pt-BR' %}Artigos relacionados{% else %}Related articles{% endif %}</h2>
-            <ul>
-              {% for key in related_keys %}
-                {% for related in local_articles %}
-                  {% if related.translations.pt == key %}
-                    <li><a href="{{ related.url | relative_url }}">{{ related.title | escape }}</a></li>
-                  {% endif %}
-                {% endfor %}
-              {% endfor %}
-            </ul>
-          </aside>
-        {% endif %}
+        {% include related-content.html class="blog-callout" %}
       </article>
     </div>
   </section>

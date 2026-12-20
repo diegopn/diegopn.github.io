@@ -81,6 +81,16 @@ Some Portuguese landing and index pages currently contain their own complete HTM
 
 - Only localized, indexable content is included in the XML sitemap, with canonical URLs, explicit content dates and reciprocal language alternatives. Public redirects, repository documentation and stylesheets are excluded.
 - The shared metadata and JSON-LD distinguish author profiles, articles, case-study reports, software/research entities, collections and breadcrumbs. Case-study authorship does not imply sole authorship of a team product.
-- Article bylines point to the appropriate language profile. Related reading is maintained in `_data/related_articles.yml`, and the multilingual `llms.txt` index is generated from the same content inventory as the sitemap. This index is supplementary, not a Google ranking signal.
+- Article bylines point to the appropriate language profile. Locale-specific search titles, descriptions, topical navigation, contextual links and visible citations are maintained in `_data/content_discovery.json`. The multilingual `llms.txt` index is generated from the same content inventory, grouped by topic. This index is supplementary, not a Google ranking signal.
 - After a Jekyll build, run `python3 tools/audit_seo.py _site` to validate every canonical URL, language cluster, metadata, JSON-LD graph, internal resource and anchor, and the machine-readable index. Linked project subsites are deployed independently and should be checked on their public URLs.
 - After deployment, verify the public sitemap response and Search Console's sitemap/indexing reports. Indexing and ranking remain search-engine decisions.
+
+
+### Editorial discovery and release checks
+
+- Each Portuguese canonical identifies its translated content cluster. The editorial inventory assigns specific search intent, locale-specific copy and only relevant related links. It does not claim that keywords have a measured search volume.
+- The page title can differ from its on-page heading; titles stay concise while the full heading and substantive article remain intact. Research reports link to their real protocols and articles identify the author.
+- Citations in structured data must be visible in the article or research report. Software source code is marked separately for public repositories; client work is never attributed as sole authorship.
+- Responsive WebP derivatives of genuine case screenshots reduce transfers on smaller devices without replacing the original evidence. Variant paths and actual widths are in `_data/evidence_image_variants.json`.
+- The SEO and site validation workflow runs on pushes and pull requests for the two publishing branches. It builds with the GitHub Pages Jekyll action and checks the rendered site, including unique titles/descriptions, canonical language groups, locale-matched contextual links, and schema citations against visible links.
+- Search rankings, indexing, backlink acquisition and field Core Web Vitals remain external outcomes. Use lab reports to optimize controlled resources, not as a guarantee of field performance.

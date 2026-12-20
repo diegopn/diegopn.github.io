@@ -1,0 +1,28 @@
+name: SEO and site validation
+
+on:
+  push:
+    branches: [develop, main]
+  pull_request:
+    branches: [main, develop]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v4
+      - name: Test source and CSS bundles
+        run: |
+          python3 tools/build_css_bundles.py --check
+          python3 -m unittest discover -s tests
+      - name: Build GitHub Pages content
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Validate canonical pages and editorial discovery
+        run: python3 tools/audit_seo.py _site
