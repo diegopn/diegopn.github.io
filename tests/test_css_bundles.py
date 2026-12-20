@@ -12,6 +12,22 @@ BUILD_SCRIPT = ROOT / "tools" / "build_css_bundles.py"
 
 
 class CssBundleTests(unittest.TestCase):
+    def test_outer_containers_share_1340px_layout_grid(self):
+        css = (ROOT / "assets" / "site.css").read_text()
+        self.assertIn("--container-width: 1340px;", css)
+        self.assertIn("width: min(var(--container-width), calc(100% - 2 * var(--gutter)));", css)
+        css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+        outer_classes = r"(?:container|home-hero-grid|blog-intro-inner|research-case-hero-grid|research-case-facts|research-case-reading|blog-reading-layout)"
+        for selector, declarations in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
+            if re.search(r"\." + outer_classes + r"\s*$", selector.strip()) and selector.strip() != ".container":
+                self.assertNotRegex(declarations, r"(?m)(?:^|;)\s*(?:max-)?width\s*:", selector)
+
+    def test_home_hero_uses_shared_container_in_every_language(self):
+        for page in ("index.html", "en/index.html", "es/index.html"):
+            with self.subTest(page=page):
+                source = (ROOT / page).read_text()
+                self.assertIn('class="container home-hero-grid"', source)
+
     def test_generated_bundles_match_the_source_stylesheet(self):
         result = subprocess.run(
             [sys.executable, str(BUILD_SCRIPT), "--check"],

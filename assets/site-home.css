@@ -53,7 +53,7 @@
   --portrait-placeholder: #dce7e6;
   --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --display: "Literata", Georgia, serif;
-  --width: 1360px;
+  --container-width: 1340px;
   --gutter: 20px;
   --focus: 0 0 0 3px var(--page-bg), 0 0 0 6px var(--petrol);
 }
@@ -147,7 +147,8 @@ h1 { font-size: clamp(2.35rem, 5.2vw, 3.5rem); }
 h2 { font-size: clamp(1.9rem, 3.8vw, 2.8rem); }
 h3 { font-size: clamp(1.3rem, 2.3vw, 1.65rem); }
 p { margin-bottom: 1rem; }
-.container { width: 100%; max-width: var(--width); margin-inline: auto; padding-inline: var(--gutter); }
+/* Outer content grid: a 1340px maximum, with viewport gutters outside it. */
+.container { width: min(var(--container-width), calc(100% - 2 * var(--gutter))); max-width: var(--container-width); margin-inline: auto; }
 .skip-link {
   position: absolute; z-index: 200; top: 10px; left: 10px; padding: 10px 14px;
   transform: translateY(-160%); background: var(--ink); color: var(--on-ink);
@@ -424,7 +425,7 @@ p { margin-bottom: 1rem; }
   .context-item h3 { font-size: 21px; }
   .home-trajectory { grid-template-columns: minmax(260px, .78fr) minmax(0, 1.22fr); align-items: center; gap: clamp(36px, 6vw, 80px); padding-block: 84px; }
   .trajectory-photo { max-width: 430px; }
-.research-teaser { max-width: var(--width); margin: 0 auto 84px; padding: 40px 48px; }
+.research-teaser { max-width: var(--container-width); margin: 0 auto 84px; padding: 40px 48px; }
   .research-teaser h2 { font-size: clamp(2.1rem, 4vw, 3rem); }
   .home-writing { padding-block: 76px; }
   .home-writing-head { flex-direction: row; align-items: end; justify-content: space-between; gap: 30px; }
@@ -595,7 +596,7 @@ h3 { font-size: clamp(1.3rem, 2.2vw, 1.65rem); }
 
 /* Selected homepage opening: portrait first on mobile, split editorial layout on desktop. */
 .home-hero { padding-block: 0; background: var(--surface-teal); --home-hero-text-measure: 44rem; }
-.home-hero-grid { width: 100%; max-width: none; grid-template-columns: minmax(0, 1fr); align-items: stretch; gap: 0; }
+.home-hero-grid { grid-template-columns: minmax(0, 1fr); align-items: stretch; gap: 0; }
 .home-portrait { min-width: 0; min-height: 0; height: clamp(280px, 72vw, 360px); margin: 0; overflow: hidden; background-color: var(--portrait-placeholder); }
 .home-hero-copy { width: 100%; max-width: 760px; margin-inline: auto; padding: 25px var(--gutter) 30px; }
 .home-hero h1 { margin: 12px 0 15px; font-size: clamp(2rem, 8.5vw, 2.25rem); line-height: 1.12; }
@@ -721,7 +722,7 @@ html[data-theme="dark"] .theme-icon-sun { display: block; }
   .primary-nav {
     position: absolute; top: 100%; right: 0; left: 0; z-index: 102; display: flex;
     max-height: 0; flex-direction: column; align-items: stretch; justify-content: flex-start;
-    gap: 0; overflow: hidden; padding: 0 max(var(--gutter), calc((100vw - var(--width)) / 2 + var(--gutter)));
+    gap: 0; overflow: hidden; padding: 0 max(var(--gutter), calc((100vw - var(--container-width)) / 2));
     border-bottom: 1px solid transparent; background: var(--page-bg); opacity: 0; transform: translateY(-6px);
     visibility: hidden; pointer-events: none;
     box-shadow: 0 16px 26px rgb(17 17 17 / .09);
@@ -999,8 +1000,6 @@ body.home-page .home-hero {
 }
 body.home-page .home-hero::before { display: none; }
 body.home-page .home-hero-grid {
-  width: 100%;
-  max-width: none;
   grid-template-columns: minmax(0, 1fr);
   align-items: stretch;
   gap: 0;
@@ -1025,7 +1024,7 @@ body.home-page .home-hero-copy {
   width: 100%;
   max-width: none;
   margin: 0;
-  padding: 27px var(--gutter) 34px;
+  padding: 27px 0 34px;
   background: var(--riso-lilac-wash);
 }
 body.home-page .home-hero .eyebrow {
@@ -1293,7 +1292,7 @@ body.home-page .site-footer .footer-brand img {
     flex-direction: column;
     justify-content: center;
     align-self: stretch;
-    padding: 48px clamp(28px, 5vw, 80px);
+    padding: 48px 0 48px clamp(28px, 5vw, 80px);
   }
   body.home-page .home-hero h1 {
     max-width: none;
@@ -1307,7 +1306,6 @@ body.home-page .site-footer .footer-brand img {
   body.home-page .home-hero .hero-actions { gap: 10px; }
 }
 @media (max-width: 420px) {
-  body.home-page .home-hero-copy { padding-inline: 16px; }
   body.home-page .hero-actions { align-items: stretch; }
   body.home-page .hero-actions .button { flex: 1 1 auto; }
 }
