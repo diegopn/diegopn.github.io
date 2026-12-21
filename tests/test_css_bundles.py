@@ -41,7 +41,9 @@ class CssBundleTests(unittest.TestCase):
     def test_back_to_top_uses_red_progress_and_soft_theme_hover(self):
         css = (ROOT / "assets" / "site.css").read_text()
         self.assertIn("conic-gradient(var(--riso-coral-action) 0deg var(--scroll-progress)", css)
-        self.assertIn(".back-to-top:hover { background: var(--riso-line); }", css)
+        for selector, declarations in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
+            if re.search(r"\.back-to-top:hover\s*$", selector):
+                self.assertNotRegex(declarations, r"(?:^|;)\s*background(?:-[a-z-]+)?\s*:", selector)
         self.assertIn(".back-to-top:hover::before { background: var(--riso-wash); }", css)
         inner = re.search(r"\.back-to-top::before\s*\{([^{}]*)\}", css)
         self.assertIsNotNone(inner)

@@ -1,0 +1,64 @@
+{% assign cooling = site.data.cooling_diagrams[page.lang] %}
+<figure class="blog-figure cooling-figure">
+  <div class="cooling-art cooling-comparison">
+    {% include cooling-diagram-symbols.html id="compare-cooling" %}
+    <div class="cooling-heading">
+      <p class="cooling-title">{{ cooling.comparison_title }}</p>
+    </div>
+    <div class="cooling-shared">
+      <svg viewBox="0 0 360 158" role="img" aria-label="{{ cooling.circuit1 | escape }}. {{ cooling.server | escape }} – {{ cooling.cdu | escape }}." xmlns="http://www.w3.org/2000/svg">
+        <use href="#compare-cooling-rack" x="12" y="0" width="144" height="136"/>
+        <use href="#compare-cooling-cdu" x="202" y="0" width="144" height="136"/>
+        <path d="M156 46.4H202" class="cooling-hot-pipe"/>
+        <path d="M156 96H202" class="cooling-cold-pipe"/>
+        <use href="#compare-cooling-hot-arrow" x="169" y="40.4" width="20" height="12"/>
+        <use href="#compare-cooling-cold-arrow" x="169" y="90" width="20" height="12"/>
+        <g class="cooling-diagram-text cooling-compact-label" text-anchor="middle"><text x="84" y="152">{{ cooling.server }}</text><text x="274" y="152">{{ cooling.cdu_short }}</text></g>
+      </svg>
+      <div class="cooling-shared-copy">
+        <strong>{{ cooling.same_loop }}</strong>
+        <p>{{ cooling.same_note }}</p>
+      </div>
+    </div>
+    <div class="cooling-alternatives">
+      <section class="cooling-option cooling-option-dry">
+        <p class="cooling-option-title">{{ cooling.dry_option }} <small>{{ cooling.dry }}</small></p>
+        <svg viewBox="0 0 420 265" role="img" aria-label="{{ cooling.dry }}: {{ cooling.warm_air }}. {{ cooling.dry_detail }}" xmlns="http://www.w3.org/2000/svg">
+          <text x="270" y="22" class="cooling-diagram-text cooling-warm-label" text-anchor="middle">{{ cooling.warm_air }}</text>
+          <use href="#compare-cooling-dry" x="160" y="36" width="225" height="212.5"/>
+          <path d="M12 108.5H160" class="cooling-hot-pipe"/>
+          <path d="M12 186H160" class="cooling-cold-pipe"/>
+          <use href="#compare-cooling-hot-arrow" x="81" y="102.5" width="20" height="12"/>
+          <use href="#compare-cooling-cold-arrow" x="81" y="180" width="20" height="12"/>
+          <g class="cooling-diagram-text cooling-pipe-label">
+            <text x="12" y="98">{{ cooling.from_cdu }}</text><text x="12" y="207">{{ cooling.to_cdu }}</text>
+          </g>
+          <path d="M125 144h82" class="cooling-label-leader"/>
+          <text x="122" y="149" class="cooling-diagram-text cooling-feature-label" text-anchor="end">{{ cooling.coil }}</text>
+        </svg>
+        <p class="cooling-option-explanation">{{ cooling.dry_detail }}</p>
+        <p class="cooling-outcome cooling-outcome-dry">{{ cooling.dry_result }}</p>
+      </section>
+      <section class="cooling-option cooling-option-evap">
+        <p class="cooling-option-title">{{ cooling.evap_option }} <small>{{ cooling.tower }}</small></p>
+        <svg viewBox="0 0 420 265" role="img" aria-label="{{ cooling.tower }}: {{ cooling.vapor }}. {{ cooling.makeup }}. {{ cooling.evap_detail }}" xmlns="http://www.w3.org/2000/svg">
+          <text x="270" y="22" class="cooling-diagram-text cooling-warm-label" text-anchor="middle">{{ cooling.vapor }}</text>
+          <use href="#compare-cooling-tower" x="160" y="36" width="225" height="212.5"/>
+          <path d="M12 108.5H160" class="cooling-hot-pipe"/>
+          <path d="M12 186H160M385 186h34" class="cooling-cold-pipe"/>
+          <use href="#compare-cooling-hot-arrow" x="81" y="102.5" width="20" height="12"/>
+          <use href="#compare-cooling-cold-arrow" x="81" y="180" width="20" height="12"/>
+          <use href="#compare-cooling-cold-arrow" x="397" y="180" width="20" height="12"/>
+          <g class="cooling-diagram-text cooling-pipe-label"><text x="12" y="98">{{ cooling.from_cdu }}</text><text x="12" y="207">{{ cooling.to_cdu }}</text></g>
+          <path d="M121 151h97M117 226h61l39-22" class="cooling-label-leader"/>
+          <g class="cooling-diagram-text cooling-feature-label" text-anchor="end"><text x="115" y="156">{{ cooling.fill }}</text><text x="111" y="231">{{ cooling.basin }}</text></g>
+          <path d="M408 193v48h-15" class="cooling-label-leader"/>
+          <text x="394" y="254" text-anchor="end" class="cooling-diagram-text cooling-makeup-label">{{ cooling.makeup_short }}</text>
+        </svg>
+        <p class="cooling-option-explanation">{{ cooling.evap_detail }}</p>
+        <p class="cooling-outcome cooling-outcome-evap">{{ cooling.evap_result }}</p>
+      </section>
+    </div>
+  </div>
+  <figcaption>{{ cooling.comparison_caption }} <a href="#fonte-2">[2]</a></figcaption>
+</figure>
