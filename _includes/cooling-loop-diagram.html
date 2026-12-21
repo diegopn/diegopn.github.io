@@ -1,0 +1,54 @@
+{% assign cooling = site.data.cooling_diagrams[page.lang] %}
+<figure class="blog-figure cooling-figure">
+  <div class="cooling-art">
+    {% include cooling-diagram-symbols.html id="loop-cooling" %}
+    <div class="cooling-heading">
+      <p class="cooling-title">{{ cooling.loop_title }}</p>
+      <div class="cooling-legend">
+        <span><i class="cooling-key cooling-key-hot" aria-hidden="true"></i>{{ cooling.hot }}</span>
+        <span><i class="cooling-key cooling-key-cold" aria-hidden="true"></i>{{ cooling.cold }}</span>
+        <span><i class="cooling-key cooling-key-heat" aria-hidden="true"></i>{{ cooling.heat }}</span>
+      </div>
+    </div>
+    <svg class="cooling-flow-wide" viewBox="0 0 900 298" role="img" aria-label="{{ cooling.loop_title | escape }}. {{ cooling.circuit1 | escape }}: {{ cooling.gpu | escape }} – {{ cooling.cdu | escape }}. {{ cooling.circuit2 | escape }}: {{ cooling.cdu | escape }} – {{ cooling.dry | escape }}. {{ cooling.separate | escape }}" xmlns="http://www.w3.org/2000/svg">
+      <g class="cooling-circuit-brackets"><path d="M114 44V34H441v10m18 0V34h327v10"/></g>
+      <g class="cooling-diagram-text cooling-circuit-label" text-anchor="middle">
+        <text x="277" y="23">{{ cooling.circuit1 }}</text><text x="623" y="23">{{ cooling.circuit2 }}</text>
+      </g>
+      <use href="#loop-cooling-rack" x="22" y="62" width="180" height="170"/>
+      <use href="#loop-cooling-cdu" x="360" y="62" width="180" height="170"/>
+      <use href="#loop-cooling-dry" x="698" y="62" width="180" height="170"/>
+      <path d="M202 120H360M540 120H698" class="cooling-hot-pipe"/>
+      <path d="M202 182H360M540 182H698" class="cooling-cold-pipe"/>
+      <use href="#loop-cooling-hot-arrow" x="272" y="114" width="20" height="12"/>
+      <use href="#loop-cooling-hot-arrow" x="610" y="114" width="20" height="12"/>
+      <use href="#loop-cooling-cold-arrow" x="272" y="176" width="20" height="12"/>
+      <use href="#loop-cooling-cold-arrow" x="610" y="176" width="20" height="12"/>
+      <g class="cooling-diagram-text cooling-equipment-label" text-anchor="middle">
+        <text x="112" y="253">{{ cooling.gpu }}</text><text x="450" y="253">{{ cooling.cdu }}</text><text x="788" y="253">{{ cooling.dry }}</text>
+      </g>
+      <g class="cooling-diagram-text cooling-equipment-note" text-anchor="middle">
+        <text x="112" y="277">{{ cooling.receives }}</text><text x="450" y="277">{{ cooling.transfers }}</text><text x="788" y="277">{{ cooling.releases }}</text>
+      </g>
+    </svg>
+    <div class="cooling-flow-compact">
+      <div class="cooling-mobile-circuits"><span>{{ cooling.circuit1 }}</span><span>{{ cooling.circuit2 }}</span></div>
+      <svg viewBox="0 0 360 105" role="img" aria-label="{{ cooling.loop_title | escape }}. {{ cooling.circuit1 | escape }}: {{ cooling.gpu | escape }} – {{ cooling.cdu | escape }}. {{ cooling.circuit2 | escape }}: {{ cooling.cdu | escape }} – {{ cooling.dry | escape }}. {{ cooling.separate | escape }}" xmlns="http://www.w3.org/2000/svg">
+        <use href="#loop-cooling-rack" x="3" y="3" width="102" height="96.333"/>
+        <use href="#loop-cooling-cdu" x="129" y="3" width="102" height="96.333"/>
+        <use href="#loop-cooling-dry" x="255" y="3" width="102" height="96.333"/>
+        <path d="M105 35.87H129M231 35.87H255" class="cooling-hot-pipe cooling-compact-pipe"/>
+        <path d="M105 71H129M231 71H255" class="cooling-cold-pipe cooling-compact-pipe"/>
+        <use href="#loop-cooling-hot-arrow" x="111" y="32.27" width="12" height="7.2"/>
+        <use href="#loop-cooling-hot-arrow" x="237" y="32.27" width="12" height="7.2"/>
+        <use href="#loop-cooling-cold-arrow" x="111" y="67.4" width="12" height="7.2"/>
+        <use href="#loop-cooling-cold-arrow" x="237" y="67.4" width="12" height="7.2"/>
+      </svg>
+      <div class="cooling-mobile-equipment">
+        <span>{{ cooling.gpu }}</span><span>{{ cooling.cdu_short }}<small>{{ cooling.exchanger }}</small></span><span>{{ cooling.dry }}</span>
+      </div>
+    </div>
+    <div class="cooling-separation-note"><i aria-hidden="true"></i><span>{{ cooling.separate }}</span></div>
+  </div>
+  <figcaption>{{ cooling.loop_caption }} <a href="#fonte-2">[2]</a></figcaption>
+</figure>
